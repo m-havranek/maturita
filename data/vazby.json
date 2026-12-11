@@ -1,0 +1,865 @@
+{
+ "id": "vazby",
+ "prefix": "v",
+ "nazov": "Slovesné väzby (Verb patterns)",
+ "kap": 8,
+ "zdroj": "Poznámky, kap. 8, 1.5 a 16",
+ "podkapitoly": {
+  "8.1": "Sloveso + -ing",
+  "8.2": "Sloveso + to + neurčitok",
+  "8.3": "Holé sloveso (bez to)",
+  "8.4": "Zmena významu: -ing vs to",
+  "1.5": "Slovesné väzby (Debilníček)",
+  "13.3": "Predložkové väzby"
+ },
+ "teoria": {
+  "nadpis": "Slovesné väzby na jednu obrazovku",
+  "uvod": "Po niektorých slovesách ide -ing, po iných to + sloveso, po niektorých holé sloveso. Treba sa ich naučiť po skupinách. Klikni na riadok a zobrazí sa vysvetlenie s príkladmi.",
+  "stlpce": [
+   "Väzba",
+   "Slovesá",
+   "Príklad",
+   "Kde"
+  ],
+  "akcent": 0,
+  "riadky": [
+   [
+    "+ -ing",
+    "like, love, hate, adore, enjoy, can't stand, don't mind, finish, keep, avoid, suggest, give up, spend (time), go (swimming), look forward to, be used to, get used to",
+    "I enjoy learning English. He gave up smoking.",
+    "kap. 8.1"
+   ],
+   [
+    "príd. meno / predložka + -ing",
+    "be interested in, be tired of, be afraid of, be bored with, after / before / without + -ing",
+    "She's afraid of flying. A kettle is used for boiling water.",
+    "kap. 8.1"
+   ],
+   [
+    "+ to + sloveso",
+    "want, would like, would love, hope, decide, manage, pretend, seem, expect, threaten, offer, agree, refuse, learn, plan",
+    "He managed to pass the exam. They decided to emigrate.",
+    "kap. 8.2"
+   ],
+   [
+    "+ niekto + to",
+    "want, ask, tell, advise, force, allow",
+    "Her doctor advised her to see a specialist.",
+    "kap. 8.2"
+   ],
+   [
+    "príd. meno + to",
+    "happy to hear, difficult to understand, too tired to do, strong enough to lift, kind enough to help",
+    "It's difficult to understand.",
+    "kap. 8.2"
+   ],
+   [
+    "účel: to",
+    "aby",
+    "He joined the navy to see the world.",
+    "kap. 8.2"
+   ],
+   [
+    "holé sloveso",
+    "modálne slovesá, would rather ('d rather), had better ('d better), make (prinútiť), let (dovoliť)",
+    "I'd rather go home. I made him cry. I let him go.",
+    "kap. 8.3"
+   ],
+   [
+    "-ing aj to",
+    "start, begin, continue (rovnaký význam)",
+    "It started raining. / It started to rain.",
+    "kap. 8.4"
+   ]
+  ],
+  "detaily": [
+   [
+    {
+     "h": "Sloveso + -ing",
+     "t": "Po týchto slovesách nasleduje ďalšie sloveso s -ing. Treba sa ich naučiť ako zoznam.",
+     "ex": [
+      "I enjoy learning English.",
+      "Would you mind opening the window? ✓ · ✗ mind to open",
+      "He suggested going. ✓ · ✗ suggested to go",
+      "He spends all his time reading comics."
+     ]
+    },
+    {
+     "h": "used to: tri väzby",
+     "t": "Iba used to + holé sloveso je bez -ing.",
+     "ex": [
+      "I used to swim. (kedysi áno, už nie)",
+      "I am used to drinking coffee. (som zvyknutý)",
+      "I got used to driving on the left. (zvykol som si)",
+      "✗ I'm used to drink coffee."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Po predložke vždy -ing",
+     "t": "Keď je pred slovesom predložka (in, of, with, for, after, before, without), sloveso má -ing.",
+     "ex": [
+      "She's afraid of flying.",
+      "He's not interested in earning money.",
+      "A kettle is used for boiling water.",
+      "I'm tired of watching TV."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Sloveso + to + sloveso",
+     "t": "Tieto slovesá sa väčšinou týkajú plánu alebo budúcnosti (chcieť, dúfať, rozhodnúť sa, plánovať).",
+     "ex": [
+      "He managed to pass the exam.",
+      "They decided to emigrate.",
+      "She pretended to be ill.",
+      "I would like to come."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Chcem, aby niekto…",
+     "t": "want/ask/tell/advise/force/allow + osoba + to + sloveso. Nie that ako v slovenčine.",
+     "ex": [
+      "Her doctor advised her to see a specialist.",
+      "The robbers forced the manager to open the safe.",
+      "I want you to help me. ✓ · ✗ I want that you help me."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prídavné meno + to",
+     "t": "Aj s too (príliš) a enough (dosť).",
+     "ex": [
+      "I'm happy to hear that.",
+      "It's difficult to understand.",
+      "I'm too tired to do it.",
+      "He's strong enough to lift it."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "to = aby",
+     "t": "Vyjadruje dôvod, prečo niekto niečo robí.",
+     "ex": [
+      "He joined the navy to see the world. (aby videl svet)",
+      "I'm not here to waste my time."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Bez to",
+     "t": "Po modálnych slovesách, would rather, had better, make a let ide holé sloveso.",
+     "ex": [
+      "I'd rather go home. (radšej)",
+      "We'd better not cross the road here. (mali by sme radšej)",
+      "I made him cry. (prinútil som ho)",
+      "They wouldn't let me stay out late. (nedovolili)",
+      "✗ I made him to cry."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Bez zmeny významu",
+     "t": "start, begin, continue môžu mať -ing aj to.",
+     "ex": [
+      "It started raining. = It started to rain."
+     ]
+    },
+    {
+     "h": "So zmenou významu",
+     "t": "Pri stop, remember a like sa význam mení.",
+     "ex": [
+      "I stopped smoking. (prestal som) · I stopped to have a rest. (zastavil som sa, aby som si oddýchol)",
+      "Remember to post the letter. (nezabudni) · I remember him crying. (pamätám si)",
+      "I like swimming. (baví ma) · I like to swim in the morning. (považujem to za dobré)"
+     ]
+    }
+   ]
+  ]
+ },
+ "pomocky_nove": [
+  {
+   "skratka": "TO = TARGET",
+   "vyznam": "Pri want, hope, decide, plan, expect sa to ešte nestalo, je to cieľ → to + sloveso."
+  },
+  {
+   "skratka": "MAKE & LET LOSE THEIR TO",
+   "vyznam": "make, let, would rather, had better a modálne slovesá → holé sloveso bez to."
+  },
+  {
+   "skratka": "REMEMBER: TO = FUTURE, -ING = PAST",
+   "vyznam": "remember to do = nezabudni (urobiť). remember doing = pamätám si (čo sa stalo)."
+  }
+ ],
+ "pasce": [
+  {
+   "pravidlo": "suggest + -ing",
+   "priklad": "✓ He suggested going out. ✗ He suggested to go.",
+   "skratka": null,
+   "ref": "1.5, 16"
+  },
+  {
+   "pravidlo": "mind + -ing",
+   "priklad": "✓ Would you mind opening the window? ✗ mind to open",
+   "skratka": null,
+   "ref": "8.1, 16"
+  },
+  {
+   "pravidlo": "want somebody to do",
+   "priklad": "✓ I want you to help me. ✗ I want that you help me.",
+   "skratka": null,
+   "ref": "1.5"
+  },
+  {
+   "pravidlo": "make a let bez to",
+   "priklad": "✓ I made him cry. They wouldn't let me stay out late.",
+   "skratka": null,
+   "ref": "8.3"
+  },
+  {
+   "pravidlo": "stop to do vs stop doing",
+   "priklad": "I stopped to have a rest (zastavil som sa, aby som si oddýchol). I stopped smoking (prestal som).",
+   "skratka": null,
+   "ref": "8.4"
+  },
+  {
+   "pravidlo": "like to do vs like doing",
+   "priklad": "I like to swim in the morning (považujem to za správne). I like swimming (baví ma to).",
+   "skratka": null,
+   "ref": "8.4"
+  },
+  {
+   "pravidlo": "look forward to + -ing",
+   "priklad": "I'm looking forward to seeing you. to je tu predložka, preto -ing.",
+   "skratka": null,
+   "ref": "8.1"
+  }
+ ],
+ "obrazky": [],
+ "uroven1": [
+  {
+   "id": "v1-31",
+   "q": "‘I knew that wearing a fabulous outfit would make me ___ special.’",
+   "opts": [
+    "feel",
+    "feeling",
+    "to feel",
+    "felt"
+   ],
+   "a": 0,
+   "why": "make (prinútiť, spôsobiť) + niekto + holé sloveso: make me feel. Ako Charlie Chaplin films make me laugh.",
+   "ref": "8.3",
+   "zdroj": "NÚCEM 2009, úloha 27"
+  },
+  {
+   "id": "v1-32",
+   "q": "“I’m really sorry ___ out like that.",
+   "opts": [
+    "for stepping",
+    "of stepping",
+    "for being stepped",
+    "of being stepped"
+   ],
+   "a": 0,
+   "why": "Po predložke ide -ing. Vystúpila ona sama, preto činný tvar stepping, nie being stepped. Spojenie je sorry for.",
+   "ref": "8.1",
+   "zdroj": "NÚCEM 2016, úloha 38"
+  },
+  {
+   "id": "v1-33",
+   "q": "‘I accepted it because I’m used ___ goods from there,’ she says.",
+   "opts": [
+    "to buying",
+    "to buy",
+    "buying",
+    "buy"
+   ],
+   "a": 0,
+   "why": "be used to + -ing = byť zvyknutý: I'm used to buying.",
+   "ref": "2.11, 8.1",
+   "zdroj": "NÚCEM 2022, úloha 25"
+  },
+  {
+   "id": "v1-34",
+   "q": "Along with his brother Páidi, he performed in the band The Sons of Mr Green Genes, and dreamed ___ a rock star.",
+   "opts": [
+    "to be",
+    "for being",
+    "of being",
+    "be"
+   ],
+   "a": 2,
+   "why": "Po predložke ide -ing: dreamed of being. to be ani be za of nemôžu stáť.",
+   "ref": "8.1",
+   "zdroj": "NÚCEM 2024, úloha 25"
+  },
+  {
+   "id": "v1-35",
+   "q": "Health and fitness are a key part of Santa Monica’s culture, but far from ___ a closed shop for the young, people of all ages, shapes and sizes can be seen making the most of the lifestyle.",
+   "opts": [
+    "being",
+    "to be",
+    "been",
+    "be"
+   ],
+   "a": 0,
+   "why": "far from – za predložkou from ide -ing: far from being.",
+   "ref": "8.1",
+   "zdroj": "NÚCEM 2018, úloha 39"
+  },
+  {
+   "id": "v1-01",
+   "q": "He suggested ___ out.",
+   "opts": [
+    "going",
+    "to go",
+    "go",
+    "gone"
+   ],
+   "a": 0,
+   "why": "suggest + -ing.",
+   "ref": "1.5, 16"
+  },
+  {
+   "id": "v1-02",
+   "q": "Would you mind ___ the window?",
+   "opts": [
+    "opening",
+    "to open",
+    "open",
+    "opened"
+   ],
+   "a": 0,
+   "why": "mind + -ing.",
+   "ref": "8.1, 16"
+  },
+  {
+   "id": "v1-03",
+   "q": "They decided ___ to Canada.",
+   "opts": [
+    "to emigrate",
+    "emigrating",
+    "emigrate",
+    "emigrated"
+   ],
+   "a": 0,
+   "why": "decide + to.",
+   "ref": "8.2"
+  },
+  {
+   "id": "v1-04",
+   "q": "The robbers forced the manager ___ the safe.",
+   "opts": [
+    "to open",
+    "open",
+    "opening",
+    "that he opens"
+   ],
+   "a": 0,
+   "why": "force somebody to do.",
+   "ref": "8.2"
+  },
+  {
+   "id": "v1-06",
+   "q": "I'd rather ___ home.",
+   "opts": [
+    "go",
+    "to go",
+    "going",
+    "went"
+   ],
+   "a": 0,
+   "why": "would rather + holé sloveso.",
+   "ref": "8.3"
+  },
+  {
+   "id": "v1-07",
+   "q": "I'm looking forward to ___ you.",
+   "opts": [
+    "seeing",
+    "see",
+    "to see",
+    "saw"
+   ],
+   "a": 0,
+   "why": "look forward to + -ing.",
+   "ref": "8.1"
+  },
+  {
+   "id": "v1-08",
+   "q": "Remember ___ the letter tomorrow!",
+   "opts": [
+    "to post",
+    "posting",
+    "post",
+    "posted"
+   ],
+   "a": 0,
+   "why": "remember to do = nezabudni (budúcnosť).",
+   "ref": "8.4"
+  },
+  {
+   "id": "v1-09",
+   "q": "I stopped ___ ten years ago and I feel much better.",
+   "opts": [
+    "smoking",
+    "to smoke",
+    "smoke",
+    "smoked"
+   ],
+   "a": 0,
+   "why": "stop doing = prestať.",
+   "ref": "8.4"
+  },
+  {
+   "id": "v1-11",
+   "q": "She managed ___ the exam.",
+   "opts": [
+    "to pass",
+    "passing",
+    "pass",
+    "passed"
+   ],
+   "a": 0,
+   "why": "manage + to.",
+   "ref": "8.2"
+  }
+ ],
+ "uroven2": [
+  {
+   "id": "v2-31",
+   "q": "Two weeks after ___ (give) birth to her youngest son, she died.",
+   "a": [
+    "giving",
+    "having given"
+   ],
+   "why": "after + -ing: after giving birth (kľúč uznáva aj having given).",
+   "ref": "8.1",
+   "zdroj": "NÚCEM 2009, úloha 51"
+  },
+  {
+   "id": "v2-32",
+   "q": "But when the trainee officer fined her 204 dollars for ___ (be) a non-English speaking driver – a penalty later approved by the officer’s field-training instructor and sergeant – Mondragon fought back.",
+   "a": [
+    "being"
+   ],
+   "why": "Po predložke for → -ing: for being.",
+   "ref": "8.1",
+   "zdroj": "NÚCEM 2010, úloha 52"
+  },
+  {
+   "id": "v2-33",
+   "q": "Every year on March 17th or the preceding Saturday, cities with a large population of Irish Americans have parades ___ (organize) in an attractive way.",
+   "a": [
+    "organised",
+    "organized"
+   ],
+   "why": "have something done = dať si niečo urobiť: have parades organised (prehliadky si nechajú zorganizovať).",
+   "ref": "1.5",
+   "zdroj": "NÚCEM 2011, úloha 53"
+  },
+  {
+   "id": "v2-34",
+   "q": "In spite of ___ desperately short of money, Berlin has taken steps to make cycling safer.",
+   "a": [
+    "being"
+   ],
+   "why": "In spite of je predložka → -ing: in spite of being.",
+   "ref": "8.1",
+   "zdroj": "NÚCEM 2015, úloha 56"
+  },
+  {
+   "id": "v2-35",
+   "q": "It also proved to ___ an excellent rally car and won the Monte Carlo Rally three times in the 1960s.",
+   "a": [
+    "be"
+   ],
+   "why": "proved + to + holé sloveso (ako seem to): proved to be.",
+   "ref": "8.2",
+   "zdroj": "NÚCEM 2017, úloha 58"
+  },
+  {
+   "id": "v2-01",
+   "q": "She's afraid ___ flying.",
+   "a": [
+    "of"
+   ],
+   "why": "be afraid of + -ing.",
+   "ref": "8.1"
+  },
+  {
+   "id": "v2-02",
+   "q": "He's not interested ___ earning money.",
+   "a": [
+    "in"
+   ],
+   "why": "be interested in + -ing.",
+   "ref": "8.1"
+  },
+  {
+   "id": "v2-03",
+   "q": "I'm tired ___ watching TV.",
+   "a": [
+    "of"
+   ],
+   "why": "be tired of + -ing.",
+   "ref": "8.1"
+  },
+  {
+   "id": "v2-05",
+   "q": "He joined the navy ___ see the world.",
+   "a": [
+    "to"
+   ],
+   "why": "Účel → to.",
+   "ref": "8.2"
+  },
+  {
+   "id": "v2-06",
+   "q": "I'd rather ___ talk about that.",
+   "a": [
+    "not"
+   ],
+   "why": "Zápor: I'd rather not + holé sloveso.",
+   "ref": "8.3"
+  },
+  {
+   "id": "v2-07",
+   "q": "You are not allowed ___ smoke here.",
+   "a": [
+    "to"
+   ],
+   "why": "allow somebody to do → be allowed to.",
+   "ref": "8.2"
+  },
+  {
+   "id": "v2-08",
+   "q": "He gave ___ smoking last year.",
+   "a": [
+    "up"
+   ],
+   "why": "give up + -ing = prestať.",
+   "ref": "8.1"
+  },
+  {
+   "id": "v2-10",
+   "q": "She is strong enough ___ lift the box.",
+   "a": [
+    "to"
+   ],
+   "why": "príd. meno + enough + to.",
+   "ref": "8.2"
+  },
+  {
+   "id": "v2-12",
+   "q": "I'd rather be happy ___ rich.",
+   "a": [
+    "than"
+   ],
+   "why": "would rather … than.",
+   "ref": "8.3"
+  }
+ ],
+ "uroven3": [
+  {
+   "id": "v3-a",
+   "typ": "abcd",
+   "nazov": "Text A · výber zo 4 možností",
+   "pokyn": "Prečítaj list. Pre každú medzeru (1–8) vyber jednu správnu možnosť A, B, C alebo D.",
+   "text": "Dear Sam, I want to tell you about my summer job. My uncle offered {1} me a job in his shop, so I agreed. At first I couldn't stand {2} up at 6 a.m., but after a week I got used to {3} early. My uncle didn't let me {4} the shop alone in the first week. He wanted me {5} everything first. I really enjoyed {6} with customers. Every evening I had to remember {7} the door. Now I'm looking forward to {8} you in September.",
+   "items": [
+    {
+     "n": 1,
+     "opts": [
+      "given",
+      "giving",
+      "to give",
+      "give"
+     ],
+     "a": 2,
+     "why": "offer + to.",
+     "ref": "8.2"
+    },
+    {
+     "n": 2,
+     "opts": [
+      "get",
+      "got",
+      "for getting",
+      "getting"
+     ],
+     "a": 3,
+     "why": "can't stand + -ing.",
+     "ref": "8.1"
+    },
+    {
+     "n": 3,
+     "opts": [
+      "wake",
+      "waking",
+      "woken",
+      "woke"
+     ],
+     "a": 1,
+     "why": "get used to + -ing.",
+     "ref": "8.1"
+    },
+    {
+     "n": 4,
+     "opts": [
+      "ran",
+      "running",
+      "run",
+      "to run"
+     ],
+     "a": 2,
+     "why": "let + holé sloveso.",
+     "ref": "8.3"
+    },
+    {
+     "n": 5,
+     "opts": [
+      "learning",
+      "to learn",
+      "learn",
+      "that I learn"
+     ],
+     "a": 1,
+     "why": "want somebody to do.",
+     "ref": "8.2"
+    },
+    {
+     "n": 6,
+     "opts": [
+      "talk",
+      "talked",
+      "talking",
+      "to talk"
+     ],
+     "a": 2,
+     "why": "enjoy + -ing.",
+     "ref": "8.1"
+    },
+    {
+     "n": 7,
+     "opts": [
+      "locking",
+      "locked",
+      "lock",
+      "to lock"
+     ],
+     "a": 3,
+     "why": "remember to do = nezabudnúť to urobiť.",
+     "ref": "8.4"
+    },
+    {
+     "n": 8,
+     "opts": [
+      "saw",
+      "seeing",
+      "to see",
+      "see"
+     ],
+     "a": 1,
+     "why": "look forward to + -ing.",
+     "ref": "8.1"
+    }
+   ]
+  },
+  {
+   "id": "v3-b",
+   "typ": "slovo",
+   "nazov": "Text B · doplň jedno slovo",
+   "pokyn": "Do každej medzery (1–8) napíš jedno slovo. Pravopisná chyba sa ráta ako chyba.",
+   "text": "My grandad is seventy, but he refuses {1} stop working in his garden. He never gets tired {2} working there. Last year his doctor advised {3} to rest more, but he just laughed. \"I'd {4} be busy than bored,\" he says. He is very good {5} growing tomatoes. I'm interested {6} gardening because of him. In the evenings he would rather tell stories {7} watch TV. I hope {8} be like him one day.",
+   "items": [
+    {
+     "n": 1,
+     "a": [
+      "to"
+     ],
+     "why": "refuse + to.",
+     "ref": "8.2"
+    },
+    {
+     "n": 2,
+     "a": [
+      "of"
+     ],
+     "why": "be tired of + -ing.",
+     "ref": "8.1"
+    },
+    {
+     "n": 3,
+     "a": [
+      "him"
+     ],
+     "why": "advise somebody to do.",
+     "ref": "8.2"
+    },
+    {
+     "n": 4,
+     "a": [
+      "rather"
+     ],
+     "why": "I'd rather + holé sloveso … than.",
+     "ref": "8.3"
+    },
+    {
+     "n": 5,
+     "a": [
+      "at"
+     ],
+     "why": "be good at + -ing.",
+     "ref": "13.3"
+    },
+    {
+     "n": 6,
+     "a": [
+      "in"
+     ],
+     "why": "be interested in.",
+     "ref": "8.1"
+    },
+    {
+     "n": 7,
+     "a": [
+      "than"
+     ],
+     "why": "would rather … than.",
+     "ref": "8.3"
+    },
+    {
+     "n": 8,
+     "a": [
+      "to"
+     ],
+     "why": "hope + to.",
+     "ref": "8.2"
+    }
+   ]
+  }
+ ],
+ "karticky": [
+  {
+   "id": "vk01",
+   "f": "Slovesá + -ing",
+   "b": "like, love, hate, enjoy, can't stand, don't mind, finish, keep, avoid, suggest, give up, spend (time), go (swimming), look forward to.",
+   "ref": "8.1"
+  },
+  {
+   "id": "vk02",
+   "f": "Slovesá + to",
+   "b": "want, would like, hope, decide, manage, pretend, seem, expect, threaten, offer, agree, refuse, learn, plan.",
+   "ref": "8.2"
+  },
+  {
+   "id": "vk03",
+   "f": "Sloveso + niekto + to",
+   "b": "want / ask / tell / advise / force / allow someone to do: The robbers forced the manager to open the safe.",
+   "ref": "8.2"
+  },
+  {
+   "id": "vk04",
+   "f": "Holé sloveso (bez to)",
+   "b": "modálne slovesá, would rather, had better, make, let: I made him cry. I let him go.",
+   "ref": "8.3"
+  },
+  {
+   "id": "vk05",
+   "f": "stop to do vs stop doing",
+   "b": "stop to do = zastaviť sa, aby som niečo urobil. stop doing = prestať.",
+   "ref": "8.4"
+  },
+  {
+   "id": "vk06",
+   "f": "remember to do vs remember doing",
+   "b": "remember to do = nezabudnúť (do budúcnosti). remember doing = pamätať si (minulosť).",
+   "ref": "8.4"
+  },
+  {
+   "id": "vk07",
+   "f": "like to do vs like doing",
+   "b": "like to do = považujem to za správne/výhodné. like doing = baví ma to.",
+   "ref": "8.4"
+  },
+  {
+   "id": "vk08",
+   "f": "start, begin, continue",
+   "b": "-ing aj to, význam sa nemení.",
+   "ref": "8.4"
+  },
+  {
+   "id": "vk09",
+   "f": "He suggested ___ out.",
+   "b": "going (suggest + -ing).",
+   "ref": "1.5"
+  },
+  {
+   "id": "vk10",
+   "f": "would rather / had better",
+   "b": "+ holé sloveso: I'd rather go home. We'd better not cross the road here.",
+   "ref": "8.3"
+  },
+  {
+   "id": "vk11",
+   "f": "be interested / afraid / tired / bored",
+   "b": "interested in, afraid of, tired of, bored with + -ing.",
+   "ref": "8.1"
+  },
+  {
+   "id": "vk12",
+   "f": "Účel (aby)",
+   "b": "to + sloveso: He joined the navy to see the world.",
+   "ref": "8.2"
+  }
+ ],
+ "stare_chyby": [
+  {
+   "id": "vs1",
+   "zle": "Would you mind to open the window?",
+   "dobre": "Would you mind opening the window?",
+   "why": "mind + -ing.",
+   "ref": "16"
+  },
+  {
+   "id": "vs2",
+   "zle": "He suggested to go.",
+   "dobre": "He suggested going.",
+   "why": "suggest + -ing.",
+   "ref": "16"
+  }
+ ],
+ "realne": {
+  "urovne": {
+   "u1": [
+    5,
+    14
+   ],
+   "u2": [
+    5,
+    14
+   ],
+   "u3a": [
+    0,
+    8
+   ],
+   "u3b": [
+    0,
+    8
+   ]
+  },
+  "spolu": [
+   10,
+   44
+  ]
+ }
+}

@@ -1,0 +1,1312 @@
+{
+ "id": "debilnicek",
+ "prefix": "b",
+ "nazov": "Debilníček – najdôležitejšie veci",
+ "kap": 1,
+ "zdroj": "Poznámky, kap. 1",
+ "podkapitoly": {
+  "1.1": "Otázky",
+  "1.2": "Časy – kľúč k výberu",
+  "1.3": "Modálne slovesá (skrátene)",
+  "1.4": "Podmienky",
+  "1.5": "Slovesné väzby",
+  "1.6": "Prídavné mená, príslovky, so/such",
+  "1.7": "Podstatné mená a členy",
+  "1.8": "Trpný rod"
+ },
+ "teoria": {
+  "nadpis": "Debilníček na jednu obrazovku",
+  "uvod": "Predná biela strana zošita: veci, ktoré si si zapisoval, lebo si ich nevedel. Opakovanie naprieč všetkými témami. Klikni na riadok a zobrazí sa vysvetlenie s príkladmi.",
+  "stlpce": [
+   "Téma",
+   "Najdôležitejšie",
+   "Príklad",
+   "Kde"
+  ],
+  "akcent": 0,
+  "riadky": [
+   [
+    "Otázky",
+    "na podmet bez do/does/did, na predmet s nimi · tagy: I'm → aren't I, Let's → shall we",
+    "Who teaches you? What does she teach? Let's go out, shall we?",
+    "kap. 1.1"
+   ],
+   [
+    "Časy",
+    "-ed = KEDY (When?) · have + 3. tvar = VÝSLEDOK (What?) · have been + -ing = trvá doteraz (How long?)",
+    "I lived there for 5 years. / I have lived here for 5 years.",
+    "kap. 1.2"
+   ],
+   [
+    "Časové vety",
+    "if, when, as soon as, while, until, after, before + prítomný čas, nie will",
+    "When I get home, I will call you.",
+    "kap. 1.2"
+   ],
+   [
+    "Stavové slovesá",
+    "bez -ing: like, hate, love, know, understand, want, believe",
+    "I know. ✗ I am knowing. · It tastes good. / I am tasting the soup.",
+    "kap. 1.2"
+   ],
+   [
+    "Modálne",
+    "must = osobná povinnosť · have to = pravidlo · don't have to = nemusieť · mustn't = nesmieť · should = rada · shall I/we = ponuka",
+    "I ought to have put it in my pocket.",
+    "kap. 1.3"
+   ],
+   [
+    "lend / borrow",
+    "Can you lend me…? (požičať niekomu) · Can I borrow…? (požičať si)",
+    "",
+    "kap. 1.3"
+   ],
+   [
+    "Podmienky",
+    "1: if + prítomný, will · 2: if + minulý, would · 3: if + had + 3. tvar, would have + 3. tvar · If I were you",
+    "If it had been sunny, I would have gone out.",
+    "kap. 1.4"
+   ],
+   [
+    "Slovesné väzby",
+    "like/enjoy + -ing · be interested in, fond of, keen on + -ing · suggest + -ing · be used to + -ing · want somebody to do · have something done",
+    "I had my hair cut. I want you to help me.",
+    "kap. 1.5"
+   ],
+   [
+    "Predložky a väzby",
+    "congratulations on, marry somebody, be married to, take part in, separate from, divide into, be known as · arrive at / in / home",
+    "arrive at the airport, arrive in London",
+    "kap. 1.5"
+   ],
+   [
+    "Prídavné mená",
+    "-ed = pocit, -ing = opis · so + príd. meno, such (a) + podst. meno · so much / so many · stupňovanie, much cleverer · hard – hardly, near – nearly · a six-month holiday · either … or, neither … nor · whereas",
+    "I am bored. This lesson is boring.",
+    "kap. 1.6"
+   ],
+   [
+    "Podst. mená a členy",
+    "a university, an hour · have breakfast (bez člena) · some/any · What nice weather! · police = mn. č. · experience / experiences · much, many / a lot of · two hundred houses, hundreds of people",
+    "",
+    "kap. 1.7"
+   ],
+   [
+    "Trpný rod",
+    "osoba ako podmet je prirodzenejšia",
+    "I was given a present.",
+    "kap. 1.8"
+   ]
+  ],
+  "detaily": [
+   [
+    {
+     "h": "Otázka na podmet: BEZ do/does/did",
+     "t": "Pýtaš sa, KTO alebo ČO robí dej. Slovo Who/What je samo podmetom, preto sa sloveso nemení a do/does/did sa nepridáva.",
+     "ex": [
+      "Who teaches you? – Mr Novák teaches me. (Kto ťa učí?)",
+      "Who taught you last year? (Kto ťa učil minulý rok?)",
+      "What happened? (Čo sa stalo?)",
+      "✗ Who does teach you? · ✗ What did happen?"
+     ]
+    },
+    {
+     "h": "Otázka na predmet: S do/does/did",
+     "t": "Pýtaš sa na to, ČO alebo KOHO niekto robí. Podmet je iná osoba (she, you), preto potrebuješ do/does/did ako v bežnej otázke.",
+     "ex": [
+      "What does she teach? – She teaches English. (Čo učí?)",
+      "When did you start working? (Kedy si začal pracovať?)"
+     ]
+    },
+    {
+     "h": "Rozdiel v jednej dvojici",
+     "t": "Rovnaké slovo Who, ale iný význam. Pomôže, keď si predstavíš odpoveď: ak Who nahradí podmet (ten, kto robí), do sa nepridáva.",
+     "ex": [
+      "Who teaches you? → Mr Novák teaches me. (on učí teba)",
+      "Who do you teach? → I teach Peter. (ty učíš jeho)"
+     ]
+    },
+    {
+     "h": "Prívesné otázky (question tags)",
+     "t": "Krátka otázka na konci vety („však?“). Pri kladnej vete je tag záporný, pri zápornej kladný. Dve výnimky si treba zapamätať.",
+     "ex": [
+      "I'm hungry, aren't I? ✓ (nie amn't I)",
+      "I'm not hungry, am I?",
+      "Sit down, will you? (rozkaz → will you)",
+      "Let's go out, shall we? (Let's → shall we)"
+     ]
+    },
+    {
+     "h": "Otázky na prácu",
+     "t": "What do you do? sa nepýta, čo práve robíš, ale aké máš povolanie.",
+     "ex": [
+      "What's your job? = What do you do? = What do you do for a living? (Čo robíš/Aké máš povolanie?)",
+      "What are you doing right now? (Čo práve robíš?)",
+      "What do you do in your free time? (hobby)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Minulý čas -ed (past simple) = KEDY",
+     "t": "Dej je hotový a uzavretý v minulosti. Zvyčajne vieš, kedy sa stal. Otázka: When?",
+     "ex": [
+      "I lived there for 5 years. (Býval som tam 5 rokov. Už tam nebývam.)",
+      "When did you start working?"
+     ]
+    },
+    {
+     "h": "have + 3. tvar (present perfect) = VÝSLEDOK",
+     "t": "Nezáleží na tom, kedy sa to stalo, ale že výsledok platí teraz. Otázka: What? (čo je hotové). S for vyjadruje, že stav trvá doteraz.",
+     "ex": [
+      "I have lived here for 5 years. (Bývam tu 5 rokov a stále tu bývam.)",
+      "I have lost the key. (Stratil som kľúč, teraz ho nemám.)"
+     ]
+    },
+    {
+     "h": "have been + -ing (present perfect continuous) = TRVÁ DOTERAZ",
+     "t": "Dej začal v minulosti a stále prebieha. Dôraz je na tom, ako dlho. Otázka: How long?",
+     "ex": [
+      "How long have you been working in...? (Ako dlho už pracuješ v...?)"
+     ]
+    },
+    {
+     "h": "Rozdiel na jednej vete",
+     "t": "For môže byť pri oboch časoch. Rozhoduje, či dej ešte trvá.",
+     "ex": [
+      "I lived there for 5 years. → už nie",
+      "I have lived here for 5 years. → stále áno"
+     ]
+    },
+    {
+     "h": "Ďalšie z poznámok",
+     "t": "Present continuous môže vyjadrovať dohodnutú vec v budúcnosti. Do/does/did v kladnej vete zdôrazňuje.",
+     "ex": [
+      "We are having a party next week. (Je to dohodnuté.)",
+      "I do like it. (Naozaj sa mi to páči.)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Po if, when, as soon as, while, until, after, before: prítomný čas",
+     "t": "Aj keď hovoríš o budúcnosti, vo vete s týmito spojkami je prítomný čas. Will patrí len do druhej (hlavnej) vety.",
+     "ex": [
+      "When I get home, I will call you. ✓ (Keď prídem domov, zavolám ti.)",
+      "✗ When I will get home, I will call you.",
+      "If it is sunny, I will go out. (Ak bude slnečno, pôjdem von.)"
+     ]
+    },
+    {
+     "h": "Ako to poznať",
+     "t": "Rozdeľ vetu na dve časti. Časť so spojkou (when, if…) = prítomný čas. Druhá časť = will.",
+     "ex": [
+      "[When I get home] + [I will call you]"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Stavové slovesá nemajú -ing",
+     "t": "Opisujú stav (páčiť sa, vedieť, chcieť, veriť), nie činnosť. Stav nemôže „práve prebiehať“, preto bez -ing aj vtedy, keď sa deje teraz.",
+     "ex": [
+      "I know. ✓ · ✗ I am knowing.",
+      "like, hate, love, know, understand, want, believe"
+     ]
+    },
+    {
+     "h": "taste, smell: vlastnosť vs. činnosť",
+     "t": "To isté sloveso môže byť stav aj činnosť. Ak opisuješ vlastnosť, bez -ing. Ak niečo práve robíš, s -ing.",
+     "ex": [
+      "It tastes good. (Chutí to dobre. → vlastnosť)",
+      "I am tasting the soup. (Ochutnávam polievku. → činnosť)"
+     ]
+    },
+    {
+     "h": "see: vidieť vs. stretnúť sa",
+     "t": "Bez -ing = vidieť (stav). S -ing = stretnúť sa (dohoda).",
+     "ex": [
+      "I see you. (Vidím ťa.)",
+      "I am seeing you tomorrow. (Zajtra sa s tebou stretnem.)"
+     ]
+    },
+    {
+     "h": "think about vs. think of",
+     "t": "think about = premýšľať (činnosť, môže byť -ing). think of = mať názor.",
+     "ex": [
+      "What are you thinking about? (Na čo myslíš?)",
+      "What do you think of...? (Čo si myslíš o...?)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "must vs. have to",
+     "t": "must = povinnosť, ktorú cítim ja sám. have to = povinnosť zvonku (pravidlo, zákon). Po slovensky oboje „musieť“.",
+     "ex": [
+      "must → ja sám si myslím, že musím",
+      "have to → káže mi to pravidlo alebo zákon"
+     ]
+    },
+    {
+     "h": "don't have to vs. mustn't (najväčšia pasca)",
+     "t": "V zápore majú úplne iný význam. don't have to = nemusieť (nie je to potrebné, ale môžeš). mustn't = nesmieť (je to zakázané).",
+     "ex": [
+      "don't have to = nemusíš",
+      "mustn't = nesmieš",
+      "needn't go = don't need to go = nemusíš ísť (needn't + sloveso bez to)"
+     ]
+    },
+    {
+     "h": "should vs. shall",
+     "t": "should = rada („mal by si“), dá sa použiť s kýmkoľvek. ought to = to isté, formálnejšie. shall = len s I a we v otázke, keď niečo ponúkaš alebo navrhuješ.",
+     "ex": [
+      "Shall I help you? (Mám ti pomôcť?)",
+      "What shall we do? (Čo budeme robiť?)"
+     ]
+    },
+    {
+     "h": "ought to have / should have + 3. tvar = výčitka",
+     "t": "Hovoríš o minulosti: mal som to urobiť, ale neurobil som.",
+     "ex": [
+      "I have lost the key. I ought to have put it in my pocket. (Mal som ho dať do vrecka.)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "lend = požičať niekomu, borrow = požičať si",
+     "t": "Rozhoduje, kto vec dáva. Pri lend ju dáva ten druhý tebe. Pri borrow si ju berieš ty.",
+     "ex": [
+      "Can you lend me your pen? (Požičiaš mi pero? → on dáva)",
+      "Can I borrow your pen? (Môžem si požičať tvoje pero? → ty berieš)"
+     ]
+    },
+    {
+     "h": "Pomôcka",
+     "t": "BORrow = BeRiem si (ja si beriem). Lend je opak: kto požičiava (lends), ten dáva.",
+     "ex": []
+    }
+   ],
+   [
+    {
+     "h": "Typ 0: platí vždy",
+     "t": "If + prítomný, prítomný. Keď sa niečo stane, vždy nasleduje to isté.",
+     "ex": [
+      "If it is sunny, I go out. (Keď je slnečno, chodím von.)"
+     ]
+    },
+    {
+     "h": "Typ 1: reálne v budúcnosti",
+     "t": "If + prítomný, will. Môže sa to naozaj stať.",
+     "ex": [
+      "If it is sunny, I will go out. (Ak bude slnečno, pôjdem von.)"
+     ]
+    },
+    {
+     "h": "Typ 2: predstava, nie je to tak",
+     "t": "If + minulý, would. Hovoríš o niečom, čo teraz neplatí, len si to predstavuješ.",
+     "ex": [
+      "If it was sunny, I would go out. (Keby bolo slnečno, išiel by som von. → ale nie je)",
+      "If I were you, I would tell her. (were pre všetky osoby)"
+     ]
+    },
+    {
+     "h": "Typ 3: minulosť, už sa nedá zmeniť",
+     "t": "If + had + 3. tvar, would have + 3. tvar. Hovoríš o minulosti, ktorá sa stala inak.",
+     "ex": [
+      "If it had been sunny, I would have gone out. (Keby bolo bývalo slnečno, bol by som išiel von. → ale nebolo)"
+     ]
+    },
+    {
+     "h": "Ako rozlíšiť 1 a 2",
+     "t": "Prítomný čas po if = reálna možnosť (will). Minulý čas po if = len predstava (would).",
+     "ex": [
+      "If it is sunny → will",
+      "If it was sunny → would"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "-ing po like, enjoy, suggest a po predložkách",
+     "t": "Po týchto slovesách a výrazoch ide sloveso s -ing, nie s to.",
+     "ex": [
+      "I like swimming.",
+      "I'm keen on skiing. (be interested in, fond of, keen on, crazy about)",
+      "He suggested going out. ✓ · ✗ suggested to go"
+     ]
+    },
+    {
+     "h": "be used to + -ing",
+     "t": "Byť na niečo zvyknutý.",
+     "ex": [
+      "I'm used to living here. (Som zvyknutý tu bývať.)"
+     ]
+    },
+    {
+     "h": "want somebody to do",
+     "t": "Keď chceš, aby niečo urobil niekto iný: want + osoba + to + sloveso. Nie „that“ ako v slovenčine.",
+     "ex": [
+      "I want you to help me. ✓ (Chcem, aby si mi pomohol.)",
+      "✗ I want that you help me."
+     ]
+    },
+    {
+     "h": "have something done",
+     "t": "Dať si niečo urobiť od niekoho iného. Nerobíš to sám.",
+     "ex": [
+      "I had my hair cut. (Dal som sa ostrihať. → strihal ma kaderník)"
+     ]
+    },
+    {
+     "h": "tell vs. say",
+     "t": "tell + osoba (komu). say + čo.",
+     "ex": [
+      "tell me",
+      "say hello, say that..."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "arrive at / in / home",
+     "t": "at = budova alebo menšie miesto. in = mesto alebo krajina. home = bez predložky.",
+     "ex": [
+      "arrive at the airport",
+      "arrive in London",
+      "arrive home"
+     ]
+    },
+    {
+     "h": "marry vs. be married to vs. get married",
+     "t": "marry = vziať si niekoho (bez predložky). be married to = byť ženatý/vydatá za niekoho. get married = zosobášiť sa.",
+     "ex": [
+      "She married Tom. (Vzala si Toma.)",
+      "She is married to Tom.",
+      "She was married with 3 children. (Bola vydatá a mala 3 deti.)"
+     ]
+    },
+    {
+     "h": "Pevné väzby z poznámok",
+     "t": "Treba sa ich naučiť naspamäť ako celok.",
+     "ex": [
+      "Congratulations on your exam!",
+      "take part in · separate from · divide into · be known as · live in"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "-ed vs. -ing",
+     "t": "-ed = ako sa niekto cíti. -ing = aká je vec alebo osoba, ktorá ten pocit spôsobuje.",
+     "ex": [
+      "I am bored. (Nudím sa.)",
+      "This lesson is boring. (Hodina je nudná.)",
+      "He is boring. (On je nudný.)"
+     ]
+    },
+    {
+     "h": "so vs. such",
+     "t": "so + prídavné meno (bez podstatného mena). such (a) + podstatné meno (aj s prídavným menom pred ním).",
+     "ex": [
+      "so nice",
+      "such a nice girl",
+      "such nice people"
+     ]
+    },
+    {
+     "h": "so much vs. so many",
+     "t": "much = nepočítateľné. many = počítateľné.",
+     "ex": [
+      "so much time",
+      "so many people"
+     ]
+    },
+    {
+     "h": "hard – hardly, near – nearly",
+     "t": "Forma s -ly tu má úplne iný význam.",
+     "ex": [
+      "hard = tvrdo · hardly = sotva",
+      "near = blízko · nearly = takmer"
+     ]
+    },
+    {
+     "h": "Stupňovanie",
+     "t": "Krátke prídavné mená -er/-est, dlhšie more/most. much pred 2. stupňom = oveľa.",
+     "ex": [
+      "clever – cleverer – the cleverest · much cleverer (oveľa múdrejší)",
+      "good – better – best · bad – worse – worst · far – further – furthest",
+      "as ... as / not so (as) ... as"
+     ]
+    },
+    {
+     "h": "Ďalšie",
+     "t": "Zložené prídavné meno pred podstatným menom nemá -s. either/or a neither/nor sú dvojice. whereas = zatiaľ čo (porovnanie).",
+     "ex": [
+      "a six-month holiday ✓ · ✗ a six-months holiday",
+      "either ... or = buď – alebo · neither ... nor = ani – ani"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "a vs. an podľa výslovnosti",
+     "t": "Rozhoduje prvá hláska, ktorú počuješ, nie písmeno. university sa vyslovuje [ju:], preto a. V hour sa h nevyslovuje, preto an.",
+     "ex": [
+      "a university, a European, a uniform",
+      "an hour"
+     ]
+    },
+    {
+     "h": "Jedlá bez člena, iné veci s členom",
+     "t": "",
+     "ex": [
+      "have breakfast / lunch / dinner / supper (bez a)",
+      "have an argument, a bath, a shower (s a)"
+     ]
+    },
+    {
+     "h": "some vs. any",
+     "t": "some = kladné vety a ponuky. any = otázky a zápory.",
+     "ex": [
+      "Would you like some tea? (ponuka → some)"
+     ]
+    },
+    {
+     "h": "What nice weather! vs. What a nice day!",
+     "t": "weather je nepočítateľné, preto bez a. day je počítateľné, preto s a.",
+     "ex": [
+      "What nice weather! ✓ · ✗ What a nice weather!",
+      "What a nice day!"
+     ]
+    },
+    {
+     "h": "much, many vs. a lot of",
+     "t": "much, many = otázky a zápory. a lot of, lots of = kladné vety.",
+     "ex": []
+    },
+    {
+     "h": "Pozor na tvar",
+     "t": "police je množné číslo, army jednotné. experience = skúsenosti (nepočítateľné), experiences = zážitky. hundred po čísle bez -s.",
+     "ex": [
+      "The police are coming. · The army is...",
+      "two hundred houses · hundreds of people",
+      "check = skontrolovať · control = ovládať, riadiť"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Osoba ako podmet",
+     "t": "Keď niekto niečo dostane, v angličtine je prirodzenejšie začať vetu osobou, nie vecou.",
+     "ex": [
+      "I was given a present. ✓ (Dostal som darček.)",
+      "A present was given to me. (Gramaticky správne, ale menej prirodzené.)"
+     ]
+    }
+   ]
+  ]
+ },
+ "pomocky_nove": [],
+ "pasce": [
+  {
+   "pravidlo": "Otázka na podmet bez do",
+   "priklad": "✓ Who taught you last year? ✗ Who did teach you…",
+   "skratka": "NO DO",
+   "ref": "1.1"
+  },
+  {
+   "pravidlo": "for ide s oboma časmi",
+   "priklad": "I lived there for 5 years (už tam nebývam). I have lived here for 5 years (stále tu bývam).",
+   "skratka": null,
+   "ref": "1.2"
+  },
+  {
+   "pravidlo": "Časová veta bez will",
+   "priklad": "✓ When I get home, I will call you. ✗ When I will get home…",
+   "skratka": "WAIT BUS",
+   "ref": "1.2"
+  },
+  {
+   "pravidlo": "don't have to ≠ mustn't",
+   "priklad": "don't have to = nemusieť · mustn't = nesmieť",
+   "skratka": null,
+   "ref": "1.3"
+  },
+  {
+   "pravidlo": "want somebody to do",
+   "priklad": "✓ I want you to help me. ✗ I want that you help me.",
+   "skratka": null,
+   "ref": "1.5"
+  },
+  {
+   "pravidlo": "What nice weather!",
+   "priklad": "weather je nepočítateľné → bez a. ✗ What a nice weather!",
+   "skratka": null,
+   "ref": "1.7"
+  }
+ ],
+ "obrazky": [],
+ "karticky": [
+  {
+   "id": "bk01",
+   "f": "Otázka na podmet vs na predmet",
+   "b": "Who teaches you? (bez do) · What does she teach? (s does)",
+   "ref": "1.1"
+  },
+  {
+   "id": "bk02",
+   "f": "What's your job?",
+   "b": "= What do you do? = What do you do for a living?",
+   "ref": "1.1"
+  },
+  {
+   "id": "bk03",
+   "f": "-ed / have + 3 / have been + -ing",
+   "b": "KEDY (When?) / VÝSLEDOK (What?) / trvá doteraz (How long?)",
+   "ref": "1.2"
+  },
+  {
+   "id": "bk04",
+   "f": "We are having a party next week.",
+   "b": "Dohodnutá vec → present continuous.",
+   "ref": "1.2"
+  },
+  {
+   "id": "bk05",
+   "f": "I do like it.",
+   "b": "do v kladnej vete = zdôraznenie (naozaj sa mi to páči).",
+   "ref": "1.2"
+  },
+  {
+   "id": "bk06",
+   "f": "think about / think of",
+   "b": "think about = premýšľať · What do you think of…? = názor",
+   "ref": "1.2"
+  },
+  {
+   "id": "bk07",
+   "f": "must / have to / ought to",
+   "b": "osobná povinnosť / pravidlo zvonku / formálne „mal by si“",
+   "ref": "1.3"
+  },
+  {
+   "id": "bk08",
+   "f": "needn't",
+   "b": "needn't + holé sloveso bez to: You needn't go.",
+   "ref": "1.3"
+  },
+  {
+   "id": "bk09",
+   "f": "If I were you…",
+   "b": "were pre všetky osoby: If I were you, I would tell her.",
+   "ref": "1.4"
+  },
+  {
+   "id": "bk10",
+   "f": "have something done",
+   "b": "dať si niečo urobiť: I had my hair cut.",
+   "ref": "1.5"
+  },
+  {
+   "id": "bk11",
+   "f": "arrive at / in / home",
+   "b": "at the airport · in London · arrive home (bez predložky)",
+   "ref": "1.5"
+  },
+  {
+   "id": "bk12",
+   "f": "whereas",
+   "b": "= while, zatiaľ čo (pri porovnaní)",
+   "ref": "1.6"
+  },
+  {
+   "id": "bk13",
+   "f": "a university / an hour",
+   "b": "a/an podľa výslovnosti.",
+   "ref": "1.7"
+  },
+  {
+   "id": "bk14",
+   "f": "check / control",
+   "b": "check = skontrolovať · control = ovládať, riadiť",
+   "ref": "1.7"
+  }
+ ],
+ "stare_chyby": [],
+ "uroven1": [
+  {
+   "id": "b1-31",
+   "q": "It was in November last year that a package which had been dispatched by Amazon, where she ___ a regular customer for more than a decade, turned up unexpectedly at her door.",
+   "opts": [
+    "was",
+    "has been",
+    "is",
+    "would be"
+   ],
+   "a": 1,
+   "why": "for more than a decade a zákazníčkou je stále → present perfect. be je stavové sloveso, preto nie continuous. SURE: Since/for.",
+   "ref": "1.2, 2.7",
+   "zdroj": "NÚCEM 2022, úloha 23"
+  },
+  {
+   "id": "b1-32",
+   "q": "Combined, they ___ warm clothing for farmers, seamen, adults, children and babies for centuries.",
+   "opts": [
+    "provide",
+    "have provided",
+    "provided",
+    "had provided"
+   ],
+   "a": 1,
+   "why": "for centuries a robia to doteraz → present perfect. SURE: Since/for.",
+   "ref": "1.2, 2.7",
+   "zdroj": "NÚCEM 2014, úloha 24"
+  },
+  {
+   "id": "b1-33",
+   "q": "In addition, Australian children start school later than Brits, so, as a result Poppy ___ her first year.",
+   "opts": [
+    "could repeat",
+    "has to repeat",
+    "should repeat",
+    "can repeat"
+   ],
+   "a": 1,
+   "why": "Pravidlo školského systému, povinnosť zvonku → have to: Poppy has to repeat her first year.",
+   "ref": "1.3, 4.2",
+   "zdroj": "NÚCEM 2013, úloha 35"
+  },
+  {
+   "id": "b1-34",
+   "q": "There have been times when Sasha has felt so miserable that she ___ back home.",
+   "opts": [
+    "could easily have moved",
+    "easily could be moving",
+    "should easily move",
+    "should have easily moved"
+   ],
+   "a": 0,
+   "why": "Mohla sa vrátiť domov, ale neurobila to → could have + 3. tvar. easily stojí pred have: could easily have moved.",
+   "ref": "1.3, 4.5",
+   "zdroj": "NÚCEM 2013, úloha 39"
+  },
+  {
+   "id": "b1-35",
+   "q": "If the research was conducted earlier, nobody ___ waste their time.",
+   "opts": [
+    "will",
+    "would",
+    "won’t",
+    "wouldn’t"
+   ],
+   "a": 1,
+   "why": "2. typ: If + minulý čas (was conducted), would + holé sloveso. nobody je už zápor, preto would, nie wouldn't.",
+   "ref": "1.4, 5.1",
+   "zdroj": "NÚCEM 2015, úloha 35"
+  },
+  {
+   "id": "b1-36",
+   "q": "‘It was a good job that there was enough money in my account or I ___ overdraft charges.’",
+   "opts": [
+    "would face",
+    "would have faced",
+    "faced",
+    "had faced"
+   ],
+   "a": 1,
+   "why": "Nereálna minulosť (keby peniaze na účte neboli, platila by poplatky) → would have + 3. tvar, ako v 3. type.",
+   "ref": "1.4, 5.1",
+   "zdroj": "NÚCEM 2022, úloha 27"
+  },
+  {
+   "id": "b1-37",
+   "q": "‘I accepted it because I’m used ___ goods from there,’ she says.",
+   "opts": [
+    "to buying",
+    "to buy",
+    "buying",
+    "buy"
+   ],
+   "a": 0,
+   "why": "be used to + -ing = byť zvyknutý: I'm used to buying.",
+   "ref": "1.5, 2.11",
+   "zdroj": "NÚCEM 2022, úloha 25"
+  },
+  {
+   "id": "b1-38",
+   "q": "Donna asked some of her mum friends on Facebook if they’d be ___ in trying out her recipes with their kids and the response was really positive.",
+   "opts": [
+    "kind",
+    "interested",
+    "fond",
+    "keen"
+   ],
+   "a": 1,
+   "why": "be interested in (+ -ing). Ostatné zo zoznamu majú inú predložku: fond of, keen on; kind sem nepasuje.",
+   "ref": "1.5, 13.3",
+   "zdroj": "NÚCEM 2017, úloha 27"
+  },
+  {
+   "id": "b1-39",
+   "q": "The daughter of ___ university professor and a toxicologist from Bratislava, Hantuchova began her tennis education aged six.",
+   "opts": [
+    "a",
+    "an",
+    "the",
+    "-"
+   ],
+   "a": 0,
+   "why": "university sa vyslovuje [ju:] → a, nie an. Povolanie, jeden z mnohých profesorov.",
+   "ref": "1.7, 11.3",
+   "zdroj": "NÚCEM 2011, úloha 33"
+  },
+  {
+   "id": "b1-40",
+   "q": "Now they live in a lovely detached house in a clean, beautiful city with ___ of wonderful festivals going on around them.",
+   "opts": [
+    "many",
+    "number",
+    "great deal",
+    "a lot"
+   ],
+   "a": 3,
+   "why": "Za medzerou je of → a lot of (v kladných vetách, s počítateľnými aj nepočítateľnými). many ide priamo s podst. menom: many festivals.",
+   "ref": "1.7, 11.2",
+   "zdroj": "NÚCEM 2013, úloha 24"
+  },
+  {
+   "id": "b1-41",
+   "q": "Just as Canada ___ permission by Queen Victoria to create the North-West Mounted Police, a confrontation took place between hunters and the Assiniboine people.",
+   "opts": [
+    "gave",
+    "has given",
+    "was given",
+    "could give"
+   ],
+   "a": 2,
+   "why": "Dva predmety: kráľovná dala Kanade povolenie → Canada was given permission. Osoba (krajina) je podmet.",
+   "ref": "1.8, 6.3",
+   "zdroj": "NÚCEM 2019, úloha 34"
+  },
+  {
+   "id": "b1-42",
+   "q": "The opportunity came when the duo ___ a record deal with Acid Jazz Records, but as Páidi was still in school, the Murphy brothers declined the deal.",
+   "opts": [
+    "offered",
+    "were offered",
+    "would offer",
+    "would be offered"
+   ],
+   "a": 1,
+   "why": "Dva predmety: duu ponúkli zmluvu → the duo were offered a record deal.",
+   "ref": "1.8, 6.3",
+   "zdroj": "NÚCEM 2024, úloha 26"
+  },
+  {
+   "q": "Who ___ you last year?",
+   "opts": [
+    "did teach",
+    "taught",
+    "teached",
+    "does teach"
+   ],
+   "a": 1,
+   "why": "Otázka na podmet (kto ťa učil) → bez did: Who taught you?",
+   "ref": "1.1",
+   "id": "b1-43"
+  },
+  {
+   "q": "Let's go out tonight, ___?",
+   "opts": [
+    "shall we",
+    "will you",
+    "don't we",
+    "won't you"
+   ],
+   "a": 0,
+   "why": "Let's → shall we.",
+   "ref": "1.1",
+   "id": "b1-44"
+  },
+  {
+   "q": "It was ___ a nice day that we went to the lake.",
+   "opts": [
+    "so",
+    "such",
+    "such an",
+    "very"
+   ],
+   "a": 1,
+   "why": "such (a) + podst. meno: such a nice day.",
+   "ref": "1.6",
+   "id": "b1-45"
+  }
+ ],
+ "uroven2": [
+  {
+   "id": "b2-31",
+   "q": "The United States has no official language, but since these problems arose a movement ___ (begin) among conservatives to confirm English in US law as the official tongue.",
+   "a": [
+    "has begun"
+   ],
+   "why": "since + bod v minulosti (arose) a hnutie trvá doteraz → present perfect: has begun (begin – began – begun).",
+   "ref": "1.2, 2.7",
+   "zdroj": "NÚCEM 2010, úloha 60"
+  },
+  {
+   "id": "b2-32",
+   "q": "Emily was our daughter-in-law’s child from her first marriage, and I’d fallen in love with the little girl the moment I set eyes on her. ___ that day, she had always called us Jim and Alice.",
+   "a": [
+    "since",
+    "from",
+    "after"
+   ],
+   "why": "Od toho dňa (začiatok, bod) → since. SINCE = Start point.",
+   "ref": "1.2, 2.7",
+   "zdroj": "NÚCEM 2016, úloha 58"
+  },
+  {
+   "id": "b2-33",
+   "q": "But it is like a drug and you ___ to wait to be vaccinated.",
+   "a": [
+    "have",
+    "need"
+   ],
+   "why": "have to = musieť, nedá sa inak (povinnosť zvonku). Kľúč uznáva aj need to.",
+   "ref": "1.3, 4.2",
+   "zdroj": "NÚCEM 2022, úloha 52"
+  },
+  {
+   "id": "b2-34",
+   "q": "People recall how, after Diana’s death, she took quite a while to realize that she had ___ change her royal self-image – which she subsequently did.",
+   "a": [
+    "to"
+   ],
+   "why": "had to = musela (must nemá minulý čas): she had to change.",
+   "ref": "1.3, 4.2",
+   "zdroj": "NÚCEM 2025, úloha 56"
+  },
+  {
+   "id": "b2-35",
+   "q": "It ___ have been wrong to think we would ever match up.",
+   "a": [
+    "would"
+   ],
+   "why": "would have + 3. tvar: It would have been wrong (bolo by bývalo zlé).",
+   "ref": "1.4, 5.1",
+   "zdroj": "NÚCEM 2016, úloha 60"
+  },
+  {
+   "id": "b2-36",
+   "q": "People have probably whispered behind our backs, and years ago, I ___ have worried about what they thought.",
+   "a": [
+    "would",
+    "might"
+   ],
+   "why": "years ago = minulosť, ktorá sa nestala → would have + 3. tvar (kľúč uznáva aj might).",
+   "ref": "1.4, 5.1",
+   "zdroj": "NÚCEM 2012, úloha 55"
+  },
+  {
+   "id": "b2-37",
+   "q": "Every year on March 17th or the preceding Saturday, cities with a large population of Irish Americans have parades ___ (organize) in an attractive way.",
+   "a": [
+    "organised",
+    "organized"
+   ],
+   "why": "have something done = dať si niečo urobiť: have parades organised (prehliadky si nechajú zorganizovať).",
+   "ref": "1.5",
+   "zdroj": "NÚCEM 2011, úloha 53"
+  },
+  {
+   "id": "b2-38",
+   "q": "For example, last summer in less ___ an hour after their flight touched down, Lindsay Nicholson and her friend were checking in to their hotel, the Kong Arthur.",
+   "a": [
+    "than"
+   ],
+   "why": "2. stupeň + than: less than an hour (little – less – the least).",
+   "ref": "1.6, 10.1",
+   "zdroj": "NÚCEM 2013, úloha 52"
+  },
+  {
+   "id": "b2-39",
+   "q": "But the taste is uniquely Hopi, with a stronger flavour ___ conventional yellow corn.",
+   "a": [
+    "than"
+   ],
+   "why": "2. stupeň + than: stronger than.",
+   "ref": "1.6, 10.1",
+   "zdroj": "NÚCEM 2024, úloha 57"
+  },
+  {
+   "id": "b2-40",
+   "q": "Most major roads have clearly marked cycling lanes, ___ on the pavement or on the road itself.",
+   "a": [
+    "either",
+    "whether"
+   ],
+   "why": "either … or = buď – alebo: either on the pavement or on the road (kľúč uznáva aj whether).",
+   "ref": "1.6",
+   "zdroj": "NÚCEM 2015, úloha 51"
+  },
+  {
+   "id": "b2-41",
+   "q": "She probably thought it was fair when she ___ (give) an additional ticket for not having her driving licence.",
+   "a": [
+    "was given"
+   ],
+   "why": "Dva predmety: dali jej pokutu → she was given an additional ticket.",
+   "ref": "1.8, 6.3",
+   "zdroj": "NÚCEM 2010, úloha 51"
+  },
+  {
+   "id": "b2-42",
+   "q": "We’ve yet to come home without ___ medal.",
+   "a": [
+    "a"
+   ],
+   "why": "Jedna z mnohých medailí, počítateľné j. č. → a.",
+   "ref": "1.7, 11.3",
+   "zdroj": "NÚCEM 2012, úloha 51"
+  },
+  {
+   "q": "Can I ___ your pen, please?",
+   "a": [
+    "borrow"
+   ],
+   "why": "borrow = požičať si od niekoho (lend = požičať niekomu).",
+   "ref": "1.3",
+   "id": "b2-43"
+  },
+  {
+   "q": "I want ___ to help me. (ty)",
+   "a": [
+    "you"
+   ],
+   "why": "want somebody to do: I want you to help me.",
+   "ref": "1.5",
+   "id": "b2-44"
+  },
+  {
+   "q": "Congratulations ___ your exam!",
+   "a": [
+    "on"
+   ],
+   "why": "congratulations on.",
+   "ref": "1.5",
+   "id": "b2-45"
+  }
+ ],
+ "uroven3": [
+  {
+   "id": "b3-a",
+   "typ": "abcd",
+   "nazov": "Text A · výber zo 4 možností",
+   "pokyn": "Úryvky z maturitných testov. Pre každú medzeru (1–10) vyber jednu správnu možnosť A, B, C alebo D.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2015",
+     "nazov": "NÚCEM 2015 · Stonehenge’s Origins",
+     "text": "Now researchers {1} that in fact the Stonehenge bluestone actually came from Carn Goedog – almost a mile away. Using geochemical techniques, experts from National Museum of Wales have compared samples of rock from Stonehenge with data from the Preseli site and have concluded the bluestones in fact came from Carn Goedog. Richard Bevins, one of those involved in the study, pointed out that they were not going to be terribly popular with some fellow experts. “We don’t expect to get recognition from the archaeologists who {2} at the wrong place over all these years. If the research was conducted earlier, nobody would waste their time. We hope that our recent scientific findings {3} influence the continually debated question of Stonehenge’s origin,” he said."
+    },
+    {
+     "zdroj": "NÚCEM 2023",
+     "nazov": "NÚCEM 2023 · Wexford Love Song",
+     "text": "Tucked away a short distance from the coast, the 13-century Tintern Abbey {4} overlooked but it would be a shame to skip it on your trip to County Wexford. The former abbey manages to convey an idea of just how important the religious orders were in the medieval times when it {5}. Its solitary setting lets the modern visitor take in the massive scale of the former monastery, without {6} by modern developments that encroach upon the historic setting."
+    },
+    {
+     "zdroj": "NÚCEM 2025",
+     "nazov": "NÚCEM 2025 · My Job Was Dangerous but I Loved It",
+     "text": "The following day, she knew she {7} a life that day. A good negotiator can quieten their internal dialogue and judgements about a person. You can’t prepare for every outcome, so you have to be flexible. There {8} times she’s felt in danger, but her job has also shown the best of humankind – she’s seen bystanders talk strangers down from bridges, hold drips for ambulance crews and even help arrest a man."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "What {9} weather! I think I'll have {10} shower and stay at home today."
+    }
+   ],
+   "text": "Now researchers {1} that in fact the Stonehenge bluestone actually came from Carn Goedog – almost a mile away. Using geochemical techniques, experts from National Museum of Wales have compared samples of rock from Stonehenge with data from the Preseli site and have concluded the bluestones in fact came from Carn Goedog. Richard Bevins, one of those involved in the study, pointed out that they were not going to be terribly popular with some fellow experts. “We don’t expect to get recognition from the archaeologists who {2} at the wrong place over all these years. If the research was conducted earlier, nobody would waste their time. We hope that our recent scientific findings {3} influence the continually debated question of Stonehenge’s origin,” he said. Tucked away a short distance from the coast, the 13-century Tintern Abbey {4} overlooked but it would be a shame to skip it on your trip to County Wexford. The former abbey manages to convey an idea of just how important the religious orders were in the medieval times when it {5}. Its solitary setting lets the modern visitor take in the massive scale of the former monastery, without {6} by modern developments that encroach upon the historic setting. The following day, she knew she {7} a life that day. A good negotiator can quieten their internal dialogue and judgements about a person. You can’t prepare for every outcome, so you have to be flexible. There {8} times she’s felt in danger, but her job has also shown the best of humankind – she’s seen bystanders talk strangers down from bridges, hold drips for ambulance crews and even help arrest a man. What {9} weather! I think I'll have {10} shower and stay at home today.",
+   "items": [
+    {
+     "n": 1,
+     "opts": [
+      "claimed",
+      "should claim",
+      "will claim",
+      "are claiming"
+     ],
+     "a": 3,
+     "why": "Now = teraz, nové tvrdenie → present continuous. TANGO: Now.",
+     "ref": "2.3",
+     "zdroj": "NÚCEM 2015, úloha 30"
+    },
+    {
+     "n": 2,
+     "opts": [
+      "had excavated",
+      "excavated",
+      "were excavating",
+      "have been excavating"
+     ],
+     "a": 3,
+     "why": "over all these years = celé roky až doteraz, činnosť → present perfect continuous. HOLD: How long?, Ongoing.",
+     "ref": "2.8",
+     "zdroj": "NÚCEM 2015, úloha 34"
+    },
+    {
+     "n": 3,
+     "opts": [
+      "would",
+      "should",
+      "will",
+      "is going to"
+     ],
+     "a": 2,
+     "why": "Po hope ide budúcnosť → will + holé sloveso. is going to nesedí, findings je množné číslo (are going to).",
+     "ref": "2.10",
+     "zdroj": "NÚCEM 2015, úloha 36"
+    },
+    {
+     "n": 4,
+     "opts": [
+      "often is",
+      "had often been",
+      "is often",
+      "had been often"
+     ],
+     "a": 2,
+     "why": "Opátstvo ľudia prehliadajú, platí to stále → is + 3. tvar. often stojí za be: is often overlooked.",
+     "ref": "6.1, 10.2",
+     "zdroj": "NÚCEM 2023, úloha 37"
+    },
+    {
+     "n": 5,
+     "opts": [
+      "had been built",
+      "built",
+      "had built",
+      "was built"
+     ],
+     "a": 3,
+     "why": "Opátstvo postavili v stredoveku → past simple passive: was built.",
+     "ref": "6.1",
+     "zdroj": "NÚCEM 2023, úloha 38"
+    },
+    {
+     "n": 6,
+     "opts": [
+      "distract",
+      "being distracted",
+      "distracting",
+      "distracted"
+     ],
+     "a": 1,
+     "why": "Po predložke without → being + 3. tvar: without being distracted.",
+     "ref": "6.4",
+     "zdroj": "NÚCEM 2023, úloha 39"
+    },
+    {
+     "n": 7,
+     "opts": [
+      "has saved",
+      "had saved",
+      "was saving",
+      "would save"
+     ],
+     "a": 1,
+     "why": "Život zachránila skôr, než to na druhý deň vedela (knew) → had + 3. tvar. FIRST GETS HAD.",
+     "ref": "2.9",
+     "zdroj": "NÚCEM 2025, úloha 34"
+    },
+    {
+     "n": 8,
+     "opts": [
+      "were",
+      "have been",
+      "had been",
+      "would be"
+     ],
+     "a": 1,
+     "why": "Za celú kariéru až doteraz, bez času; vedľa je she's felt a has shown → present perfect.",
+     "ref": "2.7",
+     "zdroj": "NÚCEM 2025, úloha 36"
+    },
+    {
+     "opts": [
+      "a nice",
+      "nice",
+      "the nice",
+      "such a nice"
+     ],
+     "a": 1,
+     "why": "weather je nepočítateľné → What nice weather!",
+     "ref": "1.7",
+     "n": 9
+    },
+    {
+     "opts": [
+      "an",
+      "the",
+      "a",
+      "—"
+     ],
+     "a": 2,
+     "why": "have a shower (so členom), ale have breakfast (bez člena).",
+     "ref": "1.7",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "id": "b3-b",
+   "typ": "slovo",
+   "nazov": "Text B · správny tvar slovesa",
+   "pokyn": "Úryvky z maturitných testov 2009–2010. Do každej medzery (1–11) napíš správny tvar slovesa v zátvorke. Pravopisná chyba sa ráta ako chyba.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2010",
+     "nazov": "NÚCEM 2010 · Fined for Not Speaking English",
+     "text": "She probably thought it was fair when she {1} (give) an additional ticket for not having her driving licence. But when the trainee officer fined her 204 dollars for being a non-English speaking driver – a penalty later approved by the officer’s field-training instructor and sergeant – Mondragon {2} (fight) back. She formally opposed the charge and it {3} (throw) out by the court. Since then it has been revealed that at least 39 drivers in the last three years {4} (fine) for not speaking English. Police officials in the Texas city of 1.3 million people believe the error originates in a menu on the computers used in patrol cars. Federal law requires that certain commercial lorry drivers speak English, but no such requirement {5} (apply) to private motorists. The Dallas police chief apologized at a press conference last week. ‘This is something I wish had not happened. It is an embarrassment.’ He promised to investigate the incidents, cancel pending charges and refund those who {6} (pay, already) the fine. The United States has no official language, but since these problems arose a movement {7} (begin) among conservatives to confirm English in US law as the official tongue."
+    },
+    {
+     "zdroj": "NÚCEM 2009",
+     "nazov": "NÚCEM 2009 · A Celebrity Chef",
+     "text": "‘Spending your life in a kitchen limits your life. All your energy {8} (go) into your food and you live in that small room with four walls covered in white tiles and a stove in the middle. When I stepped out of the kitchen at 38, I wasn’t really 38, inside I still {9} (feel) 16."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "I {10} (live) in Trenčín since 2015. When I {11} (get) home tonight, I will call you."
+    }
+   ],
+   "text": "She probably thought it was fair when she {1} (give) an additional ticket for not having her driving licence. But when the trainee officer fined her 204 dollars for being a non-English speaking driver – a penalty later approved by the officer’s field-training instructor and sergeant – Mondragon {2} (fight) back. She formally opposed the charge and it {3} (throw) out by the court. Since then it has been revealed that at least 39 drivers in the last three years {4} (fine) for not speaking English. Police officials in the Texas city of 1.3 million people believe the error originates in a menu on the computers used in patrol cars. Federal law requires that certain commercial lorry drivers speak English, but no such requirement {5} (apply) to private motorists. The Dallas police chief apologized at a press conference last week. ‘This is something I wish had not happened. It is an embarrassment.’ He promised to investigate the incidents, cancel pending charges and refund those who {6} (pay, already) the fine. The United States has no official language, but since these problems arose a movement {7} (begin) among conservatives to confirm English in US law as the official tongue. ‘Spending your life in a kitchen limits your life. All your energy {8} (go) into your food and you live in that small room with four walls covered in white tiles and a stove in the middle. When I stepped out of the kitchen at 38, I wasn’t really 38, inside I still {9} (feel) 16. I {10} (live) in Trenčín since 2015. When I {11} (get) home tonight, I will call you.",
+   "items": [
+    {
+     "n": 1,
+     "a": [
+      "was given"
+     ],
+     "why": "Dva predmety: dali jej pokutu → she was given an additional ticket.",
+     "ref": "6.3",
+     "zdroj": "NÚCEM 2010, úloha 51"
+    },
+    {
+     "n": 2,
+     "a": [
+      "fought"
+     ],
+     "why": "Príbeh v minulosti, dej za dejom → past simple: fight → fought.",
+     "ref": "2.5",
+     "zdroj": "NÚCEM 2010, úloha 53"
+    },
+    {
+     "n": 3,
+     "a": [
+      "was thrown"
+     ],
+     "why": "Obvinenie zamietol súd (by the court) → past simple passive: was thrown.",
+     "ref": "6.1",
+     "zdroj": "NÚCEM 2010, úloha 54"
+    },
+    {
+     "n": 4,
+     "a": [
+      "have been fined"
+     ],
+     "why": "Since then, in the last three years, platí doteraz → present perfect passive: have been fined.",
+     "ref": "6.1",
+     "zdroj": "NÚCEM 2010, úloha 55"
+    },
+    {
+     "n": 5,
+     "a": [
+      "applies",
+      "is applied"
+     ],
+     "why": "Pravidlo platí vždy (fakt), requirement = it → present simple: applies. FAST: Facts.",
+     "ref": "2.2",
+     "zdroj": "NÚCEM 2010, úloha 57"
+    },
+    {
+     "n": 6,
+     "a": [
+      "had already paid"
+     ],
+     "why": "Pokutu zaplatili skôr, než šéf polície sľúbil vrátenie → had + already + 3. tvar.",
+     "ref": "2.9, 2.7",
+     "zdroj": "NÚCEM 2010, úloha 59"
+    },
+    {
+     "n": 7,
+     "a": [
+      "has begun"
+     ],
+     "why": "since + bod v minulosti (arose) a hnutie trvá doteraz → present perfect: has begun (begin – began – begun).",
+     "ref": "2.7",
+     "zdroj": "NÚCEM 2010, úloha 60"
+    },
+    {
+     "n": 8,
+     "a": [
+      "goes"
+     ],
+     "why": "Všeobecne, tak to v kuchyni vždy je → present simple, energy = it → goes.",
+     "ref": "2.2",
+     "zdroj": "NÚCEM 2009, úloha 57"
+    },
+    {
+     "n": 9,
+     "a": [
+      "felt"
+     ],
+     "why": "Minulosť (when I stepped out… at 38). feel tu znamená stav → past simple: felt.",
+     "ref": "2.5, 2.4",
+     "zdroj": "NÚCEM 2009, úloha 58"
+    },
+    {
+     "a": [
+      "have lived",
+      "have been living"
+     ],
+     "why": "since + začiatok a stále tu bývam → present perfect.",
+     "ref": "1.2",
+     "n": 10
+    },
+    {
+     "a": [
+      "get"
+     ],
+     "why": "Časová veta s when → prítomný čas, nie will.",
+     "ref": "1.2",
+     "n": 11
+    }
+   ]
+  }
+ ],
+ "realne": {
+  "urovne": {
+   "u1": [
+    12,
+    15
+   ],
+   "u2": [
+    12,
+    15
+   ],
+   "u3a": [
+    8,
+    10
+   ],
+   "u3b": [
+    9,
+    11
+   ]
+  },
+  "spolu": [
+   41,
+   51
+  ]
+ }
+}

@@ -1,0 +1,850 @@
+{
+ "id": "podmienky",
+ "prefix": "d",
+ "nazov": "Podmienkové vety (Conditionals)",
+ "kap": 5,
+ "zdroj": "Poznámky, kap. 5, 1.4, 2.10 a 17",
+ "podkapitoly": {
+  "1.4": "Podmienky (Debilníček)",
+  "5.1": "Štyri typy",
+  "5.2": "Časové vety",
+  "5.3": "Preklady z hodín"
+ },
+ "teoria": {
+  "nadpis": "Podmienky na jednu obrazovku",
+  "uvod": "Typ podmienky určuje čas vo vete s if aj vo vedľajšej vete. V časti s if nikdy nie je will ani would. Klikni na riadok a zobrazí sa vysvetlenie s príkladmi.",
+  "stlpce": [
+   "Typ",
+   "Kedy",
+   "Vzorec",
+   "Príklad",
+   "Kde"
+  ],
+  "akcent": 2,
+  "riadky": [
+   [
+    "0",
+    "vždy platí",
+    "If + present simple, present simple",
+    "If it is cold, I don't go for walks.",
+    "kap. 5.1"
+   ],
+   [
+    "1",
+    "reálna budúcnosť",
+    "If + present simple, will",
+    "If I pass the test, I will be happy.",
+    "kap. 5.1"
+   ],
+   [
+    "2",
+    "nereálne teraz / sen",
+    "If + past simple, would",
+    "If I knew the answer, I'd help you.",
+    "kap. 5.1"
+   ],
+   [
+    "3",
+    "nereálna minulosť / ľútosť",
+    "If + had + 3. tvar, would have + 3. tvar",
+    "If I had come earlier, I would have seen him.",
+    "kap. 5.1"
+   ],
+   [
+    "If I were you",
+    "were pre všetky osoby",
+    "If I were you, I would / wouldn't …",
+    "If I were you, I wouldn't do it.",
+    "kap. 5.1, 1.4"
+   ],
+   [
+    "unless",
+    "= if not",
+    "I'll go unless it rains.",
+    "= if it doesn't rain",
+    "kap. 5.1"
+   ],
+   [
+    "might / could",
+    "v hlavnej vete namiesto will / would",
+    "If I don't have work, I might spend a day in London.",
+    "",
+    "kap. 5.1"
+   ],
+   [
+    "časové vety",
+    "when, as soon as, before, after, until/till, while + prítomný čas, nie will",
+    "When I graduate, I will go to university.",
+    "As soon as I finish, I'll call you.",
+    "kap. 5.2"
+   ],
+   [
+    "wish",
+    "I wish I were …",
+    "I wish I were healthy.",
+    "Kiežby som bol zdravý.",
+    "kap. 5.3"
+   ]
+  ],
+  "detaily": [
+   [
+    {
+     "h": "Platí vždy",
+     "t": "Keď sa stane jedna vec, vždy nasleduje druhá. V oboch častiach je prítomný čas. If sa dá nahradiť when.",
+     "ex": [
+      "If it is cold, I don't go for walks.",
+      "If you heat water to 100 degrees, it boils."
+     ],
+     "m": false
+    }
+   ],
+   [
+    {
+     "h": "Reálna budúcnosť",
+     "t": "Môže sa to naozaj stať. Po if je prítomný čas, v druhej časti will.",
+     "ex": [
+      "If I pass the test, I will be happy.",
+      "✗ If I will pass the test…"
+     ]
+    },
+    {
+     "h": "Poradie viet",
+     "t": "Časti sa dajú otočiť. Keď je if v strede vety, čiarka nie je.",
+     "ex": [
+      "I will go swimming if it isn't raining."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Nereálne teraz, predstava",
+     "t": "Hovoríš o niečom, čo teraz neplatí, len si to predstavuješ. Po if minulý čas, ale význam je prítomný.",
+     "ex": [
+      "If I knew the answer, I'd help you. (Neviem ju.)",
+      "If he made more money, he would spend it.",
+      "What would you do if you were me?"
+     ]
+    },
+    {
+     "h": "1. vs. 2. typ",
+     "t": "Prítomný čas po if = reálna možnosť. Minulý čas po if = len predstava.",
+     "ex": [
+      "If I have time, I will help you. (možno budem mať čas)",
+      "If I had time, I would help you. (nemám čas)"
+     ],
+     "m": true
+    }
+   ],
+   [
+    {
+     "h": "Nereálna minulosť, ľútosť",
+     "t": "Minulosť sa už stala inak a nedá sa zmeniť.",
+     "ex": [
+      "If I had come earlier, I would have seen him. (Neprišiel som skôr, nevidel som ho.)",
+      "What would you have done if you had been on Charles Bridge?"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "were pre všetky osoby",
+     "t": "V 2. type podmienky sa používa were aj pri I, he, she. Typicky pri rade.",
+     "ex": [
+      "If I were you, I wouldn't do it.",
+      "If I were him, I wouldn't do it.",
+      "If he were rich…"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "unless = if not",
+     "t": "Znamená „ak nie“. Za unless už nedávaš ďalší zápor.",
+     "ex": [
+      "I'll go unless it rains. = I'll go if it doesn't rain.",
+      "✗ I'll go unless it doesn't rain."
+     ],
+     "m": false
+    }
+   ],
+   [
+    {
+     "h": "Menej istý výsledok",
+     "t": "V hlavnej vete môže byť namiesto will/would aj might alebo could, keď výsledok nie je istý.",
+     "ex": [
+      "If I don't have work, I might spend a day in London. (možno)",
+      "If I don't have work, I will spend a day in London. (určite)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prítomný čas aj o budúcnosti",
+     "t": "Po when, as soon as, before, after, until/till, while nikdy nie will, hoci hovoríš o budúcnosti. Will ide len do druhej časti.",
+     "ex": [
+      "When I graduate, I will go to university.",
+      "As soon as I finish, I'll call you.",
+      "✗ When I will graduate…"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Kiežby",
+     "t": "wish + minulý čas = želanie, aby bolo niečo teraz inak. Ako pri If I were you, aj tu were pre všetky osoby.",
+     "ex": [
+      "I wish I were healthy. (Kiežby som bol zdravý.)"
+     ]
+    },
+    {
+     "h": "wish o minulosti",
+     "t": "Ľutuješ niečo, čo sa už stalo: wish + had + 3. tvar.",
+     "ex": [
+      "I wish I had studied more. (Kiežby som sa bol viac učil.)"
+     ],
+     "m": true
+    }
+   ]
+  ]
+ },
+ "pomocky_nove": [
+  {
+   "skratka": "IF HATES WILL AND WOULD",
+   "vyznam": "V časti s if nikdy nie je will ani would. Tie patria do druhej časti vety."
+  },
+  {
+   "skratka": "0-1-2-3 = VŽDY · MOŽNO · SEN · ĽÚTOSŤ",
+   "vyznam": "0 vždy platí, 1 reálne v budúcnosti, 2 nereálne teraz (sen), 3 nereálne v minulosti (ľútosť)."
+  }
+ ],
+ "pasce": [
+  {
+   "pravidlo": "Časová veta bez will",
+   "priklad": "✓ When I get home, I'll call. ✗ When I will get home…",
+   "skratka": "WAIT BUS",
+   "ref": "5.2, 2.12, 16"
+  },
+  {
+   "pravidlo": "If I were you",
+   "priklad": "✓ If I were you, I would tell her. (were pre všetky osoby)",
+   "skratka": null,
+   "ref": "5.1, 1.4"
+  },
+  {
+   "pravidlo": "3. typ: had + 3. tvar / would have + 3. tvar",
+   "priklad": "✓ If I had come earlier, I would have seen him.",
+   "skratka": null,
+   "ref": "5.1"
+  },
+  {
+   "pravidlo": "unless = if not",
+   "priklad": "I'll go unless it rains. = I'll go if it doesn't rain.",
+   "skratka": null,
+   "ref": "5.1"
+  },
+  {
+   "pravidlo": "Poradie viet sa dá otočiť",
+   "priklad": "I will go swimming if it isn't raining. (bez čiarky)",
+   "skratka": null,
+   "ref": "5.1"
+  }
+ ],
+ "obrazky": [],
+ "karticky": [
+  {
+   "id": "dk01",
+   "f": "Podmienka 0",
+   "b": "If + present simple, present simple – vždy platí: If it is cold, I don't go for walks.",
+   "ref": "5.1"
+  },
+  {
+   "id": "dk02",
+   "f": "Podmienka 1",
+   "b": "If + present simple, will – reálna budúcnosť: If I pass the test, I will be happy.",
+   "ref": "5.1"
+  },
+  {
+   "id": "dk03",
+   "f": "Podmienka 2",
+   "b": "If + past simple, would – nereálne teraz / sen: If I knew the answer, I'd help you.",
+   "ref": "5.1"
+  },
+  {
+   "id": "dk04",
+   "f": "Podmienka 3",
+   "b": "If + had + 3. tvar, would have + 3. tvar – ľútosť: If I had come earlier, I would have seen him.",
+   "ref": "5.1"
+  },
+  {
+   "id": "dk05",
+   "f": "Keby som bol tebou…",
+   "b": "If I were you, I would… (were pre všetky osoby)",
+   "ref": "5.1"
+  },
+  {
+   "id": "dk06",
+   "f": "unless",
+   "b": "= if not: I'll go unless it rains.",
+   "ref": "5.1"
+  },
+  {
+   "id": "dk07",
+   "f": "WAIT BUS",
+   "b": "When/While, After, If, Till/until, Before, Unless, (as) Soon as + prítomný čas, nie will.",
+   "ref": "2.12, 5.2"
+  },
+  {
+   "id": "dk08",
+   "f": "might / could v hlavnej vete",
+   "b": "If I don't have work, I might spend a day in London.",
+   "ref": "5.1"
+  },
+  {
+   "id": "dk09",
+   "f": "Kiežby som bol zdravý.",
+   "b": "I wish I were healthy.",
+   "ref": "5.3"
+  },
+  {
+   "id": "dk10",
+   "f": "Čo by si robil, keby si bol mnou?",
+   "b": "What would you do if you were me?",
+   "ref": "5.3"
+  },
+  {
+   "id": "dk11",
+   "f": "Čo by si bol urobil, keby si bol na Karlovom moste?",
+   "b": "What would you have done if you had been on Charles Bridge?",
+   "ref": "5.3"
+  },
+  {
+   "id": "dk12",
+   "f": "Ak nebude cez víkend pršať, pôjdem si zaplávať.",
+   "b": "If it isn't raining over the weekend, I will go swimming.",
+   "ref": "5.3"
+  }
+ ],
+ "stare_chyby": [],
+ "uroven1": [
+  {
+   "id": "d1-31",
+   "q": "If the research was conducted earlier, nobody ___ waste their time.",
+   "opts": [
+    "will",
+    "would",
+    "won’t",
+    "wouldn’t"
+   ],
+   "a": 1,
+   "why": "2. typ: If + minulý čas (was conducted), would + holé sloveso. nobody je už zápor, preto would, nie wouldn't.",
+   "ref": "5.1",
+   "zdroj": "NÚCEM 2015, úloha 35"
+  },
+  {
+   "id": "d1-32",
+   "q": "‘It was a good job that there was enough money in my account or I ___ overdraft charges.’",
+   "opts": [
+    "would face",
+    "would have faced",
+    "faced",
+    "had faced"
+   ],
+   "a": 1,
+   "why": "Nereálna minulosť (keby peniaze na účte neboli, platila by poplatky) → would have + 3. tvar, ako v 3. type.",
+   "ref": "5.1",
+   "zdroj": "NÚCEM 2022, úloha 27"
+  },
+  {
+   "id": "d1-33",
+   "q": "“Well,” she said, “I ___ my life on you being a Muckridge.”",
+   "opts": [
+    "could put",
+    "had put",
+    "would have put",
+    "should have put"
+   ],
+   "a": 2,
+   "why": "Minulosť, ktorá sa nestala (bola by stavila život) → would have + 3. tvar.",
+   "ref": "5.1",
+   "zdroj": "NÚCEM 2016, úloha 39"
+  },
+  {
+   "q": "If it is sunny tomorrow, I ___ out.",
+   "opts": [
+    "will go",
+    "would go",
+    "went",
+    "would have gone"
+   ],
+   "a": 0,
+   "why": "1. typ: If + present simple, will.",
+   "ref": "5.1",
+   "id": "d1-34"
+  },
+  {
+   "q": "If I ___ the answer, I'd help you.",
+   "opts": [
+    "know",
+    "knew",
+    "had known",
+    "will know"
+   ],
+   "a": 1,
+   "why": "2. typ: If + past simple, would.",
+   "ref": "5.1",
+   "id": "d1-35"
+  },
+  {
+   "q": "If I had come earlier, I ___ him.",
+   "opts": [
+    "would see",
+    "will see",
+    "would have seen",
+    "saw"
+   ],
+   "a": 2,
+   "why": "3. typ: If + had + 3. tvar, would have + 3. tvar.",
+   "ref": "5.1",
+   "id": "d1-36"
+  },
+  {
+   "q": "If it ___ cold, I don't go for walks.",
+   "opts": [
+    "is",
+    "was",
+    "will be",
+    "would be"
+   ],
+   "a": 0,
+   "why": "0. typ (vždy platí): If + present simple, present simple.",
+   "ref": "5.1",
+   "id": "d1-37"
+  },
+  {
+   "q": "If I ___ you, I would tell her.",
+   "opts": [
+    "am",
+    "was being",
+    "were",
+    "will be"
+   ],
+   "a": 2,
+   "why": "If I were you – were pre všetky osoby.",
+   "ref": "5.1, 1.4",
+   "id": "d1-38"
+  },
+  {
+   "q": "I'll go swimming ___ it rains.",
+   "opts": [
+    "if",
+    "unless",
+    "when",
+    "until"
+   ],
+   "a": 1,
+   "why": "unless = if not: pôjdem, ak nebude pršať.",
+   "ref": "5.1",
+   "id": "d1-39"
+  },
+  {
+   "q": "When I ___ home, I will call you.",
+   "opts": [
+    "get",
+    "will get",
+    "got",
+    "would get"
+   ],
+   "a": 0,
+   "why": "Časová veta → prítomný čas, nie will. WAIT BUS.",
+   "ref": "5.2, 2.12",
+   "id": "d1-40"
+  },
+  {
+   "q": "As soon as I ___, I'll call you.",
+   "opts": [
+    "will finish",
+    "finish",
+    "would finish",
+    "finished"
+   ],
+   "a": 1,
+   "why": "Po as soon as prítomný čas, nie will.",
+   "ref": "5.2",
+   "id": "d1-41"
+  },
+  {
+   "q": "What ___ you do if you were me?",
+   "opts": [
+    "will",
+    "would",
+    "did",
+    "do"
+   ],
+   "a": 1,
+   "why": "2. typ: if + past simple (were), would.",
+   "ref": "5.3",
+   "id": "d1-42"
+  },
+  {
+   "q": "If he made more money, he ___ it.",
+   "opts": [
+    "will spend",
+    "would spend",
+    "spends",
+    "would have spent"
+   ],
+   "a": 1,
+   "why": "2. typ: If + past simple (made), would + holé sloveso.",
+   "ref": "5.3",
+   "id": "d1-43"
+  },
+  {
+   "q": "If I don't have work tomorrow, I ___ spend a day in London.",
+   "opts": [
+    "might",
+    "would have",
+    "had",
+    "am"
+   ],
+   "a": 0,
+   "why": "V hlavnej vete môže byť aj might/could (možno).",
+   "ref": "5.1",
+   "id": "d1-44"
+  }
+ ],
+ "uroven2": [
+  {
+   "id": "d2-31",
+   "q": "It ___ have been wrong to think we would ever match up.",
+   "a": [
+    "would"
+   ],
+   "why": "would have + 3. tvar: It would have been wrong (bolo by bývalo zlé).",
+   "ref": "5.1",
+   "zdroj": "NÚCEM 2016, úloha 60"
+  },
+  {
+   "id": "d2-32",
+   "q": "People have probably whispered behind our backs, and years ago, I ___ have worried about what they thought.",
+   "a": [
+    "would",
+    "might"
+   ],
+   "why": "years ago = minulosť, ktorá sa nestala → would have + 3. tvar (kľúč uznáva aj might).",
+   "ref": "5.1",
+   "zdroj": "NÚCEM 2012, úloha 55"
+  },
+  {
+   "q": "If I pass the test, I ___ be happy.",
+   "a": [
+    "will"
+   ],
+   "why": "1. typ: If + present simple, will.",
+   "ref": "5.1",
+   "id": "d2-33"
+  },
+  {
+   "q": "If I ___ you, I wouldn't do it.",
+   "a": [
+    "were"
+   ],
+   "why": "If I were you – were pre všetky osoby.",
+   "ref": "5.1",
+   "id": "d2-34"
+  },
+  {
+   "q": "What would you have done if you ___ been on Charles Bridge?",
+   "a": [
+    "had"
+   ],
+   "why": "3. typ: if + had + 3. tvar.",
+   "ref": "5.3",
+   "id": "d2-35"
+  },
+  {
+   "q": "I'll go ___ it rains. (= if it doesn't rain)",
+   "a": [
+    "unless"
+   ],
+   "why": "unless = if not.",
+   "ref": "5.1",
+   "id": "d2-36"
+  },
+  {
+   "q": "If it ___ been sunny, I would have gone out.",
+   "a": [
+    "had"
+   ],
+   "why": "3. typ: if + had + 3. tvar.",
+   "ref": "1.4",
+   "id": "d2-37"
+  },
+  {
+   "q": "___ soon as I finish, I'll call you.",
+   "a": [
+    "as"
+   ],
+   "why": "as soon as + prítomný čas, nie will.",
+   "ref": "5.2",
+   "id": "d2-38"
+  },
+  {
+   "q": "If he ___ more money, he would spend it. (make)",
+   "a": [
+    "made"
+   ],
+   "why": "2. typ: if + past simple: made.",
+   "ref": "5.3",
+   "id": "d2-39"
+  },
+  {
+   "q": "Dan, if you cycled to work, you ___ get fit.",
+   "a": [
+    "would"
+   ],
+   "why": "2. typ: if + past simple (cycled), would.",
+   "ref": "5.3",
+   "id": "d2-40"
+  },
+  {
+   "q": "I wish I ___ healthy.",
+   "a": [
+    "were"
+   ],
+   "why": "wish: I wish I were…",
+   "ref": "5.3",
+   "id": "d2-41"
+  },
+  {
+   "q": "If I had known, I would ___ told you.",
+   "a": [
+    "have"
+   ],
+   "why": "3. typ: would have + 3. tvar.",
+   "ref": "5.1",
+   "id": "d2-42"
+  }
+ ],
+ "uroven3": [
+  {
+   "id": "d3-a",
+   "typ": "abcd",
+   "nazov": "Text A · výber zo 4 možností",
+   "pokyn": "Pre každú medzeru (1–8) vyber jednu správnu možnosť A, B, C alebo D.",
+   "odseky": [
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "Dear Tom, thanks for your letter. If I {1} more time, I would visit you this summer, but I have a summer job. If I finish work early in August, I {2} you a postcard from the coast. Last year I didn't study and I failed my exam. If I {3} harder, I would have passed. Now, when I {4} a test, I always prepare a week before. Mum says: \"If I {5} you, I would start today.\" I won't go out tonight {6} my friends call me. If they call, I {7} go, but only for an hour. I wish I {8} more free time!"
+    }
+   ],
+   "text": "Dear Tom, thanks for your letter. If I {1} more time, I would visit you this summer, but I have a summer job. If I finish work early in August, I {2} you a postcard from the coast. Last year I didn't study and I failed my exam. If I {3} harder, I would have passed. Now, when I {4} a test, I always prepare a week before. Mum says: \"If I {5} you, I would start today.\" I won't go out tonight {6} my friends call me. If they call, I {7} go, but only for an hour. I wish I {8} more free time!",
+   "items": [
+    {
+     "opts": [
+      "have",
+      "had",
+      "would have",
+      "will have"
+     ],
+     "a": 1,
+     "why": "2. typ (nemám čas, je to sen): If + past simple: had.",
+     "ref": "5.1",
+     "n": 1
+    },
+    {
+     "opts": [
+      "will send",
+      "would send",
+      "sent",
+      "would have sent"
+     ],
+     "a": 0,
+     "why": "1. typ, reálne: If + present simple, will.",
+     "ref": "5.1",
+     "n": 2
+    },
+    {
+     "opts": [
+      "studied",
+      "would study",
+      "had studied",
+      "have studied"
+     ],
+     "a": 2,
+     "why": "3. typ (minulosť, ľútosť): If + had + 3. tvar.",
+     "ref": "5.1",
+     "n": 3
+    },
+    {
+     "opts": [
+      "will have",
+      "have",
+      "would have",
+      "had"
+     ],
+     "a": 1,
+     "why": "Časová veta s when → prítomný čas, nie will.",
+     "ref": "5.2",
+     "n": 4
+    },
+    {
+     "opts": [
+      "am",
+      "was being",
+      "would be",
+      "were"
+     ],
+     "a": 3,
+     "why": "If I were you – were pre všetky osoby.",
+     "ref": "5.1",
+     "n": 5
+    },
+    {
+     "opts": [
+      "if",
+      "unless",
+      "when",
+      "as soon as"
+     ],
+     "a": 1,
+     "why": "unless = if not: nepôjdem von, ak ma nezavolajú.",
+     "ref": "5.1",
+     "n": 6
+    },
+    {
+     "opts": [
+      "might",
+      "would have",
+      "had",
+      "am"
+     ],
+     "a": 0,
+     "why": "V hlavnej vete môže byť might (možno pôjdem).",
+     "ref": "5.1",
+     "n": 7
+    },
+    {
+     "opts": [
+      "am",
+      "will be",
+      "were",
+      "have been"
+     ],
+     "a": 2,
+     "why": "wish: I wish I were / had…",
+     "ref": "5.3",
+     "n": 8
+    }
+   ]
+  },
+  {
+   "id": "d3-b",
+   "typ": "slovo",
+   "nazov": "Text B · doplň jedno slovo",
+   "pokyn": "Do každej medzery (1–8) napíš jedno slovo. Pravopisná chyba sa ráta ako chyba.",
+   "odseky": [
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "If it {1} raining at the weekend, we will go to the mountains. If we had a car, we {2} go there every weekend. Last year we would have gone to Italy if Dad {3} not broken his leg. If I {4} known about it, I would have stayed at home too. My sister always says: \"If I {5} you, I would buy a car.\" I'll buy one {6} soon as I get a job. I won't buy it {7} I have enough money. What would you do {8} you were me?"
+    }
+   ],
+   "text": "If it {1} raining at the weekend, we will go to the mountains. If we had a car, we {2} go there every weekend. Last year we would have gone to Italy if Dad {3} not broken his leg. If I {4} known about it, I would have stayed at home too. My sister always says: \"If I {5} you, I would buy a car.\" I'll buy one {6} soon as I get a job. I won't buy it {7} I have enough money. What would you do {8} you were me?",
+   "items": [
+    {
+     "a": [
+      "isn't",
+      "stops"
+     ],
+     "why": "1. typ: if + present simple (If it isn't raining…).",
+     "ref": "5.3",
+     "n": 1
+    },
+    {
+     "a": [
+      "would",
+      "could",
+      "might"
+     ],
+     "why": "2. typ: if + past simple (had), would.",
+     "ref": "5.1",
+     "n": 2
+    },
+    {
+     "a": [
+      "had"
+     ],
+     "why": "3. typ: if + had + 3. tvar.",
+     "ref": "5.1",
+     "n": 3
+    },
+    {
+     "a": [
+      "had"
+     ],
+     "why": "3. typ: if + had + 3. tvar (had known).",
+     "ref": "5.1",
+     "n": 4
+    },
+    {
+     "a": [
+      "were"
+     ],
+     "why": "If I were you – were pre všetky osoby.",
+     "ref": "5.1",
+     "n": 5
+    },
+    {
+     "a": [
+      "as"
+     ],
+     "why": "as soon as + prítomný čas.",
+     "ref": "5.2",
+     "n": 6
+    },
+    {
+     "a": [
+      "unless",
+      "until"
+     ],
+     "why": "unless = if not (nekúpim ho, ak nebudem mať dosť peňazí).",
+     "ref": "5.1",
+     "n": 7
+    },
+    {
+     "a": [
+      "if"
+     ],
+     "why": "2. typ: would … if + past simple.",
+     "ref": "5.3",
+     "n": 8
+    }
+   ]
+  }
+ ],
+ "realne": {
+  "urovne": {
+   "u1": [
+    3,
+    14
+   ],
+   "u2": [
+    2,
+    12
+   ],
+   "u3a": [
+    0,
+    8
+   ],
+   "u3b": [
+    0,
+    8
+   ]
+  },
+  "spolu": [
+   5,
+   42
+  ]
+ }
+}

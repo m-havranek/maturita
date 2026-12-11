@@ -1,0 +1,1276 @@
+{
+ "id": "citanievety",
+ "prefix": "rv",
+ "nazov": "Čítanie 1 – vkladanie viet do textu",
+ "cast": 2,
+ "cislo": 14,
+ "zdroj": "Mimo poznámok – vysvetlenia pripravila appka, texty a úlohy z maturitných testov 2009–2026 (odpovede podľa oficiálnych kľúčov) a 4 vymyslené texty",
+ "mimo_poznamok": true,
+ "citanie": "vety",
+ "rozsah": "61–67",
+ "urovne_nazvy": {
+  "1": "Celý text"
+ },
+ "podkapitoly": {
+  "M14.1": "Spojovacie a odkazovacie slová",
+  "M14.2": "Obsah a poradie myšlienok",
+  "M14.3": "Postup a pasce"
+ },
+ "teoria": {
+  "nadpis": "Vkladanie viet (úlohy 61–67) na jednu obrazovku",
+  "uvod": "V teste je text so 7 medzerami a 10 viet (A)–(J). Tri vety sú navyše. Za každú správnu vetu je 1 bod, spolu 7 bodov. Na celé čítanie (3 časti) máš podľa pokynov v teste približne 45 minút. Klikni na riadok a zobrazí sa vysvetlenie s príkladmi.",
+  "stlpce": [
+   "Krok",
+   "Čo robiť",
+   "Príklad z testu",
+   "Kde"
+  ],
+  "akcent": 0,
+  "riadky": [
+   [
+    "1. Prečítaj celý text",
+    "Najprv celý text bez viet A–J, aby si vedel, o čom je a ako ide príbeh.",
+    "The Pie (2026): chlapec ukradne koláč, zje ho, ľutuje to.",
+    "M14.2"
+   ],
+   [
+    "2. Pozri vetu pred aj za medzerou",
+    "Vložená veta musí nadväzovať na obe strany, nielen na jednu.",
+    "a neighbour came to the door to get his mail. (65) I ran to my block… → J: When he looked at me, I got up and headed for home.",
+    "M14.2"
+   ],
+   [
+    "3. Hľadaj odkazovacie slová",
+    "he, she, it, they, this, these, such, there, then odkazujú na niečo, čo už v texte bolo.",
+    "He was standing on the other side of the car (D, 2026/67) – He = Cross-Eyed Johnny z predchádzajúcej vety.",
+    "M14.1"
+   ],
+   [
+    "4. Sleduj spojovacie slová",
+    "However, But → opak. Also, Moreover → pridanie. For example → príklad. Instead → namiesto toho. Still → napriek tomu.",
+    "In a word, videoconferencing. (B, 2009/61) – zhrnutie po otázke What’s going on?",
+    "M14.1"
+   ],
+   [
+    "5. Skontroluj čas a osobu",
+    "Ak je text v minulom čase a v 1. osobe (I), veta v prítomnom čase alebo o niekom inom väčšinou nesedí.",
+    "G: He did not think outside the box. (2026) – nesedí nikam, je navyše.",
+    "M14.3"
+   ],
+   [
+    "6. Vylúč a dosaď",
+    "Najistejšie vety vlož hneď, ostatné vylučovaním. Na konci si prečítaj celý text aj s vetami.",
+    "Každé písmeno použiješ najviac raz, 3 vety ostanú.",
+    "M14.3"
+   ]
+  ],
+  "detaily": [
+   [
+    {
+     "h": "Prečo to funguje",
+     "t": "Keď poznáš príbeh, vidíš, kde chýba kúsok deja. Bez toho hádaš len podľa slov okolo medzery.",
+     "ex": [
+      "Najprv text, potom vety A–J."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo to funguje",
+     "t": "Správna veta pasuje na obe strany. Ak sedí len na jednu, je to často pasca.",
+     "ex": [
+      "Skús si vetu prečítať aj s nasledujúcou vetou."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo to funguje",
+     "t": "Zámená a slová ako this, such, there musia mať v texte niečo, na čo odkazujú. Ak to tam nie je, veta tam nepatrí.",
+     "ex": [
+      "He → musí byť spomenutý muž",
+      "These problems → pred tým musia byť problémy"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo to funguje",
+     "t": "Spojka prezradí vzťah k predchádzajúcej vete: opak, pridanie, príklad.",
+     "ex": [
+      "However → opak toho, čo bolo predtým",
+      "For example → príklad k tomu, čo bolo predtým"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo to funguje",
+     "t": "Text je napísaný v jednom čase a z jednej perspektívy. Veta v inom čase alebo osobe je často navyše.",
+     "ex": [
+      "Text: I ran home. · Veta: You will see… → asi nesedí"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo to funguje",
+     "t": "Isté vety zúžia výber pre ostatné. 3 vety ostanú nepoužité, sú to pasce.",
+     "ex": [
+      "Na konci prečítaj celý text naraz."
+     ]
+    }
+   ]
+  ]
+ },
+ "sekcie": [],
+ "pomocky_nove": [
+  {
+   "skratka": "PRED + ZA",
+   "vyznam": "Veta musí sedieť s vetou pred medzerou aj s vetou za ňou. Keď sedí len na jednu stranu, je to pasca."
+  },
+  {
+   "skratka": "KTO JE HE?",
+   "vyznam": "Pri každom he / she / they / this si povedz, na koho alebo na čo odkazuje. Ak to v texte pred medzerou nie je, veta tam nepatrí."
+  },
+  {
+   "skratka": "3 SÚ NAVYŠE",
+   "vyznam": "Navyše vety často opakujú slovo z textu, ale hovoria niečo iné. Rovnaké slovo ešte neznamená správnu odpoveď."
+  }
+ ],
+ "pasce": [
+  {
+   "pravidlo": "Pokračovanie deja, ktoré nesedí",
+   "priklad": "2026: E „I went back home to get some water and to help my sister.“ vyzerá ako ďalší krok príbehu, ale sestra sa v texte nikde nespomína → veta je navyše.",
+   "skratka": "3 SÚ NAVYŠE",
+   "ref": "M14.3"
+  },
+  {
+   "pravidlo": "Odkazovacie zámeno",
+   "priklad": "2026/67: I felt terrible not sharing with Cross-Eyed Johnny. (67) He asked, “Can I have some?” → D: He was standing on the other side of the car, staring at me.",
+   "skratka": "KTO JE HE?",
+   "ref": "M14.1"
+  },
+  {
+   "pravidlo": "Otázka v texte → odpoveď vo vete",
+   "priklad": "2009/61: What’s going on? (61) This is a virtual field trip… → B: In a word, videoconferencing.",
+   "skratka": "PRED + ZA",
+   "ref": "M14.2"
+  },
+  {
+   "pravidlo": "Medzera na začiatku odseku",
+   "priklad": "Veta na začiatku odseku často uvádza novú tému (2026/62: I stood in front of a stand full of pies. → nasleduje opis koláčov).",
+   "skratka": null,
+   "ref": "M14.2"
+  }
+ ],
+ "obrazky": [],
+ "karticky": [
+  {
+   "id": "rvk01",
+   "f": "However / But",
+   "b": "opak toho, čo bolo pred medzerou",
+   "ref": "M14.1"
+  },
+  {
+   "id": "rvk02",
+   "f": "Also / Moreover / In addition",
+   "b": "pridáva ďalšiu informáciu rovnakého druhu",
+   "ref": "M14.1"
+  },
+  {
+   "id": "rvk03",
+   "f": "For example / For instance",
+   "b": "príklad po všeobecnom tvrdení",
+   "ref": "M14.1"
+  },
+  {
+   "id": "rvk04",
+   "f": "Instead",
+   "b": "namiesto toho, čo bolo spomenuté pred medzerou",
+   "ref": "M14.1"
+  },
+  {
+   "id": "rvk05",
+   "f": "Still / Even so",
+   "b": "napriek tomu (po niečom negatívnom)",
+   "ref": "M14.1"
+  },
+  {
+   "id": "rvk06",
+   "f": "In a word / In short",
+   "b": "zhrnutie predchádzajúceho",
+   "ref": "M14.1"
+  },
+  {
+   "id": "rvk07",
+   "f": "Then / Eventually / Later",
+   "b": "poradie udalostí v čase",
+   "ref": "M14.1"
+  },
+  {
+   "id": "rvk08",
+   "f": "This / These / Such",
+   "b": "odkazuje na vec alebo myšlienku spomenutú tesne pred",
+   "ref": "M14.1"
+  },
+  {
+   "id": "rvk09",
+   "f": "He / She / They",
+   "b": "odkazuje na osobu, ktorá už v texte bola – over si, ktorá",
+   "ref": "M14.1"
+  },
+  {
+   "id": "rvk10",
+   "f": "There",
+   "b": "odkazuje na miesto spomenuté pred medzerou",
+   "ref": "M14.1"
+  },
+  {
+   "id": "rvk11",
+   "f": "Koľko viet je navyše?",
+   "b": "tri – 10 viet A–J, 7 medzier",
+   "ref": "M14.1"
+  },
+  {
+   "id": "rvk12",
+   "f": "Koľko bodov je za časť 1 čítania?",
+   "b": "7 bodov (úlohy 61–67)",
+   "ref": "M14.1"
+  }
+ ],
+ "stare_chyby": [],
+ "uroven1": [
+  {
+   "id": "rv-2026",
+   "rok": 2026,
+   "nazov": "The Pie by Gary Soto",
+   "zdroj": "NIVaM 2026 · úlohy 61–67",
+   "pokyn": "Read the following text. Decide which sentence (A) – (J) below the text best fits into each of the numbered gaps 61–67. There are three extra sentences which do not fit into any of the gaps.",
+   "text": "I knew enough about hell to keep me from stealing. {61} Some days I could see the shadows of angels on the backyard grass, and other days I could hear distant messages in the pipes that screamed beneath the house when I crawled there looking for something to do.\nBut boredom made me evil, for example, once at the German market. {62} I gazed at the nine varieties, pecan and apple being my favourites, although cherry looked good, and my dear, chocolate was always a good choice. I nearly cried, trying to decide which one to steal. I forgot the shadow of the angels and the nearness of God crying in the pipes under the house. {63} I walked to the door and smiled at the bald shopkeeper whose forehead shone with a window of light.\n“No one saw,” I muttered to myself, the pie in my hand. {64} The sun shone through the branches of a yellowish tree. Just as I was about to eat the pie, a neighbour came to the door to get his mail. {65} I ran to my block on my skinny legs, but slowed to a quick walk when I couldn’t wait any longer. I held the pie up to my nose and breathed in its sweetness. I licked the outer layer of the pie and closed my eyes as I took a small bite.\nIn my front yard, I leaned against a car and panicked about stealing the apple pie. But even that didn’t stop me from eating the rest of it. {66} I wiped my sticky fingers on the grass and rolled my tongue over the corners of my mouth. I had a feeling then and there, in my sixth year, in my tiny body of two hundred bones and three or four evils, that the best things in life might come from stealing.\nI felt terrible not sharing with Cross-Eyed Johnny, a neighbour’s kid. {67} He asked, “Can I have some?” My teeth were bathed in the jam-like filling. Tears filled my eyes as I remembered the shopkeeper’s forehead. “Go away,” I told Cross-Eyed Johnny.",
+   "opts": [
+    "I hurried across the street and sat down in someone’s front garden.",
+    "It was the best thing I had ever tasted.",
+    "I was religious in almost every bone.",
+    "He was standing on the other side of the car, staring at me.",
+    "I went back home to get some water and to help my sister.",
+    "I hid a pie beneath the Frisbee I was carrying.",
+    "He did not think outside the box.",
+    "I stood in front of a stand full of pies.",
+    "I lay there until I was cold and then I went back to the light.",
+    "When he looked at me, I got up and headed for home."
+   ],
+   "items": [
+    {
+     "n": 61,
+     "a": 2
+    },
+    {
+     "n": 62,
+     "a": 7
+    },
+    {
+     "n": 63,
+     "a": 5
+    },
+    {
+     "n": 64,
+     "a": 0
+    },
+    {
+     "n": 65,
+     "a": 9
+    },
+    {
+     "n": 66,
+     "a": 1
+    },
+    {
+     "n": 67,
+     "a": 3
+    }
+   ],
+   "typ": "vety"
+  },
+  {
+   "id": "rv-2025",
+   "rok": 2025,
+   "nazov": "Happy Family by William Pei Shih",
+   "zdroj": "NIVaM 2025 · úlohy 61–67",
+   "pokyn": "Read the following text. Decide which sentence (A) – (J) below the text best fits into each of the numbered gaps 61–67. There are three extra sentences which do not fit into any of the gaps.",
+   "text": "When the real estate business was failing, and my parents’ marriage was also failing, my mother and my stepfather took out a second home loan and opened a restaurant. This was on Grand Street, on the other side of Chinatown. My parents christened it “Ga Hing” for “Happy Family.”\n{61} My stepfather wasn’t happy because he played mahjong, and had accumulated the kind of debt that was so impossible to pay off. {62} My mother wasn’t happy because she said that she already knew what it was like to be poor, and that being poor again was worse because it was now connected with bitterness and regret. I was fourteen. {63} I wasn’t happy because I somehow understood, even then, that there were things that I would never be able to get back. In short, it was the end of my childhood.\n{64} Meanwhile, my classmates could spend their afternoons at the ice cream factory, or wander the halls of Elizabeth Center for anime action figures and keychains and fancy pens, I had to work at the restaurant, and at most, wish that I could be elsewhere. One wouldn’t think that at such a young age, I could learn how to take orders, serve dishes, or even work the cash register. {65}\nThe first school I attended in Lower Manhattan was Transfiguration. I tried to be a good student and to please my stepfather. {66} I made sure not to disappoint him. He wasn’t the kind of man you wanted to make the mistake of crossing. {67} For instance, after Transfiguration, I was able to attend the prestigious Stuyvesant because I excelled in the specialized high school exam. “Remember, Scarlett,” my stepfather would say to me, pointing to his head, “I taught you how to use your coconut.”",
+   "opts": [
+    "I was about to start high school.",
+    "However, when it was necessary, I found that I could learn rather quickly.",
+    "Stuyvesant was only a few subway stops away from the restaurant.",
+    "It didn’t make sense to me because we were barely a family, and certainly not happy.",
+    "Later, he used to say that I owed a great debt to him.",
+    "He was convinced that turning back to the game could save him.",
+    "fterwards, we moved into a basement apartment in Middle Village that often felt cold and A damp.",
+    "It was expected of me to work at Ga Hing, to contribute for the good of the family.",
+    "He was convinced that I would score the top grades in my classes.",
+    "Sometimes, I would even get dismissed early."
+   ],
+   "items": [
+    {
+     "n": 61,
+     "a": 3
+    },
+    {
+     "n": 62,
+     "a": 5
+    },
+    {
+     "n": 63,
+     "a": 0
+    },
+    {
+     "n": 64,
+     "a": 7
+    },
+    {
+     "n": 65,
+     "a": 1
+    },
+    {
+     "n": 66,
+     "a": 8
+    },
+    {
+     "n": 67,
+     "a": 4
+    }
+   ],
+   "typ": "vety"
+  },
+  {
+   "id": "rv-2024",
+   "rok": 2024,
+   "nazov": "Poland",
+   "zdroj": "NIVaM 2024 · úlohy 61–67",
+   "pokyn": "Read the following text. Decide which sentence (A) – (J) below the text best fits into each of the numbered gaps 61–67. There are three extra sentences which do not fit into any of the gaps.",
+   "text": "Poland is a land rich in history and culture. From snow-capped mountains to beaches and ancient cities, Poland has it all and is one of the fascinating places in Europe to visit. The cities, villages and countryside are vivid and welcoming. {61} These include skiing, horse riding, camping, hiking, and much more. It is an excellent idea to discover a version of Poland that is returning to its roots with over 2 million ecologically friendly family farms throughout the land. {62}\nPoland is located on the Baltic Sea and has some great beaches to enjoy during the summer.\n{63} A dense network of rivers and lakes throughout the Polish countryside gives adventurers a chance to kayak or canoe. White water rafting on guided tours throughout beautiful natural landscapes is also possible. {64}\nA lesser-known jewel of Poland’s historic lower Silesia region is the city of Wroclaw, though it is not to be missed. {65} However, now the bejewelled city has long since come back and is considered a highlight of the nation of Poland. See the Rynek or the largest central square in Europe on which city life has been centred for centuries. You’ll find the 14th-century Town Hall that also houses the city’s museum. Tour the Royal Palace and its historical museum too.\nThe city is full of beautiful gardens and parks. {66} Wander along the former Salt Square, which is also a flower market. There is no shortage of things to do here, as you can find operas, music festivals, and theatres. In May and July, you’ll participate in the Festival of Good Beer or even the International Film Festival. Wroclaw is often called the city of monuments by its residents. {67} The fountains and monuments make the city a colourful and magical place.",
+   "opts": [
+    "The city has seen a turbulent past, with the Nazis and the Soviet Union among those claiming the city.",
+    "They have clean sand and shallow waters that are perfect for travelling with children.",
+    "Those who enjoy water will also find spas and wellness resorts with natural springs and healing relaxation, nestled in the mountains or by the sea.",
+    "However, it is good to plan and avoid some dangerous non-tourist routes.",
+    "There are many things to do for those who are seeking an adventuresome trip.",
+    "Both countries occupied the city for a few decades.",
+    "hese features make it a charming place to visit in the spring and summer, with flowers T in bloom.",
+    "ny visitor there willing to take the time to learn about their deep love of nature is A welcome.",
+    "These people feel loyalty to their city’s long history.",
+    "Larger villages are lively with plenty of boutiques and small souvenir shops."
+   ],
+   "items": [
+    {
+     "n": 61,
+     "a": 4
+    },
+    {
+     "n": 62,
+     "a": 7
+    },
+    {
+     "n": 63,
+     "a": 1
+    },
+    {
+     "n": 64,
+     "a": 2
+    },
+    {
+     "n": 65,
+     "a": 0
+    },
+    {
+     "n": 66,
+     "a": 6
+    },
+    {
+     "n": 67,
+     "a": 8
+    }
+   ],
+   "typ": "vety"
+  },
+  {
+   "id": "rv-2023",
+   "rok": 2023,
+   "nazov": "The Man Behind",
+   "zdroj": "NIVaM 2023 · úlohy 61–67",
+   "pokyn": "Read the following text. Decide which sentence (A) – (J) below the text best fits into each of the numbered gaps 61–67. There are three extra sentences which do not fit into any of the gaps.",
+   "text": "Michael Collins was born on October 31, 1930 in Rome, Italy, where his father, US Army Major General James Lawton Collins, was stationed. After the United States entered World War II, the family moved to Washington, D.C., where Collins attended St. Albans School. {61}\nIn 1952, Collins graduated from West Point with a Bachelor of Science degree. He joined the Air Force that same year, and completed flight training in Columbus, Mississippi. {62} This was followed by an assignment to the 21st Fighter-Bomber Wing at the George Air Force Base.\nCollins made the decision to become an astronaut after watching John Glenn’s Mercury Atlas 6 flight. {63} Disappointed, but still enthusiastic, Collins entered the USAF Aerospace Research Pilot School as the Air Force began to research space. That year, NASA once again called for astronaut applications. {64} In 1963 he was chosen by NASA to be part of the third group of astronauts.\nCollins made two spaceflights. The first, on July 18, 1966, was the Gemini 10 mission.\n{65} The second was the Apollo 11 mission on July 20, 1969, when he was accompanied by Neil Armstrong and Buzz Aldrin – the first lunar landing in history. Collins remained in the Command Module while his partners walked on the moon’s surface. Collins continued circling the Moon until July 21, when Armstrong and Aldrin rejoined him. The next day, he and his fellow astronauts left lunar orbit. They landed in the Pacific Ocean on July 24. Collins, Armstrong and Aldrin were all awarded the Presidential Medal of Freedom by Richard Nixon. However, Aldrin and Armstrong ended up receiving a major public praise for the historic event. {66}\nCollins left NASA in January 1970. In 1980, he entered the private sector, working as an aerospace consultant. {67} He spends his days “worrying about the stock market” and “searching for a really good bottle of cabernet under ten dollars”.",
+   "opts": [
+    "Collins says he stays active in his spare time.",
+    "This time, Collins was more prepared than ever.",
+    "During this, Collins performed a spacewalk.",
+    "While there, he applied and was accepted to West Point Military Academy in New York.",
+    "Collins is the second person to have orbited the Moon alone.",
+    "So many failures discouraged Collins for some time.",
+    "His performance earned him a position on the advanced day fighter training team at Nellis Air Force Base.",
+    "Collins – who was also on the flight – did not.",
+    "Collins is acknowledged as a test pilot and major general.",
+    "He applied for the second group of astronauts that same year, but was not accepted."
+   ],
+   "items": [
+    {
+     "n": 61,
+     "a": 3
+    },
+    {
+     "n": 62,
+     "a": 6
+    },
+    {
+     "n": 63,
+     "a": 9
+    },
+    {
+     "n": 64,
+     "a": 1
+    },
+    {
+     "n": 65,
+     "a": 2
+    },
+    {
+     "n": 66,
+     "a": 7
+    },
+    {
+     "n": 67,
+     "a": 0
+    }
+   ],
+   "typ": "vety"
+  },
+  {
+   "id": "rv-2022",
+   "rok": 2022,
+   "nazov": "Professor Liz Bentley",
+   "zdroj": "NÚCEM 2022 · úlohy 61–67",
+   "pokyn": "Read the following text. Decide which sentence (A) – (J) below the text best fits into each of the numbered gaps 61–67. There are three extra sentences which do not fit into any of the gaps.",
+   "text": "I joined the Royal Meteorological Society as Head of Communications and in 2010 I took on a new role as Head of the Weather Club. {61} In 2013, I became Chief Executive at the Society and in July 2014, was granted the title ‘Professor’ by the University of Reading.\nAs Chief Executive of the Society, I work with the Council of Trustees to give vision, direction and leadership to its programmes of work. {62} As well as planning, I provide leadership to the Society’s executive team. The Chief Executive also plays an important role alongside the President and Senior Officers in engaging with the Society’s wide group of stakeholders. {63}\nI was born in Yorkshire and I’m sure my upbringing on top of the Pennines, where the weather can be a little more extreme, is one of the main reasons why I became so fascinated by the weather. {64}\nAfter studying a PhD in mathematics at the University of Manchester, I applied for job with the Met Office. {65} Then I was trained to be a weather forecaster at the Met Office College in Reading.\nAfter forecasting at RAF Brize Norton, I headed off to Shoeburyness to become Senior Met Officer at the Army range based on Foulness Island. The job included weather forecasting, but also included acoustic prediction. {66}\nI then went to work at the Met Office College, first as a forecasting instructor, and then became Chief Instructor in 1999. In 2002, I jumped at the opportunity to manage the BBC Weather Centre at TV Centre in London. In 2006, I started work at the Ministry of Defence. {67} It covered everything from the seabed out into space.",
+   "opts": [
+    "Fortunately, a colleague gave me a helping hand with this work.",
+    "Due to money problems, we had had to leave the project before it started.",
+    "I was very satisfied with the new staff.",
+    "A career in meteorology was inevitable even before I left school.",
+    "That was something I had specialized in during my PhD.",
+    "I am responsible for delivering the Society’s Strategic Plan and in-year targets.",
+    "This post also comprises helping to establish and grow strong working partnerships.",
+    "My duty was to look after their environmental research programme, in its broadest sense.",
+    "This club is the public outreach arm of the Royal Meteorological Society.",
+    "My first task there was as a research scientist."
+   ],
+   "items": [
+    {
+     "n": 61,
+     "a": 8
+    },
+    {
+     "n": 62,
+     "a": 5
+    },
+    {
+     "n": 63,
+     "a": 6
+    },
+    {
+     "n": 64,
+     "a": 3
+    },
+    {
+     "n": 65,
+     "a": 9
+    },
+    {
+     "n": 66,
+     "a": 4
+    },
+    {
+     "n": 67,
+     "a": 7
+    }
+   ],
+   "typ": "vety"
+  },
+  {
+   "id": "rv-2019",
+   "rok": 2019,
+   "nazov": "Birmingham in the 19th Century",
+   "zdroj": "NÚCEM 2019 · úlohy 61–67",
+   "pokyn": "Read the following text. For questions 61–67, decide which sentence (A) – (J) below the text best fits into each of the numbered gaps in the article. There are three extra sentences which do not fit any of the gaps.",
+   "text": "In the 19th century, industry in Birmingham was still dominated by metalworking. The workers of the town still made nails, brass goods, nuts and bolts, screws and buttons. {61} There were also jewellers and gunsmiths in Birmingham. In the late 19th century, railway carriages were made in Birmingham. {62} Glass making was also an important industry. From the end of the 19th century, there was also a cocoa and chocolate industry at Bourneville.\nLike most towns in the early 19th century Birmingham was dirty and unsanitary. But in the second half of the century conditions improved. {63} A by-law passed in 1861 stated that all new houses must be connected to a sewer. Unfortunately it did not apply to houses already built, some of which had to wait decades before they were connected.\nBirmingham Water Company was formed in 1826 to provide piped water to part of the town but citizens had to pay for this service and even where it was available, many people could not afford it. They relied on wells or water carriers who sold water from carts in the streets. {64} But it was not until a reservoir was built at Elan Valley in 1904 that Birmingham’s water supply problems were solved.\nAlthough conditions improved in Victorian Birmingham, there were epidemics of smallpox in 1871 – 72, 1874 and 1883. There were also epidemics of scarlet fever in Birmingham in 1878 and 1882 – 3.\n{65} Winson Green Asylum opened in 1850. Rubery Hill Asylum opened in 1881. Queens Hospital opened in 1847, closing in 1993. A general hospital opened in 1897. {66} The Botanical Gardens opened in 1832 and the first public baths opened in 1852. The first public park in Birmingham opened in 1856. In 1873 – 75, Joseph Chamberlain was mayor of Birmingham. {67} He thus set an example for many other local politicians.",
+   "opts": [
+    "Later, however, it became a medical institution for children.",
+    "Soon a network of sewers was dug under the streets of Birmingham.",
+    "However facilities in Birmingham gradually improved.",
+    "Pens and toys were also manufactured in the city.",
+    "The mayor supported digging the network.",
+    "It led to becoming the streets much cleaner.",
+    "At that time, bicycles were not permitted in the centre of Birmingham.",
+    "fter Birmingham council had taken over the water company, sanitary inspectors closed A many private water sources.",
+    "So were bicycles.",
+    "he idea of local authorities taking responsibility for services like water and parks was T a strong belief of his."
+   ],
+   "items": [
+    {
+     "n": 61,
+     "a": 3
+    },
+    {
+     "n": 62,
+     "a": 8
+    },
+    {
+     "n": 63,
+     "a": 1
+    },
+    {
+     "n": 64,
+     "a": 7
+    },
+    {
+     "n": 65,
+     "a": 2
+    },
+    {
+     "n": 66,
+     "a": 0
+    },
+    {
+     "n": 67,
+     "a": 9
+    }
+   ],
+   "typ": "vety"
+  },
+  {
+   "id": "rv-2018",
+   "rok": 2018,
+   "nazov": "Safety Tips for Adventure Trips in Chile",
+   "zdroj": "NÚCEM 2018 · úlohy 61–67",
+   "pokyn": "Read the following tips for going to Chile. For questions 61 – 67, decide which sentence (A) – (J) below the text best fits each of the numbered gaps in the article. There are three extra sentences which do not fit any of the gaps.",
+   "text": "If you’re looking for a place where your thirst for adventure and extreme types of sports can be satisfied, look no further than Chile, where contrasting terrains and climates combined with breathtaking natural wonders make it a veritable paradise for active tourists. {61} These range from paragliding, scuba diving, surfing, mountain climbing, kayaking and white-water rafting, skiing, horseback riding, and motorcycling to the “tamer” activities such as golf, fishing, bird watching, trekking or cruising and yachting. {62} Also consider the following safety information for some of the active pursuits you can do in Chile.\nThe rivers in Patagonia are known worldwide for their excellent rapids and experts travel here to hold international competitions or practice. {63} This usually includes a neoprene suit, a double paddle, a lifesaver jacket and a helmet. Some tour operators may provide them or you may be able to rent them for a fee. Never go down a river alone or without at least a guide who knows the place. {64}\nAlthough it may be thrilling to ride though the countryside, it isn’t all obvious marked, paved roads. {65} Sign up for an organized motorcycle journey in advance so that you can be with a group and you don’t waste time figuring out directions.\nFrom the north in Antofagasta or Alto Molle to the south in Cucao, Pucon and San Ignacio, tourists can try their hand at paragliding, throwing themselves into the air and gliding over the amazing landscapes below. While you don’t need serious practical knowledge before doing this, it is wise to have the proper equipment and gear. {66} He should be able to give essential information about wind currents and where you can land safely.\nOne of the most popular means of touring Chile, mountain biking, has caught on wildly around Chile and with good reason. With winding roads and spectacular views, this is one good way to enjoy nature at its best. Before picking a bike route, make sure to study the maps and information that are easily available in bicycle rental shops. When biking on main roads, stay alert for traffic. {67} If you’re considering a bike-and-trekking trip, check the weather before heading out – strong gales can make biking difficult.",
+   "opts": [
+    "The locals can prepare this as well.",
+    "Some travel guides say the mountains are not dangerous at all.",
+    "Booking a package tour is not advisable.",
+    "Pay attention to the instructor before your flight.",
+    "Before booking a paddling journey, make sure that you have the right equipment.",
+    "Before you go and head out to the slopes or hit the waters, plan your trip carefully.",
+    "It is therefore easy to get lost, especially in the mountainous regions.",
+    "What is more, he can navigate through the tricky parts.",
+    "Here you can do all sorts of outdoor activities.",
+    "This is because Chileans are not known for giving road courtesy to cyclists."
+   ],
+   "items": [
+    {
+     "n": 61,
+     "a": 8
+    },
+    {
+     "n": 62,
+     "a": 5
+    },
+    {
+     "n": 63,
+     "a": 4
+    },
+    {
+     "n": 64,
+     "a": 7
+    },
+    {
+     "n": 65,
+     "a": 6
+    },
+    {
+     "n": 66,
+     "a": 3
+    },
+    {
+     "n": 67,
+     "a": 9
+    }
+   ],
+   "typ": "vety"
+  },
+  {
+   "id": "rv-2017",
+   "rok": 2017,
+   "nazov": "A Day in the Life of a Primary Care Doctor",
+   "zdroj": "NÚCEM 2017 · úlohy 61–67",
+   "pokyn": "Read the following text. An overworked paediatrician Candice Chen tells her story. For questions 61–67, decide which of the sentences (A) – (J) below the text best fits into each of the numbered gaps in the article. There are three extra sentences which do not fit any of the gaps.",
+   "text": "I’m a primary care paediatrician in a clinic in south-east Washington, D.C., that provides health care to a largely poor, urban, and under-served community. On Monday mornings, I look forward to going to work. I’m excited to see my patients – the babies, children, teens, and families I’ve watched grow up – and face the challenge of figuring out how best to help. I started working in this community during my residency training almost twelve years ago. {61} As much as I love my work, however, my days are stressful and hectic and there is never, ever enough time. I start the day by looking at my schedule, which is typically booked full with patients scheduled every fifteen minutes, and the anxiety begins. My 8:30 a.m. appointment shows up at 8:44. {62} By the time this family checks in and is in a room, it is well after 9:00, and my later appointments have started to arrive. I feel the pressure of people waiting, but when I go into that first room, I can’t bring myself to rush this parent who’s worried about her child. {63} Meanwhile, I’m trying to find out what the results of the emergency room tests were. What were the results of the tests we ordered last time? What did the specialist do? {64} If all of my scheduled patients show up, I spend the morning rushing from room to room and my lunch break becomes fifteen minutes. {65} The couple of seconds I save probably don’t make a real difference to a waiting family, but it’s all I can do. I apologize frequently to families for running late. Some families are forgiving; some aren’t. I feel bad that my patients have to wait. {66} By the end of the day, I’m physically and emotionally exhausted.\nSome observers might make the obvious suggestion – stop scheduling appointments every fifteen minutes. But in the U.S. health care system, the only way to make more is to do more. In my clinic, those extra visits pay for important patient services. {67} They also pay the salaries of the staff members who are needed to keep the clinic open five days a week.",
+   "opts": [
+    "According to reports, our patients are quite satisfied with our services.",
+    "I sit down, quiet my anxiety, and listen to what the parent has to say.",
+    "These include a care manager, social work, and mental health and dental care.",
+    "I feel even worse when they’re upset with me.",
+    "On the contrary, I’ve never thought of quitting my job.",
+    "If no one else is in the hallway after I leave a room, I run.",
+    "I’ve stayed here ever since.",
+    "It is just within our fifteen-minute late policy.",
+    "I ask these questions, knowing that time is ticking.",
+    "There is a special room for such young patients."
+   ],
+   "items": [
+    {
+     "n": 61,
+     "a": 6
+    },
+    {
+     "n": 62,
+     "a": 7
+    },
+    {
+     "n": 63,
+     "a": 1
+    },
+    {
+     "n": 64,
+     "a": 8
+    },
+    {
+     "n": 65,
+     "a": 5
+    },
+    {
+     "n": 66,
+     "a": 3
+    },
+    {
+     "n": 67,
+     "a": 2
+    }
+   ],
+   "typ": "vety"
+  },
+  {
+   "id": "rv-2016",
+   "rok": 2016,
+   "nazov": "I Can’t Stop Eating While I Sleep!",
+   "zdroj": "NÚCEM 2016 · úlohy 61–67",
+   "pokyn": "Read the following story of Rose Johnson. For questions 61–67, decide which of the sentences (A) – (J) below the text best fits into each of the numbered gaps in the article. There are three extra sentences which do not fit any of the gaps.",
+   "text": "Chocolate, potato chips and fizzy drink. They’re things most of us enjoy as a treat when we feel like spending money. But my cravings strike me in a very different way to most people – that’s because I’m a sleep eater. Known as sleep-related eating disorder, or SRED, I often find myself eating treats in the middle of the night without even realising it! It began when I was 16 and fell asleep with a chocolate bar next to my bed. {61} However, I’m not much of a sweet tooth so I decided not to eat it. But when I woke the next morning, I felt the rustling of an empty wrapper under the blankets. That’s weird, I thought. The chocolate is gone. I had a vague memory of opening it in the night, but it definitely was out of character for me.\n{62} Brushing it off as a one-time event, I didn’t think much more about it. But then I kept waking up with empty glasses or chip packets beside me. One time, I even managed to wander out to the kitchen. {63} We’d had a barbecue earlier that night. I confessed to my mum, Julie. {64} I also became stricter with my eating during the daytime. {65} I wanted to keep my weight under control. The reason for this is that one night I accidentally left a packet of chocolate biscuits in the room only to find them gone the next morning. I couldn’t believe it. {66} It wasn’t until I was on Facebook one day that I came across an article about sleep eating. While some people wake up and eat excessively in the middle of the night, sufferers of SRED only partially wake up or are in a trance-like state when they eat and are unable to control their actions. That’s what I’ve got, I thought. It all made so much sense!\nI was shocked to discover some extreme cases. {67} They have, of course, no recollection of doing so. Now I know more about my condition, I just try to make sure there are no treats within reach when I doze off. After all, it turns out my sleepy-self has a really sweet tooth!",
+   "opts": [
+    "Besides, I never ate chocolate or lollies during the day.",
+    "Some friends of mine also helped me to eat them.",
+    "She did her best to hide all the treats so I couldn’t find them.",
+    "At one time I refused any kind of fizzy drinks.",
+    "I’d been given it as a gift.",
+    "I’d polished off the whole packet!",
+    "In them, sufferers can even prepare and cook full meals before eating them.",
+    "There I eagerly ate some leftover sausages and steak.",
+    "And I’m glad I became stricter!",
+    "My mum often suggested that I should go and see a doctor."
+   ],
+   "items": [
+    {
+     "n": 61,
+     "a": 4
+    },
+    {
+     "n": 62,
+     "a": 0
+    },
+    {
+     "n": 63,
+     "a": 7
+    },
+    {
+     "n": 64,
+     "a": 2
+    },
+    {
+     "n": 65,
+     "a": 8
+    },
+    {
+     "n": 66,
+     "a": 5
+    },
+    {
+     "n": 67,
+     "a": 6
+    }
+   ],
+   "typ": "vety"
+  },
+  {
+   "id": "rv-2015",
+   "rok": 2015,
+   "nazov": "Life after Leaving School",
+   "zdroj": "NÚCEM 2015 · úlohy 61–67",
+   "pokyn": "Read the following story. For questions 61– 67, decide which of the sentences (A) – (J) below the text best fits into each of the numbered gaps in the article. There are three extra sentences which do not fit any of the gaps.",
+   "text": "When I chose my options at 16, I decided to do AS levels¹ because I knew I wanted to go to university. I went for subjects that I was already good at and that would help me become a journalist. {61} It had a good reputation and most of my friends were going there. The college held an open evening where I could see what I would be learning as well as talk to the teachers. {62} This helped me decide as I could see what subjects would be interesting. I chose to study history and English literature. {63} I also chose to study sociology and media studies because I thought they looked interesting and media studies would be useful in my dream of being a journalist. On my first day, I regretted choosing sociology as it was boring. {64} Because of these two things I even considered dropping the subject. After speaking to my friends and parents, however, I decided to carry on with it. {65} I have since made new friends as well. My advice to anyone choosing their options at 16 would be to choose subjects that will help your future career. {66} Also, choose subjects you are good at. You might want to pick a college where you already know some people. {67} I’ve managed to make a lot of new friends now too.",
+   "opts": [
+    "This was because I had enjoyed them at secondary school.",
+    "Of course, you should know what you want to do later on.",
+    "Moreover, I found it difficult to make friends in that class.",
+    "My friends had helped me when I was down and out.",
+    "I did not think that school would help me become a journalist.",
+    "I was interested in Lewes Sussex Downs College.",
+    "The reason is that it can be hard to make friends at first.",
+    "I am now glad that I did because it’s now a favourite subject.",
+    "I also spoke to students who gave their own opinions on the courses.",
+    "I finally decided to change two subjects."
+   ],
+   "items": [
+    {
+     "n": 61,
+     "a": 5
+    },
+    {
+     "n": 62,
+     "a": 8
+    },
+    {
+     "n": 63,
+     "a": 0
+    },
+    {
+     "n": 64,
+     "a": 2
+    },
+    {
+     "n": 65,
+     "a": 7
+    },
+    {
+     "n": 66,
+     "a": 1
+    },
+    {
+     "n": 67,
+     "a": 6
+    }
+   ],
+   "pozn": "¹ AS and A levels are the traditional qualifications offered by schools and colleges for 16–19 year olds.",
+   "typ": "vety"
+  },
+  {
+   "id": "rv-2014",
+   "rok": 2014,
+   "nazov": "The Pastry Olympics",
+   "zdroj": "NÚCEM 2014 · úlohy 61–67",
+   "pokyn": "Read the following story. For questions 61– 67, decide which sentence (A) – (J) below the text best fits into each of the numbered gaps in the article. There are three extra sentences which do not fit any of the gaps.",
+   "text": "As I put down my spray gun, I stood back and admired my handiwork. From the brightly coloured flowers to the tall trees, my masterpiece looked just like I’d always imagined it. This was my most ambitious artwork yet. {61} On the contrary, as always, I was only using one material to make my creations – chocolate. I’m a pastry chef and my world has revolved around the sweet stuff for more than 20 years.\nI’m the proud owner of Savour Chocolate and Patisserie School. {62} Now I was creating Australia’s first edible chocolate garden. There were lots of leaves hanging from branches to the soil, and lots of plants popping up from the ground. {63} I had created a wonderland with the trees standing 1.5 metres tall. Then there were life-like leaves and a field of tasty chocolate mushrooms. It wasn’t easy!\nIt took a team of four people more than three months to help create the garden. We had to use 300 kilograms of dark goodness! {64} Only after that we could use moulds and carving tools to create the perfect shapes. Each piece was coloured using a spray gun filled with coloured chocolate to give a matt or shiny effect. It was hard work, but the result was great.\n{65} This wasn’t my first attempt at doing something wild with the sweet stuff.\nJust a few years earlier, I competed in the World Pastry Championships in Las Vegas. I’ve loved working with chocolate since my childhood. I also entered the Pastry Olympics in Germany, where I took home a gold medal. I had to train for two months doing time trials. {66} It was just like training for the actual Olympics, but definitely in a much softer way. I’ve also just returned from the World Chocolate Masters. {67} I tasted all the delicious treats there.",
+   "opts": [
+    "I would also like to participate in a competition in South America.",
+    "I couldn’t wait to share it with the public for the launch of my new cookbook.",
+    "However, this superb design didn’t require me putting paint on a canvas.",
+    "The garden was made entirely from delicious Belgian chocolate.",
+    "I also needed practice sessions to be competition-ready.",
+    "Every gram of chocolate had to be prepared carefully.",
+    "I’ve taught hundreds of students wonderful ways to make delicious desserts.",
+    "There I had a position as a judge.",
+    "Unfortunately, once I failed in the Pastry Olympics.",
+    "Some of my students had gained international recognition."
+   ],
+   "items": [
+    {
+     "n": 61,
+     "a": 2
+    },
+    {
+     "n": 62,
+     "a": 6
+    },
+    {
+     "n": 63,
+     "a": 3
+    },
+    {
+     "n": 64,
+     "a": 5
+    },
+    {
+     "n": 65,
+     "a": 1
+    },
+    {
+     "n": 66,
+     "a": 4
+    },
+    {
+     "n": 67,
+     "a": 7
+    }
+   ],
+   "typ": "vety"
+  },
+  {
+   "id": "rv-2013",
+   "rok": 2013,
+   "nazov": "The Wartime Wedding",
+   "zdroj": "NÚCEM 2013 · úlohy 61–67",
+   "pokyn": "Read the following story. For questions 61– 67, decide which sentence (A) – (J) below the text best fits into each of the numbered gaps in the article. There are three extra sentences which do not fit any of the gaps.",
+   "text": "I’ll never forget seeing Alan walk past the shop where I worked, staring at his reflection in the window. {61} So, when he came into the store to ask me for a date, I didn’t give him the time of day.\nBut Alan was stubborn. He simply walked around the block and asked me again! {62} I later found out it was me he’d been staring at through the window. We married four years later when I was 20.\nOrganising and funding a wedding during WW II wasn’t easy. {63} Believing in the tradition of having something old, new, borrowed and blue, I borrowed a cream satin gown from my Aunt Bessie – it counted as something old too! Everybody wanted to help me out! I did buy a new veil and we had glass bluebirds on top of our traditional fruit wedding cake. {64}\nDuring the war there was not much fabric available. {65} My mother, Kathleen, put a bridesmaid’s dress together with leftover material. My floral arrangement was made of flowers picked from the same tree Alan used to give my mum a bouquet when we first started dating.\nWe married in a church in Sydney. My brother-in-law, George, took me to the altar as my father had died when I was three. {66} Guests bought us modest gifts because times were tight and Mum prepared a traditional wedding breakfast from nothing.\nOur first dance was to music from a record player – then Alan and I caught a train to Queensland.\n{67} We had been married for 64 years before Alan died. He always said the best decision of his life was walking around the block and asking me for that first date a second time.",
+   "opts": [
+    "After that we held a reception for several people at Mum’s home nearby.",
+    "It was specially made for me by a relative.",
+    "Fortunately, Mum managed to buy a dress for me.",
+    "We were going to honeymoon there.",
+    "When I finally agreed he couldn’t believe it.",
+    "Although we didn’t have money to spare, we did our best.",
+    "However, Alan came in and asked me for a date.",
+    "Many of our guests therefore made their outfits from curtains.",
+    "Unimpressed, I’d sighed to myself that he must really admire himself.",
+    "In reality, it wasn’t possible."
+   ],
+   "items": [
+    {
+     "n": 61,
+     "a": 8
+    },
+    {
+     "n": 62,
+     "a": 4
+    },
+    {
+     "n": 63,
+     "a": 5
+    },
+    {
+     "n": 64,
+     "a": 1
+    },
+    {
+     "n": 65,
+     "a": 7
+    },
+    {
+     "n": 66,
+     "a": 0
+    },
+    {
+     "n": 67,
+     "a": 3
+    }
+   ],
+   "typ": "vety"
+  },
+  {
+   "id": "rv-2012",
+   "rok": 2012,
+   "nazov": "The Event Clean-up",
+   "zdroj": "NÚCEM 2012 · úlohy 61–67",
+   "pokyn": "Read the article about the clean-up in connection with the Royal Wedding of Prince William and Miss Kate Middleton. For questions 61–67, decide which of the sentences (A) – (J) below the text best fits into each of the numbered gaps in the article. There are three extra sentences which do not fit any of the gaps.",
+   "text": "The initial clean-up began weeks before London was flooded with visitors from across the globe. The subways leading to and from Westminster tube station were scrubbed vigorously with detergent and wire brushes. This was done by people convicted of minor offences. {61} This project was organised by Westminster Council through the Community Payback scheme.\nThe rest of the preparations and post-wedding clean-up were organized by Westminster Council’s waste management contractor. They dealt with the event clean-up with the efficiency you can expect from a contractor. {62} In addition, minimal disruption was caused to the public.\nA deep cleansing of the route was undertaken on the night before the Royal Wedding. This involved using a 15-strong team of cleaners to remove every piece of litter from the procession route. They were assisted by a small Johnston C40 sweeper to do an initial clean, which was then followed by a large Johnston 600 sweeper. {63} A statue cleaning team from Westminster City Council worked to tidy up the Royal Tank Regiment and other statues, which were to be passed by the procession.\nOn the day of the Royal Wedding, the cleaning staff contracted for the event clean-up began their work at 2 a.m. {64} They then laid sand down in places where the horses were likely to slip, and ensured that two gritting machines were placed at strategic intervals on the route. During the royal procession, the contractor’s street cleaners waited until the procession passed by. They then immediately entered the area to remove any litter and sand that was left behind the procession.\n{65} Around busy transport stations, they placed an additional 40 sweepers, to keep these densely attended areas neat and tidy. {66} After the celebrations were over, it didn’t take long for the cleaning team to return the streets of London to normal.\nRegardless of the views on the cost of the Royal Wedding to the public, the cleaning contractor did an excellent job of preparing for the event and making the city look like it had never happened afterwards. They had planned everything exactly, they had employed extra staff, and they used countless machines and unlimited equipment. {67}",
+   "opts": [
+    "After this, they gave the route one final wash to make sure it was spotless.",
+    "The prisoners were ready to start working on the clean-up.",
+    "Summing up, this all made the clean-up a complete success.",
+    "They utilized their resources and staff fully to get the job done.",
+    "In the end, there were more than 15 cleaners employed for the job.",
+    "The streets were returned to their spotless state.",
+    "They chose to volunteer for the duty rather than receiving a prison sentence.",
+    "The cleaners had to go on working after the procession.",
+    "Other cleaners walked in the crowd all day, picking up litter left by the public.",
+    "They prepared the procession route by giving it one final sweep."
+   ],
+   "items": [
+    {
+     "n": 61,
+     "a": 6
+    },
+    {
+     "n": 62,
+     "a": 3
+    },
+    {
+     "n": 63,
+     "a": 0
+    },
+    {
+     "n": 64,
+     "a": 9
+    },
+    {
+     "n": 65,
+     "a": 5
+    },
+    {
+     "n": 66,
+     "a": 8
+    },
+    {
+     "n": 67,
+     "a": 2
+    }
+   ],
+   "typ": "vety"
+  },
+  {
+   "id": "rv-2011",
+   "rok": 2011,
+   "nazov": "The Case against Katawa",
+   "zdroj": "NÚCEM 2011 · úlohy 61–67",
+   "pokyn": "Read the article about a dangerous sport. For questions 61–67, decide which of the sentences (A)–(J) below the text best fits into each of the numbered gaps in the article. There are three extra sentences which do not fit any of the gaps.",
+   "text": "Seventeen-year-old Mathias Greene was attacked by a gang of boys as he walked home from a disco one night. {61} This was the reason that he just stood there believing his attackers could not hurt him.\nGeoff Hurleyson was worried that his son was not getting any exercise. {62} The thirteen-year-old had been going to Katawa classes for less than three months when his father became worried about the bruises on Frank’s stomach and back. {63} Frank argued that the ‘inner force’ had protected him and his father had trouble persuading Frank to stop doing Katawa.\nKatawa was brought to Britain by Leonard Ching. {64} Katawa’s followers claim it protects the body from any blow or attack and prevents it from suffering any pain or injury. It is suggested that Katawa can damage one’s health. An instructor claimed he could cure any injuries through ‘mental healing’. Followers of Katawa can progress very rapidly. One person who had been doing Katawa for ten months already had a black belt. {65} This is because the only qualification you need to become an instructor is a black belt!\nPeople progress in Katawa by doing ‘inner force tests’. The demonstrations of Katawa usually include breaking bricks on a man’s stomach. {66} Doctors, however, are worried about the risks of long-term injury to hands, wrists and internal organs.\nDespite all this, many people are devoted to Ching and prepared to defend Katawa. {67} After a police investigation, he has already left Britain.",
+   "opts": [
+    "Frank complained about the injuries.",
+    "The tests are impressive to look at.",
+    "Its main technique is an ‘inner force’.",
+    "Practising Katawa, he was sure that his ‘inner force’ would protect him.",
+    "Ching himself has less faith than these followers.",
+    "Some instructors are only twelve or thirteen years old!",
+    "He was therefore very happy when his son Frank decided to go to martial arts classes.",
+    "Leonard Ching says the exercises are suitable for ‘mental healing’.",
+    "He got them during tests on his ‘inner force’.",
+    "The tests had nothing to do with improving one’s strength."
+   ],
+   "items": [
+    {
+     "n": 61,
+     "a": 3
+    },
+    {
+     "n": 62,
+     "a": 6
+    },
+    {
+     "n": 63,
+     "a": 8
+    },
+    {
+     "n": 64,
+     "a": 2
+    },
+    {
+     "n": 65,
+     "a": 5
+    },
+    {
+     "n": 66,
+     "a": 1
+    },
+    {
+     "n": 67,
+     "a": 4
+    }
+   ],
+   "typ": "vety"
+  },
+  {
+   "id": "rv-2010",
+   "rok": 2010,
+   "nazov": "Croquet",
+   "zdroj": "NÚCEM 2010 · úlohy 61–67",
+   "pokyn": "Read the article about a game called croquet. For questions 61–67, decide which of the sentences (A)–(J) below the text best fits into each of the numbered gaps in the article. There are three extra sentences which do not fit any of the gaps.",
+   "text": "Croquet is a competitive sport that involves hitting coloured balls through a series of hoops called ‘wickets’ using a long-handled wooden hammer. It is normally played on a lawn.\nThe game of croquet was invented in Ireland as a variation of the older Italian lawn game ‘Pall Mall’, sometime around the year 1830. {61} Eventually, it migrated to France, America and Australia, all countries where the game is still popular today. In 1900 and 1904, during the game’s peak in popularity, it was played in the Olympics. {62}\nRecreationally, the game is commonly played in the backyard, using the ‘backyard croquet’ rules. In backyard croquet, the game is treated as a kind of race and there is no scoring involved. Players have to knock their designated ball through the wickets in a certain order, and then hit a final peg as a finish line. {63} Players can knock their opponents’ balls out of the way using their own balls to buy time.\nIn tournaments and more competitive play, a variety of different scoring versions of croquet is played, the most popular version being ‘international-rules’ croquet. This version allows players to make more than one stroke per turn if they get their ball through the appropriate wicket.\n{64} Golf croquet is also a widely played version of croquet. In golf croquet the goal is to make it through the most hoops first. {65} No wonder it is rapidly growing in popularity due to its low learning curve and competitive nature.\nIn the United States, ‘American-rules’ croquet is the version most commonly played. It is very similar to international-rules croquet. {66} For this reason it is popular amongst players who are otherwise not very skilful or athletic, but enjoy a good mental challenge.\nTo sum up, croquet is a fun, inexpensive and pleasant way to spend an afternoon with company. It can be played virtually anywhere with a lawn. Croquet sets are sold online, in some department stores, or in most sporting goods stores and generally run in the $40 – 100 range. {67}",
+   "opts": [
+    "When one player does this, the game is over.",
+    "Twenty years later it was hugely popular amongst the aristocracy of England.",
+    "Since then it decreased in popularity, but has always retained a significant fan base.",
+    "Not many people are interested in it nowadays.",
+    "By giving players extra strokes, it encourages shot-making ability.",
+    "Later, it was discovered by French sportsmen.",
+    "It differs, however, in the way it emphasizes strategy over skill.",
+    "Unfortunately, croquet is designed for well-off people.",
+    "However, some high quality sets can be much more expensive.",
+    "It is a much simpler version than international-rules croquet."
+   ],
+   "items": [
+    {
+     "n": 61,
+     "a": 1
+    },
+    {
+     "n": 62,
+     "a": 2
+    },
+    {
+     "n": 63,
+     "a": 0
+    },
+    {
+     "n": 64,
+     "a": 4
+    },
+    {
+     "n": 65,
+     "a": 9
+    },
+    {
+     "n": 66,
+     "a": 6
+    },
+    {
+     "n": 67,
+     "a": 8
+    }
+   ],
+   "typ": "vety"
+  },
+  {
+   "id": "rv-2009",
+   "rok": 2009,
+   "nazov": "Education – Virtually",
+   "zdroj": "NÚCEM 2009 · úlohy 61–67",
+   "pokyn": "Read the article about virtual education. For questions 61– 67, decide which of the sentences (A)–(J) below the text best fits into each of the numbered gaps in the article. There are three extra sentences which do not fit any of the gaps.",
+   "text": "Not so long ago a school field trip was a walk through the nearest park or, if you were very lucky, a day trip to the zoo. Nowadays, some schools in the UK visit such exotic places as the Canadian arctic, the Great Barrier Reef, and Japan – and all in the space of a week. What’s going on? {61} This is a virtual field trip, made possible by technology.\nVideoconferencing systems vary in the technology they use and the cost. The basic idea is always the same. It’s like making a phone call but using a camera and a screen instead of a telephone. The cheapest systems start at about £700 with a video phone, television and camcorder. Although there are much more sophisticated and expensive broadband satellite connections, most schools can only afford a basic system. {62}\nOne such possibility is to allow children to ‘visit’ places almost anywhere in the world. These virtual field trips, however, involve more than simply bringing live video pictures into the classroom. {63} In a live link up with NASA, for example, children were able to speak to a real astronaut. On another occasion, the link was with a diver swimming around Australia’s Great Barrier Reef.\nEvents like these are an exciting way for children to learn about science and politics by speaking to people directly involved. {64} They learn how to express themselves, speak clearly and think about the sort of questions they want to ask.\nVideoconferencing also provides opportunities for children to team up with other children around the globe. Meeting people from other countries is a wonderful experience for any child. {65} In the past, only a few lucky children were able to experience this by travelling abroad on school exchange programmes – spending a few weeks in France or Germany, for example. {66} Some UK schoolchildren, for example, have met up with classmates in California and Japan, learning what it’s like to live in an earthquake zone. Others have chatted with Inuit children from Canada. One class regularly meets children from Finland. {67} And the fact that children can see each other on screen helps them to build real relationships – make friends – despite the huge distances between them.",
+   "opts": [
+    "Children don’t just watch – they take part.",
+    "In a word, videoconferencing.",
+    "Sweeping changes are taking place in education around the globe.",
+    "This form of communication makes foreign cultures ‘real’ in a way not possible through books.",
+    "Now, coming into contact with different cultures becomes possible for many more children.",
+    "The children also get to develop important communication skills.",
+    "As well as improving their language skills, it helps them appreciate other cultures.",
+    "Children in other countries have different levels of technological skills.",
+    "Even this can be a remarkable resource full of possibilities.",
+    "New technologies are crossing political and cultural borders to reach students around the world."
+   ],
+   "items": [
+    {
+     "n": 61,
+     "a": 1
+    },
+    {
+     "n": 62,
+     "a": 8
+    },
+    {
+     "n": 63,
+     "a": 0
+    },
+    {
+     "n": 64,
+     "a": 5
+    },
+    {
+     "n": 65,
+     "a": 6
+    },
+    {
+     "n": 66,
+     "a": 4
+    },
+    {
+     "n": 67,
+     "a": 3
+    }
+   ],
+   "typ": "vety"
+  },
+  {
+   "id": "rv-v1",
+   "typ": "vety",
+   "vymyslena": true,
+   "nazov": "The Night Train",
+   "zdroj": "vymyslený text",
+   "pokyn": "Read the following text. Decide which sentence (A) – (J) below the text best fits into each of the numbered gaps 61–67. There are three extra sentences which do not fit into any of the gaps.",
+   "text": "When my grandmother turned eighty, she announced that she wanted to travel across Europe by night train, just as she had done as a student. {61} So, one cold evening in March, the two of us found ourselves on a crowded platform with a suitcase full of sandwiches.\nOur compartment was tiny. There were two narrow beds, a folding table and a window that refused to close completely. {62} She said that in her day there had been no beds at all, only hard wooden seats and a lot of cigarette smoke.\nAt about midnight the train stopped at a small border station. Nobody got on or off, and for almost an hour nothing happened. {63} Eventually an officer knocked on our door, looked at our passports for a few seconds and wished us a good night.\nI hardly slept. Every time the train braked, our suitcase slid across the floor. My grandmother, on the other hand, slept like a baby. {64} When I asked her how she managed it, she simply said that worrying never made a journey any shorter.\nIn the morning we went to the dining car. {65} We sat by the window and watched the snowy fields turn green as we travelled south. My grandmother told me stories about the friends she had met on her first trip, some of whom she still writes to.\nWe arrived three hours late, tired and hungry. {66} Still, neither of us complained. Instead, we were already planning our next trip.\nI have flown many times since then, but I have never enjoyed a journey as much as that one. {67} Sometimes the slowest way of travelling is the one you remember best.",
+   "opts": [
+    "Everyone in the family tried to talk her out of it, but she would not change her mind.",
+    "She even snored a little, which made me laugh.",
+    "The coffee was terrible, but the view made up for it.",
+    "The officer spoke to us in perfect English.",
+    "It taught me that the way we travel matters as much as where we go.",
+    "Our hotel room had already been given to someone else.",
+    "The tickets were cheaper than we had expected.",
+    "The station was full of people selling flowers.",
+    "Through the window I could see guards walking up and down with torches.",
+    "To my surprise, my grandmother loved it."
+   ],
+   "items": [
+    {
+     "n": 61,
+     "a": 0
+    },
+    {
+     "n": 62,
+     "a": 9
+    },
+    {
+     "n": 63,
+     "a": 8
+    },
+    {
+     "n": 64,
+     "a": 1
+    },
+    {
+     "n": 65,
+     "a": 2
+    },
+    {
+     "n": 66,
+     "a": 5
+    },
+    {
+     "n": 67,
+     "a": 4
+    }
+   ]
+  },
+  {
+   "id": "rv-v2",
+   "typ": "vety",
+   "vymyslena": true,
+   "nazov": "Bees on the Roof",
+   "zdroj": "vymyslený text",
+   "pokyn": "Read the following text. Decide which sentence (A) – (J) below the text best fits into each of the numbered gaps 61–67. There are three extra sentences which do not fit into any of the gaps.",
+   "text": "Daniel Price works in an office in the centre of the city, but every morning before work he climbs onto the roof of his apartment building to check on his bees. {61} Today he looks after six hives and produces about sixty kilos of honey a year.\nDaniel started beekeeping after watching a documentary about the decline of bees. {62} His neighbours were not very enthusiastic at first. Some were afraid of being stung, and others thought the bees would make the roof dirty.\nTo win them over, Daniel organised an open day. {63} By the end of the afternoon, even the most nervous neighbour had put on a protective suit and held a frame full of bees.\nCity honey, Daniel explains, is often better than honey from the countryside. {64} Parks, gardens and balconies offer a wide variety of flowers from spring until late autumn.\nThe work is not always easy. In summer the hives have to be checked every week, and in winter Daniel worries about the cold. Last year he lost two colonies after a particularly long frost. {65}\nDaniel does not sell his honey in shops. {66} He gives most of it to his neighbours and to a local school, where he sometimes talks to children about the importance of bees.\nHe hopes that more people will follow his example. {67} As he puts it, a city that is good for bees is usually a city that is good for people, too.",
+   "opts": [
+    "He showed people the hives and let them taste the honey.",
+    "The neighbours decided to call the police.",
+    "He wanted to do something small but useful for the environment.",
+    "He believes it should be shared rather than sold.",
+    "Several of his colleagues have already asked him how to start.",
+    "Strong winds on the roof are another problem.",
+    "He began with a single hive that a friend had given him.",
+    "Farmers often use chemicals that harm the plants bees need.",
+    "Honey has been used as a medicine for thousands of years.",
+    "He hopes to open his own shop next year."
+   ],
+   "items": [
+    {
+     "n": 61,
+     "a": 6
+    },
+    {
+     "n": 62,
+     "a": 2
+    },
+    {
+     "n": 63,
+     "a": 0
+    },
+    {
+     "n": 64,
+     "a": 7
+    },
+    {
+     "n": 65,
+     "a": 5
+    },
+    {
+     "n": 66,
+     "a": 3
+    },
+    {
+     "n": 67,
+     "a": 4
+    }
+   ]
+  },
+  {
+   "id": "rv-v3",
+   "typ": "vety",
+   "vymyslena": true,
+   "nazov": "Learning to Code at Seventy",
+   "zdroj": "vymyslený text",
+   "pokyn": "Read the following text. Decide which sentence (A) – (J) below the text best fits into each of the numbered gaps 61–67. There are three extra sentences which do not fit into any of the gaps.",
+   "text": "When Helen Morris retired from her job as a librarian, she promised herself that she would finally learn something completely new. {61} Two years later, she has built three mobile apps, one of which has been downloaded more than ten thousand times.\nAt the beginning, Helen did not even know what a programming language was. She signed up for a free online course for beginners. {62} Many of the other students were teenagers, and some of them were surprised to see a woman of her age in the discussion forum.\nThe first weeks were frustrating. Helen often spent whole evenings looking for a single mistake in her code. {63} Her grandson, who studies computer science, sometimes helped her over the phone, but most of the time she had to find the answers herself.\nHer first app was a simple one. {64} She designed it for her friends from the reading club, who kept forgetting which books they had already discussed.\nThe app that made her famous was a reminder for taking medicine. {65} After a local newspaper wrote about her, people from all over the country started downloading it.\nHelen says that age is not a barrier to learning. {66} Patience, she believes, is more important than speed, and older people often have plenty of it.\nShe is now working on her fourth project and has started teaching a small coding class at the library where she used to work. {67}",
+   "opts": [
+    "The newspaper refused to publish the article.",
+    "What matters is the willingness to make mistakes and keep going.",
+    "She decided to study Spanish instead.",
+    "More than once she was ready to give up.",
+    "It allowed users to keep a list of the books they had read.",
+    "The lessons were short, and she could study at her own pace.",
+    "It was easy to use, with large buttons and clear sounds.",
+    "Her grandson wrote most of the code for her.",
+    "To everyone’s surprise, she chose computer programming.",
+    "Her students are all over sixty."
+   ],
+   "items": [
+    {
+     "n": 61,
+     "a": 8
+    },
+    {
+     "n": 62,
+     "a": 5
+    },
+    {
+     "n": 63,
+     "a": 3
+    },
+    {
+     "n": 64,
+     "a": 4
+    },
+    {
+     "n": 65,
+     "a": 6
+    },
+    {
+     "n": 66,
+     "a": 1
+    },
+    {
+     "n": 67,
+     "a": 9
+    }
+   ]
+  },
+  {
+   "id": "rv-v4",
+   "typ": "vety",
+   "vymyslena": true,
+   "nazov": "The Keeper’s Daughter",
+   "zdroj": "vymyslený text",
+   "pokyn": "Read the following text. Decide which sentence (A) – (J) below the text best fits into each of the numbered gaps 61–67. There are three extra sentences which do not fit into any of the gaps.",
+   "text": "For more than forty years, the lighthouse on Gull Rock was looked after by Thomas Reed and his family. The island was so small that you could walk around it in ten minutes. {61}\nThomas’s daughter, Alice, was born in the lighthouse in 1871. As a child she had no friends of her own age. {62} By the age of ten, she could read the weather better than most fishermen.\nLife on the island was hard. Supplies arrived by boat once a fortnight, but in winter storms often prevented the boat from coming for weeks. {63} The family kept goats and grew potatoes in a small garden protected by stone walls.\nThe most important job was keeping the light burning. Every evening the lamp had to be lit and every morning the glass had to be cleaned. {64} Thomas often said that a dirty lamp was as dangerous as no lamp at all.\nIn the winter of 1889, Thomas fell ill. {65} For three weeks Alice climbed the stairs every night, lit the lamp and stayed awake until dawn to make sure it did not go out.\nDuring one of those nights, she saw a small fishing boat in trouble near the rocks. {66} The men managed to reach the island, and Alice took care of them until the weather calmed down.\nThe story soon spread along the coast. {67} Alice, however, always said that she had only done what any keeper would have done.",
+   "opts": [
+    "With no one else to help, his daughter took over his duties.",
+    "It was a job that could never be left until later.",
+    "Alice’s brothers took care of the lamp.",
+    "The fishermen were angry that the light had gone out.",
+    "There were no trees, and the only building was the lighthouse itself.",
+    "Then the family had to live on whatever they had stored.",
+    "Thomas recovered quickly and was back at work the next day.",
+    "Instead, she spent her time with her father, learning everything about the sea.",
+    "Newspapers called her a heroine, and she received a medal from the town.",
+    "She signalled to them with a lantern and guided them to the landing place."
+   ],
+   "items": [
+    {
+     "n": 61,
+     "a": 4
+    },
+    {
+     "n": 62,
+     "a": 7
+    },
+    {
+     "n": 63,
+     "a": 5
+    },
+    {
+     "n": 64,
+     "a": 1
+    },
+    {
+     "n": 65,
+     "a": 0
+    },
+    {
+     "n": 66,
+     "a": 9
+    },
+    {
+     "n": 67,
+     "a": 8
+    }
+   ]
+  }
+ ],
+ "realne": {
+  "spolu": [
+   112,
+   140
+  ],
+  "textov": [
+   16,
+   20
+  ]
+ }
+}

@@ -1,0 +1,866 @@
+{
+ "id": "cisla",
+ "prefix": "q",
+ "nazov": "Čísla (Numbers)",
+ "kap": 15,
+ "zdroj": "Poznámky, kap. 15, 1.7",
+ "podkapitoly": {
+  "15": "Čísla",
+  "1.7": "hundred, thousand, million (Debilníček)"
+ },
+ "teoria": {
+  "nadpis": "Čísla na jednu obrazovku",
+  "uvod": "Ako sa čísla čítajú. V Language in Use sa samostatne netestujú, hodia sa do počúvania, čítania a slohu. Klikni na riadok a zobrazí sa vysvetlenie s príkladmi.",
+  "stlpce": [
+   "Zápis",
+   "Čítanie",
+   "Kde"
+  ],
+  "akcent": 1,
+  "riadky": [
+   [
+    "425,182",
+    "four hundred and twenty-five thousand, one hundred and eighty-two",
+    "kap. 15"
+   ],
+   [
+    "2,000,000",
+    "two million (bez -s) – ale millions of people",
+    "kap. 15, 1.7"
+   ],
+   [
+    "0.75 / 0.0532",
+    "nought point seven five / nought point oh five three two",
+    "kap. 15"
+   ],
+   [
+    "1½ · ⅓ ⅔ · ¼ ¾ · 4/5",
+    "one and a half · one third, two thirds · a quarter, three quarters · four fifths",
+    "kap. 15"
+   ],
+   [
+    "37 % · −11 °C",
+    "thirty-seven per cent · minus eleven degrees Celsius",
+    "kap. 15"
+   ],
+   [
+    "2:0 (futbal) · 15:0 (tenis)",
+    "two nil · fifteen love",
+    "kap. 15"
+   ],
+   [
+    "£32.25",
+    "thirty-two pounds twenty-five",
+    "kap. 15"
+   ],
+   [
+    "20 − 8 = 12 · 5 × 5 · 20 : 5 = 4",
+    "twenty minus eight equals twelve · five times five (rozmer: five by five) · twenty divided by five equals four",
+    "kap. 15"
+   ],
+   [
+    "140 km/h",
+    "one hundred and forty kilometres per hour",
+    "kap. 15"
+   ],
+   [
+    "1700 / 1965 / 1905 / 2003",
+    "seventeen hundred / nineteen sixty-five / nineteen oh five / two thousand and three",
+    "kap. 15"
+   ],
+   [
+    "14th February · 21/1/2026",
+    "the fourteenth of February · the twenty-first of January twenty twenty-six",
+    "kap. 15"
+   ],
+   [
+    "telefón 223 4855",
+    "two two three four eight double five (0 = oh v BE, zero v AE)",
+    "kap. 15"
+   ],
+   [
+    "16/20 · a dozen",
+    "sixteen out of twenty · 12, two dozen (bez -s)",
+    "kap. 15"
+   ],
+   [
+    "radové",
+    "the first (1st), second (2nd), third (3rd), fourth (4th), twentieth, twenty-second, one hundred and thirty-fourth",
+    "kap. 15"
+   ]
+  ],
+  "detaily": [
+   [
+    {
+     "h": "Ako čítať veľké čísla",
+     "t": "Čiarka oddeľuje tisícky. Medzi stovky a desiatky sa vkladá and (britsky).",
+     "ex": [
+      "425,182 = four hundred and twenty-five thousand, one hundred and eighty-two",
+      "Pozor: v angličtine čiarka oddeľuje tisícky a desatinné miesta oddeľuje bodka (v slovenčine desatinná čiarka)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Bez -s po čísle",
+     "t": "hundred, thousand, million majú za číslom jednotné číslo. -s len keď nie je presné číslo (s of).",
+     "ex": [
+      "two million ✓ · ✗ two millions",
+      "millions of people",
+      "two hundred houses · hundreds of people"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Desatinné čísla",
+     "t": "Desatinná bodka = point. Číslice za bodkou sa čítajú po jednej. Nula = nought alebo oh.",
+     "ex": [
+      "0.75 = nought point seven five",
+      "0.0532 = nought point oh five three two"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Zlomky",
+     "t": "Menovateľ sa číta ako radová číslovka. Ak je čitateľ viac ako 1, menovateľ má -s.",
+     "ex": [
+      "⅓ = one third · ⅔ = two thirds",
+      "¼ = a quarter · ½ = a half",
+      "4/5 = four fifths"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Percentá a teplota",
+     "t": "",
+     "ex": [
+      "37 % = thirty-seven per cent",
+      "−11 °C = minus eleven degrees Celsius"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Nula v športe",
+     "t": "Vo futbale nil, v tenise love.",
+     "ex": [
+      "2:0 = two nil",
+      "15:0 = fifteen love"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Peniaze",
+     "t": "Najprv libry, potom pence (pence sa často vynechá).",
+     "ex": [
+      "£32.25 = thirty-two pounds twenty-five"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Počítanie",
+     "t": "",
+     "ex": [
+      "minus, plus, equals",
+      "five times five · rozmer: five by five",
+      "twenty divided by five"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "za hodinu = per hour",
+     "t": "",
+     "ex": [
+      "one hundred and forty kilometres per hour",
+      "50 km an hour (aj takto, z kap. 11.3)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Roky",
+     "t": "Roky do 1999 sa delia na dve dvojčíslia. Od 2000 sa hovorí two thousand (and).",
+     "ex": [
+      "1965 = nineteen sixty-five",
+      "1905 = nineteen oh five",
+      "2003 = two thousand and three",
+      "2026 = twenty twenty-six"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Dátumy",
+     "t": "Píše sa 14th February, číta sa the fourteenth of February. Britsky deň/mesiac/rok, americky mesiac/deň/rok.",
+     "ex": [
+      "the fourteenth of February",
+      "21/1/2026 (BE) = 1/21/2026 (AE)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Telefónne čísla",
+     "t": "Číslice sa čítajú po jednej. Dve rovnaké za sebou = double.",
+     "ex": [
+      "two two three four eight double five",
+      "0 = oh (BE), zero (AE)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Body a tucet",
+     "t": "",
+     "ex": [
+      "16/20 = sixteen out of twenty",
+      "a dozen = 12 · two dozen (bez -s)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Radové číslovky",
+     "t": "Väčšinou -th. Výnimky: first, second, third. Pri zložených len posledné číslo je radové.",
+     "ex": [
+      "1st first, 2nd second, 3rd third, 4th fourth",
+      "twenty-second, one hundred and thirty-fourth",
+      "twenty → twentieth (y → ie)"
+     ]
+    }
+   ]
+  ]
+ },
+ "pomocky_nove": [
+  {
+   "skratka": "NUMBER + HUNDRED = NO S",
+   "vyznam": "Keď pred hundred / thousand / million / dozen stojí číslo, nemajú -s: two hundred, three million. Bez čísla: hundreds of, millions of."
+  }
+ ],
+ "pasce": [
+  {
+   "pravidlo": "hundred, thousand, million po čísle bez -s",
+   "priklad": "✓ two million, two hundred houses ✗ two millions · ale hundreds of people",
+   "skratka": "NUMBER + HUNDRED = NO S",
+   "ref": "15, 1.7, 16"
+  },
+  {
+   "pravidlo": "Nula má viac tvarov",
+   "priklad": "0.75 = nought point… · telefón = oh · futbal = nil · tenis = love",
+   "skratka": null,
+   "ref": "15"
+  },
+  {
+   "pravidlo": "and pred desiatkami",
+   "priklad": "four hundred and twenty-five · two thousand and three",
+   "skratka": null,
+   "ref": "15"
+  }
+ ],
+ "obrazky": [],
+ "karticky": [
+  {
+   "id": "qk01",
+   "f": "425,182",
+   "b": "four hundred and twenty-five thousand, one hundred and eighty-two",
+   "ref": "15"
+  },
+  {
+   "id": "qk02",
+   "f": "2,000,000",
+   "b": "two million (ale millions of people)",
+   "ref": "15"
+  },
+  {
+   "id": "qk03",
+   "f": "0.75",
+   "b": "nought point seven five",
+   "ref": "15"
+  },
+  {
+   "id": "qk04",
+   "f": "1½",
+   "b": "one and a half",
+   "ref": "15"
+  },
+  {
+   "id": "qk05",
+   "f": "¾",
+   "b": "three quarters",
+   "ref": "15"
+  },
+  {
+   "id": "qk06",
+   "f": "37 %",
+   "b": "thirty-seven per cent",
+   "ref": "15"
+  },
+  {
+   "id": "qk07",
+   "f": "2:0 futbal / 15:0 tenis",
+   "b": "two nil / fifteen love",
+   "ref": "15"
+  },
+  {
+   "id": "qk08",
+   "f": "£32.25",
+   "b": "thirty-two pounds twenty-five",
+   "ref": "15"
+  },
+  {
+   "id": "qk09",
+   "f": "20 : 5 = 4",
+   "b": "twenty divided by five equals four",
+   "ref": "15"
+  },
+  {
+   "id": "qk10",
+   "f": "1905 / 2003",
+   "b": "nineteen oh five / two thousand and three",
+   "ref": "15"
+  },
+  {
+   "id": "qk11",
+   "f": "14th February",
+   "b": "the fourteenth of February",
+   "ref": "15"
+  },
+  {
+   "id": "qk12",
+   "f": "223 4855",
+   "b": "two two three four eight double five",
+   "ref": "15"
+  },
+  {
+   "id": "qk13",
+   "f": "16/20",
+   "b": "sixteen out of twenty",
+   "ref": "15"
+  },
+  {
+   "id": "qk14",
+   "f": "a dozen",
+   "b": "12 · two dozen (bez -s)",
+   "ref": "15"
+  }
+ ],
+ "stare_chyby": [],
+ "uroven1": [
+  {
+   "q": "2,000,000 = two ___",
+   "opts": [
+    "millions",
+    "million",
+    "millions of",
+    "million of"
+   ],
+   "a": 1,
+   "why": "Po čísle bez -s: two million.",
+   "ref": "15, 1.7",
+   "id": "q1-31"
+  },
+  {
+   "q": "There were ___ people at the concert.",
+   "opts": [
+    "hundreds of",
+    "hundreds",
+    "hundred of",
+    "hundred"
+   ],
+   "a": 0,
+   "why": "Bez čísla pred ním → hundreds of people.",
+   "ref": "1.7",
+   "id": "q1-32"
+  },
+  {
+   "q": "0.75 = ___ point seven five",
+   "opts": [
+    "nought",
+    "null",
+    "none",
+    "nil"
+   ],
+   "a": 0,
+   "why": "Nula pred desatinnou bodkou: nought.",
+   "ref": "15",
+   "id": "q1-33"
+  },
+  {
+   "q": "2:0 (futbal) = two ___",
+   "opts": [
+    "zero",
+    "nought",
+    "nil",
+    "love"
+   ],
+   "a": 2,
+   "why": "Futbal: nil.",
+   "ref": "15",
+   "id": "q1-34"
+  },
+  {
+   "q": "15:0 (tenis) = fifteen ___",
+   "opts": [
+    "nil",
+    "love",
+    "zero",
+    "oh"
+   ],
+   "a": 1,
+   "why": "Tenis: love.",
+   "ref": "15",
+   "id": "q1-35"
+  },
+  {
+   "q": "1½ = one and ___ half",
+   "opts": [
+    "the",
+    "one",
+    "a",
+    "—"
+   ],
+   "a": 2,
+   "why": "one and a half.",
+   "ref": "15",
+   "id": "q1-36"
+  },
+  {
+   "q": "¾ = three ___",
+   "opts": [
+    "quarter",
+    "fourths",
+    "three-quarter",
+    "quarters"
+   ],
+   "a": 3,
+   "why": "three quarters (mn. č.).",
+   "ref": "15",
+   "id": "q1-37"
+  },
+  {
+   "q": "37 % = thirty-seven ___",
+   "opts": [
+    "per cent",
+    "percents",
+    "percentage",
+    "procent"
+   ],
+   "a": 0,
+   "why": "per cent bez -s.",
+   "ref": "15",
+   "id": "q1-38"
+  },
+  {
+   "q": "1965 = ___",
+   "opts": [
+    "nineteen sixty-five",
+    "one thousand nine hundred sixty-five",
+    "nineteen hundred sixty-five",
+    "one nine six five"
+   ],
+   "a": 0,
+   "why": "Roky po dvojiciach: nineteen sixty-five.",
+   "ref": "15",
+   "id": "q1-39"
+  },
+  {
+   "q": "1905 = nineteen ___ five",
+   "opts": [
+    "zero",
+    "oh",
+    "nought",
+    "and"
+   ],
+   "a": 1,
+   "why": "Nula v roku: oh.",
+   "ref": "15",
+   "id": "q1-40"
+  },
+  {
+   "q": "2003 = two thousand ___ three",
+   "opts": [
+    "and",
+    "oh",
+    "—",
+    "of"
+   ],
+   "a": 0,
+   "why": "two thousand and three.",
+   "ref": "15",
+   "id": "q1-41"
+  },
+  {
+   "q": "14th February = the fourteenth ___ February",
+   "opts": [
+    "in",
+    "on",
+    "—",
+    "of"
+   ],
+   "a": 3,
+   "why": "the fourteenth of February.",
+   "ref": "15",
+   "id": "q1-42"
+  },
+  {
+   "q": "5 × 5 (rozmer izby) = five ___ five",
+   "opts": [
+    "times",
+    "by",
+    "on",
+    "multiplied"
+   ],
+   "a": 1,
+   "why": "Rozmer: five by five (počítanie: five times five).",
+   "ref": "15",
+   "id": "q1-43"
+  },
+  {
+   "q": "16/20 = sixteen ___ twenty",
+   "opts": [
+    "from",
+    "of",
+    "on",
+    "out of"
+   ],
+   "a": 3,
+   "why": "sixteen out of twenty.",
+   "ref": "15",
+   "id": "q1-44"
+  }
+ ],
+ "uroven2": [
+  {
+   "q": "20 − 8 = 12 → twenty ___ eight equals twelve",
+   "a": [
+    "minus"
+   ],
+   "why": "minus = mínus.",
+   "ref": "15",
+   "id": "q2-31"
+  },
+  {
+   "q": "20 : 5 = 4 → twenty ___ by five equals four",
+   "a": [
+    "divided"
+   ],
+   "why": "divided by = delené.",
+   "ref": "15",
+   "id": "q2-32"
+  },
+  {
+   "q": "5 × 5 = 25 → five ___ five equals twenty-five",
+   "a": [
+    "times"
+   ],
+   "why": "times = krát.",
+   "ref": "15",
+   "id": "q2-33"
+  },
+  {
+   "q": "12 = a ___",
+   "a": [
+    "dozen"
+   ],
+   "why": "a dozen = 12.",
+   "ref": "15",
+   "id": "q2-34"
+  },
+  {
+   "q": "⅓ → one ___",
+   "a": [
+    "third"
+   ],
+   "why": "one third.",
+   "ref": "15",
+   "id": "q2-35"
+  },
+  {
+   "q": "−11 °C → ___ eleven degrees Celsius",
+   "a": [
+    "minus"
+   ],
+   "why": "minus eleven degrees.",
+   "ref": "15",
+   "id": "q2-36"
+  },
+  {
+   "q": "£32.25 → thirty-two ___ twenty-five",
+   "a": [
+    "pounds"
+   ],
+   "why": "thirty-two pounds twenty-five.",
+   "ref": "15",
+   "id": "q2-37"
+  },
+  {
+   "q": "140 km/h → one hundred and forty kilometres ___ hour",
+   "a": [
+    "per"
+   ],
+   "why": "per hour.",
+   "ref": "15",
+   "id": "q2-38"
+  },
+  {
+   "q": "1st → the ___",
+   "a": [
+    "first"
+   ],
+   "why": "Radové: the first.",
+   "ref": "15",
+   "id": "q2-39"
+  },
+  {
+   "q": "2nd → the ___",
+   "a": [
+    "second"
+   ],
+   "why": "Radové: the second.",
+   "ref": "15",
+   "id": "q2-40"
+  },
+  {
+   "q": "223 4855 → two two three four eight ___ five",
+   "a": [
+    "double"
+   ],
+   "why": "Dve rovnaké číslice: double five.",
+   "ref": "15",
+   "id": "q2-41"
+  },
+  {
+   "q": "425 → four hundred ___ twenty-five",
+   "a": [
+    "and"
+   ],
+   "why": "Pred desiatkami and: four hundred and twenty-five.",
+   "ref": "15",
+   "id": "q2-42"
+  }
+ ],
+ "uroven3": [
+  {
+   "id": "q3-a",
+   "typ": "abcd",
+   "nazov": "Text A · výber zo 4 možností",
+   "pokyn": "Pre každú medzeru (1–8) vyber jednu správnu možnosť A, B, C alebo D.",
+   "odseky": [
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "Our school has about {1} hundred students. Last week our football team won two {2}. In the tennis match my sister won the first point: fifteen {3}. {4} of our class passed the test – that's seventy-five {5}. I got sixteen {6} twenty. The school trip costs thirty-two {7} fifty and we leave on the {8} of May."
+    }
+   ],
+   "text": "Our school has about {1} hundred students. Last week our football team won two {2}. In the tennis match my sister won the first point: fifteen {3}. {4} of our class passed the test – that's seventy-five {5}. I got sixteen {6} twenty. The school trip costs thirty-two {7} fifty and we leave on the {8} of May.",
+   "items": [
+    {
+     "opts": [
+      "four",
+      "fours",
+      "four of",
+      "fourth"
+     ],
+     "a": 0,
+     "why": "Po čísle hundred bez -s, pred ním základná číslovka: four hundred.",
+     "ref": "15",
+     "n": 1
+    },
+    {
+     "opts": [
+      "zero",
+      "love",
+      "nil",
+      "nought"
+     ],
+     "a": 2,
+     "why": "Futbal: two nil.",
+     "ref": "15",
+     "n": 2
+    },
+    {
+     "opts": [
+      "nil",
+      "love",
+      "zero",
+      "oh"
+     ],
+     "a": 1,
+     "why": "Tenis: fifteen love.",
+     "ref": "15",
+     "n": 3
+    },
+    {
+     "opts": [
+      "Three quarter",
+      "Three quarters",
+      "Three fourth",
+      "Third quarters"
+     ],
+     "a": 1,
+     "why": "¾ = three quarters.",
+     "ref": "15",
+     "n": 4
+    },
+    {
+     "opts": [
+      "per cent",
+      "percents",
+      "procent",
+      "percentage"
+     ],
+     "a": 0,
+     "why": "seventy-five per cent.",
+     "ref": "15",
+     "n": 5
+    },
+    {
+     "opts": [
+      "from",
+      "of",
+      "out of",
+      "on"
+     ],
+     "a": 2,
+     "why": "16/20 = sixteen out of twenty.",
+     "ref": "15",
+     "n": 6
+    },
+    {
+     "opts": [
+      "pound",
+      "pounds",
+      "pounds of",
+      "pence"
+     ],
+     "a": 1,
+     "why": "£32.50 = thirty-two pounds fifty.",
+     "ref": "15",
+     "n": 7
+    },
+    {
+     "opts": [
+      "twenty",
+      "twentieth",
+      "twentyth",
+      "twenty's"
+     ],
+     "a": 1,
+     "why": "Dátum s radovou číslovkou: the twentieth of May.",
+     "ref": "15",
+     "n": 8
+    }
+   ]
+  },
+  {
+   "id": "q3-b",
+   "typ": "slovo",
+   "nazov": "Text B · doplň jedno slovo",
+   "pokyn": "Do každej medzery (1–8) napíš jedno slovo. Pravopisná chyba sa ráta ako chyba.",
+   "odseky": [
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "In 1905 – that's nineteen {1} five – my great-grandad came to Trenčín. Today Bratislava has about four hundred {2} people (400,000) and in summer there are {3} of tourists. My brother is one {4} a half years old. Mum needs a {5} of eggs (12) for the cake. Tonight it will be {6} five degrees. Our car can go one hundred and forty kilometres {7} hour. And twenty {8} by four equals five."
+    }
+   ],
+   "text": "In 1905 – that's nineteen {1} five – my great-grandad came to Trenčín. Today Bratislava has about four hundred {2} people (400,000) and in summer there are {3} of tourists. My brother is one {4} a half years old. Mum needs a {5} of eggs (12) for the cake. Tonight it will be {6} five degrees. Our car can go one hundred and forty kilometres {7} hour. And twenty {8} by four equals five.",
+   "items": [
+    {
+     "a": [
+      "oh"
+     ],
+     "why": "Nula v roku: nineteen oh five.",
+     "ref": "15",
+     "n": 1
+    },
+    {
+     "a": [
+      "thousand"
+     ],
+     "why": "Po čísle bez -s: four hundred thousand.",
+     "ref": "15, 1.7",
+     "n": 2
+    },
+    {
+     "a": [
+      "thousands"
+     ],
+     "why": "Bez čísla pred ním → thousands of.",
+     "ref": "1.7",
+     "n": 3
+    },
+    {
+     "a": [
+      "and"
+     ],
+     "why": "one and a half.",
+     "ref": "15",
+     "n": 4
+    },
+    {
+     "a": [
+      "dozen"
+     ],
+     "why": "a dozen = 12.",
+     "ref": "15",
+     "n": 5
+    },
+    {
+     "a": [
+      "minus"
+     ],
+     "why": "−5 °C = minus five degrees.",
+     "ref": "15",
+     "n": 6
+    },
+    {
+     "a": [
+      "per"
+     ],
+     "why": "kilometres per hour.",
+     "ref": "15",
+     "n": 7
+    },
+    {
+     "a": [
+      "divided"
+     ],
+     "why": "20 : 4 = twenty divided by four.",
+     "ref": "15",
+     "n": 8
+    }
+   ]
+  }
+ ],
+ "realne": {
+  "urovne": {
+   "u1": [
+    0,
+    14
+   ],
+   "u2": [
+    0,
+    12
+   ],
+   "u3a": [
+    0,
+    8
+   ],
+   "u3b": [
+    0,
+    8
+   ]
+  },
+  "spolu": [
+   0,
+   42
+  ]
+ }
+}

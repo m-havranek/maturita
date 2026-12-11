@@ -1,0 +1,1007 @@
+{
+ "id": "trpny",
+ "prefix": "t",
+ "nazov": "Trpný rod (Passive voice)",
+ "kap": 6,
+ "zdroj": "Poznámky, kap. 6, 4.5 a 16",
+ "podkapitoly": {
+  "6": "Trpný rod – tvar",
+  "6.1": "Všetky časy",
+  "6.2": "Príklady z cvičení",
+  "6.3": "Dva predmety",
+  "6.4": "being + 3. tvar a get + 3. tvar",
+  "6.5": "Slovesá bez trpného rodu",
+  "4.5": "Modálne sloveso + have + 3. tvar"
+ },
+ "teoria": {
+  "nadpis": "Trpný rod na jednu obrazovku",
+  "uvod": "Tvar: be + 3. tvar. Čas sa mení iba na slovese be. Konateľ ide s by a často sa vynecháva. They built the house in 2023. → The house was built (by them) in 2023. Klikni na riadok a zobrazí sa vysvetlenie s príkladmi.",
+  "stlpce": [
+   "Čas",
+   "Trpný rod",
+   "Príklad",
+   "Kde"
+  ],
+  "akcent": 1,
+  "riadky": [
+   [
+    "Present simple",
+    "am/is/are + 3. tvar",
+    "The house is built (every day).",
+    "kap. 6.1"
+   ],
+   [
+    "Present continuous",
+    "am/is/are being + 3. tvar",
+    "The house is being built (now).",
+    "kap. 6.1"
+   ],
+   [
+    "Past simple",
+    "was/were + 3. tvar",
+    "The house was built (in 2023).",
+    "kap. 6.1"
+   ],
+   [
+    "Past continuous",
+    "was/were being + 3. tvar",
+    "The house was being built (for 3 years).",
+    "kap. 6.1"
+   ],
+   [
+    "Present perfect",
+    "have/has been + 3. tvar",
+    "The house has been built (just).",
+    "kap. 6.1"
+   ],
+   [
+    "Past perfect",
+    "had been + 3. tvar",
+    "The house had been built (when I moved to TN).",
+    "kap. 6.1"
+   ],
+   [
+    "Future (will)",
+    "will be + 3. tvar",
+    "The house will be built (one day).",
+    "kap. 6.1"
+   ],
+   [
+    "Going to",
+    "am/is/are going to be + 3. tvar",
+    "The house is going to be built (next year).",
+    "kap. 6.1"
+   ],
+   [
+    "Modálne",
+    "could/must/should be + 3. tvar",
+    "The house could / must / should be built.",
+    "kap. 6.1"
+   ],
+   [
+    "Modálne, minulosť",
+    "should have been + 3. tvar",
+    "Tom should have been offered the job.",
+    "kap. 4.5"
+   ]
+  ],
+  "detaily": [
+   [
+    {
+     "h": "Ako ho utvoríš",
+     "t": "Trpný rod = be + 3. tvar. Čas sa mení iba na slovese be, 3. tvar ostáva. Tu je be v prítomnom čase (am/is/are).",
+     "ex": [
+      "Aktívne: Many students visit Eastbourne.",
+      "Trpne: Eastbourne is visited by many students."
+     ]
+    },
+    {
+     "h": "Otázky v trpnom rode",
+     "t": "Bežné pri otázkach, ako sa niečo robí alebo na čo slúži.",
+     "ex": [
+      "How is glass made?",
+      "What is silver used for?",
+      "How many emails are sent every year?"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Ako ho utvoríš",
+     "t": "Trpný rod = be + 3. tvar. Čas sa mení iba na slovese be, 3. tvar ostáva. be je v present continuous: am/is/are being.",
+     "ex": [
+      "Aktívne: The mechanics are repairing the bus.",
+      "Trpne: The bus is being repaired by the mechanics."
+     ]
+    },
+    {
+     "h": "Pozor na being",
+     "t": "Bez being by to bol iný čas.",
+     "ex": [
+      "The house is built. (bežne, vždy)",
+      "The house is being built. (práve teraz sa stavia)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Ako ho utvoríš",
+     "t": "Trpný rod = be + 3. tvar. Čas sa mení iba na slovese be, 3. tvar ostáva. be je v minulom čase: was/were.",
+     "ex": [
+      "Aktívne: They built the house in 2023.",
+      "Trpne: The house was built (by them) in 2023."
+     ]
+    },
+    {
+     "h": "born je vždy trpný rod",
+     "t": "Narodiť sa = be born, a keďže to bolo v minulosti, was/were born.",
+     "ex": [
+      "I was born in 2008.",
+      "Where were you born? ✓ · ✗ Where have you been born?"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Ako ho utvoríš",
+     "t": "Trpný rod = be + 3. tvar. Čas sa mení iba na slovese be, 3. tvar ostáva. be je v past continuous: was/were being.",
+     "ex": [
+      "Aktívne: They were building the house for 3 years.",
+      "Trpne: The house was being built for 3 years."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Ako ho utvoríš",
+     "t": "Trpný rod = be + 3. tvar. Čas sa mení iba na slovese be, 3. tvar ostáva. be je v present perfect: have/has been.",
+     "ex": [
+      "Aktívne: The police have arrested the thief.",
+      "Trpne: The thief has been arrested (by the police)."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Ako ho utvoríš",
+     "t": "Trpný rod = be + 3. tvar. Čas sa mení iba na slovese be, 3. tvar ostáva. be je v past perfect: had been.",
+     "ex": [
+      "Aktívne: My best friend had written the letter.",
+      "Trpne: The letter had been written by my best friend."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Ako ho utvoríš",
+     "t": "Trpný rod = be + 3. tvar. Čas sa mení iba na slovese be, 3. tvar ostáva. be je s will: will be.",
+     "ex": [
+      "Aktívne: Mr Pierce will give you instructions.",
+      "Trpne: You will be given instructions by Mr Pierce."
+     ]
+    },
+    {
+     "h": "Osoba ako podmet",
+     "t": "Pri slovesách give, show, tell, offer, ask je prirodzenejšie začať osobou.",
+     "ex": [
+      "They gave me a present. → I was given a present. (prirodzenejšie)",
+      "How much will they pay you? → How much will you be paid?"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Ako ho utvoríš",
+     "t": "Trpný rod = be + 3. tvar. Čas sa mení iba na slovese be, 3. tvar ostáva. be je s going to: am/is/are going to be.",
+     "ex": [
+      "Aktívne: They are going to build the house next year.",
+      "Trpne: The house is going to be built next year."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Ako ho utvoríš",
+     "t": "Trpný rod = be + 3. tvar. Čas sa mení iba na slovese be, 3. tvar ostáva. Po modálnom slovese ide holé be.",
+     "ex": [
+      "Aktívne: They should build the house.",
+      "Trpne: The house should be built."
+     ]
+    },
+    {
+     "h": "Slovesá bez trpného rodu",
+     "t": "Niektoré slovesá nemajú predmet, preto trpný rod nemajú (disappear, die, grow up, happen).",
+     "ex": [
+      "My camera disappeared. ✓ · ✗ My camera was disappeared.",
+      "I grew up in the north."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "should have been + 3. tvar",
+     "t": "Výčitka o minulosti v trpnom rode: niekomu sa malo niečo stať, ale nestalo sa.",
+     "ex": [
+      "Tom should have been offered the job. (Tomovi mali ponúknuť prácu.)"
+     ]
+    },
+    {
+     "h": "being + 3. tvar a get + 3. tvar",
+     "t": "being + 3. tvar ide po slovesách a predložkách. get + 3. tvar je hovorový trpný rod, často pri nečakanej alebo nepríjemnej veci.",
+     "ex": [
+      "I don't like being asked stupid questions.",
+      "They went to the party without being invited.",
+      "My bicycle got stolen. · Nobody got hurt."
+     ]
+    }
+   ]
+  ]
+ },
+ "pomocky_nove": [
+  {
+   "skratka": "BE CHANGES, VERB STAYS",
+   "vyznam": "Čas ukazuje iba be (is, was, has been, will be…). Hlavné sloveso je vždy v 3. tvare."
+  },
+  {
+   "skratka": "BY = WHO DID IT",
+   "vyznam": "Kto to urobil, pridáš cez by. Keď to nie je dôležité, by vynecháš."
+  }
+ ],
+ "pasce": [
+  {
+   "pravidlo": "Dva predmety: osoba ako podmet",
+   "priklad": "They gave me a present. → I was given a present. Our tutor showed us our school. → We were shown our school.",
+   "skratka": null,
+   "ref": "6.3"
+  },
+  {
+   "pravidlo": "being + 3. tvar po slovesách a predložkách",
+   "priklad": "I don't like being asked stupid questions. They went to the party without being invited.",
+   "skratka": null,
+   "ref": "6.4"
+  },
+  {
+   "pravidlo": "get + 3. tvar = hovorovo, často nepríjemné",
+   "priklad": "Nobody got hurt. My bicycle got stolen. Ted got stung by a bee.",
+   "skratka": null,
+   "ref": "6.4"
+  },
+  {
+   "pravidlo": "Niektoré slovesá trpný rod nemajú",
+   "priklad": "✓ My camera disappeared. ✗ was disappeared. ✓ Ron's parents died. ✓ I grew up in the north.",
+   "skratka": null,
+   "ref": "6.5, 16"
+  },
+  {
+   "pravidlo": "born je vždy trpný rod",
+   "priklad": "I was born in 2008. Where were you born?",
+   "skratka": null,
+   "ref": "6.2"
+  },
+  {
+   "pravidlo": "Otázky v trpnom rode",
+   "priklad": "When was the telephone invented? How is glass made? What is silver used for?",
+   "skratka": null,
+   "ref": "6.2"
+  }
+ ],
+ "obrazky": [
+  "Aktívny rod: kto čo robí. Trpný rod: čo sa s vecou deje. Water covers most of the Earth. → Most of the Earth is covered by water."
+ ],
+ "uroven1": [
+  {
+   "id": "t1-42",
+   "q": "As well as the mighty Seine River, Paris ___ by smaller waterways in the east and in the north.",
+   "opts": [
+    "crosses",
+    "has crossed",
+    "is crossed",
+    "has been crossed"
+   ],
+   "a": 2,
+   "why": "Paríž pretínajú kanály (by smaller waterways), všeobecný fakt → present simple passive: is + 3. tvar.",
+   "ref": "6.1",
+   "zdroj": "NÚCEM 2026, úloha 35"
+  },
+  {
+   "id": "t1-31",
+   "q": "She climbed through the ranks and ___ to inspector in 2003, before taking firearms training.",
+   "opts": [
+    "promoted",
+    "has promoted",
+    "has been promoted",
+    "was promoted"
+   ],
+   "a": 3,
+   "why": "Ju povýšili (niekto iný), in 2003 = konkrétny čas → past simple passive: was + 3. tvar.",
+   "ref": "6.1",
+   "zdroj": "NÚCEM 2025, úloha 23"
+  },
+  {
+   "id": "t1-32",
+   "q": "She decided to embark on negotiation training, after ___ by her mentor, Liz.",
+   "opts": [
+    "having inspired",
+    "being inspired",
+    "inspired",
+    "inspiring"
+   ],
+   "a": 1,
+   "why": "Po predložke after → being + 3. tvar (ju inšpirovala mentorka – by her mentor).",
+   "ref": "6.4",
+   "zdroj": "NÚCEM 2025, úloha 27"
+  },
+  {
+   "id": "t1-33",
+   "q": "Just as Canada ___ permission by Queen Victoria to create the North-West Mounted Police, a confrontation took place between hunters and the Assiniboine people.",
+   "opts": [
+    "gave",
+    "has given",
+    "was given",
+    "could give"
+   ],
+   "a": 2,
+   "why": "Dva predmety: kráľovná dala Kanade povolenie → Canada was given permission. Osoba (krajina) je podmet.",
+   "ref": "6.3",
+   "zdroj": "NÚCEM 2019, úloha 34"
+  },
+  {
+   "id": "t1-34",
+   "q": "Health and fitness are a key part of Santa Monica’s culture, but far from being a closed shop for the young, people of all ages, shapes and sizes can ___ making the most of the lifestyle.",
+   "opts": [
+    "be seeing",
+    "be seen",
+    "have been seen",
+    "have seen"
+   ],
+   "a": 1,
+   "why": "Ľudí je vidieť (niekto ich vidí) → modálne sloveso + be + 3. tvar: can be seen.",
+   "ref": "6.1",
+   "zdroj": "NÚCEM 2018, úloha 40"
+  },
+  {
+   "id": "t1-35",
+   "q": "It meant the food they did eat needed to ___ with nutrients – not highly processed like a lot of the baby food found in supermarkets.",
+   "opts": [
+    "be packed",
+    "pack",
+    "be packing",
+    "have packed"
+   ],
+   "a": 0,
+   "why": "Jedlo niekto plní živinami → trpný rod: needed to be packed (be + 3. tvar).",
+   "ref": "6.1",
+   "zdroj": "NÚCEM 2017, úloha 23"
+  },
+  {
+   "id": "t1-36",
+   "q": "By the beeps coming from behind her, I guessed this appreciation ___.",
+   "opts": [
+    "hasn’t been shared",
+    "didn’t share",
+    "wasn’t shared",
+    "hasn’t shared"
+   ],
+   "a": 2,
+   "why": "Uznanie nezdieľali (iní) → trpný rod. Príbeh v minulosti (guessed) → past simple passive: wasn't shared.",
+   "ref": "6.1",
+   "zdroj": "NÚCEM 2016, úloha 33"
+  },
+  {
+   "id": "t1-37",
+   "q": "Fortunately for me it ___ by a lady of advanced years at a speed approaching three miles per hour.",
+   "opts": [
+    "was being driven",
+    "has driven",
+    "was driving",
+    "has been driven"
+   ],
+   "a": 0,
+   "why": "Auto niekto šoféroval a dej prebiehal v minulosti → past continuous passive: was being + 3. tvar.",
+   "ref": "6.1",
+   "zdroj": "NÚCEM 2016, úloha 31"
+  },
+  {
+   "id": "t1-38",
+   "q": "Some believe the stones ___ transported by man anywhere from 3000 BC to 2000 BC, but there is a theory it could have been swept east by glaciers that had lifted whole chunks of mountainside.",
+   "opts": [
+    "have been",
+    "are being",
+    "were being",
+    "were"
+   ],
+   "a": 3,
+   "why": "Kamene niekto preniesol (by man), pred tisícmi rokov → past simple passive: were + 3. tvar.",
+   "ref": "6.1",
+   "zdroj": "NÚCEM 2015, úloha 25"
+  },
+  {
+   "id": "t1-39",
+   "q": "Sasha felt Toby ___ looked after properly, so she had to take him out.",
+   "opts": [
+    "wasn’t being",
+    "hasn’t been",
+    "isn’t being",
+    "shouldn’t be"
+   ],
+   "a": 0,
+   "why": "O Tobyho sa (nikto) dobre nestaral, v priebehu v minulosti → wasn't being looked after. look after = starať sa.",
+   "ref": "6.1, 9",
+   "zdroj": "NÚCEM 2013, úloha 34"
+  },
+  {
+   "q": "My camera ___ from my bag.",
+   "opts": [
+    "disappeared",
+    "was disappeared",
+    "has been disappeared",
+    "is disappeared"
+   ],
+   "a": 0,
+   "why": "disappear nemá trpný rod.",
+   "ref": "6.5, 16",
+   "id": "t1-40"
+  },
+  {
+   "q": "I ___ a present by my aunt.",
+   "opts": [
+    "gave",
+    "was given",
+    "was give",
+    "am giving"
+   ],
+   "a": 1,
+   "why": "Dva predmety: osoba je podmet → I was given.",
+   "ref": "6.3",
+   "id": "t1-41"
+  }
+ ],
+ "uroven2": [
+  {
+   "id": "t2-46",
+   "q": "Some chatbots ___ been specifically designed to help you learn a language: they will set language-related tasks and give feedback.",
+   "a": [
+    "have"
+   ],
+   "why": "Chatboty niekto navrhol, výsledok platí teraz → present perfect passive: have been + 3. tvar (chatbots = množné číslo → have).",
+   "ref": "6.1",
+   "zdroj": "NÚCEM 2026, úloha 60"
+  },
+  {
+   "id": "t2-31",
+   "q": "Later, she performed with James Bond at the opening of the London Olympics, and in 2022, for her Platinum Jubilee, chatted with Paddington Bear over a cup of tea, ate a marmalade sandwich with him and joined him in tapping a teaspoon to the beat of the music that was ___ played for her outside.",
+   "a": [
+    "being"
+   ],
+   "why": "Hudbu niekto hral a dej prebiehal → was being + 3. tvar (past continuous passive).",
+   "ref": "6.1",
+   "zdroj": "NÚCEM 2025, úloha 59"
+  },
+  {
+   "id": "t2-32",
+   "q": "Her first book has now sold more than a million copies in 37 countries and ___ adapted for television last Christmas.",
+   "a": [
+    "was"
+   ],
+   "why": "Knihu adaptovali (niekto), last Christmas → past simple passive: was + 3. tvar.",
+   "ref": "6.1",
+   "zdroj": "NÚCEM 2022, úloha 56"
+  },
+  {
+   "id": "t2-33",
+   "q": "The Times Literary Supplement’s list of the best novelists of the moment ___ dominated by women but Burton doesn’t like labels.",
+   "a": [
+    "is"
+   ],
+   "why": "Zoznam ovládajú ženy (dominated by women) → present simple passive: is + 3. tvar.",
+   "ref": "6.1",
+   "zdroj": "NÚCEM 2022, úloha 58"
+  },
+  {
+   "id": "t2-34",
+   "q": "The Mazzas sold the apartment and moved into the casale while the work was ___ done.",
+   "a": [
+    "being"
+   ],
+   "why": "Práce sa robili v tom čase (priebeh v minulosti) → was being + 3. tvar.",
+   "ref": "6.1",
+   "zdroj": "NÚCEM 2019, úloha 55"
+  },
+  {
+   "id": "t2-35",
+   "q": "Now open up your hands and imagine the palm densely covered with vegetables, choosing those that ___ easily grown above the ground (in other words, green not starchy vegetables).",
+   "a": [
+    "are"
+   ],
+   "why": "Zeleninu niekto pestuje, všeobecne → present simple passive: are + 3. tvar.",
+   "ref": "6.1",
+   "zdroj": "NÚCEM 2018, úloha 58"
+  },
+  {
+   "id": "t2-36",
+   "q": "It is also one of the few cult objects to have ___ successfully reinvented and remarketed to the modern consumer.",
+   "a": [
+    "been"
+   ],
+   "why": "Auto niekto úspešne obnovil → to have been + 3. tvar. Za have ide been, nie be.",
+   "ref": "6.1",
+   "zdroj": "NÚCEM 2017, úloha 51"
+  },
+  {
+   "id": "t2-37",
+   "q": "One reason for this is self-policing: try cycling down a path on the wrong side of the road, even in an alternative district such as Kreuzberg, and you will soon ___ shouted at by other cyclists or by pedestrians.",
+   "a": [
+    "be",
+    "get"
+   ],
+   "why": "Na cyklistov budú kričať iní → will be + 3. tvar (hovorovo get + 3. tvar).",
+   "ref": "6.1, 6.4",
+   "zdroj": "NÚCEM 2015, úloha 60"
+  },
+  {
+   "id": "t2-38",
+   "q": "Today, it ___ (say), Irish descendants in the United States put on a noisier and bigger St. Patrick’s Day celebration than the people in Ireland.",
+   "a": [
+    "is said"
+   ],
+   "why": "Hovorí sa (ľudia hovoria) → present simple passive: it is said.",
+   "ref": "6.1",
+   "zdroj": "NÚCEM 2011, úloha 52"
+  },
+  {
+   "id": "t2-39",
+   "q": "Patrick ___ (capture) and taken as a slave from the British Isles to what is now Ireland.",
+   "a": [
+    "was captured"
+   ],
+   "why": "Patricka zajali, minulosť → past simple passive: was captured.",
+   "ref": "6.1",
+   "zdroj": "NÚCEM 2011, úloha 58"
+  },
+  {
+   "id": "t2-40",
+   "q": "The three boys ___ (raise) by their dad.",
+   "a": [
+    "were raised"
+   ],
+   "why": "Chlapcov vychoval otec (by their dad) → past simple passive: were raised.",
+   "ref": "6.1",
+   "zdroj": "NÚCEM 2009, úloha 53"
+  },
+  {
+   "id": "t2-41",
+   "q": "By 20, he ___ (give) a job by the great Albert Roux, and was on his way to becoming a superstar chef.",
+   "a": [
+    "had been given"
+   ],
+   "why": "Prácu dostal skôr (By 20) než ďalšie deje v minulosti → had been + 3. tvar. Dva predmety: he was given a job.",
+   "ref": "6.1, 6.3",
+   "zdroj": "NÚCEM 2009, úloha 55"
+  },
+  {
+   "id": "t2-42",
+   "q": "These days, his life ___ (spend) doing business deals to expand his ‘Frankie’s’ restaurant empire, being a full-time dad, and making the odd TV show.",
+   "a": [
+    "is spent"
+   ],
+   "why": "Jeho život sa trávi (niekto ho trávi), These days → present simple passive: is spent.",
+   "ref": "6.1",
+   "zdroj": "NÚCEM 2009, úloha 60"
+  },
+  {
+   "q": "Ted got stung ___ a bee.",
+   "a": [
+    "by"
+   ],
+   "why": "get + 3. tvar, konateľ s by.",
+   "ref": "6.4",
+   "id": "t2-43"
+  },
+  {
+   "q": "Most people like ___ given presents.",
+   "a": [
+    "being"
+   ],
+   "why": "like + being + 3. tvar.",
+   "ref": "6.4",
+   "id": "t2-44"
+  },
+  {
+   "q": "I ___ born in 2008.",
+   "a": [
+    "was"
+   ],
+   "why": "born je vždy trpný rod: I was born.",
+   "ref": "6.2",
+   "id": "t2-45"
+  }
+ ],
+ "uroven3": [
+  {
+   "id": "t3-a",
+   "typ": "abcd",
+   "nazov": "Text A · výber zo 4 možností",
+   "pokyn": "Úryvky z maturitných testov. Pre každú medzeru (1–9) vyber jednu správnu možnosť A, B, C alebo D.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2024",
+     "nazov": "NÚCEM 2024 · Cillian Murphy",
+     "text": "The opportunity came when the duo {1} a record deal with Acid Jazz Records, but as Páidi was still in school, the Murphy brothers declined the deal. Cillian started studying law at university, but struggled with motivation. Meanwhile, his interest in acting developed. He {2} to follow an acting career by his English teacher, so when the chance to join the Drama Society at University College Cork came, he took it."
+    },
+    {
+     "zdroj": "NÚCEM 2024",
+     "nazov": "NÚCEM 2024 · Cillian Murphy",
+     "text": "The film {3} well in the UK and around the world, shortly after {4}."
+    },
+    {
+     "zdroj": "NÚCEM 2023",
+     "nazov": "NÚCEM 2023 · Wexford Love Song",
+     "text": "Tucked away a short distance from the coast, the 13-century Tintern Abbey {5} overlooked but it would be a shame to skip it on your trip to County Wexford. The former abbey manages to convey an idea of just how important the religious orders were in the medieval times when it {6}. Its solitary setting lets the modern visitor take in the massive scale of the former monastery, without {7} by modern developments that encroach upon the historic setting."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "Our town hall {8} in 1890. At the moment it {9}, so the mayor works in the library."
+    }
+   ],
+   "text": "The opportunity came when the duo {1} a record deal with Acid Jazz Records, but as Páidi was still in school, the Murphy brothers declined the deal. Cillian started studying law at university, but struggled with motivation. Meanwhile, his interest in acting developed. He {2} to follow an acting career by his English teacher, so when the chance to join the Drama Society at University College Cork came, he took it. The film {3} well in the UK and around the world, shortly after {4}. Tucked away a short distance from the coast, the 13-century Tintern Abbey {5} overlooked but it would be a shame to skip it on your trip to County Wexford. The former abbey manages to convey an idea of just how important the religious orders were in the medieval times when it {6}. Its solitary setting lets the modern visitor take in the massive scale of the former monastery, without {7} by modern developments that encroach upon the historic setting. Our town hall {8} in 1890. At the moment it {9}, so the mayor works in the library.",
+   "items": [
+    {
+     "n": 1,
+     "opts": [
+      "offered",
+      "were offered",
+      "would offer",
+      "would be offered"
+     ],
+     "a": 1,
+     "why": "Dva predmety: duu ponúkli zmluvu → the duo were offered a record deal.",
+     "ref": "6.3",
+     "zdroj": "NÚCEM 2024, úloha 26"
+    },
+    {
+     "n": 2,
+     "opts": [
+      "had previously encouraged",
+      "previously had been encouraged",
+      "had encouraged previously",
+      "had previously been encouraged"
+     ],
+     "a": 3,
+     "why": "Učiteľ ho povzbudil (by his English teacher) skôr, než prišla šanca → had been + 3. tvar. previously stojí pred been.",
+     "ref": "6.1",
+     "zdroj": "NÚCEM 2024, úloha 29"
+    },
+    {
+     "n": 3,
+     "opts": [
+      "received",
+      "was received",
+      "has received",
+      "has been received"
+     ],
+     "a": 1,
+     "why": "Film prijali (diváci a kritici) → trpný rod, minulosť → was received.",
+     "ref": "6.1",
+     "zdroj": "NÚCEM 2024, úloha 34"
+    },
+    {
+     "n": 4,
+     "opts": [
+      "released",
+      "releasing",
+      "been released",
+      "being released"
+     ],
+     "a": 3,
+     "why": "Po predložke after → being + 3. tvar: after being released.",
+     "ref": "6.4",
+     "zdroj": "NÚCEM 2024, úloha 35"
+    },
+    {
+     "n": 5,
+     "opts": [
+      "often is",
+      "had often been",
+      "is often",
+      "had been often"
+     ],
+     "a": 2,
+     "why": "Opátstvo ľudia prehliadajú, platí to stále → is + 3. tvar. often stojí za be: is often overlooked.",
+     "ref": "6.1, 10.2",
+     "zdroj": "NÚCEM 2023, úloha 37"
+    },
+    {
+     "n": 6,
+     "opts": [
+      "had been built",
+      "built",
+      "had built",
+      "was built"
+     ],
+     "a": 3,
+     "why": "Opátstvo postavili v stredoveku → past simple passive: was built.",
+     "ref": "6.1",
+     "zdroj": "NÚCEM 2023, úloha 38"
+    },
+    {
+     "n": 7,
+     "opts": [
+      "distract",
+      "being distracted",
+      "distracting",
+      "distracted"
+     ],
+     "a": 1,
+     "why": "Po predložke without → being + 3. tvar: without being distracted.",
+     "ref": "6.4",
+     "zdroj": "NÚCEM 2023, úloha 39"
+    },
+    {
+     "opts": [
+      "built",
+      "has been built",
+      "was built",
+      "is built"
+     ],
+     "a": 2,
+     "why": "in 1890 = minulosť, radnicu niekto postavil → was built.",
+     "ref": "6.1",
+     "n": 8
+    },
+    {
+     "opts": [
+      "is repairing",
+      "is being repaired",
+      "has repaired",
+      "repairs"
+     ],
+     "a": 1,
+     "why": "At the moment → is being + 3. tvar.",
+     "ref": "6.1",
+     "n": 9
+    }
+   ]
+  },
+  {
+   "id": "t3-b",
+   "typ": "slovo",
+   "nazov": "Text B · doplň slovo alebo tvar slovesa",
+   "pokyn": "Úryvky z maturitných testov. Do každej medzery (1–11) napíš jedno slovo, pri slovese v zátvorke jeho správny tvar. Pravopisná chyba sa ráta ako chyba.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2023",
+     "nazov": "NÚCEM 2023 · Meet the Met – the Origins of London’s Police",
+     "text": "Something had to {1} done to unify the policing members of society, govern them to reduce corruption, and preferably pay them! These changes {2} brought in following the appointment of Sir Robert Peel as Home Secretary in 1822."
+    },
+    {
+     "zdroj": "NÚCEM 2023",
+     "nazov": "NÚCEM 2023 · Meet the Met – the Origins of London’s Police",
+     "text": "Increasing occurrences of armed robberies and civilian gun ownership soon led to the police in certain districts {3} armed with small guns. Later, many members of the public wanted to reject the police. However, they were unsuccessful, and after some time, the police {4} accepted into London’s society."
+    },
+    {
+     "zdroj": "NÚCEM 2024",
+     "nazov": "NÚCEM 2024 · Blue Corn",
+     "text": "It {5} been grown in the valleys of their homeland for thousands of years. Blue corn is the mother grain of the Hopi’s society, the stuff from which its traditions are made. It was long a main food for this peace-loving tribe and holds a special place in Hopi culture. The ears of the corn were used in sacred rituals such as naming ceremonies for newborns and marriages. Some time ago, the heavy stems of the blue corn {6} traditionally harvested by hand."
+    },
+    {
+     "zdroj": "NÚCEM 2010",
+     "nazov": "NÚCEM 2010 · Fined for Not Speaking English",
+     "text": "She probably thought it was fair when she {7} (give) an additional ticket for not having her driving licence. But when the trainee officer fined her 204 dollars for being a non-English speaking driver – a penalty later approved by the officer’s field-training instructor and sergeant – Mondragon fought back. She formally opposed the charge and it {8} (throw) out by the court. Since then it has been revealed that at least 39 drivers in the last three years {9} (fine) for not speaking English."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "The thief has {10} arrested by the police. Now he is waiting in a cell and his car {11} being checked."
+    }
+   ],
+   "text": "Something had to {1} done to unify the policing members of society, govern them to reduce corruption, and preferably pay them! These changes {2} brought in following the appointment of Sir Robert Peel as Home Secretary in 1822. Increasing occurrences of armed robberies and civilian gun ownership soon led to the police in certain districts {3} armed with small guns. Later, many members of the public wanted to reject the police. However, they were unsuccessful, and after some time, the police {4} accepted into London’s society. It {5} been grown in the valleys of their homeland for thousands of years. Blue corn is the mother grain of the Hopi’s society, the stuff from which its traditions are made. It was long a main food for this peace-loving tribe and holds a special place in Hopi culture. The ears of the corn were used in sacred rituals such as naming ceremonies for newborns and marriages. Some time ago, the heavy stems of the blue corn {6} traditionally harvested by hand. She probably thought it was fair when she {7} (give) an additional ticket for not having her driving licence. But when the trainee officer fined her 204 dollars for being a non-English speaking driver – a penalty later approved by the officer’s field-training instructor and sergeant – Mondragon fought back. She formally opposed the charge and it {8} (throw) out by the court. Since then it has been revealed that at least 39 drivers in the last three years {9} (fine) for not speaking English. The thief has {10} arrested by the police. Now he is waiting in a cell and his car {11} being checked.",
+   "items": [
+    {
+     "n": 1,
+     "a": [
+      "be"
+     ],
+     "why": "Po had to ide holé sloveso: had to be done (modálne + be + 3. tvar).",
+     "ref": "6.1, 4.2",
+     "zdroj": "NÚCEM 2023, úloha 51"
+    },
+    {
+     "n": 2,
+     "a": [
+      "were"
+     ],
+     "why": "Zmeny zaviedli (niekto) v minulosti → were + 3. tvar (changes = množné číslo).",
+     "ref": "6.1",
+     "zdroj": "NÚCEM 2023, úloha 52"
+    },
+    {
+     "n": 3,
+     "a": [
+      "being"
+     ],
+     "why": "Po predložke to (led to) → being + 3. tvar: led to the police being armed.",
+     "ref": "6.4",
+     "zdroj": "NÚCEM 2023, úloha 59"
+    },
+    {
+     "n": 4,
+     "a": [
+      "were"
+     ],
+     "why": "Políciu prijali (ľudia), minulosť → were + 3. tvar.",
+     "ref": "6.1",
+     "zdroj": "NÚCEM 2023, úloha 60"
+    },
+    {
+     "n": 5,
+     "a": [
+      "has"
+     ],
+     "why": "been + 3. tvar a for thousands of years → present perfect passive: has been grown.",
+     "ref": "6.1",
+     "zdroj": "NÚCEM 2024, úloha 51"
+    },
+    {
+     "n": 6,
+     "a": [
+      "were"
+     ],
+     "why": "Stonky zbierali ručne (by hand), kedysi → were + 3. tvar.",
+     "ref": "6.1",
+     "zdroj": "NÚCEM 2024, úloha 54"
+    },
+    {
+     "n": 7,
+     "a": [
+      "was given"
+     ],
+     "why": "Dva predmety: dali jej pokutu → she was given an additional ticket.",
+     "ref": "6.3",
+     "zdroj": "NÚCEM 2010, úloha 51"
+    },
+    {
+     "n": 8,
+     "a": [
+      "was thrown"
+     ],
+     "why": "Obvinenie zamietol súd (by the court) → past simple passive: was thrown.",
+     "ref": "6.1",
+     "zdroj": "NÚCEM 2010, úloha 54"
+    },
+    {
+     "n": 9,
+     "a": [
+      "have been fined"
+     ],
+     "why": "Since then, in the last three years, platí doteraz → present perfect passive: have been fined.",
+     "ref": "6.1",
+     "zdroj": "NÚCEM 2010, úloha 55"
+    },
+    {
+     "a": [
+      "been"
+     ],
+     "why": "Present perfect passive: has been + 3. tvar.",
+     "ref": "6.2",
+     "n": 10
+    },
+    {
+     "a": [
+      "is"
+     ],
+     "why": "Teraz (Now) → is being + 3. tvar.",
+     "ref": "6.1",
+     "n": 11
+    }
+   ]
+  }
+ ],
+ "karticky": [
+  {
+   "id": "tk01",
+   "f": "Tvar trpného rodu",
+   "b": "be (v správnom čase) + 3. tvar. Konateľ s by, často sa vynecháva.",
+   "ref": "6"
+  },
+  {
+   "id": "tk02",
+   "f": "BE CHANGES, VERB STAYS",
+   "b": "Čas ukazuje iba be. Hlavné sloveso je vždy v 3. tvare. (pomôcka z appky)",
+   "ref": "6"
+  },
+  {
+   "id": "tk03",
+   "f": "The house ___ (now).",
+   "b": "is being built – present continuous passive.",
+   "ref": "6.1"
+  },
+  {
+   "id": "tk04",
+   "f": "The house ___ (just).",
+   "b": "has been built – present perfect passive.",
+   "ref": "6.1"
+  },
+  {
+   "id": "tk05",
+   "f": "The house ___ (for 3 years, v minulosti).",
+   "b": "was being built – past continuous passive.",
+   "ref": "6.1"
+  },
+  {
+   "id": "tk06",
+   "f": "The house ___ (when I moved to TN).",
+   "b": "had been built – past perfect passive.",
+   "ref": "6.1"
+  },
+  {
+   "id": "tk07",
+   "f": "They gave me a present. → ?",
+   "b": "I was given a present. (prirodzenejšie ako A present was given to me.)",
+   "ref": "6.3"
+  },
+  {
+   "id": "tk08",
+   "f": "being + 3. tvar",
+   "b": "Po slovesách a predložkách: I don't like being asked… without being invited.",
+   "ref": "6.4"
+  },
+  {
+   "id": "tk09",
+   "f": "get + 3. tvar",
+   "b": "Hovorovo, často nečakané alebo nepríjemné: My bicycle got stolen. Nobody got hurt.",
+   "ref": "6.4"
+  },
+  {
+   "id": "tk10",
+   "f": "disappear, die, grow up",
+   "b": "Nemajú trpný rod: My camera disappeared. Ron's parents died. I grew up in the north.",
+   "ref": "6.5"
+  },
+  {
+   "id": "tk11",
+   "f": "Kde si sa narodil?",
+   "b": "Where were you born? – I was born in 2008. born je vždy trpný rod.",
+   "ref": "6.2"
+  },
+  {
+   "id": "tk12",
+   "f": "Tom mal dostať tú prácu.",
+   "b": "Tom should have been offered the job.",
+   "ref": "4.5"
+  }
+ ],
+ "stare_chyby": [
+  {
+   "id": "ts1",
+   "zle": "My camera was disappeared.",
+   "dobre": "My camera disappeared.",
+   "why": "disappear nemá trpný rod.",
+   "ref": "16"
+  }
+ ],
+ "realne": {
+  "urovne": {
+   "u1": [
+    10,
+    12
+   ],
+   "u2": [
+    13,
+    16
+   ],
+   "u3a": [
+    7,
+    9
+   ],
+   "u3b": [
+    9,
+    11
+   ]
+  },
+  "spolu": [
+   39,
+   48
+  ]
+ }
+}

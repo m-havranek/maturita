@@ -1,0 +1,1555 @@
+{
+ "id": "kolmena",
+ "prefix": "kn",
+ "nazov": "Kolokácie 2 – podstatné mená",
+ "cast": 2,
+ "cislo": 2,
+ "zdroj": "Mimo poznámok – vysvetlenia pripravila appka, úlohy z maturitných testov 2009–2026 (odpovede podľa oficiálnych kľúčov)",
+ "mimo_poznamok": true,
+ "urovne_nazvy": {
+  "1": "1 · Výber – spojenia",
+  "2": "2 · Výber – podobné slová",
+  "3a": "3A · Text z testu A–D",
+  "3b": "3B · Text z testu A–D"
+ },
+ "podkapitoly": {
+  "M2.1": "Podstatné meno v pevnom spojení",
+  "M2.2": "Podobné podstatné mená (rozdiel vo význame)"
+ },
+ "teoria": {
+  "nadpis": "Podstatné mená v kolokáciách na jednu obrazovku",
+  "uvod": "Pri podstatných menách rozhoduje to, čo stojí pri nich: sloveso (make a career), predložka (access to, in memory of) alebo prídavné meno (dress code, ambulance crews). Pri podobných slovách si prelož každú možnosť a dosaď ju do vety. Klikni na riadok a zobrazí sa vysvetlenie s príkladmi.",
+  "stlpce": [
+   "Skupina",
+   "Spojenia z testov",
+   "Pozor",
+   "Kde"
+  ],
+  "akcent": 0,
+  "riadky": [
+   [
+    "sloveso + podstatné meno",
+    "make a career out of · take steps towards · get access to · get a resolution · stay out of the papers · make an acting breakthrough · avoid a similar fate · suffer from drought · have the foresight to · start a label",
+    "make a career, nie do a career",
+    "časť 2 · 2.1"
+   ],
+   [
+    "predložka + podstatné meno",
+    "in memory of · much to her relief · at someone’s expense · no stranger to fame · the gateway to Europe · in seventh place · a result of",
+    "",
+    "časť 2 · 2.1"
+   ],
+   [
+    "podstatné meno + podstatné meno",
+    "dress code · feedback questionnaire · ambulance crews · plane hijacking · a crucial element in · a medium of choice",
+    "",
+    "časť 2 · 2.1"
+   ],
+   [
+    "ľudia, ktorí sa pozerajú",
+    "audience = publikum (divadlo, film, TV, opera) · spectators = diváci (šport) · viewers = televízni diváci · observers = pozorovatelia",
+    "worldwide audiences, introducing audiences to opera",
+    "časť 2 · 2.2"
+   ],
+   [
+    "cesta",
+    "journey = cesta (aj životná, dlhá a ťažká) · trip = výlet · way = smer, spôsob · route = trasa · flight = let",
+    "a long and difficult journey",
+    "časť 2 · 2.2"
+   ],
+   [
+    "peniaze a majetok",
+    "profits = zisk firmy · incomes = príjmy (rodiny) · salary = plat (mesačný) · wages = mzda · earnings = zárobky · belongings = osobné veci · properties = nehnuteľnosti · sum = suma",
+    "carry your belongings · reinvest the profits · family incomes",
+    "časť 2 · 2.2"
+   ],
+   [
+    "ďalšie dvojice",
+    "site (miesto) × sight (pohľad, zrak) · land (krajina, územie) × ground (zem) × soil (pôda) · career (kariéra) × job (práca, miesto) · peer (rovesník) × partner · rivals (súperi) × opponents · ratio (pomer) × ration (prídel) · puzzle (záhada, hlavolam) × mystery · ordeal (utrpenie, ťažký zážitok) × torture · accessories (doplnky) × appliances (spotrebiče) · guidelines (pravidlá, smernice) × laws · victory (víťazstvo) × success",
+    "",
+    "časť 2 · 2.2"
+   ]
+  ],
+  "detaily": [
+   [
+    {
+     "h": "Pevné spojenia",
+     "t": "Sloveso je dané podstatným menom. Ak nevieš, vyber to, ktoré si už v takom spojení počul.",
+     "ex": [
+      "make a career out of (spraviť si z niečoho kariéru) · ✗ do a career",
+      "take steps towards (podniknúť kroky k)",
+      "get access to (získať prístup k)",
+      "suffer from drought (trpieť suchom)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Ustálené frázy",
+     "t": "Predložka je pevná, treba sa ju naučiť s celým spojením.",
+     "ex": [
+      "in memory of (na pamiatku)",
+      "much to her relief (na jej veľkú úľavu)",
+      "at someone's expense (na niečí účet)",
+      "in seventh place (na siedmom mieste)",
+      "a result of (výsledok čoho)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prvé slovo funguje ako prídavné meno",
+     "t": "Prvé podstatné meno je v jednotnom čísle a opisuje to druhé.",
+     "ex": [
+      "dress code (pravidlá obliekania)",
+      "ambulance crews (posádky sanitiek)",
+      "feedback questionnaire (dotazník spätnej väzby)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Podľa toho, na čo sa pozerajú",
+     "t": "audience = divadlo, koncert, film, publikum všeobecne. spectators = šport. viewers = televízia. observers = pozorovatelia (napr. pri voľbách).",
+     "ex": [
+      "The audience clapped. (v divadle)",
+      "Spectators filled the stadium.",
+      "TV viewers voted for the winner."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Rozdiel",
+     "t": "journey = cesta z miesta na miesto (aj dlhá, ťažká, životná). trip = krátky výlet aj s návratom. way = smer, spôsob. route = trasa. flight = let.",
+     "ex": [
+      "a long and difficult journey",
+      "a school trip to Vienna",
+      "Which way is the station?",
+      "the bus route",
+      "a flight to London"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Kto peniaze dostáva",
+     "t": "profits = zisk firmy. income = príjem (človeka, rodiny). salary = mesačný plat. wages = mzda (často týždenná, za hodiny). earnings = všetky zárobky.",
+     "ex": [
+      "The company reinvested the profits.",
+      "family incomes",
+      "a teacher's salary"
+     ]
+    },
+    {
+     "h": "Pasca: belongings vs. properties",
+     "t": "belongings = osobné veci, ktoré si nosíš. properties = nehnuteľnosti, majetok.",
+     "ex": [
+      "Carry your belongings with you.",
+      "He owns three properties in London."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Ľahko sa pomýlia",
+     "t": "Často sa líšia jedným písmenom alebo podobne znejú.",
+     "ex": [
+      "site = miesto (building site) · sight = pohľad, zrak (a beautiful sight)",
+      "land = územie · ground = zem pod nohami · soil = pôda (na rastliny)",
+      "career = kariéra (celý život) · job = konkrétna práca",
+      "ratio = pomer · ration = prídel",
+      "accessories = doplnky · appliances = spotrebiče"
+     ]
+    }
+   ]
+  ]
+ },
+ "pomocky_nove": [
+  {
+   "skratka": "PRELOŽ VŠETKY ŠTYRI",
+   "vyznam": "Pri podobných podstatných menách si každú možnosť prelož po slovensky a dosaď do vety. Väčšinou sedí iba jedna."
+  },
+  {
+   "skratka": "AUDIENCE SEDÍ, SPECTATORS STOJA PRI IHRISKU",
+   "vyznam": "audience = publikum v divadle, kine, pri TV · spectators = diváci pri športe."
+  },
+  {
+   "skratka": "SITE = MIESTO, SIGHT = POHĽAD",
+   "vyznam": "the site of a camp (miesto tábora) · a beautiful sight (pekný pohľad), sightseeing."
+  },
+  {
+   "skratka": "PREDLOŽKA PATRÍ K SLOVU",
+   "vyznam": "access to · gateway to · stranger to · in memory of · at her expense · much to her relief. Učiť sa celé spojenie."
+  }
+ ],
+ "pasce": [
+  {
+   "pravidlo": "career × job × work",
+   "priklad": "make a career out of this (kariéra) · get a job (pracovné miesto) · work je nepočítateľné: a work ✗",
+   "skratka": null,
+   "ref": "M2.2"
+  },
+  {
+   "pravidlo": "audiences × spectators × viewers",
+   "priklad": "in front of worldwide audiences, introducing audiences to opera · spectators pri športe · viewers pri TV",
+   "skratka": "AUDIENCE SEDÍ, SPECTATORS STOJA PRI IHRISKU",
+   "ref": "M2.2"
+  },
+  {
+   "pravidlo": "site × sight",
+   "priklad": "the site of an early camp = miesto · sight = pohľad, zrak",
+   "skratka": "SITE = MIESTO, SIGHT = POHĽAD",
+   "ref": "M2.2"
+  },
+  {
+   "pravidlo": "journey × trip × way",
+   "priklad": "It’s been a long, and often difficult journey (aj v prenesenom zmysle) · a school trip · the way to the station",
+   "skratka": null,
+   "ref": "M2.2"
+  },
+  {
+   "pravidlo": "profits × benefits × incomes",
+   "priklad": "reinvested all the profits (zisk firmy) · supplement to family incomes (príjmy) · benefits = výhody, dávky",
+   "skratka": null,
+   "ref": "M2.2"
+  },
+  {
+   "pravidlo": "breakthrough × breakdown",
+   "priklad": "his acting breakthrough = prelom, prielom v kariére · breakdown = porucha, zrútenie",
+   "skratka": null,
+   "ref": "M2.1"
+  },
+  {
+   "pravidlo": "ratio × ration",
+   "priklad": "the ratio is one to 15 = pomer · ration = prídel (jedla)",
+   "skratka": null,
+   "ref": "M2.2"
+  }
+ ],
+ "obrazky": [],
+ "karticky": [
+  {
+   "id": "knk01",
+   "f": "make a ___ out of this",
+   "b": "career (kariéra)",
+   "ref": "M2.1"
+  },
+  {
+   "id": "knk02",
+   "f": "take two major ___ towards",
+   "b": "steps (kroky k)",
+   "ref": "M2.1"
+  },
+  {
+   "id": "knk03",
+   "f": "get ___ to their children",
+   "b": "access (prístup k)",
+   "ref": "M2.1"
+  },
+  {
+   "id": "knk04",
+   "f": "in ___ of her nan",
+   "b": "memory (na pamiatku)",
+   "ref": "M2.1"
+  },
+  {
+   "id": "knk05",
+   "f": "much to her ___",
+   "b": "relief (na jej úľavu)",
+   "ref": "M2.1"
+  },
+  {
+   "id": "knk06",
+   "f": "at Hantuchova’s ___",
+   "b": "expense (na jej úkor)",
+   "ref": "M2.1"
+  },
+  {
+   "id": "knk07",
+   "f": "no ___ to fame",
+   "b": "stranger (sláva mu nebola cudzia)",
+   "ref": "M2.1"
+  },
+  {
+   "id": "knk08",
+   "f": "stay out of the ___",
+   "b": "papers (mimo novín)",
+   "ref": "M2.1"
+  },
+  {
+   "id": "knk09",
+   "f": "dress ___ / feedback ___",
+   "b": "code / questionnaire",
+   "ref": "M2.1"
+  },
+  {
+   "id": "knk10",
+   "f": "his acting ___",
+   "b": "breakthrough (prelom v kariére)",
+   "ref": "M2.1"
+  },
+  {
+   "id": "knk11",
+   "f": "audience × spectators × viewers",
+   "b": "publikum × diváci pri športe × TV diváci",
+   "ref": "M2.2"
+  },
+  {
+   "id": "knk12",
+   "f": "journey × trip × route",
+   "b": "cesta (aj životná) × výlet × trasa",
+   "ref": "M2.2"
+  },
+  {
+   "id": "knk13",
+   "f": "profits × incomes × wages",
+   "b": "zisk firmy × príjmy × mzda",
+   "ref": "M2.2"
+  },
+  {
+   "id": "knk14",
+   "f": "belongings × properties",
+   "b": "osobné veci × nehnuteľnosti",
+   "ref": "M2.2"
+  },
+  {
+   "id": "knk15",
+   "f": "site × sight",
+   "b": "miesto × pohľad",
+   "ref": "M2.2"
+  },
+  {
+   "id": "knk16",
+   "f": "peer × rivals × ratio",
+   "b": "rovesník × súperi × pomer",
+   "ref": "M2.2"
+  }
+ ],
+ "stare_chyby": [],
+ "uroven1": [
+  {
+   "id": "kn1-31",
+   "q": "There are multiple lakes and ponds with artificial grottoes and waterfalls, a children’s ___ park and regular summer events to enjoy.",
+   "opts": [
+    "amusement",
+    "enjoyment",
+    "amazement",
+    "entertainment"
+   ],
+   "a": 0,
+   "why": "a children’s amusement park = zábavný park pre deti. enjoyment = potešenie, amazement = úžas, entertainment = zábava, program (nie s park).",
+   "ref": "M2.1",
+   "zdroj": "NÚCEM 2026, úloha 25"
+  },
+  {
+   "id": "kn1-32",
+   "q": "The city can be seen from a different ___ by touring it in an electric boat hired from Marin D’Eau Douce, picking up the rental at the Bassin de la Villette, and float around in the sunshine for an hour, a half day or even take a six-hour cruise along 40 km of city waterways.",
+   "opts": [
+    "sight",
+    "view",
+    "prospect",
+    "perspective"
+   ],
+   "a": 3,
+   "why": "from a different perspective = z iného uhla pohľadu. sight = pohľad (to, čo vidíš), view = výhľad, prospect = vyhliadka do budúcnosti.",
+   "ref": "M2.1",
+   "zdroj": "NÚCEM 2026, úloha 36"
+  },
+  {
+   "id": "kn1-33",
+   "q": "They were from Fathers4Justice, campaigning for divorced dads to get ___ to their children.",
+   "opts": [
+    "permit",
+    "permission",
+    "access",
+    "admission"
+   ],
+   "a": 2,
+   "why": "get access to their children = mať prístup k deťom (styk). permission = povolenie (permission to see, nie permission to + osoba), permit = povolenie (dokument), admission = vstup, prijatie.",
+   "ref": "M2.1",
+   "zdroj": "NÚCEM 2025, úloha 28"
+  },
+  {
+   "id": "kn1-34",
+   "q": "There have been times she’s felt in danger, but her job has also shown the best of humankind – she’s seen bystanders talk strangers down from bridges, hold drips for ambulance ___ and even help arrest a man.",
+   "opts": [
+    "crews",
+    "units",
+    "staffs",
+    "groups"
+   ],
+   "a": 0,
+   "why": "ambulance crews = posádky sanitiek. units = jednotky, staffs nemá zmysel v množnom, groups = skupiny.",
+   "ref": "M2.1",
+   "zdroj": "NÚCEM 2025, úloha 37"
+  },
+  {
+   "id": "kn1-35",
+   "q": "For many Irish people, Wexford is the ___ to Europe, as ferries sail from Rosslare in the south to France and the UK.",
+   "opts": [
+    "gate",
+    "door",
+    "mouth",
+    "gateway"
+   ],
+   "a": 3,
+   "why": "the gateway to Europe = brána do Európy (v prenesenom zmysle). gate, door = skutočná brána, dvere, mouth = ústie.",
+   "ref": "M2.1",
+   "zdroj": "NÚCEM 2023, úloha 30"
+  },
+  {
+   "id": "kn1-36",
+   "q": "The 2017 World Happiness Report ranked Canada in seventh ___, well ahead of the US, Britain and Germany. According to the report, one of the single most important factors for national happiness is generosity.",
+   "opts": [
+    "standing",
+    "order",
+    "place",
+    "rating"
+   ],
+   "a": 2,
+   "why": "ranked in seventh place = umiestnila sa na 7. mieste. standing = postavenie, order = poradie, rating = hodnotenie.",
+   "ref": "M2.1",
+   "zdroj": "NÚCEM 2019, úloha 21"
+  },
+  {
+   "id": "kn1-37",
+   "q": "Most Santa Monica restaurants, bars, and clubs have a casual dress ___.",
+   "opts": [
+    "programme",
+    "habits",
+    "code",
+    "symbol"
+   ],
+   "a": 2,
+   "why": "a casual dress code = voľné pravidlá obliekania. programme, habits, symbol sa s dress nespájajú.",
+   "ref": "M2.1",
+   "zdroj": "NÚCEM 2018, úloha 33"
+  },
+  {
+   "id": "kn1-38",
+   "q": "I waved an apology to her for having the ___ to drive so slowly on a major highway.",
+   "opts": [
+    "view",
+    "foresight",
+    "prediction",
+    "deduction"
+   ],
+   "a": 1,
+   "why": "have the foresight to = mať prezieravosť (ironicky: že šiel tak pomaly). view = pohľad, prediction = predpoveď, deduction = úsudok.",
+   "ref": "M2.1",
+   "zdroj": "NÚCEM 2016, úloha 32"
+  },
+  {
+   "id": "kn1-39",
+   "q": "Then, just when I thought my ___ was over, she called over her shoulder, “All you Muckridges are stupid idiots.",
+   "opts": [
+    "ordeal",
+    "torture",
+    "threat",
+    "remorse"
+   ],
+   "a": 0,
+   "why": "my ordeal was over = moje utrpenie (nepríjemný zážitok) skončilo. torture = mučenie, threat = hrozba, remorse = výčitky svedomia.",
+   "ref": "M2.1",
+   "zdroj": "NÚCEM 2016, úloha 40"
+  },
+  {
+   "id": "kn1-40",
+   "q": "The work in the Preseli Hills in Wales is a crucial ___ in the understanding of Stonehenge because it is generally accepted that the bluestone, that forms part of the prehistoric monument, came from this remote spot in Wales.",
+   "opts": [
+    "element",
+    "phenomenon",
+    "indicator",
+    "formula"
+   ],
+   "a": 0,
+   "why": "a crucial element in = rozhodujúci prvok v. phenomenon = jav, indicator = ukazovateľ, formula = vzorec.",
+   "ref": "M2.1",
+   "zdroj": "NÚCEM 2015, úloha 22"
+  },
+  {
+   "id": "kn1-41",
+   "q": "She has taken two major ___ towards tennis stardom in as many months.",
+   "opts": [
+    "tracks",
+    "steps",
+    "traces",
+    "prints"
+   ],
+   "a": 1,
+   "why": "take steps towards = urobiť kroky k. tracks = koľaje, stopy, traces = stopy, prints = odtlačky.",
+   "ref": "M2.1",
+   "zdroj": "NÚCEM 2011, úloha 21"
+  },
+  {
+   "id": "kn1-42",
+   "q": "And now — more significantly - she has shown she has the ___ to match the glamour by beating Martina Hingis to take her first WTA Tour:title.",
+   "opts": [
+    "service",
+    "game",
+    "play",
+    "round"
+   ],
+   "a": 1,
+   "why": "has the game to match the glamour = má aj hru (tenisový výkon). service = podanie, play, round = kolo.",
+   "ref": "M2.1",
+   "zdroj": "NÚCEM 2011, úloha 23"
+  },
+  {
+   "id": "kn1-43",
+   "q": "Now, mastering Hingis in a straight fight has raised her ranking from 26 to 17 and taken her ___ to a new level in the singles game.",
+   "opts": [
+    "nomination",
+    "label",
+    "mark",
+    "reputation"
+   ],
+   "a": 3,
+   "why": "take her reputation to a new level = posunúť jej povesť na novú úroveň. nomination = nominácia, label, mark = označenie.",
+   "ref": "M2.1",
+   "zdroj": "NÚCEM 2011, úloha 30"
+  },
+  {
+   "id": "kn1-44",
+   "q": "But Hantuchova has higher ___ still.",
+   "opts": [
+    "careers",
+    "ambitions",
+    "prospects",
+    "perspectives"
+   ],
+   "a": 1,
+   "why": "has higher ambitions = má vyššie ambície. careers = kariéry, prospects = vyhliadky, perspectives = pohľady.",
+   "ref": "M2.1",
+   "zdroj": "NÚCEM 2011, úloha 31"
+  },
+  {
+   "id": "kn1-45",
+   "q": "Standing almost six feet tall, the feisty, long-legged Hantuchova packs surprising ___ into her thin frame.",
+   "opts": [
+    "pressure",
+    "effort",
+    "power",
+    "force"
+   ],
+   "a": 2,
+   "why": "packs surprising power = má prekvapivú silu (úderov). pressure = tlak, effort = úsilie, force = sila (fyzikálna).",
+   "ref": "M2.1",
+   "zdroj": "NÚCEM 2011, úloha 35"
+  },
+  {
+   "id": "kn1-46",
+   "q": "Kournikova may have won the Australian doubles title at Hantuchova’s ___.",
+   "opts": [
+    "approval",
+    "expense",
+    "stake",
+    "exclusion"
+   ],
+   "a": 1,
+   "why": "at Hantuchova’s expense = na Hantuchovej úkor. approval = súhlas, stake = podiel, exclusion = vylúčenie.",
+   "ref": "M2.1",
+   "zdroj": "NÚCEM 2011, úloha 37"
+  },
+  {
+   "id": "kn1-47",
+   "q": "Hantuchova’s progress to date suggests that she can avoid a similar ___",
+   "opts": [
+    "perspective",
+    "fate",
+    "life",
+    "vision"
+   ],
+   "a": 1,
+   "why": "avoid a similar fate = vyhnúť sa podobnému osudu. perspective = pohľad, life = život, vision = vízia.",
+   "ref": "M2.1",
+   "zdroj": "NÚCEM 2011, úloha 40"
+  },
+  {
+   "id": "kn1-48",
+   "q": "Deserts like the Sahara are ___ of this.",
+   "opts": [
+    "a feature",
+    "an achievement",
+    "an impact",
+    "a result"
+   ],
+   "a": 3,
+   "why": "are a result of this = sú výsledkom toho. feature = znak, achievement = úspech, impact = dopad (an impact on).",
+   "ref": "M2.1",
+   "zdroj": "NÚCEM 2010, úloha 25"
+  },
+  {
+   "id": "kn1-49",
+   "q": "Areas that lie beyond these mountains like the Gobi desert can suffer from ___ because the mountains around them steal all the rain!",
+   "opts": [
+    "drain",
+    "drought",
+    "draft",
+    "draw"
+   ],
+   "a": 1,
+   "why": "suffer from drought = trpieť suchom. drain = odtok, draft = koncept, draw = remíza.",
+   "ref": "M2.1",
+   "zdroj": "NÚCEM 2010, úloha 28"
+  },
+  {
+   "id": "kn1-50",
+   "q": "Its name was chosen by Jane, in ___ of her nan.",
+   "opts": [
+    "memory",
+    "reminder",
+    "resemblance",
+    "behalf"
+   ],
+   "a": 0,
+   "why": "in memory of her nan = na pamiatku starej mamy. reminder = pripomienka, resemblance = podoba, behalf (on behalf of = v mene).",
+   "ref": "M2.1",
+   "zdroj": "NÚCEM 2009, úloha 23"
+  },
+  {
+   "id": "kn1-51",
+   "q": "Michelle was out of work and looking for a new ___.",
+   "opts": [
+    "appeal",
+    "challenge",
+    "request",
+    "advantage"
+   ],
+   "a": 1,
+   "why": "looking for a new challenge = hľadala novú výzvu. appeal = príťažlivosť, request = žiadosť, advantage = výhoda.",
+   "ref": "M2.1",
+   "zdroj": "NÚCEM 2009, úloha 40"
+  },
+  {
+   "id": "kn1-1",
+   "q": "Can you give me a ___? This bag is really heavy.",
+   "opts": [
+    "hand",
+    "help",
+    "arm",
+    "finger"
+   ],
+   "a": 0,
+   "why": "give someone a hand = pomôcť niekomu.",
+   "ref": "M2.1"
+  },
+  {
+   "id": "kn1-2",
+   "q": "It’s a ___ of time to argue about it.",
+   "opts": [
+    "loss",
+    "waste",
+    "lack",
+    "spending"
+   ],
+   "a": 1,
+   "why": "a waste of time = strata času.",
+   "ref": "M2.1"
+  },
+  {
+   "id": "kn1-3",
+   "q": "She has a great sense of ___ – she laughs at all my jokes.",
+   "opts": [
+    "fun",
+    "joke",
+    "humour",
+    "laughter"
+   ],
+   "a": 2,
+   "why": "a sense of humour = zmysel pre humor.",
+   "ref": "M2.1"
+  },
+  {
+   "id": "kn1-4",
+   "q": "Please make a ___ of the new words in your notebook.",
+   "opts": [
+    "note",
+    "notice",
+    "sign",
+    "mark"
+   ],
+   "a": 0,
+   "why": "make a note of = zapísať si. notice = oznam, sign = znak, mark = známka.",
+   "ref": "M2.1"
+  },
+  {
+   "id": "kn1-5",
+   "q": "I have a strange ___ that something bad is going to happen.",
+   "opts": [
+    "emotion",
+    "mood",
+    "feeling",
+    "touch"
+   ],
+   "a": 2,
+   "why": "have a feeling that = mať pocit, že. emotion = emócia, mood = nálada.",
+   "ref": "M2.1"
+  }
+ ],
+ "uroven2": [
+  {
+   "id": "kn2-31",
+   "q": "The Olympic Games brought the world’s finest competitors and thousands of ___ to venues across the city and beyond.",
+   "opts": [
+    "viewers",
+    "spectators",
+    "observers",
+    "watchers"
+   ],
+   "a": 1,
+   "why": "thousands of spectators = tisíce divákov (šport, olympiáda). viewers = televízni diváci, observers = pozorovatelia, watchers sa takto nepoužíva.",
+   "ref": "M2.2",
+   "zdroj": "NÚCEM 2026, úloha 21"
+  },
+  {
+   "id": "kn2-32",
+   "q": "While huge crowds gather at the nearby Louvre, you can admire exhibits featuring more than 170,000 ___ including coins, vintage machinery, medals and sculpture.",
+   "opts": [
+    "subjects",
+    "objects",
+    "devices",
+    "substances"
+   ],
+   "a": 1,
+   "why": "exhibits featuring 170,000 objects = predmety (mince, stroje, medaily). subjects = školské predmety, témy, devices = zariadenia, substances = látky.",
+   "ref": "M2.2",
+   "zdroj": "NÚCEM 2026, úloha 29"
+  },
+  {
+   "id": "kn2-33",
+   "q": "The city can be seen from a different perspective by touring it in an electric boat hired from Marin D’Eau Douce, picking up the ___ at the Bassin de la Villette, and float around in the sunshine for an hour, a half day or even take a six-hour cruise along 40 km of city waterways.",
+   "opts": [
+    "rental",
+    "lease",
+    "hiring",
+    "booking"
+   ],
+   "a": 0,
+   "why": "picking up the rental = vyzdvihnúť si prenajatú loďku (rental = požičaná vec). lease = nájomná zmluva, hiring = najímanie, booking = rezervácia.",
+   "ref": "M2.2",
+   "zdroj": "NÚCEM 2026, úloha 37"
+  },
+  {
+   "id": "kn2-34",
+   "q": "She finally stepped up to the role of director of UK negotiation training, running courses at Hendon, including training airline personnel on how to react to a plane ___.",
+   "opts": [
+    "robbing",
+    "hijacking",
+    "burgling",
+    "kidnapping"
+   ],
+   "a": 1,
+   "why": "a plane hijacking = únos lietadla. kidnapping = únos osoby, robbing = lúpež, burgling = vlámanie.",
+   "ref": "M2.2",
+   "zdroj": "NÚCEM 2025, úloha 38"
+  },
+  {
+   "id": "kn2-35",
+   "q": "The perfect spud should be of an almost powdery ___, with flesh that melts away when you add the essential topping – a big dollop of Irish butter produced from the rich milk of grass-fed cows.",
+   "opts": [
+    "medium",
+    "consistency",
+    "ingredient",
+    "substance"
+   ],
+   "a": 1,
+   "why": "of an almost powdery consistency = skoro práškovej konzistencie. medium = prostredie, ingredient = prísada, substance = látka.",
+   "ref": "M2.2",
+   "zdroj": "NÚCEM 2023, úloha 21"
+  },
+  {
+   "id": "kn2-36",
+   "q": "It draws visitors from all over, not least because Wexford Festival Opera has built its reputation on introducing ___ to rare and often forgotten master-pieces from the operatic repertoire.",
+   "opts": [
+    "viewers",
+    "spectators",
+    "audiences",
+    "beholders"
+   ],
+   "a": 2,
+   "why": "introducing audiences to masterpieces = predstavovať publiku diela (opera). spectators pri športe, viewers pri TV, beholders = pozorovatelia (knižne).",
+   "ref": "M2.2",
+   "zdroj": "NÚCEM 2023, úloha 35"
+  },
+  {
+   "id": "kn2-37",
+   "q": "The Milk River area was also the ___ of an early camp set up by the North-West Mounted Police (NWMP) to control the nearby border with the US.",
+   "opts": [
+    "side",
+    "site",
+    "sight",
+    "sigh"
+   ],
+   "a": 1,
+   "why": "the site of an early camp = miesto tábora. sight = pohľad, side = strana, sigh = vzdych.",
+   "ref": "M2.2",
+   "zdroj": "NÚCEM 2019, úloha 28"
+  },
+  {
+   "id": "kn2-38",
+   "q": "When Canada purchased the Northwest Territories in 1870 – including the regions that are now Alberta and Saskatchewan – it was clear that this beautiful but remote ___ needed some governance.",
+   "opts": [
+    "earth",
+    "soil",
+    "ground",
+    "land"
+   ],
+   "a": 3,
+   "why": "this remote land = táto odľahlá krajina (územie). earth = Zem, zemina, soil = pôda, ground = zem pod nohami.",
+   "ref": "M2.2",
+   "zdroj": "NÚCEM 2019, úloha 32"
+  },
+  {
+   "id": "kn2-39",
+   "q": "The frontier men who came here to hunt and trade whisky were loud and often violent, changing the First Nations’ lifestyles with alcohol and more aggressive hunting methods. ___ were high in the summer of 1873.",
+   "opts": [
+    "Pressures",
+    "Tensions",
+    "Strikes",
+    "Attacks"
+   ],
+   "a": 1,
+   "why": "Tensions were high = napätie bolo veľké. pressures = tlaky, strikes = štrajky, attacks = útoky.",
+   "ref": "M2.2",
+   "zdroj": "NÚCEM 2019, úloha 33"
+  },
+  {
+   "id": "kn2-40",
+   "q": "To ensure that you’re packing the right clothes, ___, and other essentials in your travel bag, it helps to have an idea of what Santa Monica locals wear.",
+   "opts": [
+    "appliances",
+    "accessories",
+    "supplements",
+    "decorations"
+   ],
+   "a": 1,
+   "why": "clothes, accessories = oblečenie a doplnky. appliances = spotrebiče, supplements = doplnky výživy, decorations = ozdoby.",
+   "ref": "M2.2",
+   "zdroj": "NÚCEM 2018, úloha 22"
+  },
+  {
+   "id": "kn2-41",
+   "q": "Pack a smaller purse or day bag to carry your ___.",
+   "opts": [
+    "belongings",
+    "earnings",
+    "wages",
+    "properties"
+   ],
+   "a": 0,
+   "why": "carry your belongings = nosiť svoje osobné veci. earnings, wages = zárobky, mzda, properties = nehnuteľnosti.",
+   "ref": "M2.2",
+   "zdroj": "NÚCEM 2018, úloha 35"
+  },
+  {
+   "id": "kn2-42",
+   "q": "On that particular day I was very excited to be visiting Newbury Berkshire, England (and it’ll be a long time before you hear somebody say that again), scene of some historically significant Civil War ___ back in the 1600s.",
+   "opts": [
+    "accidents",
+    "affairs",
+    "performances",
+    "events"
+   ],
+   "a": 3,
+   "why": "Civil War events = udalosti občianskej vojny. accidents = nehody, affairs = záležitosti, performances = vystúpenia.",
+   "ref": "M2.2",
+   "zdroj": "NÚCEM 2016, úloha 26"
+  },
+  {
+   "id": "kn2-43",
+   "q": "However, one of the many huge ___ remains how the bluestone from Wales travelled 190 miles to the heart of south-west England.",
+   "opts": [
+    "puzzles",
+    "crosswords",
+    "jigsaws",
+    "mazes"
+   ],
+   "a": 0,
+   "why": "one of the huge puzzles remains = jedna z veľkých záhad zostáva. crosswords = krížovky, jigsaws = skladačky, mazes = bludiská.",
+   "ref": "M2.2",
+   "zdroj": "NÚCEM 2015, úloha 24"
+  },
+  {
+   "id": "kn2-44",
+   "q": "When Toby went to daycare in England there was one teacher for every five pupils, but over there the ___ is one to 15.",
+   "opts": [
+    "ration",
+    "measure",
+    "ratio",
+    "division"
+   ],
+   "a": 2,
+   "why": "the ratio is one to 15 = pomer je 1 : 15. ration = prídel, measure = miera, division = delenie.",
+   "ref": "M2.2",
+   "zdroj": "NÚCEM 2013, úloha 33"
+  },
+  {
+   "id": "kn2-45",
+   "q": "Frank Baum’s Dorothy was swept into Oz by a cyclone, their ___ in Coraline discovers a passageway behind a bricked-up door in her strange new house, one that leads to a seemingly perfect Other World.",
+   "opts": [
+    "partner",
+    "peer",
+    "acquaintance",
+    "opponent"
+   ],
+   "a": 1,
+   "why": "their peer = ich rovesníčka (postava rovnakého typu). partner = partner, acquaintance = známy, opponent = súper.",
+   "ref": "M2.2",
+   "zdroj": "NÚCEM 2012, úloha 24"
+  },
+  {
+   "id": "kn2-46",
+   "q": "Coraline, who wears nine hand-sewn outfits during the course of the film, displays distinctive style, a totally original look with massive ___.",
+   "opts": [
+    "challenge",
+    "appearance",
+    "appeal",
+    "reflection"
+   ],
+   "a": 2,
+   "why": "a look with massive appeal = vzhľad, ktorý veľmi priťahuje. challenge = výzva, appearance = vzhľad, reflection = odraz.",
+   "ref": "M2.2",
+   "zdroj": "NÚCEM 2012, úloha 37"
+  },
+  {
+   "id": "kn2-47",
+   "q": "The Slovak teenager's confident 6-3 6-4 ___ in Indian Wells confirmed the promise she has shown since joining the tour full- time in 2002.",
+   "opts": [
+    "victory",
+    "winner",
+    "gainer",
+    "success"
+   ],
+   "a": 0,
+   "why": "a 6-3 6-4 victory = víťazstvo (konkrétny zápas). winner = víťaz, success = úspech (všeobecne), gainer nedáva zmysel.",
+   "ref": "M2.2",
+   "zdroj": "NÚCEM 2011, úloha 24"
+  },
+  {
+   "id": "kn2-48",
+   "q": "A contemporary of Kim Clijsters, Jelena Dokic and Elena Dementieva, she has taken longer to mature than her ___.",
+   "opts": [
+    "strugglers",
+    "opposites",
+    "fighters",
+    "rivals"
+   ],
+   "a": 3,
+   "why": "longer to mature than her rivals = ako jej súperky. strugglers, fighters = bojovníci, opposites = protiklady.",
+   "ref": "M2.2",
+   "zdroj": "NÚCEM 2011, úloha 34"
+  },
+  {
+   "id": "kn2-49",
+   "q": "The Namib and Atacama deserts were created by this ___.",
+   "opts": [
+    "issue",
+    "matter",
+    "event",
+    "phenomenon"
+   ],
+   "a": 3,
+   "why": "created by this phenomenon = vytvorené týmto javom. issue = problém, otázka, matter = záležitosť, event = udalosť.",
+   "ref": "M2.2",
+   "zdroj": "NÚCEM 2010, úloha 27"
+  },
+  {
+   "id": "kn2-50",
+   "q": "It’s been a long, and often difficult ___, but they’ve exceeded even their own expectations and are now successful business partners with their own fashion company.",
+   "opts": [
+    "way",
+    "trip",
+    "route",
+    "journey"
+   ],
+   "a": 3,
+   "why": "a long, and often difficult journey = dlhá a často ťažká cesta (životná). trip = výlet, route = trasa, way = smer, spôsob.",
+   "ref": "M2.2",
+   "zdroj": "NÚCEM 2009, úloha 22"
+  },
+  {
+   "id": "kn2-51",
+   "q": "‘Funny Ann was her ___ for me,’ she explains.",
+   "opts": [
+    "maiden name",
+    "nickname",
+    "surname",
+    "pen name"
+   ],
+   "a": 1,
+   "why": "her nickname for me = prezývka. maiden name = rodné priezvisko, surname = priezvisko, pen name = pseudonym.",
+   "ref": "M2.2",
+   "zdroj": "NÚCEM 2009, úloha 24"
+  },
+  {
+   "id": "kn2-52",
+   "q": "The question was simple: ‘I want to create my own ___.",
+   "opts": [
+    "mark",
+    "trade",
+    "made",
+    "label"
+   ],
+   "a": 3,
+   "why": "create my own label = vlastnú značku (oblečenia). mark = znak, trade = obchod, made nedáva zmysel.",
+   "ref": "M2.2",
+   "zdroj": "NÚCEM 2009, úloha 39"
+  },
+  {
+   "id": "kn2-1",
+   "q": "Our ___ to Rome took only two hours.",
+   "opts": [
+    "flight",
+    "travel",
+    "voyage",
+    "way"
+   ],
+   "a": 0,
+   "why": "flight = let. travel je sloveso alebo cestovanie všeobecne (nie our travel took), voyage = plavba.",
+   "ref": "M2.2"
+  },
+  {
+   "id": "kn2-2",
+   "q": "The ___ were shouting loudly during the football match.",
+   "opts": [
+    "audience",
+    "spectators",
+    "viewers",
+    "listeners"
+   ],
+   "a": 1,
+   "why": "Diváci pri športe = spectators. audience = publikum v divadle, viewers = TV diváci.",
+   "ref": "M2.2"
+  },
+  {
+   "id": "kn2-3",
+   "q": "The new museum was built on the ___ of an old castle.",
+   "opts": [
+    "sight",
+    "side",
+    "site",
+    "seat"
+   ],
+   "a": 2,
+   "why": "site = miesto (stavby). sight = pohľad, side = strana.",
+   "ref": "M2.2"
+  },
+  {
+   "id": "kn2-4",
+   "q": "She works in a factory and her ___ are quite low.",
+   "opts": [
+    "salary",
+    "wages",
+    "profits",
+    "prize"
+   ],
+   "a": 1,
+   "why": "wages = mzda (množné číslo, sloveso are). salary je jednotné, profits = zisk firmy.",
+   "ref": "M2.2"
+  },
+  {
+   "id": "kn2-5",
+   "q": "The ___ between Bratislava and Vienna is about 60 kilometres.",
+   "opts": [
+    "length",
+    "distance",
+    "way",
+    "space"
+   ],
+   "a": 1,
+   "why": "distance = vzdialenosť. length = dĺžka (predmetu), space = priestor.",
+   "ref": "M2.2"
+  }
+ ],
+ "uroven3": [
+  {
+   "id": "kn3-a",
+   "typ": "abcd",
+   "nazov": "Text A · výber zo 4 možností",
+   "pokyn": "Úryvky z maturitných testov a jeden vymyslený odsek. Pre každú medzeru (1–15) vyber jednu správnu možnosť A, B, C alebo D.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2024",
+     "nazov": "NÚCEM 2024 · Cillian Murphy",
+     "text": "Cillian did not start appearing on screen until he was 25, but he was no {1} to fame before then. Despite his fame and positive reviews, he is a man who enjoys a private life and prefers to stay out of the {2}. Since making his acting {3}, he’s played an apocalypse survivor, a comic anti- hero, etc. … It was also a sleeper hit in the USA, putting Cillian in front of worldwide {4} for the first time."
+    },
+    {
+     "zdroj": "NÚCEM 2022",
+     "nazov": "NÚCEM 2022 · Happy Returns after Surprise Delivery",
+     "text": "Jean could not understand how she had ended up so out of pocket and when her {5} to get a refund failed she decided to turn to Crusader for help. … I also called the helpline but there has been no {6}. I’ve been so worried,’ she says. ‘It was a good job that there was enough money in my account or I would have faced overdraft charges.’ A delay of this length for a {7} of this size appeared very strange, however, if this was just a case of mistaken details. And that {8} has proved correct because while {9} still surrounds what actually went on, it looks most likely crime was at the bottom of this {10}, increasing the confusion. After we asked Amazon to investigate, Jean’s payment was returned, much to her {11} and she also received a compensatory gift as a goodwill gesture from the company for the problems she encountered while trying to get a {12}."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "Last year my cousin got a {13} in a hotel in Austria. The {14} was good, but she missed her family. Now she is back home and looking for a new {15}."
+    }
+   ],
+   "text": "Cillian did not start appearing on screen until he was 25, but he was no {1} to fame before then. Despite his fame and positive reviews, he is a man who enjoys a private life and prefers to stay out of the {2}. Since making his acting {3}, he’s played an apocalypse survivor, a comic anti- hero, etc. … It was also a sleeper hit in the USA, putting Cillian in front of worldwide {4} for the first time. Jean could not understand how she had ended up so out of pocket and when her {5} to get a refund failed she decided to turn to Crusader for help. … I also called the helpline but there has been no {6}. I’ve been so worried,’ she says. ‘It was a good job that there was enough money in my account or I would have faced overdraft charges.’ A delay of this length for a {7} of this size appeared very strange, however, if this was just a case of mistaken details. And that {8} has proved correct because while {9} still surrounds what actually went on, it looks most likely crime was at the bottom of this {10}, increasing the confusion. After we asked Amazon to investigate, Jean’s payment was returned, much to her {11} and she also received a compensatory gift as a goodwill gesture from the company for the problems she encountered while trying to get a {12}. Last year my cousin got a {13} in a hotel in Austria. The {14} was good, but she missed her family. Now she is back home and looking for a new {15}.",
+   "items": [
+    {
+     "n": 1,
+     "opts": [
+      "foreigner",
+      "familiar",
+      "anonym",
+      "stranger"
+     ],
+     "a": 3,
+     "why": "be no stranger to fame = sláva mu nebola cudzia. foreigner = cudzinec z inej krajiny, familiar je prídavné meno, anonym nedáva zmysel.",
+     "ref": "M2.1",
+     "zdroj": "NÚCEM 2024, úloha 22"
+    },
+    {
+     "n": 2,
+     "opts": [
+      "rumours",
+      "prints",
+      "papers",
+      "gossips"
+     ],
+     "a": 2,
+     "why": "stay out of the papers = vyhýbať sa novinám (bulváru). rumours, gossips = klebety, prints = výtlačky.",
+     "ref": "M2.1",
+     "zdroj": "NÚCEM 2024, úloha 23"
+    },
+    {
+     "n": 3,
+     "opts": [
+      "breakdown",
+      "breakthrough",
+      "breakup",
+      "breakout"
+     ],
+     "a": 1,
+     "why": "make an acting breakthrough = presadiť sa ako herec (prelom). breakdown = porucha, zrútenie, breakup = rozchod, breakout = útek.",
+     "ref": "M2.1",
+     "zdroj": "NÚCEM 2024, úloha 24"
+    },
+    {
+     "n": 4,
+     "opts": [
+      "audiences",
+      "observers",
+      "spectators",
+      "watchers"
+     ],
+     "a": 0,
+     "why": "worldwide audiences = publikum na celom svete (film). spectators = diváci pri športe, observers = pozorovatelia, watchers sa takto nepoužíva.",
+     "ref": "M2.2",
+     "zdroj": "NÚCEM 2024, úloha 36"
+    },
+    {
+     "n": 5,
+     "opts": [
+      "efforts",
+      "intensions",
+      "plans",
+      "purposes"
+     ],
+     "a": 0,
+     "why": "her efforts to get a refund failed = jej snaha získať peniaze späť zlyhala. intensions je chybný tvar (intentions = úmysly), plans = plány, purposes = účely.",
+     "ref": "M2.2",
+     "zdroj": "NÚCEM 2022, úloha 22"
+    },
+    {
+     "n": 6,
+     "opts": [
+      "fee",
+      "refund",
+      "order",
+      "supply"
+     ],
+     "a": 1,
+     "why": "there has been no refund = peniaze mi nevrátili. fee = poplatok, order = objednávka, supply = dodávka.",
+     "ref": "M2.2",
+     "zdroj": "NÚCEM 2022, úloha 26"
+    },
+    {
+     "n": 7,
+     "opts": [
+      "sum",
+      "load",
+      "cost",
+      "charge"
+     ],
+     "a": 0,
+     "why": "a sum of this size = suma takejto výšky. load = náklad, cost = cena, náklady, charge = poplatok.",
+     "ref": "M2.2",
+     "zdroj": "NÚCEM 2022, úloha 28"
+    },
+    {
+     "n": 8,
+     "opts": [
+      "argument",
+      "guilt",
+      "suspicion",
+      "accusation"
+     ],
+     "a": 2,
+     "why": "that suspicion has proved correct = to podozrenie sa potvrdilo. argument = hádka, argument, guilt = vina, accusation = obvinenie.",
+     "ref": "M2.2",
+     "zdroj": "NÚCEM 2022, úloha 30"
+    },
+    {
+     "n": 9,
+     "opts": [
+      "secret",
+      "miracle",
+      "puzzle",
+      "mystery"
+     ],
+     "a": 3,
+     "why": "mystery still surrounds = stále je to záhada. secret = tajomstvo, miracle = zázrak, puzzle = hlavolam (mystery surrounds je ustálené).",
+     "ref": "M2.2",
+     "zdroj": "NÚCEM 2022, úloha 31"
+    },
+    {
+     "n": 10,
+     "opts": [
+      "result",
+      "case",
+      "cause",
+      "interest"
+     ],
+     "a": 1,
+     "why": "at the bottom of this case = za týmto prípadom. result = výsledok, cause = príčina, interest = záujem.",
+     "ref": "M2.1",
+     "zdroj": "NÚCEM 2022, úloha 32"
+    },
+    {
+     "n": 11,
+     "opts": [
+      "relief",
+      "revenge",
+      "reward",
+      "result"
+     ],
+     "a": 0,
+     "why": "much to her relief = na jej veľkú úľavu. revenge = pomsta, reward = odmena, result = výsledok.",
+     "ref": "M2.1",
+     "zdroj": "NÚCEM 2022, úloha 34"
+    },
+    {
+     "n": 12,
+     "opts": [
+      "verdict",
+      "sentence",
+      "resolution",
+      "judgement"
+     ],
+     "a": 2,
+     "why": "get a resolution = dosiahnuť vyriešenie (sťažnosti). verdict, sentence, judgement = rozsudok (na súde).",
+     "ref": "M2.2",
+     "zdroj": "NÚCEM 2022, úloha 36"
+    },
+    {
+     "n": 13,
+     "opts": [
+      "job",
+      "work",
+      "career",
+      "labour"
+     ],
+     "a": 0,
+     "why": "get a job = dostať prácu (miesto). work je nepočítateľné (nie a work).",
+     "ref": "M2.2"
+    },
+    {
+     "n": 14,
+     "opts": [
+      "payment",
+      "pay",
+      "profit",
+      "prize"
+     ],
+     "a": 1,
+     "why": "the pay was good = plat bol dobrý. profit = zisk firmy, prize = cena v súťaži.",
+     "ref": "M2.2"
+    },
+    {
+     "n": 15,
+     "opts": [
+      "appeal",
+      "request",
+      "challenge",
+      "advantage"
+     ],
+     "a": 2,
+     "why": "look for a new challenge = hľadať novú výzvu.",
+     "ref": "M2.1"
+    }
+   ]
+  },
+  {
+   "id": "kn3-b",
+   "typ": "abcd",
+   "nazov": "Text B · výber zo 4 možností",
+   "pokyn": "Úryvky z maturitných testov a jeden vymyslený odsek. Pre každú medzeru (1–17) vyber jednu správnu možnosť A, B, C alebo D.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2017",
+     "nazov": "NÚCEM 2017 · It’s Never Too Late to Make a Go of It",
+     "text": "It got her thinking: could she make a {1} out of this? … Donna asked some of her mum friends on Facebook if they’d be interested in trying out her recipes with their kids and the {2} was really positive. They arranged a/an {3} with 70 children in their hometown of Brentwood. They spent £375 on {4} (meat from the butcher and vegetables from a local farm shop) and extras (including two giant saucepans), and cooked up a storm in her kitchen. Then they delivered the meals with a {5} questionnaire. It was a huge success, and {6} started pouring in. They named their company Nanna Kay’s and reinvested all the {7} back into the business."
+    },
+    {
+     "zdroj": "NÚCEM 2014",
+     "nazov": "NÚCEM 2014 · From Home to Market",
+     "text": "These Icelandic sheep have two types of fleece – an outer, weatherproof and water-repellent {8} and a soft, warm fleece close to the skin. … In 1977, a group of women formed The Handknitting Association of Iceland, establishing standards and {9} for the production that was – and still is, an important supplement to many family {10}. … Every item has that sense of {11} that only handmade items carry. The world of knitting has changed dramatically since the association began. A few decades ago, the designs took the form of the ‘lopapeysa’ or sweater, with its distinctively shaped {12}, which has become so popular worldwide. Nowadays numerous young Icelandic designers have also turned their attention to wool as a {13} of choice for their fashion designs, resulting in new products, styles and colours. Today there is a wide range of items in sizes to fit everyone from a farmer to a pretty fashion model or a newborn baby. The store is a centre for selling the finished products as well as for supplying the wool and all the {14} required to make woollen items."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "On our way home from the trip, our bus had a {15} and we had to wait for two hours. When we finally arrived, my mum gave a sigh of {16}. It was quite an {17}!"
+    }
+   ],
+   "text": "It got her thinking: could she make a {1} out of this? … Donna asked some of her mum friends on Facebook if they’d be interested in trying out her recipes with their kids and the {2} was really positive. They arranged a/an {3} with 70 children in their hometown of Brentwood. They spent £375 on {4} (meat from the butcher and vegetables from a local farm shop) and extras (including two giant saucepans), and cooked up a storm in her kitchen. Then they delivered the meals with a {5} questionnaire. It was a huge success, and {6} started pouring in. They named their company Nanna Kay’s and reinvested all the {7} back into the business. These Icelandic sheep have two types of fleece – an outer, weatherproof and water-repellent {8} and a soft, warm fleece close to the skin. … In 1977, a group of women formed The Handknitting Association of Iceland, establishing standards and {9} for the production that was – and still is, an important supplement to many family {10}. … Every item has that sense of {11} that only handmade items carry. The world of knitting has changed dramatically since the association began. A few decades ago, the designs took the form of the ‘lopapeysa’ or sweater, with its distinctively shaped {12}, which has become so popular worldwide. Nowadays numerous young Icelandic designers have also turned their attention to wool as a {13} of choice for their fashion designs, resulting in new products, styles and colours. Today there is a wide range of items in sizes to fit everyone from a farmer to a pretty fashion model or a newborn baby. The store is a centre for selling the finished products as well as for supplying the wool and all the {14} required to make woollen items. On our way home from the trip, our bus had a {15} and we had to wait for two hours. When we finally arrived, my mum gave a sigh of {16}. It was quite an {17}!",
+   "items": [
+    {
+     "n": 1,
+     "opts": [
+      "job",
+      "position",
+      "career",
+      "work"
+     ],
+     "a": 2,
+     "why": "make a career out of this = urobiť si z toho kariéru. job = pracovné miesto, position = pozícia, work je nepočítateľné (nie a work).",
+     "ref": "M2.1",
+     "zdroj": "NÚCEM 2017, úloha 25"
+    },
+    {
+     "n": 2,
+     "opts": [
+      "impact",
+      "appeal",
+      "response",
+      "challenge"
+     ],
+     "a": 2,
+     "why": "the response was really positive = reakcia bola veľmi pozitívna. impact = dopad, appeal = príťažlivosť, challenge = výzva.",
+     "ref": "M2.2",
+     "zdroj": "NÚCEM 2017, úloha 28"
+    },
+    {
+     "n": 3,
+     "opts": [
+      "attempt",
+      "effort",
+      "competition",
+      "trial"
+     ],
+     "a": 3,
+     "why": "arrange a trial = zorganizovať skúšku (test na deťoch). attempt = pokus (o niečo), effort = úsilie, competition = súťaž.",
+     "ref": "M2.2",
+     "zdroj": "NÚCEM 2017, úloha 29"
+    },
+    {
+     "n": 4,
+     "opts": [
+      "ingredients",
+      "flavours",
+      "fundamentals",
+      "elements"
+     ],
+     "a": 0,
+     "why": "spent £375 on ingredients = prísady na varenie (mäso, zelenina). flavours = chute, fundamentals = základy, elements = prvky.",
+     "ref": "M2.2",
+     "zdroj": "NÚCEM 2017, úloha 30"
+    },
+    {
+     "n": 5,
+     "opts": [
+      "cutback",
+      "drawback",
+      "feedback",
+      "hatchback"
+     ],
+     "a": 2,
+     "why": "a feedback questionnaire = dotazník na spätnú väzbu. cutback = škrt, drawback = nevýhoda, hatchback = typ auta.",
+     "ref": "M2.1",
+     "zdroj": "NÚCEM 2017, úloha 31"
+    },
+    {
+     "n": 6,
+     "opts": [
+      "commissions",
+      "orders",
+      "subscriptions",
+      "supplies"
+     ],
+     "a": 1,
+     "why": "orders started pouring in = objednávky sa začali hrnúť. commissions = provízie, subscriptions = predplatné, supplies = zásoby.",
+     "ref": "M2.1",
+     "zdroj": "NÚCEM 2017, úloha 32"
+    },
+    {
+     "n": 7,
+     "opts": [
+      "allowances",
+      "benefits",
+      "bonuses",
+      "profits"
+     ],
+     "a": 3,
+     "why": "reinvested all the profits = všetok zisk znova investovali. allowances = príspevky, benefits = výhody, dávky, bonuses = prémie.",
+     "ref": "M2.2",
+     "zdroj": "NÚCEM 2017, úloha 33"
+    },
+    {
+     "n": 8,
+     "opts": [
+      "skin",
+      "cover",
+      "surface",
+      "layer"
+     ],
+     "a": 3,
+     "why": "an outer, weatherproof layer = vonkajšia vrstva. skin = koža, cover = obal, surface = povrch.",
+     "ref": "M2.2",
+     "zdroj": "NÚCEM 2014, úloha 23"
+    },
+    {
+     "n": 9,
+     "opts": [
+      "orders",
+      "laws",
+      "guidelines",
+      "limitations"
+     ],
+     "a": 2,
+     "why": "standards and guidelines = normy a pravidlá. orders = príkazy, laws = zákony (ženy ich nevydávajú), limitations = obmedzenia.",
+     "ref": "M2.2",
+     "zdroj": "NÚCEM 2014, úloha 25"
+    },
+    {
+     "n": 10,
+     "opts": [
+      "benefits",
+      "bonuses",
+      "salaries",
+      "incomes"
+     ],
+     "a": 3,
+     "why": "a supplement to family incomes = príspevok k príjmom rodín. benefits = dávky, bonuses = prémie, salaries = platy zamestnancov.",
+     "ref": "M2.2",
+     "zdroj": "NÚCEM 2014, úloha 26"
+    },
+    {
+     "n": 11,
+     "opts": [
+      "individuality",
+      "prosperity",
+      "strangeness",
+      "oddness"
+     ],
+     "a": 0,
+     "why": "a sense of individuality = pocit jedinečnosti (ručná práca). prosperity = blahobyt, strangeness, oddness = zvláštnosť.",
+     "ref": "M2.2",
+     "zdroj": "NÚCEM 2014, úloha 31"
+    },
+    {
+     "n": 12,
+     "opts": [
+      "sample",
+      "pattern",
+      "structure",
+      "example"
+     ],
+     "a": 1,
+     "why": "its distinctively shaped pattern = vzor (na svetri). sample = vzorka, structure = štruktúra, example = príklad.",
+     "ref": "M2.2",
+     "zdroj": "NÚCEM 2014, úloha 33"
+    },
+    {
+     "n": 13,
+     "opts": [
+      "tool",
+      "part",
+      "medium",
+      "means"
+     ],
+     "a": 2,
+     "why": "a medium of choice = obľúbený materiál (prostriedok). tool = nástroj, part = časť, means = spôsob.",
+     "ref": "M2.1",
+     "zdroj": "NÚCEM 2014, úloha 34"
+    },
+    {
+     "n": 14,
+     "opts": [
+      "accessories",
+      "attributes",
+      "attachments",
+      "additions"
+     ],
+     "a": 0,
+     "why": "all the accessories required to make = všetky pomôcky, doplnky. attributes = vlastnosti, attachments = prílohy, additions = prídavky.",
+     "ref": "M2.2",
+     "zdroj": "NÚCEM 2014, úloha 38"
+    },
+    {
+     "n": 15,
+     "opts": [
+      "breakthrough",
+      "breakdown",
+      "breakup",
+      "breakout"
+     ],
+     "a": 1,
+     "why": "the bus had a breakdown = autobus sa pokazil. breakthrough = prelom.",
+     "ref": "M2.1"
+    },
+    {
+     "n": 16,
+     "opts": [
+      "relief",
+      "rest",
+      "release",
+      "reward"
+     ],
+     "a": 0,
+     "why": "a sigh of relief = vzdych úľavy.",
+     "ref": "M2.1"
+    },
+    {
+     "n": 17,
+     "opts": [
+      "experiment",
+      "expertise",
+      "experience",
+      "expert"
+     ],
+     "a": 2,
+     "why": "quite an experience = celkom zážitok. experiment = pokus, expertise = odbornosť.",
+     "ref": "M2.2"
+    }
+   ]
+  }
+ ],
+ "realne": {
+  "urovne": {
+   "u1": [
+    21,
+    26
+   ],
+   "u2": [
+    22,
+    27
+   ],
+   "u3a": [
+    12,
+    15
+   ],
+   "u3b": [
+    14,
+    17
+   ]
+  },
+  "spolu": [
+   69,
+   85
+  ],
+  "unikatne_realne": 69
+ }
+}

@@ -1,0 +1,1727 @@
+{
+ "id": "kolslovesa",
+ "prefix": "kv",
+ "nazov": "Kolokácie 1 – slovesá",
+ "cast": 2,
+ "cislo": 1,
+ "zdroj": "Mimo poznámok – vysvetlenia pripravila appka, úlohy z maturitných testov 2009–2026 (odpovede podľa oficiálnych kľúčov)",
+ "mimo_poznamok": true,
+ "urovne_nazvy": {
+  "1": "1 · Výber – spojenia",
+  "2": "2 · Výber – podobné slová",
+  "3a": "3A · Text z testu A–D",
+  "3b": "3B · Text z testu A–D"
+ },
+ "podkapitoly": {
+  "M1.1": "Sloveso + podstatné meno (pevné spojenia)",
+  "M1.2": "Sloveso + predložka",
+  "M1.3": "Podobné slovesá (rozdiel vo význame)"
+ },
+ "teoria": {
+  "nadpis": "Slovesá v kolokáciách na jednu obrazovku",
+  "uvod": "Postup: 1. prečítaj celú vetu, nie len medzeru. 2. pozri, čo ide za medzerou: predmet (a crime, the deal), predložka (with, to, in) alebo nič. 3. vyber sloveso, ktoré s tým tvorí ustálené spojenie. Klikni na riadok a zobrazí sa vysvetlenie s príkladmi.",
+  "stlpce": [
+   "Skupina",
+   "Spojenia z testov",
+   "Pozor",
+   "Kde"
+  ],
+  "akcent": 0,
+  "riadky": [
+   [
+    "sloveso + podstatné meno",
+    "commit a crime · launch a company · shoot a film · host a festival · draw visitors · decline a deal · award a medal · handle complaints · encounter problems · reach new heights · join a group / a society / the tour · stock goods · display style · contest a final · abandon a vehicle · purchase land",
+    "nie make a crime, nie set a company (set up)",
+    "časť 2 · 1.1"
+   ],
+   [
+    "sloveso + predložka",
+    "cope with · struggle with · switch to · result in · lead to · be derived from · be dedicated to · enrol on a course · improve on · appear to (zdať sa) · go on (toast) · be marked on a map",
+    "predložka za medzerou rozhoduje: deals with, ale handles bez with",
+    "časť 2 · 1.2"
+   ],
+   [
+    "rise / raise / arise",
+    "rise (rose, risen) = stúpať, bez predmetu: hot air rising · raise (raised) = zdvihnúť niečo: raised her ranking · arise = vzniknúť (problém)",
+    "raise má vždy predmet",
+    "časť 2 · 1.3"
+   ],
+   [
+    "rent / borrow / lend",
+    "rent = prenajať si za peniaze (rent a wetsuit from a shop) · borrow = požičať si · lend = požičať niekomu",
+    "borrow FROM, lend TO",
+    "časť 2 · 1.3"
+   ],
+   [
+    "fit / suit / match / go",
+    "fit = sedí veľkosťou, zapadnúť (sizes to fit everyone, didn’t fit in) · suit = pristať · match = ladiť k sebe · go on / with = hodiť sa k (jedlu)",
+    "",
+    "časť 2 · 1.3"
+   ],
+   [
+    "reach / achieve / obtain / get",
+    "reach = dôjsť, dostať sa (reach the sea, the final, me, new heights) · achieve = dosiahnuť cieľ · obtain = získať · get to = dostať sa",
+    "reach bez predložky",
+    "časť 2 · 1.3"
+   ],
+   [
+    "join / enter / take part / attend",
+    "join = pridať sa, stať sa členom · enter = vstúpiť (do miestnosti) · take part in = zúčastniť sa · attend = navštevovať",
+    "take part potrebuje in",
+    "časť 2 · 1.3"
+   ],
+   [
+    "ďalšie dvojice",
+    "spot (zbadať) × stare / gaze / glance at (pozerať) · miss (chýba mi) × lose (stratiť) · settle (usadiť sa) × stay (zostať) · remain (zostáva) · conclude (dospieť k záveru) × finish · accept (uznať) × approve (schváliť) · matter (záležať) × concern (týkať sa) · require (vyžadovať) × need · release (uvoľniť) × reveal (odhaliť)",
+    "",
+    "časť 2 · 1.3"
+   ]
+  ],
+  "detaily": [
+   [
+    {
+     "h": "Prečo sa to nedá preložiť doslova",
+     "t": "Kolokácia je spojenie, ktoré Angličan povie automaticky. Po slovensky „spáchať zločin“, ale anglicky commit, nie make ani do. Tieto spojenia sa treba naučiť ako celok.",
+     "ex": [
+      "commit a crime (spáchať zločin) · ✗ make a crime",
+      "launch a company (založiť, spustiť firmu) · set up a company · ✗ set a company",
+      "shoot a film (natočiť film) · host a festival (usporiadať festival)"
+     ]
+    },
+    {
+     "h": "Ako na to v teste",
+     "t": "Pri úlohe A–D si najprv povedz, ktoré sloveso sa s tým podstatným menom spája. Ostatné možnosti často znamenajú to isté po slovensky, ale v angličtine s týmto slovom nejdú.",
+     "ex": [
+      "handle complaints (vybavovať sťažnosti)",
+      "encounter problems (stretnúť sa s problémami)",
+      "award a medal (udeliť medailu)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Predložka za medzerou rozhoduje",
+     "t": "Pozri sa, čo nasleduje za medzerou. Ak je tam predložka, musíš vybrať sloveso, ktoré sa s ňou spája.",
+     "ex": [
+      "deal with complaints = handle complaints (handle je bez with)",
+      "cope with / struggle with (zvládať / bojovať s)",
+      "result in (mať za následok) · lead to (viesť k)",
+      "be derived from (pochádzať z) · be dedicated to (byť venovaný)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Má predmet, alebo nemá?",
+     "t": "rise = niečo stúpa samo, bez predmetu. raise = niekto zdvíha niečo, vždy s predmetom. arise = niečo vznikne (problém, otázka).",
+     "ex": [
+      "Prices rise. (ceny stúpajú)",
+      "She raised her hand. / She raised her ranking. (zdvihla niečo)",
+      "A problem arose. (vznikol problém)",
+      "✗ She rose her hand."
+     ]
+    },
+    {
+     "h": "Tvary",
+     "t": "",
+     "ex": [
+      "rise – rose – risen",
+      "raise – raised – raised",
+      "arise – arose – arisen"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Kto platí a kto dáva",
+     "t": "rent = prenajať si za peniaze. borrow = požičať si (zadarmo, od niekoho). lend = požičať niekomu.",
+     "ex": [
+      "rent a wetsuit from a shop (platíš)",
+      "borrow a book from a friend (požičiaš si)",
+      "lend a book to a friend (dáš mu)",
+      "borrow FROM, lend TO"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Štyri slová, štyri významy",
+     "t": "fit = sedí veľkosťou, zapadne. suit = pristane ti (farba, štýl). match = dve veci k sebe ladia. go with = hodí sa k niečomu.",
+     "ex": [
+      "These shoes don't fit me. (sú malé)",
+      "Red suits you. (pristane ti)",
+      "Your bag matches your shoes. (ladia)",
+      "White wine goes with fish."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Rozdiel",
+     "t": "reach = dostať sa niekam alebo k niečomu, bez predložky. achieve = dosiahnuť cieľ úsilím. obtain = získať (formálne). get to = dostať sa (s to).",
+     "ex": [
+      "reach the sea, reach the final ✓ · ✗ reach to the sea",
+      "achieve a goal, achieve success",
+      "obtain permission",
+      "get to the station"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Rozdiel",
+     "t": "join = pridať sa, stať sa členom. enter = vstúpiť (do miestnosti, súťaže). take part in = zúčastniť sa. attend = navštevovať, byť prítomný.",
+     "ex": [
+      "join a club, join the tour",
+      "enter the room ✓ · ✗ enter into the room",
+      "take part in a competition ✓ · ✗ take part a competition",
+      "attend school, attend a meeting"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Ako si ich rozlíšiť",
+     "t": "Ku každej dvojici si zapamätaj jednu typickú vetu.",
+     "ex": [
+      "I spotted him in the crowd. (zbadal) · She stared at me. (zízala)",
+      "I miss you. (chýbaš mi) · I lost my keys. (stratil)",
+      "They settled in Canada. (usadili sa) · We stayed at a hotel.",
+      "It doesn't matter. (nezáleží) · This concerns you. (týka sa ťa)",
+      "The police released him. (prepustili) · She revealed the secret. (odhalila)"
+     ]
+    }
+   ]
+  ]
+ },
+ "pomocky_nove": [
+  {
+   "skratka": "PREDLOŽKA ZA MEDZEROU ROZHODNE",
+   "vyznam": "Ak je za medzerou with / to / in / from, hľadaj sloveso, ktoré s ňou ide: cope with, struggle with, result in, lead to, derived from."
+  },
+  {
+   "skratka": "PREDMET → RAISE, BEZ PREDMETU → RISE",
+   "vyznam": "raised her ranking (predmet) · hot air rising (bez predmetu)."
+  },
+  {
+   "skratka": "BORROW BERIEM, LEND DÁVAM, RENT PLATÍM",
+   "vyznam": "borrow from someone · lend to someone · rent from a shop (za peniaze)."
+  },
+  {
+   "skratka": "FIT VEĽKOSŤ, SUIT VZHĽAD, MATCH K SEBE",
+   "vyznam": "sizes to fit everyone · the colour suits you · the bag matches the shoes."
+  },
+  {
+   "skratka": "REACH BEZ PREDLOŽKY",
+   "vyznam": "reach the sea, reach the final, reach me · ale arrive at / get to."
+  }
+ ],
+ "pasce": [
+  {
+   "pravidlo": "commit a crime",
+   "priklad": "✓ commit a crime ✗ make / do / execute a crime",
+   "skratka": null,
+   "ref": "M1.1"
+  },
+  {
+   "pravidlo": "handle × deal with",
+   "priklad": "the department that handles complaints ✓ · deals with complaints (s with). Bez with nesedí deals.",
+   "skratka": "PREDLOŽKA ZA MEDZEROU ROZHODNE",
+   "ref": "M1.1"
+  },
+  {
+   "pravidlo": "rise × raise",
+   "priklad": "hot air rising (sám stúpa) · has raised her ranking (zdvihlo niečo). rose = 2. tvar od rise.",
+   "skratka": "PREDMET → RAISE, BEZ PREDMETU → RISE",
+   "ref": "M1.3"
+  },
+  {
+   "pravidlo": "rent × borrow × lend",
+   "priklad": "you can rent these from surf shops (platíš) · borrow a pen from a friend · lend a pen to a friend",
+   "skratka": "BORROW BERIEM, LEND DÁVAM, RENT PLATÍM",
+   "ref": "M1.3"
+  },
+  {
+   "pravidlo": "reach × achieve",
+   "priklad": "reached the final, reached new heights, reaching the sea · achieve a goal, achieve success",
+   "skratka": "REACH BEZ PREDLOŽKY",
+   "ref": "M1.3"
+  },
+  {
+   "pravidlo": "join × enter × take part",
+   "priklad": "join the Drama Society, join the tour · enter a room · take part in a competition",
+   "skratka": null,
+   "ref": "M1.3"
+  },
+  {
+   "pravidlo": "spot × stare / glance",
+   "priklad": "I was delighted to spot a monument (zbadať) · stare at, glance at, gaze at potrebujú at",
+   "skratka": null,
+   "ref": "M1.3"
+  },
+  {
+   "pravidlo": "miss × lose",
+   "priklad": "She finds herself missing little things (chýbajú jej) · lose = stratiť",
+   "skratka": null,
+   "ref": "M1.3"
+  }
+ ],
+ "obrazky": [],
+ "karticky": [
+  {
+   "id": "kvk01",
+   "f": "___ a crime",
+   "b": "commit a crime = spáchať trestný čin",
+   "ref": "M1.1"
+  },
+  {
+   "id": "kvk02",
+   "f": "___ a company (založiť)",
+   "b": "launch / set up a company",
+   "ref": "M1.1"
+  },
+  {
+   "id": "kvk03",
+   "f": "___ a film (natáčať)",
+   "b": "shoot a film (was shot in Cork)",
+   "ref": "M1.1"
+  },
+  {
+   "id": "kvk04",
+   "f": "___ a festival / ___ visitors",
+   "b": "host a festival / draw visitors",
+   "ref": "M1.1"
+  },
+  {
+   "id": "kvk05",
+   "f": "___ a deal (odmietnuť) / ___ a medal (dostať)",
+   "b": "decline a deal / be awarded a medal",
+   "ref": "M1.1"
+  },
+  {
+   "id": "kvk06",
+   "f": "___ complaints / ___ problems",
+   "b": "handle complaints / encounter problems",
+   "ref": "M1.1"
+  },
+  {
+   "id": "kvk07",
+   "f": "___ with (zvládnuť) / ___ with (mať problém)",
+   "b": "cope with / struggle with",
+   "ref": "M1.2"
+  },
+  {
+   "id": "kvk08",
+   "f": "___ in (mať za následok) / ___ to (viesť do)",
+   "b": "result in / lead to",
+   "ref": "M1.2"
+  },
+  {
+   "id": "kvk09",
+   "f": "be ___ from / be ___ to",
+   "b": "be derived from (pochádzať z) / be dedicated to (venovaný)",
+   "ref": "M1.2"
+  },
+  {
+   "id": "kvk10",
+   "f": "___ on a course / ___ to jeans",
+   "b": "enrol on a course / switch to jeans",
+   "ref": "M1.2"
+  },
+  {
+   "id": "kvk11",
+   "f": "rise × raise × arise",
+   "b": "stúpať (bez predmetu) × zdvihnúť niečo × vzniknúť",
+   "ref": "M1.3"
+  },
+  {
+   "id": "kvk12",
+   "f": "rent × borrow × lend",
+   "b": "prenajať si za peniaze × požičať si × požičať niekomu",
+   "ref": "M1.3"
+  },
+  {
+   "id": "kvk13",
+   "f": "fit × suit × match",
+   "b": "veľkosť, zapadnúť × pristať × ladiť",
+   "ref": "M1.3"
+  },
+  {
+   "id": "kvk14",
+   "f": "reach × achieve",
+   "b": "reach the final / the sea · achieve a goal",
+   "ref": "M1.3"
+  },
+  {
+   "id": "kvk15",
+   "f": "spot × stare at",
+   "b": "zbadať × uprene pozerať",
+   "ref": "M1.3"
+  },
+  {
+   "id": "kvk16",
+   "f": "settle × stay × remain",
+   "b": "usadiť sa × zostať (dočasne) × zostávať (the question remains)",
+   "ref": "M1.3"
+  }
+ ],
+ "stare_chyby": [],
+ "uroven1": [
+  {
+   "id": "kv1-31",
+   "q": "While huge crowds ___ at the nearby Louvre, you can admire exhibits featuring more than 170,000 objects including coins, vintage machinery, medals and sculpture.",
+   "opts": [
+    "reach",
+    "gather",
+    "join",
+    "pack"
+   ],
+   "a": 1,
+   "why": "While huge crowds gather = kým sa davy zhromažďujú. reach = dosiahnuť (potrebuje predmet), join = pridať sa k niečomu, pack = zaplniť (pack the museum).",
+   "ref": "M1.1",
+   "zdroj": "NÚCEM 2026, úloha 28"
+  },
+  {
+   "id": "kv1-32",
+   "q": "It’s well worth wandering around the food hall, where you can buy beautiful chocolates and candied chestnuts to ___ home as an edible souvenir.",
+   "opts": [
+    "give",
+    "fetch",
+    "take",
+    "deliver"
+   ],
+   "a": 2,
+   "why": "take home as a souvenir = zobrať si domov ako suvenír. give = dať, fetch = ísť po niečo a priniesť, deliver = doručiť.",
+   "ref": "M1.1",
+   "zdroj": "NÚCEM 2026, úloha 33"
+  },
+  {
+   "id": "kv1-33",
+   "q": "When you’ve finished, ___ yourself to lunch at the elegant restaurant at Hotel Lutetia nearby, built by the original Bon Marché owner in 1910.",
+   "opts": [
+    "conduct",
+    "manage",
+    "serve",
+    "treat"
+   ],
+   "a": 3,
+   "why": "treat yourself to lunch = dopraj si obed (treat oneself to). conduct = viesť, manage = zvládnuť, serve = podávať.",
+   "ref": "M1.2",
+   "zdroj": "NÚCEM 2026, úloha 34"
+  },
+  {
+   "id": "kv1-34",
+   "q": "The opportunity came when the duo were offered a record deal with Acid Jazz Records, but as Páidi was still in school, the Murphy brothers ___ the deal.",
+   "opts": [
+    "defeated",
+    "weakened",
+    "declined",
+    "failed"
+   ],
+   "a": 2,
+   "why": "decline a deal = odmietnuť ponuku. defeat = poraziť, weaken = oslabiť, fail = zlyhať.",
+   "ref": "M1.1",
+   "zdroj": "NÚCEM 2024, úloha 27"
+  },
+  {
+   "id": "kv1-35",
+   "q": "Cillian started studying law at university, but ___ with motivation.",
+   "opts": [
+    "battled",
+    "conflicted",
+    "fought",
+    "struggled"
+   ],
+   "a": 3,
+   "why": "struggle with motivation = mať problém s motiváciou. battle, fight = bojovať (proti niečomu), conflict sa takto nepoužíva.",
+   "ref": "M1.2",
+   "zdroj": "NÚCEM 2024, úloha 28"
+  },
+  {
+   "id": "kv1-36",
+   "q": "He had previously been encouraged to follow an acting career by his English teacher, so when the chance to ___ the Drama Society at University College Cork came, he took it.",
+   "opts": [
+    "enter",
+    "join",
+    "be attached",
+    "be cast"
+   ],
+   "a": 1,
+   "why": "join the Drama Society = stať sa členom divadelného spolku. enter = vstúpiť (do budovy), be attached = byť pripojený, be cast = dostať rolu.",
+   "ref": "M1.1",
+   "zdroj": "NÚCEM 2024, úloha 30"
+  },
+  {
+   "id": "kv1-37",
+   "q": "Following the success of 28 Days Later and Intermission, Cillian’s career ___ new heights.",
+   "opts": [
+    "obtained",
+    "took",
+    "received",
+    "reached"
+   ],
+   "a": 3,
+   "why": "reach new heights = dosiahnuť nový vrchol. obtain, receive = získať, dostať, take = vziať.",
+   "ref": "M1.1",
+   "zdroj": "NÚCEM 2024, úloha 37"
+  },
+  {
+   "id": "kv1-38",
+   "q": "The film was ___ in Cillian’s hometown of Cork, Ireland.",
+   "opts": [
+    "shot",
+    "recorded",
+    "taken",
+    "reeled"
+   ],
+   "a": 0,
+   "why": "shoot a film = natáčať film (was shot = bol natočený). record = nahrávať (zvuk), take = fotiť (take a photo), reel = cievka.",
+   "ref": "M1.1",
+   "zdroj": "NÚCEM 2024, úloha 38"
+  },
+  {
+   "id": "kv1-39",
+   "q": "When Canada ___ the Northwest Territories in 1870 – including the regions that are now Alberta and Saskatchewan – it was clear that this beautiful but remote land needed some governance.",
+   "opts": [
+    "contracted",
+    "purchased",
+    "dealt",
+    "marketed"
+   ],
+   "a": 1,
+   "why": "purchase = kúpiť (formálne): Canada purchased the territories. contract = uzavrieť zmluvu, dealt by potrebovalo with, market = predávať.",
+   "ref": "M1.1",
+   "zdroj": "NÚCEM 2019, úloha 31"
+  },
+  {
+   "id": "kv1-40",
+   "q": "The NWMP at Fort Walsh, ___ in 1875, worked hard to keep the peace.",
+   "opts": [
+    "laid",
+    "rooted",
+    "born",
+    "founded"
+   ],
+   "a": 3,
+   "why": "founded in 1875 = založená v roku 1875. laid = položený, rooted = zakorenený, born sa používa pri ľuďoch.",
+   "ref": "M1.1",
+   "zdroj": "NÚCEM 2019, úloha 36"
+  },
+  {
+   "id": "kv1-41",
+   "q": "Their tiny tummies simply couldn’t ___ with more than a few spoonfuls.",
+   "opts": [
+    "cope",
+    "put",
+    "get",
+    "overcome"
+   ],
+   "a": 0,
+   "why": "couldn’t cope with = nezvládli. overcome je bez with, put a get tvoria s with iné spojenia (put up with = znášať).",
+   "ref": "M1.2",
+   "zdroj": "NÚCEM 2017, úloha 22"
+  },
+  {
+   "id": "kv1-42",
+   "q": "Donna did, too, so in 2010 they decided to ___ their own company.",
+   "opts": [
+    "base",
+    "arrange",
+    "set",
+    "launch"
+   ],
+   "a": 3,
+   "why": "launch a company = založiť (spustiť) firmu. set by potrebovalo up, base = zakladať na niečom, arrange = zariadiť.",
+   "ref": "M1.1",
+   "zdroj": "NÚCEM 2017, úloha 26"
+  },
+  {
+   "id": "kv1-43",
+   "q": "Five years on, Nanna Kay’s has ___ her kitchen table.",
+   "opts": [
+    "outgrown",
+    "outlain",
+    "output",
+    "outreached"
+   ],
+   "a": 0,
+   "why": "has outgrown her kitchen table = prerástla kuchynský stôl (firma je už väčšia). outlain, output, outreached nedávajú zmysel.",
+   "ref": "M1.1",
+   "zdroj": "NÚCEM 2017, úloha 35"
+  },
+  {
+   "id": "kv1-44",
+   "q": "They’ve moved manufacturing to a factory that ___ their “home-made” ideals.",
+   "opts": [
+    "services",
+    "encourages",
+    "cooperates",
+    "supports"
+   ],
+   "a": 3,
+   "why": "a factory that supports their ideals = podporuje ich zásady. encourage = povzbudiť (ľudí), service = robiť servis, cooperate potrebuje with.",
+   "ref": "M1.1",
+   "zdroj": "NÚCEM 2017, úloha 36"
+  },
+  {
+   "id": "kv1-45",
+   "q": "She’s also been invited to ___ the Government’s all-party group on battling child obesity, which is a huge honour.",
+   "opts": [
+    "join",
+    "link",
+    "connect",
+    "relate"
+   ],
+   "a": 0,
+   "why": "join a group = stať sa členom skupiny. link, connect = spojiť, relate = súvisieť (relate to).",
+   "ref": "M1.1",
+   "zdroj": "NÚCEM 2017, úloha 38"
+  },
+  {
+   "id": "kv1-46",
+   "q": "The elderly lady had ___ her vehicle in the middle of the road and was walking towards me at an alarmingly slow pace.",
+   "opts": [
+    "fled",
+    "deserted",
+    "abandoned",
+    "wasted"
+   ],
+   "a": 2,
+   "why": "abandon a vehicle = nechať auto stáť (opustiť ho). flee = utiecť, desert = opustiť (miesto, človeka), waste = premárniť.",
+   "ref": "M1.1",
+   "zdroj": "NÚCEM 2016, úloha 34"
+  },
+  {
+   "id": "kv1-47",
+   "q": "The Handknitting Association’s shop only ___ genuine Iceland wool and clothing made by professional Icelandic knitters, so you can be certain you are getting the true, well-made product.",
+   "opts": [
+    "stocks",
+    "saves",
+    "spends",
+    "sales"
+   ],
+   "a": 0,
+   "why": "the shop stocks wool = obchod predáva (má na sklade) vlnu. save = šetriť, spend = míňať, sales je podstatné meno.",
+   "ref": "M1.1",
+   "zdroj": "NÚCEM 2014, úloha 29"
+  },
+  {
+   "id": "kv1-48",
+   "q": "Nowadays numerous young Icelandic designers have also turned their attention to wool as a medium of choice for their fashion designs, ___ in new products, styles and colours.",
+   "opts": [
+    "growing",
+    "moving",
+    "resolving",
+    "resulting"
+   ],
+   "a": 3,
+   "why": "resulting in new products = čo viedlo k novým výrobkom (result in). grow, move, resolve sa s in takto nespájajú.",
+   "ref": "M1.2",
+   "zdroj": "NÚCEM 2014, úloha 35"
+  },
+  {
+   "id": "kv1-49",
+   "q": "Frank Baum’s Dorothy was swept into Oz by a cyclone, their peer in Coraline discovers a passageway behind a bricked-up door in her strange new house, one that ___ to a seemingly perfect Other World.",
+   "opts": [
+    "shows",
+    "manages",
+    "leads",
+    "directs"
+   ],
+   "a": 2,
+   "why": "a door that leads to = dvere, ktoré vedú do. show = ukázať, manage, direct = riadiť.",
+   "ref": "M1.2",
+   "zdroj": "NÚCEM 2012, úloha 25"
+  },
+  {
+   "id": "kv1-50",
+   "q": "Coraline, who wears nine hand-sewn outfits during the course of the film, ___ distinctive style, a totally original look with massive appeal.",
+   "opts": [
+    "demands",
+    "depicts",
+    "displays",
+    "describes"
+   ],
+   "a": 2,
+   "why": "displays distinctive style = predvádza osobitý štýl. depict, describe = zobraziť, opísať, demand = žiadať.",
+   "ref": "M1.1",
+   "zdroj": "NÚCEM 2012, úloha 36"
+  },
+  {
+   "id": "kv1-51",
+   "q": "At January’s Australian Open, she upstaged resident pin-up girl Anna Kournikova by ___ the women’s doubles final in a little black cocktail dress.",
+   "opts": [
+    "controlling",
+    "contrasting",
+    "competing",
+    "contesting"
+   ],
+   "a": 3,
+   "why": "contest a final = hrať (bojovať) vo finále. compete potrebuje in, control = ovládať, contrast = kontrastovať.",
+   "ref": "M1.1",
+   "zdroj": "NÚCEM 2011, úloha 22"
+  },
+  {
+   "id": "kv1-52",
+   "q": "The Slovak teenager's confident 6-3 6-4 victory in Indian Wells confirmed the promise she has shown since ___ the tour full- time in 2002.",
+   "opts": [
+    "attending",
+    "taking part",
+    "visiting",
+    "joining"
+   ],
+   "a": 3,
+   "why": "join the tour = vstúpiť medzi profesionálov (okruh turnajov). attend = navštevovať, take part potrebuje in, visit = navštíviť.",
+   "ref": "M1.1",
+   "zdroj": "NÚCEM 2011, úloha 25"
+  },
+  {
+   "id": "kv1-53",
+   "q": "Hantuchova already has two Grand Slam titles to her name at just 18 — not to mention a host of websites ___ to her backhands and hemlines in equal measure.",
+   "opts": [
+    "sacrified",
+    "worshipped",
+    "involved",
+    "dedicated"
+   ],
+   "a": 3,
+   "why": "websites dedicated to = stránky venované (jej). worship = uctievať, involve = zahŕňať, sacrifice = obetovať.",
+   "ref": "M1.2",
+   "zdroj": "NÚCEM 2011, úloha 26"
+  },
+  {
+   "id": "kv1-54",
+   "q": "Both little girls loved ___ the dressing-up box, dreaming of the day when they would design their own clothes.",
+   "opts": [
+    "raiding",
+    "attacking",
+    "invading",
+    "striking"
+   ],
+   "a": 0,
+   "why": "raid the dressing-up box = prehrabávať sa v krabici s kostýmami (žartovne vyrabovať). attack, invade, strike = útočiť.",
+   "ref": "M1.1",
+   "zdroj": "NÚCEM 2009, úloha 21"
+  },
+  {
+   "id": "kv1-55",
+   "q": "Back in England, she got a grant and ___ on a fashion and pattern-cutting course at Coventry College, where she was voted student of the year.",
+   "opts": [
+    "signed",
+    "enrolled",
+    "wrote",
+    "confirmed"
+   ],
+   "a": 1,
+   "why": "enrol on a course = zapísať sa na kurz. signed by potrebovalo up for, write = písať, confirm = potvrdiť.",
+   "ref": "M1.2",
+   "zdroj": "NÚCEM 2009, úloha 35"
+  },
+  {
+   "id": "kv1-1",
+   "q": "My brother ___ a silly mistake in his maths test.",
+   "opts": [
+    "did",
+    "made",
+    "took",
+    "had"
+   ],
+   "a": 1,
+   "why": "make a mistake = urobiť chybu (nie do).",
+   "ref": "M1.1"
+  },
+  {
+   "id": "kv1-2",
+   "q": "Our school ___ part in an Erasmus+ project last year.",
+   "opts": [
+    "made",
+    "did",
+    "took",
+    "had"
+   ],
+   "a": 2,
+   "why": "take part in = zúčastniť sa.",
+   "ref": "M1.1"
+  },
+  {
+   "id": "kv1-3",
+   "q": "Could you ___ me a favour and close the window?",
+   "opts": [
+    "make",
+    "do",
+    "give",
+    "take"
+   ],
+   "a": 1,
+   "why": "do someone a favour = urobiť niekomu láskavosť.",
+   "ref": "M1.1"
+  },
+  {
+   "id": "kv1-4",
+   "q": "Please ___ your phones off before the test starts.",
+   "opts": [
+    "switch",
+    "put",
+    "make",
+    "close"
+   ],
+   "a": 0,
+   "why": "switch off = vypnúť. put off = odložiť, close = zavrieť.",
+   "ref": "M1.2"
+  },
+  {
+   "id": "kv1-5",
+   "q": "I always ___ my homework before dinner.",
+   "opts": [
+    "make",
+    "do",
+    "take",
+    "have"
+   ],
+   "a": 1,
+   "why": "do homework = robiť úlohy (nie make).",
+   "ref": "M1.1"
+  }
+ ],
+ "uroven2": [
+  {
+   "id": "kv2-31",
+   "q": "The visitor space also incorporates a factory, and if you time things right, you can ___ people making decorations or join a workshop on creating jewellery.",
+   "opts": [
+    "look",
+    "reach",
+    "watch",
+    "access"
+   ],
+   "a": 2,
+   "why": "watch people making decorations = pozorovať ľudí pri práci (watch + osoba + -ing). look by potrebovalo at, reach = dosiahnuť, access = získať prístup.",
+   "ref": "M1.3",
+   "zdroj": "NÚCEM 2026, úloha 30"
+  },
+  {
+   "id": "kv2-32",
+   "q": "Cillian did not start ___ on screen until he was 25, but he was no stranger to fame before then.",
+   "opts": [
+    "appearing",
+    "occurring",
+    "rising",
+    "raising"
+   ],
+   "a": 0,
+   "why": "appear on screen = objavovať sa na obrazovke (hrať vo filmoch). occur = stať sa, rise = stúpať, raise = zdvihnúť niečo.",
+   "ref": "M1.3",
+   "zdroj": "NÚCEM 2024, úloha 21"
+  },
+  {
+   "id": "kv2-33",
+   "q": "But it’s the statue of Walsh and Sitting Bull near the visitors’ centre that ___ visitors: two men on horseback, talking as if they had just met in the woods.",
+   "opts": [
+    "impresses",
+    "provokes",
+    "provides",
+    "encourages"
+   ],
+   "a": 0,
+   "why": "impress visitors = urobiť dojem na návštevníkov. provoke = vyprovokovať, provide = poskytnúť, encourage = povzbudiť.",
+   "ref": "M1.3",
+   "zdroj": "NÚCEM 2019, úloha 39"
+  },
+  {
+   "id": "kv2-34",
+   "q": "I stood and ___ my surroundings.",
+   "opts": [
+    "surveyed",
+    "explored",
+    "investigated",
+    "mapped"
+   ],
+   "a": 0,
+   "why": "survey my surroundings = obzrieť si okolie. explore = preskúmať (prechádzaním), investigate = vyšetrovať, map = zmapovať.",
+   "ref": "M1.3",
+   "zdroj": "NÚCEM 2016, úloha 28"
+  },
+  {
+   "id": "kv2-35",
+   "q": "This busy, built-up, traffic-choked area looked very little like a bloody battlefield now, but I was delighted to ___ a huge Civil War monument on the opposite side of the road.",
+   "opts": [
+    "stare",
+    "gaze",
+    "spot",
+    "glance"
+   ],
+   "a": 2,
+   "why": "delighted to spot a monument = rád som zbadal pamätník. stare, gaze, glance = pozerať (uprene, zasnene, letmo), potrebujú at.",
+   "ref": "M1.3",
+   "zdroj": "NÚCEM 2016, úloha 30"
+  },
+  {
+   "id": "kv2-36",
+   "q": "Finally she ___ me and looked me square in the face.",
+   "opts": [
+    "achieved",
+    "approached",
+    "addressed",
+    "reached"
+   ],
+   "a": 3,
+   "why": "Finally she reached me = konečne došla až ku mne. approach = blížiť sa (dej ešte trvá), achieve = dosiahnuť cieľ, address = osloviť.",
+   "ref": "M1.3",
+   "zdroj": "NÚCEM 2016, úloha 35"
+  },
+  {
+   "id": "kv2-37",
+   "q": "The work in the Preseli Hills in Wales is a crucial element in the understanding of Stonehenge because it is generally ___ that the bluestone, that forms part of the prehistoric monument, came from this remote spot in Wales.",
+   "opts": [
+    "approved",
+    "accepted",
+    "provided",
+    "provoked"
+   ],
+   "a": 1,
+   "why": "it is generally accepted that = všeobecne sa uznáva, že. approve = schváliť, provide = poskytnúť, provoke = vyvolať.",
+   "ref": "M1.3",
+   "zdroj": "NÚCEM 2015, úloha 23"
+  },
+  {
+   "id": "kv2-38",
+   "q": "Some believe the stones were transported by man anywhere from 3000 BC to 2000 BC, but there is a theory it could have been ___ east by glaciers that had lifted whole chunks of mountainside.",
+   "opts": [
+    "floated",
+    "swept",
+    "increased",
+    "constructed"
+   ],
+   "a": 1,
+   "why": "swept east by glaciers = odnesený ľadovcami na východ. float = plávať na hladine, increase = zvýšiť, construct = postaviť.",
+   "ref": "M1.3",
+   "zdroj": "NÚCEM 2015, úloha 26"
+  },
+  {
+   "id": "kv2-39",
+   "q": "Using geochemical techniques, experts from National Museum of Wales have compared samples of rock from Stonehenge with data from the Preseli site and have ___ the bluestones in fact came from Carn Goedog.",
+   "opts": [
+    "completed",
+    "concluded",
+    "finished",
+    "finalised"
+   ],
+   "a": 1,
+   "why": "have concluded (that) = dospeli k záveru, že. complete, finish, finalise = dokončiť (nie s vetou za sebou).",
+   "ref": "M1.3",
+   "zdroj": "NÚCEM 2015, úloha 32"
+  },
+  {
+   "id": "kv2-40",
+   "q": "He said, “I don’t think this ___ much.",
+   "opts": [
+    "concerns",
+    "joins",
+    "relates",
+    "matters"
+   ],
+   "a": 3,
+   "why": "I don’t think this matters much = na tom veľmi nezáleží. concern = týkať sa (potrebuje predmet), relate potrebuje to, join = pridať sa.",
+   "ref": "M1.3",
+   "zdroj": "NÚCEM 2015, úloha 38"
+  },
+  {
+   "id": "kv2-41",
+   "q": "Today there is a wide range of items in sizes to ___ everyone from a farmer to a pretty fashion model or a newborn baby.",
+   "opts": [
+    "serve",
+    "match",
+    "adapt",
+    "fit"
+   ],
+   "a": 3,
+   "why": "sizes to fit everyone = veľkosti, ktoré padnú každému. match = ladiť, adapt = prispôsobiť, serve = slúžiť.",
+   "ref": "M1.3",
+   "zdroj": "NÚCEM 2014, úloha 36"
+  },
+  {
+   "id": "kv2-42",
+   "q": "Icelandic wool ___ very well and it is not uncommon for people to keep sweaters for many years and for them to still look fresh.",
+   "opts": [
+    "smells",
+    "carries",
+    "wears",
+    "feels"
+   ],
+   "a": 2,
+   "why": "wool wears very well = vlna je odolná, dlho vydrží. smell = voňať, carry = niesť, feel = cítiť sa.",
+   "ref": "M1.3",
+   "zdroj": "NÚCEM 2014, úloha 39"
+  },
+  {
+   "id": "kv2-43",
+   "q": "They have had some great weekends, on the beach or at theme parks, but Sasha finds herself ___ little things, like quality sausages and bacon. Once, she spent hours searching for cranberry jam.",
+   "opts": [
+    "sharing",
+    "dividing",
+    "missing",
+    "losing"
+   ],
+   "a": 2,
+   "why": "finds herself missing little things = chýbajú jej drobnosti. lose = stratiť, share = zdieľať, divide = deliť.",
+   "ref": "M1.3",
+   "zdroj": "NÚCEM 2013, úloha 37"
+  },
+  {
+   "id": "kv2-44",
+   "q": "With her shock of blue hair and independent attitude, Coraline is the latest member of an exclusive club of young fantasy heroines who not only ___ alternate universes populated by bizarre beings but also have made the leap from printed page to silver screen.",
+   "opts": [
+    "explore",
+    "build",
+    "invent",
+    "question"
+   ],
+   "a": 0,
+   "why": "explore alternate universes = objavovať iné svety. build = stavať, invent = vymyslieť, question = spochybniť.",
+   "ref": "M1.1",
+   "zdroj": "NÚCEM 2012, úloha 22"
+  },
+  {
+   "id": "kv2-45",
+   "q": "She’s a spoiled, lonely only child with boyish tendencies who needs attention and lets everyone ___ it.",
+   "opts": [
+    "decide",
+    "discover",
+    "know",
+    "find"
+   ],
+   "a": 2,
+   "why": "lets everyone know it = dá to všetkým vedieť. discover, find = objaviť, nájsť, decide = rozhodnúť.",
+   "ref": "M1.3",
+   "zdroj": "NÚCEM 2012, úloha 29"
+  },
+  {
+   "id": "kv2-46",
+   "q": "And she also ___ the women’s doubles final in.",
+   "opts": [
+    "achieved",
+    "got",
+    "reached",
+    "obtained"
+   ],
+   "a": 2,
+   "why": "reach the final = dostať sa do finále. achieve = dosiahnuť cieľ, got by potrebovalo to, obtain = získať.",
+   "ref": "M1.3",
+   "zdroj": "NÚCEM 2011, úloha 28"
+  },
+  {
+   "id": "kv2-47",
+   "q": "Now, mastering Hingis in a straight fight has ___ her ranking from 26 to 17 and taken her reputation to a new level in the singles game.",
+   "opts": [
+    "risen",
+    "arisen",
+    "raised",
+    "rose"
+   ],
+   "a": 2,
+   "why": "has raised her ranking = zdvihlo jej umiestnenie (raise + predmet). rise, arise nemajú predmet, rose je 2. tvar, nie 3.",
+   "ref": "M1.3",
+   "zdroj": "NÚCEM 2011, úloha 29"
+  },
+  {
+   "id": "kv2-48",
+   "q": "Some are formed by winds along the equator which are brought about by hot air ___ from the tropics.",
+   "opts": [
+    "rising",
+    "ascending",
+    "increasing",
+    "raising"
+   ],
+   "a": 0,
+   "why": "hot air rising = stúpajúci teplý vzduch (rise bez predmetu). raise potrebuje predmet, ascend = vystupovať, increase = zvyšovať sa (počet).",
+   "ref": "M1.3",
+   "zdroj": "NÚCEM 2010, úloha 23"
+  },
+  {
+   "id": "kv2-49",
+   "q": "Cold water currents in the ocean can cause rain clouds above it to cool and ___ their moisture into the sea.",
+   "opts": [
+    "reveal",
+    "retain",
+    "release",
+    "relieve"
+   ],
+   "a": 2,
+   "why": "release their moisture = uvoľniť vlhkosť (vypršať sa). reveal = odhaliť, retain = udržať, relieve = uľaviť.",
+   "ref": "M1.3",
+   "zdroj": "NÚCEM 2010, úloha 26"
+  },
+  {
+   "id": "kv2-50",
+   "q": "Areas that lie beyond these mountains like the Gobi desert can suffer from drought because the mountains around them ___ all the rain!",
+   "opts": [
+    "steal",
+    "emerge",
+    "cover",
+    "conceal"
+   ],
+   "a": 0,
+   "why": "mountains steal all the rain = hory zoberú všetok dážď. conceal = skryť, cover = zakryť, emerge = vynoriť sa.",
+   "ref": "M1.3",
+   "zdroj": "NÚCEM 2010, úloha 29"
+  },
+  {
+   "id": "kv2-51",
+   "q": "In areas where too many people ___, intensive farming causes environmental damage.",
+   "opts": [
+    "settle",
+    "accommodate",
+    "board",
+    "stay"
+   ],
+   "a": 0,
+   "why": "where too many people settle = kde sa usadí veľa ľudí. stay = zostať (dočasne), accommodate = ubytovať niekoho, board = nastúpiť.",
+   "ref": "M1.3",
+   "zdroj": "NÚCEM 2010, úloha 30"
+  },
+  {
+   "id": "kv2-52",
+   "q": "And the clothes – classic designs that ___ the nostalgic feel of the Forties and Fifties – are inspired by the films she watched starring Audrey Hepburn and Marilyn Monroe.",
+   "opts": [
+    "call",
+    "evoke",
+    "cause",
+    "produce"
+   ],
+   "a": 1,
+   "why": "evoke the feel = vyvolať atmosféru (pripomenúť). cause, produce = spôsobiť, vyrobiť, call = volať.",
+   "ref": "M1.3",
+   "zdroj": "NÚCEM 2009, úloha 25"
+  },
+  {
+   "id": "kv2-53",
+   "q": "So when Michelle heard that Jane was studying fashion, with the hope of it becoming a career, she ___ she felt envious.",
+   "opts": [
+    "praises",
+    "analyses",
+    "admits",
+    "proposes"
+   ],
+   "a": 2,
+   "why": "she admits she felt envious = priznáva, že závidela. praise = chváliť, analyse = rozoberať, propose = navrhnúť.",
+   "ref": "M1.3",
+   "zdroj": "NÚCEM 2009, úloha 37"
+  },
+  {
+   "id": "kv2-1",
+   "q": "Food prices ___ every year.",
+   "opts": [
+    "rise",
+    "raise",
+    "arise",
+    "lift"
+   ],
+   "a": 0,
+   "why": "Ceny stúpajú samé, bez predmetu → rise. raise potrebuje predmet.",
+   "ref": "M1.3"
+  },
+  {
+   "id": "kv2-2",
+   "q": "Can you ___ me your pen? I’ve forgotten mine.",
+   "opts": [
+    "borrow",
+    "lend",
+    "rent",
+    "hire"
+   ],
+   "a": 1,
+   "why": "Požičať niekomu = lend. borrow = požičať si.",
+   "ref": "M1.3"
+  },
+  {
+   "id": "kv2-3",
+   "q": "These shoes don’t ___ me – they’re too small.",
+   "opts": [
+    "suit",
+    "match",
+    "fit",
+    "go"
+   ],
+   "a": 2,
+   "why": "Veľkosť → fit. suit = pristať (vzhľad).",
+   "ref": "M1.3"
+  },
+  {
+   "id": "kv2-4",
+   "q": "I ___ the bus and had to walk to school.",
+   "opts": [
+    "lost",
+    "missed",
+    "failed",
+    "left"
+   ],
+   "a": 1,
+   "why": "miss the bus = zmeškať autobus.",
+   "ref": "M1.3"
+  },
+  {
+   "id": "kv2-5",
+   "q": "After months of training, she finally ___ her goal of running a marathon.",
+   "opts": [
+    "arrived",
+    "reached",
+    "got",
+    "came"
+   ],
+   "a": 1,
+   "why": "reach a goal = dosiahnuť cieľ (bez predložky). arrive, get, come by potrebovali predložku.",
+   "ref": "M1.3"
+  }
+ ],
+ "uroven3": [
+  {
+   "id": "kv3-a",
+   "typ": "abcd",
+   "nazov": "Text A · výber zo 4 možností",
+   "pokyn": "Úryvky z maturitných testov a jeden vymyslený odsek. Pre každú medzeru (1–19) vyber jednu správnu možnosť A, B, C alebo D.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2025",
+     "nazov": "NÚCEM 2025 · My Job Was Dangerous but I Loved It",
+     "text": "Nicky Perfect, 54, wasn’t academic at school, so when her dad saw a newspaper advert for the police cadets when she was 17, and she saw pictures of people canoeing and having fun, she jumped at the chance to {1}. … As much as she enjoyed policing, there were times she felt she didn’t {2}. By 2007, she’d moved to the Directorate of Professional Standards, the department that {3} police complaints. … She {4} for several years and in 2012 she became a full-time hostage and crisis negotiator. She’s never finished a negotiation thinking it was a job well-done because there’s always something to {5} on. … Because of this, in 2022, she was {6} a British Empire Medal for service during the pandemic."
+    },
+    {
+     "zdroj": "NÚCEM 2023",
+     "nazov": "NÚCEM 2023 · Wexford Love Song",
+     "text": "Wexford {7} more hours of sunshine than any other county in Ireland. This is a county of sea views and gently rolling countryside. Even the bees love living in the warm south-east and they produce a light-tasting, pale-coloured honey that {8} perfectly on toasted brown soda bread for breakfast. Wexford is steeped in history and is {9} on Greco-Roman geographer Ptolemy’s second -century map as Menapia. The Gaelic name for Wexford, Loch Garman, is so old that its origin was {10} as far back as early Christian times. The county’s modern English name is {11} from the Viking Waesfjord, a Norse word meaning, roughly, ‘harbour of the mudflats’. The county has over 250 kilometres of coastline and its fine farmland is {12} by the River Slaney, which flows through the county before {13} the sea at Wexford Harbour. … The town of Wexford itself has a population of around 20,000 and is home to narrow medieval streets and historic sites such as Selskar Abbey, which, each October, {14} a world-renowned opera festival. It {15} visitors from all over, not least because Wexford Festival Opera has built its reputation on introducing audiences to rare and often forgotten master-pieces from the operatic repertoire."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "Last summer my sister {16} for a job in a café. She {17} a lot of experience there and {18} enough money to buy a new laptop. Next year she wants to {19} her own small business."
+    }
+   ],
+   "text": "Nicky Perfect, 54, wasn’t academic at school, so when her dad saw a newspaper advert for the police cadets when she was 17, and she saw pictures of people canoeing and having fun, she jumped at the chance to {1}. … As much as she enjoyed policing, there were times she felt she didn’t {2}. By 2007, she’d moved to the Directorate of Professional Standards, the department that {3} police complaints. … She {4} for several years and in 2012 she became a full-time hostage and crisis negotiator. She’s never finished a negotiation thinking it was a job well-done because there’s always something to {5} on. … Because of this, in 2022, she was {6} a British Empire Medal for service during the pandemic. Wexford {7} more hours of sunshine than any other county in Ireland. This is a county of sea views and gently rolling countryside. Even the bees love living in the warm south-east and they produce a light-tasting, pale-coloured honey that {8} perfectly on toasted brown soda bread for breakfast. Wexford is steeped in history and is {9} on Greco-Roman geographer Ptolemy’s second -century map as Menapia. The Gaelic name for Wexford, Loch Garman, is so old that its origin was {10} as far back as early Christian times. The county’s modern English name is {11} from the Viking Waesfjord, a Norse word meaning, roughly, ‘harbour of the mudflats’. The county has over 250 kilometres of coastline and its fine farmland is {12} by the River Slaney, which flows through the county before {13} the sea at Wexford Harbour. … The town of Wexford itself has a population of around 20,000 and is home to narrow medieval streets and historic sites such as Selskar Abbey, which, each October, {14} a world-renowned opera festival. It {15} visitors from all over, not least because Wexford Festival Opera has built its reputation on introducing audiences to rare and often forgotten master-pieces from the operatic repertoire. Last summer my sister {16} for a job in a café. She {17} a lot of experience there and {18} enough money to buy a new laptop. Next year she wants to {19} her own small business.",
+   "items": [
+    {
+     "n": 1,
+     "opts": [
+      "enter",
+      "come",
+      "join",
+      "link"
+     ],
+     "a": 2,
+     "why": "jumped at the chance to ___ = hneď využila príležitosť pridať sa: join. enter = vstúpiť (do miestnosti), come = prísť, link = prepojiť.",
+     "ref": "M1.3",
+     "zdroj": "NÚCEM 2025, úloha 21"
+    },
+    {
+     "n": 2,
+     "opts": [
+      "match",
+      "suit",
+      "fit",
+      "fill"
+     ],
+     "a": 2,
+     "why": "she didn’t ___ = nezapadala (do kolektívu): fit (in). match = ladiť k niečomu, suit = pristať, fill = naplniť.",
+     "ref": "M1.3",
+     "zdroj": "NÚCEM 2025, úloha 24"
+    },
+    {
+     "n": 3,
+     "opts": [
+      "launches",
+      "handles",
+      "deals",
+      "treats"
+     ],
+     "a": 1,
+     "why": "handle complaints = vybavovať sťažnosti. deals by potrebovalo with (deals with complaints), treat = zaobchádzať, launch = spustiť.",
+     "ref": "M1.1",
+     "zdroj": "NÚCEM 2025, úloha 25"
+    },
+    {
+     "n": 4,
+     "opts": [
+      "managed",
+      "monitored",
+      "volunteered",
+      "taught"
+     ],
+     "a": 2,
+     "why": "She ___ for several years = robila dobrovoľníčku: volunteered (bez predmetu). managed, monitored, taught potrebujú predmet.",
+     "ref": "M1.2",
+     "zdroj": "NÚCEM 2025, úloha 30"
+    },
+    {
+     "n": 5,
+     "opts": [
+      "strengthen",
+      "improve",
+      "intensify",
+      "increase"
+     ],
+     "a": 1,
+     "why": "something to improve on = niečo, čo sa dá ešte vylepšiť. strengthen, intensify, increase sa s on nespájajú.",
+     "ref": "M1.2",
+     "zdroj": "NÚCEM 2025, úloha 31"
+    },
+    {
+     "n": 6,
+     "opts": [
+      "rewarded",
+      "decorated",
+      "awarded",
+      "recognised"
+     ],
+     "a": 2,
+     "why": "be awarded a medal = dostať (byť ocenený) medailou. rewarded = odmenený (rewarded with), decorated = vyznamenaný, recognised = uznaný.",
+     "ref": "M1.1",
+     "zdroj": "NÚCEM 2025, úloha 39"
+    },
+    {
+     "n": 7,
+     "opts": [
+      "obtains",
+      "reaches",
+      "catches",
+      "receives"
+     ],
+     "a": 3,
+     "why": "receive sunshine = mať (dostávať) slnečný svit. obtain = získať (úsilím), reach = dosiahnuť, catch = chytiť.",
+     "ref": "M1.3",
+     "zdroj": "NÚCEM 2023, úloha 23"
+    },
+    {
+     "n": 8,
+     "opts": [
+      "fits",
+      "harmonises",
+      "goes",
+      "matches"
+     ],
+     "a": 2,
+     "why": "honey that goes perfectly on toast = med, ktorý sa skvele hodí na hrianku (go on / with). fit, match, harmonise sa s on takto nepoužívajú.",
+     "ref": "M1.2",
+     "zdroj": "NÚCEM 2023, úloha 24"
+    },
+    {
+     "n": 9,
+     "opts": [
+      "noted",
+      "labelled",
+      "marked",
+      "entered"
+     ],
+     "a": 2,
+     "why": "be marked on a map = byť vyznačený na mape. noted = zaznamenaný, labelled = označený štítkom, entered = zapísaný.",
+     "ref": "M1.2",
+     "zdroj": "NÚCEM 2023, úloha 25"
+    },
+    {
+     "n": 10,
+     "opts": [
+      "disputed",
+      "claimed",
+      "rejected",
+      "declared"
+     ],
+     "a": 0,
+     "why": "its origin was disputed = o jeho pôvode sa viedli spory. claim = tvrdiť, reject = odmietnuť, declare = vyhlásiť.",
+     "ref": "M1.3",
+     "zdroj": "NÚCEM 2023, úloha 26"
+    },
+    {
+     "n": 11,
+     "opts": [
+      "detected",
+      "determined",
+      "deduced",
+      "derived"
+     ],
+     "a": 3,
+     "why": "be derived from = pochádzať z, byť odvodený od. detect = zistiť, determine = určiť, deduce = vyvodiť.",
+     "ref": "M1.2",
+     "zdroj": "NÚCEM 2023, úloha 27"
+    },
+    {
+     "n": 12,
+     "opts": [
+      "supplied",
+      "fed",
+      "powered",
+      "charged"
+     ],
+     "a": 1,
+     "why": "farmland is fed by the river = pôdu napája rieka (fed by pri riekach). powered = poháňaný energiou, charged = nabitý, supplied sa používa skôr pri dodávke tovaru.",
+     "ref": "M1.1",
+     "zdroj": "NÚCEM 2023, úloha 28"
+    },
+    {
+     "n": 13,
+     "opts": [
+      "achieving",
+      "accessing",
+      "reaching",
+      "approaching"
+     ],
+     "a": 2,
+     "why": "reach the sea = doraziť k moru (reach bez predložky). achieve = dosiahnuť cieľ, access = získať prístup, approach = blížiť sa.",
+     "ref": "M1.3",
+     "zdroj": "NÚCEM 2023, úloha 29"
+    },
+    {
+     "n": 14,
+     "opts": [
+      "guests",
+      "schools",
+      "hosts",
+      "attends"
+     ],
+     "a": 2,
+     "why": "host a festival = hostiť festival. guests je podstatné meno, attends = navštevuje, schools nedáva zmysel.",
+     "ref": "M1.1",
+     "zdroj": "NÚCEM 2023, úloha 33"
+    },
+    {
+     "n": 15,
+     "opts": [
+      "draws",
+      "pulls",
+      "tows",
+      "drags"
+     ],
+     "a": 0,
+     "why": "draw visitors = priťahovať návštevníkov. pull, tow, drag = fyzicky ťahať.",
+     "ref": "M1.1",
+     "zdroj": "NÚCEM 2023, úloha 34"
+    },
+    {
+     "n": 16,
+     "opts": [
+      "asked",
+      "applied",
+      "requested",
+      "demanded"
+     ],
+     "a": 1,
+     "why": "apply for a job = uchádzať sa o prácu.",
+     "ref": "M1.2"
+    },
+    {
+     "n": 17,
+     "opts": [
+      "won",
+      "reached",
+      "gained",
+      "earned"
+     ],
+     "a": 2,
+     "why": "gain experience = získať skúsenosti.",
+     "ref": "M1.1"
+    },
+    {
+     "n": 18,
+     "opts": [
+      "saved",
+      "kept",
+      "spared",
+      "stored"
+     ],
+     "a": 0,
+     "why": "save money = našetriť peniaze.",
+     "ref": "M1.3"
+    },
+    {
+     "n": 19,
+     "opts": [
+      "put up",
+      "set up",
+      "make up",
+      "take up"
+     ],
+     "a": 1,
+     "why": "set up a business = založiť firmu. put up = postaviť, ubytovať, make up = vymyslieť, take up = začať (koníček).",
+     "ref": "M1.1"
+    }
+   ]
+  },
+  {
+   "id": "kv3-b",
+   "typ": "abcd",
+   "nazov": "Text B · výber zo 4 možností",
+   "pokyn": "Úryvky z maturitných testov a jeden vymyslený odsek. Pre každú medzeru (1–18) vyber jednu správnu možnosť A, B, C alebo D.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2018",
+     "nazov": "NÚCEM 2018 · Santa Monica",
+     "text": "But the question {1} about what to pack for vacation. … During warmer days, you’ll see plenty of people wearing tee shirts or tank tops, shorts, and stylish sportswear as they stroll along the Third Street Promenade or {2} the shops on Montana Avenue. As the temperature cools in the evenings, locals often {3} to jeans; many women complete their look with a light sweater or a wrap. Depending upon the season in which you’re visiting, you may want to bring a jacket; winter nights can {4} below 50 degrees F (10 degrees C). It’s a good idea to {5} your clothing so you can remove extra pieces if temperatures are a bit warmer than you expect, but sweaters and hoodies are widely available at one of Santa Monica’s many unique boutiques. … The ocean may be too cold for swimming in regular trunks during winter months, but you’ll see plenty of people wearing a wetsuit for added warmth (you can {6} these from surf shops along the waterfront). … Women also might want to carry a lightweight cover-up to use when they want to visit the snack stand or {7} over to the Pier. … No restaurants in Santa Monica {8} a jacket and tie."
+    },
+    {
+     "zdroj": "NÚCEM 2022",
+     "nazov": "NÚCEM 2022 · Happy Returns after Surprise Delivery",
+     "text": "After we asked Amazon to {9}, Jean’s payment was returned, much to her relief and she also received a compensatory gift as a goodwill gesture from the company for the problems she {10} while trying to get a resolution. As she never made the order, Amazon {11} it was happy to refund her. ‘However, from time to time customers may receive emails {12} to come from Amazon, which are actually false emails, sometimes called ‘spoof emails’ or ‘phishing emails’,’ a spokesperson advised. These can look similar to real Amazon emails but often {13} the recipient to a false website where they might be asked to provide account information. ‘Unfortunately, these false sites can steal sensitive information, using this later without someone’s knowledge to {14} a crime."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "On our school trip to Vienna we {15} off at six in the morning and {16} the city two hours later. We {17} the old town on foot, and our guide {18} us a lot about its history."
+    }
+   ],
+   "text": "But the question {1} about what to pack for vacation. … During warmer days, you’ll see plenty of people wearing tee shirts or tank tops, shorts, and stylish sportswear as they stroll along the Third Street Promenade or {2} the shops on Montana Avenue. As the temperature cools in the evenings, locals often {3} to jeans; many women complete their look with a light sweater or a wrap. Depending upon the season in which you’re visiting, you may want to bring a jacket; winter nights can {4} below 50 degrees F (10 degrees C). It’s a good idea to {5} your clothing so you can remove extra pieces if temperatures are a bit warmer than you expect, but sweaters and hoodies are widely available at one of Santa Monica’s many unique boutiques. … The ocean may be too cold for swimming in regular trunks during winter months, but you’ll see plenty of people wearing a wetsuit for added warmth (you can {6} these from surf shops along the waterfront). … Women also might want to carry a lightweight cover-up to use when they want to visit the snack stand or {7} over to the Pier. … No restaurants in Santa Monica {8} a jacket and tie. After we asked Amazon to {9}, Jean’s payment was returned, much to her relief and she also received a compensatory gift as a goodwill gesture from the company for the problems she {10} while trying to get a resolution. As she never made the order, Amazon {11} it was happy to refund her. ‘However, from time to time customers may receive emails {12} to come from Amazon, which are actually false emails, sometimes called ‘spoof emails’ or ‘phishing emails’,’ a spokesperson advised. These can look similar to real Amazon emails but often {13} the recipient to a false website where they might be asked to provide account information. ‘Unfortunately, these false sites can steal sensitive information, using this later without someone’s knowledge to {14} a crime. On our school trip to Vienna we {15} off at six in the morning and {16} the city two hours later. We {17} the old town on foot, and our guide {18} us a lot about its history.",
+   "items": [
+    {
+     "n": 1,
+     "opts": [
+      "remains",
+      "continues",
+      "stays",
+      "asks"
+     ],
+     "a": 0,
+     "why": "the question remains = otázka zostáva (stále platí). stay = zostať niekde, continue = pokračovať, ask nedáva zmysel.",
+     "ref": "M1.3",
+     "zdroj": "NÚCEM 2018, úloha 21"
+    },
+    {
+     "n": 2,
+     "opts": [
+      "examine",
+      "hunt",
+      "decorate",
+      "explore"
+     ],
+     "a": 3,
+     "why": "explore the shops = prechádzať a obzerať obchody. examine = podrobne skúmať, hunt = loviť, decorate = vyzdobiť.",
+     "ref": "M1.1",
+     "zdroj": "NÚCEM 2018, úloha 23"
+    },
+    {
+     "n": 3,
+     "opts": [
+      "displace",
+      "switch",
+      "exchange",
+      "replace"
+     ],
+     "a": 1,
+     "why": "switch to jeans = prejsť na rifle (prezliecť sa). exchange, replace potrebujú predmet, displace = vytlačiť.",
+     "ref": "M1.2",
+     "zdroj": "NÚCEM 2018, úloha 24"
+    },
+    {
+     "n": 4,
+     "opts": [
+      "drop",
+      "appear",
+      "emerge",
+      "dive"
+     ],
+     "a": 0,
+     "why": "nights can drop below 10 °C = teplota klesne pod. appear, emerge = objaviť sa, dive = ponoriť sa.",
+     "ref": "M1.3",
+     "zdroj": "NÚCEM 2018, úloha 25"
+    },
+    {
+     "n": 5,
+     "opts": [
+      "cover",
+      "layer",
+      "fold",
+      "surface"
+     ],
+     "a": 1,
+     "why": "layer your clothing = obliecť sa vo vrstvách. cover = zakryť, fold = poskladať, surface = vynoriť sa.",
+     "ref": "M1.1",
+     "zdroj": "NÚCEM 2018, úloha 26"
+    },
+    {
+     "n": 6,
+     "opts": [
+      "rent",
+      "borrow",
+      "lend",
+      "charge"
+     ],
+     "a": 0,
+     "why": "rent from surf shops = prenajať si za peniaze. borrow = požičať si (zadarmo), lend = požičať niekomu, charge = účtovať.",
+     "ref": "M1.3",
+     "zdroj": "NÚCEM 2018, úloha 30"
+    },
+    {
+     "n": 7,
+     "opts": [
+      "wander",
+      "march",
+      "rush",
+      "run"
+     ],
+     "a": 0,
+     "why": "wander over to the Pier = pomaly sa prejsť k mólu. march = pochodovať, rush = ponáhľať sa, run = bežať.",
+     "ref": "M1.3",
+     "zdroj": "NÚCEM 2018, úloha 32"
+    },
+    {
+     "n": 8,
+     "opts": [
+      "need",
+      "promote",
+      "oblige",
+      "require"
+     ],
+     "a": 3,
+     "why": "require a jacket and tie = vyžadovať (pravidlo obliekania). need = potrebovať, promote = propagovať, oblige = zaviazať (oblige someone to do).",
+     "ref": "M1.3",
+     "zdroj": "NÚCEM 2018, úloha 34"
+    },
+    {
+     "n": 9,
+     "opts": [
+      "control",
+      "enquire",
+      "investigate",
+      "interrogate"
+     ],
+     "a": 2,
+     "why": "asked Amazon to investigate = požiadali o prešetrenie. control = kontrolovať, enquire = pýtať sa (enquire about), interrogate = vypočúvať podozrivého.",
+     "ref": "M1.3",
+     "zdroj": "NÚCEM 2022, úloha 33"
+    },
+    {
+     "n": 10,
+     "opts": [
+      "executed",
+      "performed",
+      "confronted",
+      "encountered"
+     ],
+     "a": 3,
+     "why": "encounter problems = stretnúť sa s problémami. confront = čeliť, postaviť sa, execute, perform = vykonať.",
+     "ref": "M1.1",
+     "zdroj": "NÚCEM 2022, úloha 35"
+    },
+    {
+     "n": 11,
+     "opts": [
+      "validated",
+      "confirmed",
+      "verified",
+      "justified"
+     ],
+     "a": 1,
+     "why": "confirmed it was happy to refund = potvrdil, že vráti peniaze. validate, verify = overiť, justify = zdôvodniť.",
+     "ref": "M1.3",
+     "zdroj": "NÚCEM 2022, úloha 37"
+    },
+    {
+     "n": 12,
+     "opts": [
+      "appearing",
+      "emerging",
+      "following",
+      "arising"
+     ],
+     "a": 0,
+     "why": "emails appearing to come from Amazon = e-maily, ktoré vyzerajú, že sú od Amazonu (appear to = zdať sa). emerge = vynoriť sa, arise = vzniknúť, follow = nasledovať.",
+     "ref": "M1.2",
+     "zdroj": "NÚCEM 2022, úloha 38"
+    },
+    {
+     "n": 13,
+     "opts": [
+      "direct",
+      "control",
+      "manage",
+      "assist"
+     ],
+     "a": 0,
+     "why": "direct someone to a website = nasmerovať niekoho na stránku. control = ovládať, manage = riadiť, assist = pomáhať.",
+     "ref": "M1.1",
+     "zdroj": "NÚCEM 2022, úloha 39"
+    },
+    {
+     "n": 14,
+     "opts": [
+      "execute",
+      "fulfil",
+      "commit",
+      "accomplish"
+     ],
+     "a": 2,
+     "why": "commit a crime = spáchať trestný čin. execute = vykonať, popraviť, fulfil = splniť, accomplish = dokončiť.",
+     "ref": "M1.1",
+     "zdroj": "NÚCEM 2022, úloha 40"
+    },
+    {
+     "n": 15,
+     "opts": [
+      "put",
+      "set",
+      "took",
+      "got"
+     ],
+     "a": 1,
+     "why": "set off = vyraziť na cestu. take off = vzlietnuť, get off = vystúpiť.",
+     "ref": "M1.2"
+    },
+    {
+     "n": 16,
+     "opts": [
+      "arrived",
+      "reached",
+      "got",
+      "came"
+     ],
+     "a": 1,
+     "why": "reach the city = doraziť do mesta (bez predložky). arrive by potrebovalo in.",
+     "ref": "M1.3"
+    },
+    {
+     "n": 17,
+     "opts": [
+      "explored",
+      "examined",
+      "searched",
+      "hunted"
+     ],
+     "a": 0,
+     "why": "explore the old town = prezrieť si, objavovať staré mesto.",
+     "ref": "M1.1"
+    },
+    {
+     "n": 18,
+     "opts": [
+      "said",
+      "told",
+      "spoke",
+      "talked"
+     ],
+     "a": 1,
+     "why": "tell someone a lot about = povedať niekomu veľa o. say nemá osobu za sebou.",
+     "ref": "M1.3"
+    }
+   ]
+  }
+ ],
+ "realne": {
+  "urovne": {
+   "u1": [
+    25,
+    30
+   ],
+   "u2": [
+    23,
+    28
+   ],
+   "u3a": [
+    15,
+    19
+   ],
+   "u3b": [
+    14,
+    18
+   ]
+  },
+  "spolu": [
+   77,
+   95
+  ],
+  "unikatne_realne": 77
+ }
+}

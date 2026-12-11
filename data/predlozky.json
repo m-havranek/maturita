@@ -1,0 +1,782 @@
+{
+ "id": "predlozky",
+ "prefix": "p",
+ "nazov": "Predložky (Prepositions)",
+ "kap": 13,
+ "zdroj": "Poznámky, kap. 13 a 1.5",
+ "podkapitoly": {
+  "13.1": "Predložky času",
+  "13.2": "Predložky miesta",
+  "13.3": "Predložkové väzby",
+  "1.5": "Slovesné väzby (Debilníček)"
+ },
+ "teoria": {
+  "nadpis": "Predložky na jednu obrazovku",
+  "uvod": "Čas aj miesto riešia tri predložky: at, in, on. Pred last, next, this, every, today, tomorrow a yesterday nie je žiadna. Klikni na riadok a zobrazí sa vysvetlenie s príkladmi.",
+  "stlpce": [
+   "Predložka",
+   "Čas",
+   "Miesto",
+   "Kde"
+  ],
+  "akcent": 0,
+  "riadky": [
+   [
+    "at\nbod",
+    "presný čas: at 5 o'clock, at 6.30 · at the weekend, at Christmas · at night, at the moment, at present · at the end of January",
+    "bod, miesto stretnutia: at the bus stop, at the door · at home, at work, at school · at the doctor's, at Jane's · at the station, at the airport · at the party, at a football match · at the traffic lights · at the top of the page · at reception",
+    "kap. 13.1, 13.2"
+   ],
+   [
+    "in\nvnútri",
+    "dlhšie obdobie: in October, in 1996, in winter · in the morning / afternoon / evening · in the past, in the future, in 6 weeks · in time (včas, s rezervou)",
+    "vnútri, oblasť: in Trenčín, in Slovakia, in a village · in the kitchen · in a car, in a taxi · in the sky, in the sea, in the mountains · in a picture · in a queue, in the rain · in the north of, in the corner · in bed, in hospital, in Queen Street",
+    "kap. 13.1, 13.2"
+   ],
+   [
+    "on\npovrch",
+    "dni a dátumy: on Monday, on 12 March 1997 · on Tuesday morning, on Christmas Day · on my birthday · on time (presne načas)",
+    "povrch, línia: on the table, on the floor, on the wall · on the left / right · on a bus, on a train, on a plane · on an island, on a farm · on the river, on the coast · on top of the hill, on the way · on the first floor · on TV",
+    "kap. 13.1, 13.2"
+   ],
+   [
+    "(nič)",
+    "last, next, this, every, today, tomorrow, yesterday",
+    "arrive home",
+    "kap. 13.1, 1.5"
+   ]
+  ],
+  "detaily": [
+   [
+    {
+     "h": "Čas: presný bod",
+     "t": "at = presná hodina a niektoré pevné výrazy.",
+     "ex": [
+      "at 5 o'clock, at 6.30",
+      "at the weekend, at Christmas, at night",
+      "at the moment, at the end of January"
+     ]
+    },
+    {
+     "h": "Miesto: bod alebo miesto, kde sa niečo deje",
+     "t": "Miesto vnímaš ako bod na mape alebo miesto akcie, nezáleží na tom, či si vnútri.",
+     "ex": [
+      "at the bus stop, at the door",
+      "at home, at work, at school",
+      "at the doctor's, at Jane's",
+      "at the airport (arrive at the airport)",
+      "at a party, at a football match"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Čas: dlhšie obdobie",
+     "t": "Mesiace, roky, ročné obdobia, časti dňa.",
+     "ex": [
+      "in October, in 1996, in winter",
+      "in the morning / afternoon / evening",
+      "in 6 weeks (o 6 týždňov)"
+     ]
+    },
+    {
+     "h": "Miesto: vnútri alebo v oblasti",
+     "t": "Niečo je uzavreté okolo teba: miestnosť, mesto, krajina, auto.",
+     "ex": [
+      "in the kitchen, in Trenčín, in Slovakia",
+      "in a car, in a taxi",
+      "in bed, in hospital, in a picture",
+      "arrive in London"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Čas: dni a dátumy",
+     "t": "Ak je v čase konkrétny deň, je on (aj on Tuesday morning).",
+     "ex": [
+      "on Monday, on 12 March",
+      "on my birthday, on Christmas Day",
+      "at Christmas (sviatky) · on Christmas Day (konkrétny deň)"
+     ]
+    },
+    {
+     "h": "Miesto: na povrchu alebo línii",
+     "t": "",
+     "ex": [
+      "on the table, on the wall, on the floor",
+      "on the left / right",
+      "on a bus, on a train, on a plane (ale in a car)",
+      "on the first floor, on TV"
+     ]
+    },
+    {
+     "h": "in time vs. on time",
+     "t": "",
+     "ex": [
+      "in time = včas, s rezervou",
+      "on time = presne načas"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Bez predložky",
+     "t": "Pred last, next, this, every, today, tomorrow, yesterday sa predložka nedáva. Rovnako arrive home a go home.",
+     "ex": [
+      "I saw him last week. ✓ · ✗ in last week",
+      "See you next Monday. ✓ · ✗ on next Monday",
+      "arrive home ✓ · ✗ arrive at home"
+     ]
+    }
+   ]
+  ]
+ },
+ "pomocky_nove": [
+  {
+   "skratka": "AT = POINT, IN = INSIDE, ON = SURFACE",
+   "vyznam": "at je bod, in je vnútri, on je na povrchu alebo na línii."
+  },
+  {
+   "skratka": "IN > ON > AT",
+   "vyznam": "Čas od najväčšieho: in (mesiac, rok, obdobie) → on (deň, dátum) → at (presný čas)."
+  },
+  {
+   "skratka": "NO PREP: LAST, NEXT, THIS, EVERY",
+   "vyznam": "Pred týmito slovami (a today, tomorrow, yesterday) predložka nie je."
+  }
+ ],
+ "pasce": [
+  {
+   "pravidlo": "in time vs on time",
+   "priklad": "in time = včas, s rezervou. on time = presne načas.",
+   "skratka": null,
+   "ref": "13.1"
+  },
+  {
+   "pravidlo": "at night vs in the night",
+   "priklad": "at night = v noci všeobecne. in the night = počas konkrétnej noci.",
+   "skratka": null,
+   "ref": "13.1"
+  },
+  {
+   "pravidlo": "in a car, ale on a bus",
+   "priklad": "in a car, in a taxi · on a bus, on a train, on a plane",
+   "skratka": null,
+   "ref": "13.2"
+  },
+  {
+   "pravidlo": "arrive at / in / home",
+   "priklad": "arrive at the airport (budova) · arrive in London (mesto, krajina) · arrive home (bez predložky)",
+   "skratka": null,
+   "ref": "1.5"
+  },
+  {
+   "pravidlo": "famous for, typical of",
+   "priklad": "Trenčín is famous for its castle. The castle is typical of Trenčín.",
+   "skratka": null,
+   "ref": "13.3"
+  },
+  {
+   "pravidlo": "over vs above",
+   "priklad": "over = nad (s pohybom, cez). above = nad (vyššie ako).",
+   "skratka": null,
+   "ref": "13.2"
+  },
+  {
+   "pravidlo": "Predložkové väzby",
+   "priklad": "angry with, interested in, fond of, keen on, proud of, afraid of, tired of, bored with, good at, rich in, named after, situated in, suffer from, recover from, die of, a view of, congratulations on, divide into, separate from, take part in",
+   "skratka": null,
+   "ref": "13.3"
+  }
+ ],
+ "obrazky": [],
+ "uroven1": [
+  {
+   "id": "p1-31",
+   "q": "Desertification turned the grasslands of the Great Plains in the United States into a desert ___ the start of this century.",
+   "opts": [
+    "in",
+    "at",
+    "–",
+    "on"
+   ],
+   "a": 1,
+   "why": "at the start of … ako at the end of January → at.",
+   "ref": "13.1",
+   "zdroj": "NÚCEM 2010, úloha 31"
+  },
+  {
+   "id": "p1-32",
+   "q": "But since the Gobi became famous ___ its dinosaur fossils, many scientists now visit these amazing places.",
+   "opts": [
+    "by",
+    "with",
+    "for",
+    "of"
+   ],
+   "a": 2,
+   "why": "famous for = známy čím: Trenčín is famous for its castle.",
+   "ref": "13.3",
+   "zdroj": "NÚCEM 2010, úloha 40"
+  },
+  {
+   "id": "p1-33",
+   "q": "Donna asked some of her mum friends on Facebook if they’d be ___ in trying out her recipes with their kids and the response was really positive.",
+   "opts": [
+    "kind",
+    "interested",
+    "fond",
+    "keen"
+   ],
+   "a": 1,
+   "why": "be interested in (+ -ing). kind, fond (of) a keen (on) majú inú predložku, sem pasuje iba interested.",
+   "ref": "13.3, 8.1",
+   "zdroj": "NÚCEM 2017, úloha 27"
+  },
+  {
+   "id": "p1-01",
+   "q": "The lesson starts ___ 8 o'clock.",
+   "opts": [
+    "at",
+    "in",
+    "on",
+    "by"
+   ],
+   "a": 0,
+   "why": "Presný čas → at.",
+   "ref": "13.1"
+  },
+  {
+   "id": "p1-02",
+   "q": "I was born ___ 2008.",
+   "opts": [
+    "in",
+    "on",
+    "at",
+    "by"
+   ],
+   "a": 0,
+   "why": "Rok → in.",
+   "ref": "13.1"
+  },
+  {
+   "id": "p1-04",
+   "q": "We are going to London ___ next week.",
+   "opts": [
+    "(nič)",
+    "in",
+    "on",
+    "at"
+   ],
+   "a": 0,
+   "why": "Pred next nie je predložka.",
+   "ref": "13.1"
+  },
+  {
+   "id": "p1-05",
+   "q": "The train arrived exactly ___ time.",
+   "opts": [
+    "on",
+    "in",
+    "at",
+    "by"
+   ],
+   "a": 0,
+   "why": "Presne načas → on time.",
+   "ref": "13.1"
+  },
+  {
+   "id": "p1-06",
+   "q": "Wait for me ___ the bus stop.",
+   "opts": [
+    "at",
+    "in",
+    "on",
+    "to"
+   ],
+   "a": 0,
+   "why": "Bod, miesto stretnutia → at.",
+   "ref": "13.2"
+  },
+  {
+   "id": "p1-07",
+   "q": "She lives ___ a small village near Trenčín.",
+   "opts": [
+    "in",
+    "at",
+    "on",
+    "to"
+   ],
+   "a": 0,
+   "why": "Oblasť, obec → in.",
+   "ref": "13.2"
+  },
+  {
+   "id": "p1-08",
+   "q": "I always read ___ the bus.",
+   "opts": [
+    "on",
+    "in",
+    "at",
+    "by"
+   ],
+   "a": 0,
+   "why": "on a bus, on a train, on a plane.",
+   "ref": "13.2"
+  },
+  {
+   "id": "p1-09",
+   "q": "We arrived ___ London late at night.",
+   "opts": [
+    "in",
+    "at",
+    "to",
+    "on"
+   ],
+   "a": 0,
+   "why": "arrive in + mesto, krajina.",
+   "ref": "1.5"
+  },
+  {
+   "id": "p1-11",
+   "q": "He is very good ___ maths.",
+   "opts": [
+    "at",
+    "in",
+    "on",
+    "for"
+   ],
+   "a": 0,
+   "why": "be good at.",
+   "ref": "13.3"
+  },
+  {
+   "id": "p1-12",
+   "q": "My office is ___ the first floor.",
+   "opts": [
+    "on",
+    "in",
+    "at",
+    "by"
+   ],
+   "a": 0,
+   "why": "on the first floor.",
+   "ref": "13.2"
+  },
+  {
+   "id": "p1-13",
+   "q": "Congratulations ___ your exam!",
+   "opts": [
+    "on",
+    "for",
+    "to",
+    "with"
+   ],
+   "a": 0,
+   "why": "congratulations on.",
+   "ref": "13.3, 1.5"
+  }
+ ],
+ "uroven2": [
+  {
+   "id": "p2-32",
+   "q": "The most recent development in AI is known ___ ‘generative AI’.",
+   "a": [
+    "as"
+   ],
+   "why": "be known as = byť známy ako (rovnako ako v bode 1.5: be known as).",
+   "ref": "1.5",
+   "zdroj": "NÚCEM 2026, úloha 51"
+  },
+  {
+   "id": "p2-31",
+   "q": "Despite his age, Bill is one of the leading British powerlifters after winning a gold in the 2008 British Masters ___ the age of 73.",
+   "a": [
+    "at"
+   ],
+   "why": "at = presný bod v čase (at 5 o'clock), tu at the age of 73.",
+   "ref": "13.1",
+   "zdroj": "NÚCEM 2012, úloha 52"
+  },
+  {
+   "id": "p2-01",
+   "q": "We usually go skiing ___ winter.",
+   "a": [
+    "in"
+   ],
+   "why": "Ročné obdobie → in.",
+   "ref": "13.1"
+  },
+  {
+   "id": "p2-02",
+   "q": "I can't sleep ___ night.",
+   "a": [
+    "at"
+   ],
+   "why": "at night = v noci všeobecne.",
+   "ref": "13.1"
+  },
+  {
+   "id": "p2-03",
+   "q": "My birthday is ___ 12 March.",
+   "a": [
+    "on"
+   ],
+   "why": "Dátum → on.",
+   "ref": "13.1"
+  },
+  {
+   "id": "p2-04",
+   "q": "He is still ___ hospital.",
+   "a": [
+    "in"
+   ],
+   "why": "in hospital (bez člena).",
+   "ref": "13.2"
+  },
+  {
+   "id": "p2-05",
+   "q": "Turn left ___ the traffic lights.",
+   "a": [
+    "at"
+   ],
+   "why": "at the traffic lights.",
+   "ref": "13.2"
+  },
+  {
+   "id": "p2-06",
+   "q": "The picture ___ the wall is mine.",
+   "a": [
+    "on"
+   ],
+   "why": "Povrch → on the wall.",
+   "ref": "13.2"
+  },
+  {
+   "id": "p2-07",
+   "q": "She has recovered ___ her illness.",
+   "a": [
+    "from"
+   ],
+   "why": "recover from.",
+   "ref": "13.3"
+  },
+  {
+   "id": "p2-09",
+   "q": "I'm proud ___ my sister.",
+   "a": [
+    "of"
+   ],
+   "why": "be proud of.",
+   "ref": "13.3"
+  },
+  {
+   "id": "p2-10",
+   "q": "He was named ___ his grandfather.",
+   "a": [
+    "after"
+   ],
+   "why": "named after.",
+   "ref": "13.3"
+  },
+  {
+   "id": "p2-11",
+   "q": "I'll be back ___ six weeks.",
+   "a": [
+    "in"
+   ],
+   "why": "in 6 weeks = o 6 týždňov.",
+   "ref": "13.1"
+  },
+  {
+   "id": "p2-12",
+   "q": "Don't be angry ___ me!",
+   "a": [
+    "with"
+   ],
+   "why": "be angry with someone.",
+   "ref": "13.3"
+  }
+ ],
+ "uroven3": [
+  {
+   "id": "p3-a",
+   "typ": "abcd",
+   "nazov": "Text A · výber zo 4 možností",
+   "pokyn": "Prečítaj text. Pre každú medzeru (1–8) vyber jednu správnu možnosť A, B, C alebo D.",
+   "text": "Last weekend I visited my friend Jana, who lives {1} a small flat in Žilina. I arrived {2} the station {3} Saturday morning. Jana was waiting for me {4} the bus stop outside. We had lunch {5} home and then went to a football match. {6} the evening we sat {7} the kitchen and talked until midnight. On Sunday I left {8} 4 p.m.",
+   "items": [
+    {
+     "n": 1,
+     "opts": [
+      "on",
+      "at",
+      "in",
+      "to"
+     ],
+     "a": 2,
+     "why": "Vnútri → in a flat.",
+     "ref": "13.2"
+    },
+    {
+     "n": 2,
+     "opts": [
+      "in",
+      "on",
+      "to",
+      "at"
+     ],
+     "a": 3,
+     "why": "arrive at + budova, menšie miesto.",
+     "ref": "1.5"
+    },
+    {
+     "n": 3,
+     "opts": [
+      "(nič)",
+      "on",
+      "in",
+      "at"
+     ],
+     "a": 1,
+     "why": "Deň s časťou dňa → on Saturday morning.",
+     "ref": "13.1"
+    },
+    {
+     "n": 4,
+     "opts": [
+      "to",
+      "in",
+      "on",
+      "at"
+     ],
+     "a": 3,
+     "why": "at the bus stop.",
+     "ref": "13.2"
+    },
+    {
+     "n": 5,
+     "opts": [
+      "to",
+      "on",
+      "at",
+      "in"
+     ],
+     "a": 2,
+     "why": "at home.",
+     "ref": "13.2"
+    },
+    {
+     "n": 6,
+     "opts": [
+      "On",
+      "(nič)",
+      "In",
+      "At"
+     ],
+     "a": 2,
+     "why": "in the evening.",
+     "ref": "13.1"
+    },
+    {
+     "n": 7,
+     "opts": [
+      "on",
+      "to",
+      "at",
+      "in"
+     ],
+     "a": 3,
+     "why": "in the kitchen.",
+     "ref": "13.2"
+    },
+    {
+     "n": 8,
+     "opts": [
+      "at",
+      "on",
+      "in",
+      "(nič)"
+     ],
+     "a": 0,
+     "why": "Presný čas → at.",
+     "ref": "13.1"
+    }
+   ]
+  },
+  {
+   "id": "p3-b",
+   "typ": "slovo",
+   "nazov": "Text B · doplň jedno slovo",
+   "pokyn": "Do každej medzery (1–8) napíš jedno slovo. Pravopisná chyba sa ráta ako chyba.",
+   "text": "Hi Mia! Our hotel room has a great view {1} the sea. The hotel is {2} a small island and our room is {3} the second floor. The island is famous {4} its fish. Yesterday we spent the whole day {5} the north of the island. I'm not afraid {6} water any more! We are flying home {7} Friday and I'll call you {8} the weekend.",
+   "items": [
+    {
+     "n": 1,
+     "a": [
+      "of",
+      "over"
+     ],
+     "why": "a view of.",
+     "ref": "13.3"
+    },
+    {
+     "n": 2,
+     "a": [
+      "on"
+     ],
+     "why": "on an island.",
+     "ref": "13.2"
+    },
+    {
+     "n": 3,
+     "a": [
+      "on"
+     ],
+     "why": "on the second floor.",
+     "ref": "13.2"
+    },
+    {
+     "n": 4,
+     "a": [
+      "for"
+     ],
+     "why": "famous for.",
+     "ref": "13.3"
+    },
+    {
+     "n": 5,
+     "a": [
+      "in"
+     ],
+     "why": "in the north of.",
+     "ref": "13.2"
+    },
+    {
+     "n": 6,
+     "a": [
+      "of"
+     ],
+     "why": "be afraid of.",
+     "ref": "13.3"
+    },
+    {
+     "n": 7,
+     "a": [
+      "on"
+     ],
+     "why": "Deň → on Friday.",
+     "ref": "13.1"
+    },
+    {
+     "n": 8,
+     "a": [
+      "at"
+     ],
+     "why": "at the weekend.",
+     "ref": "13.1"
+    }
+   ]
+  }
+ ],
+ "karticky": [
+  {
+   "id": "pk01",
+   "f": "at / in / on – čas",
+   "b": "at = presný čas (at 5 o'clock, at night). in = dlhšie obdobie (in October, in 1996, in the morning). on = dni a dátumy (on Monday, on my birthday).",
+   "ref": "13.1"
+  },
+  {
+   "id": "pk02",
+   "f": "at / in / on – miesto",
+   "b": "at = bod (at the bus stop, at home). in = vnútri, oblasť (in the kitchen, in Trenčín). on = povrch, línia (on the table, on the left).",
+   "ref": "13.2"
+  },
+  {
+   "id": "pk03",
+   "f": "Bez predložky",
+   "b": "last, next, this, every, today, tomorrow, yesterday.",
+   "ref": "13.1"
+  },
+  {
+   "id": "pk04",
+   "f": "in time vs on time",
+   "b": "in time = včas, s rezervou. on time = presne načas.",
+   "ref": "13.1"
+  },
+  {
+   "id": "pk05",
+   "f": "at night vs in the night",
+   "b": "at night = v noci všeobecne. in the night = počas konkrétnej noci.",
+   "ref": "13.1"
+  },
+  {
+   "id": "pk06",
+   "f": "auto vs autobus",
+   "b": "in a car, in a taxi · on a bus, on a train, on a plane.",
+   "ref": "13.2"
+  },
+  {
+   "id": "pk07",
+   "f": "arrive",
+   "b": "arrive at the airport (budova) · arrive in London (mesto) · arrive home (bez predložky).",
+   "ref": "1.5"
+  },
+  {
+   "id": "pk08",
+   "f": "famous ___ / typical ___",
+   "b": "famous for, typical of.",
+   "ref": "13.3"
+  },
+  {
+   "id": "pk09",
+   "f": "over vs above",
+   "b": "over = nad (s pohybom, cez). above = nad (vyššie ako).",
+   "ref": "13.2"
+  },
+  {
+   "id": "pk10",
+   "f": "good / proud / afraid / interested",
+   "b": "good at, proud of, afraid of, interested in.",
+   "ref": "13.3"
+  },
+  {
+   "id": "pk11",
+   "f": "suffer / recover / die",
+   "b": "suffer from, recover from, die of.",
+   "ref": "13.3"
+  },
+  {
+   "id": "pk12",
+   "f": "Nemocnica, posteľ, TV",
+   "b": "in hospital, in bed, on TV.",
+   "ref": "13.2"
+  }
+ ],
+ "stare_chyby": [],
+ "realne": {
+  "urovne": {
+   "u1": [
+    3,
+    14
+   ],
+   "u2": [
+    2,
+    13
+   ],
+   "u3a": [
+    0,
+    8
+   ],
+   "u3b": [
+    0,
+    8
+   ]
+  },
+  "spolu": [
+   5,
+   43
+  ]
+ }
+}

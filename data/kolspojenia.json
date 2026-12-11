@@ -1,0 +1,787 @@
+{
+ "id": "kolspojenia",
+ "prefix": "ks",
+ "nazov": "Kolokácie 4 – ustálené spojenia",
+ "cast": 2,
+ "cislo": 4,
+ "zdroj": "Mimo poznámok – vysvetlenia pripravila appka, úlohy z maturitných testov 2009–2026 (odpovede podľa oficiálnych kľúčov)",
+ "mimo_poznamok": true,
+ "urovne_nazvy": {
+  "1": "1 · Výber – predložkové spojenia",
+  "2": "2 · Výber – spojenia so slovesom",
+  "3a": "3A · Text z testu A–D",
+  "3b": "3B · Text z testu A–D"
+ },
+ "podkapitoly": {
+  "M4.1": "Predložkové spojenia (in use, at times, in an attempt to…)",
+  "M4.2": "Spojenia so slovesom (take place, focus on, make a go of…)"
+ },
+ "teoria": {
+  "nadpis": "Ustálené spojenia na jednu obrazovku",
+  "uvod": "Viacslovné spojenia, ktoré sa učia celé. Ak sú v možnostiach celé frázy (in mind / in use / in view / in order), dosaď každú do vety a prelož ju. Klikni na riadok a zobrazí sa vysvetlenie s príkladmi.",
+  "stlpce": [
+   "Spojenie",
+   "Význam",
+   "Príklad z testu",
+   "Pozor",
+   "Kde"
+  ],
+  "akcent": 0,
+  "riadky": [
+   [
+    "in use",
+    "používaný",
+    "Yola, which was in use right up to the 19th century",
+    "in mind = na mysli, in view = vzhľadom na, in order = v poriadku",
+    "časť 2 · 4.1"
+   ],
+   [
+    "in talks (with)",
+    "rokovať s",
+    "they are in talks with a major UK supermarket",
+    "by all means = určite, under control = pod kontrolou",
+    "časť 2 · 4.1"
+   ],
+   [
+    "at times",
+    "občas",
+    "She’s sarcastic at times",
+    "at the time = vtedy, about time = najvyšší čas",
+    "časť 2 · 4.1"
+   ],
+   [
+    "in an attempt to",
+    "v snahe, pokúšajúc sa",
+    "in an attempt to sell more copies · in an attempt to solve a mystery",
+    "nie in a trial, in a pilot",
+    "časť 2 · 4.1"
+   ],
+   [
+    "out of the car",
+    "von z auta",
+    "I let Peter out of the car",
+    "off = z (vystúpiť z autobusu: get off the bus)",
+    "časť 2 · 4.1"
+   ],
+   [
+    "following",
+    "po (niečom), v nadväznosti na",
+    "crossed the border in 1876 following the Battle of the Little Bighorn",
+    "next, upcoming = nasledujúci, budúci",
+    "časť 2 · 4.1"
+   ],
+   [
+    "take place",
+    "konať sa, odohrať sa",
+    "a confrontation took place between hunters and …",
+    "take part = zúčastniť sa",
+    "časť 2 · 4.2"
+   ],
+   [
+    "focus on",
+    "zamerať sa na",
+    "much of the work has focused on a spot",
+    "based on = založený na, point at = ukázať na",
+    "časť 2 · 4.2"
+   ],
+   [
+    "make a go of",
+    "snažiť sa, aby niečo vyšlo",
+    "She is trying to make a go of life in Australia",
+    "",
+    "časť 2 · 4.2"
+   ],
+   [
+    "it’s not like",
+    "nie je to tak, že",
+    "it’s not like they are just around the corner",
+    "nie it’s not as / how",
+    "časť 2 · 4.2"
+   ]
+  ],
+  "detaily": [
+   [
+    {
+     "h": "in + podstatné meno",
+     "t": "Pevné spojenia s in. Treba sa ich naučiť s významom.",
+     "ex": [
+      "in use = používaný",
+      "in mind = na mysli",
+      "in view of = vzhľadom na",
+      "in order = v poriadku (in order to = aby)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Rokovať",
+     "t": "Byť v rozhovoroch s niekým o dohode.",
+     "ex": [
+      "They are in talks with a supermarket.",
+      "by all means = určite, samozrejme",
+      "under control = pod kontrolou"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "at times vs. at the time",
+     "t": "Jedno slovo navyše zmení význam.",
+     "ex": [
+      "at times = občas (She is sarcastic at times.)",
+      "at the time = vtedy (At the time I was 10.)",
+      "about time = najvyšší čas"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "v snahe",
+     "t": "Za spojením ide sloveso v základnom tvare.",
+     "ex": [
+      "in an attempt to sell more copies",
+      "✗ in a trial to"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "out of vs. off",
+     "t": "out of = von z niečoho uzavretého (auto, budova). off = z dopravného prostriedku, na ktorý sa nastupuje (autobus, vlak, lietadlo).",
+     "ex": [
+      "get out of the car / taxi",
+      "get off the bus / train",
+      "get in a car · get on a bus (to isté pravidlo)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "following = po",
+     "t": "Pred podstatným menom znamená „po niečom, v nadväznosti na“. Ako prídavné meno = nasledujúci.",
+     "ex": [
+      "following the battle (po bitke)",
+      "the following day (nasledujúci deň)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "take place vs. take part",
+     "t": "take place = konať sa (udalosť). take part in = zúčastniť sa (človek).",
+     "ex": [
+      "The concert took place in June.",
+      "I took part in the concert."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Predložky so slovesami",
+     "t": "focus on, based on, point at. Predložka sa nemení.",
+     "ex": [
+      "focus on a spot",
+      "based on a true story",
+      "point at the map"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "snažiť sa, aby to vyšlo",
+     "t": "Hovorová fráza, znamená snažiť sa uspieť v niečom.",
+     "ex": [
+      "She is trying to make a go of life in Australia."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "nie je to tak, že",
+     "t": "Hovorová fráza, za ňou ide celá veta.",
+     "ex": [
+      "It's not like they are just around the corner. (Nie je to tak, že by boli hneď za rohom.)",
+      "✗ it's not as / how"
+     ]
+    }
+   ]
+  ]
+ },
+ "pomocky_nove": [
+  {
+   "skratka": "AT TIMES = OBČAS, AT THE TIME = VTEDY",
+   "vyznam": "Jedno the zmení význam: She’s sarcastic at times (občas) · I was ill at the time (v tom čase)."
+  },
+  {
+   "skratka": "TAKE PLACE = DEJE SA, TAKE PART = ZÚČASTNÍM SA",
+   "vyznam": "The festival takes place in May · I take part in the festival."
+  }
+ ],
+ "pasce": [
+  {
+   "pravidlo": "at times × at the time",
+   "priklad": "She’s sarcastic at times = občas · at the time = vtedy",
+   "skratka": "AT TIMES = OBČAS, AT THE TIME = VTEDY",
+   "ref": "M4.1"
+  },
+  {
+   "pravidlo": "take place × take part",
+   "priklad": "a confrontation took place = odohrala sa · take part in = zúčastniť sa",
+   "skratka": "TAKE PLACE = DEJE SA, TAKE PART = ZÚČASTNÍM SA",
+   "ref": "M4.2"
+  },
+  {
+   "pravidlo": "in an attempt to",
+   "priklad": "in an attempt to solve a mystery ✓ · in a trial to ✗ · in a pilot to ✗",
+   "skratka": null,
+   "ref": "M4.1"
+  },
+  {
+   "pravidlo": "following = po",
+   "priklad": "following the famous battle = po slávnej bitke · next / upcoming = nasledujúci (pred podstatným menom)",
+   "skratka": null,
+   "ref": "M4.1"
+  }
+ ],
+ "obrazky": [],
+ "karticky": [
+  {
+   "id": "ksk01",
+   "f": "which was ___ up to the 19th century (používaný)",
+   "b": "in use",
+   "ref": "M4.1"
+  },
+  {
+   "id": "ksk02",
+   "f": "they are ___ with a supermarket (rokujú)",
+   "b": "in talks",
+   "ref": "M4.1"
+  },
+  {
+   "id": "ksk03",
+   "f": "She’s sarcastic ___ (občas)",
+   "b": "at times",
+   "ref": "M4.1"
+  },
+  {
+   "id": "ksk04",
+   "f": "in an ___ to sell more copies",
+   "b": "attempt",
+   "ref": "M4.1"
+  },
+  {
+   "id": "ksk05",
+   "f": "___ the battle (po)",
+   "b": "following",
+   "ref": "M4.1"
+  },
+  {
+   "id": "ksk06",
+   "f": "a confrontation ___ (odohrala sa)",
+   "b": "took place",
+   "ref": "M4.2"
+  },
+  {
+   "id": "ksk07",
+   "f": "the work has ___ a spot (zamerala sa)",
+   "b": "focused on",
+   "ref": "M4.2"
+  },
+  {
+   "id": "ksk08",
+   "f": "make a ___ of life in Australia",
+   "b": "go",
+   "ref": "M4.2"
+  },
+  {
+   "id": "ksk09",
+   "f": "it’s not ___ they are around the corner",
+   "b": "like",
+   "ref": "M4.2"
+  }
+ ],
+ "stare_chyby": [],
+ "uroven1": [
+  {
+   "id": "ks1-31",
+   "q": "During the Middle Ages, people living there spoke a distinct form of English known as the Forth and Bargy dialect (once spoken in the Forth and Bargy baronies), or Yola (meaning ‘old’), which was ___ right up to the 19th century.",
+   "opts": [
+    "in mind",
+    "in use",
+    "in view",
+    "in order"
+   ],
+   "a": 1,
+   "why": "which was in use = ktorý sa používal (dialekt). in mind = na mysli, in view = vzhľadom na, in order = v poriadku.",
+   "ref": "M4.1",
+   "zdroj": "NÚCEM 2023, úloha 32"
+  },
+  {
+   "id": "ks1-32",
+   "q": "They now sell more than 6,000 meals a month – including supplying 87 nurseries – and they are ___ with a major UK supermarket.",
+   "opts": [
+    "at all costs",
+    "by all means",
+    "in talks",
+    "under control"
+   ],
+   "a": 2,
+   "why": "they are in talks with = rokujú s (supermarketom). at all costs = za každú cenu, by all means = určite, under control = pod kontrolou.",
+   "ref": "M4.1",
+   "zdroj": "NÚCEM 2017, úloha 37"
+  },
+  {
+   "id": "ks1-33",
+   "q": "I won’t cheapen and belittle myself by naming the book in ___ to sell more copies, but it is available now in all good bookshops.",
+   "opts": [
+    "a trial",
+    "an attempt",
+    "an effect",
+    "a pilot"
+   ],
+   "a": 1,
+   "why": "in an attempt to sell = v snahe predať. trial = skúška, effect = účinok, pilot = pilot, pilotný projekt.",
+   "ref": "M4.1",
+   "zdroj": "NÚCEM 2016, úloha 21"
+  },
+  {
+   "id": "ks1-34",
+   "q": "For almost a century archaeologists have been suffering the wind and rain on an exposed Welsh hillside in ___ to solve one of the key mysteries of Stonehenge’s origin.",
+   "opts": [
+    "an attempt",
+    "a trial",
+    "a pilot",
+    "an examination"
+   ],
+   "a": 0,
+   "why": "in an attempt to solve = v snahe vyriešiť. trial = skúška, pilot = pilotný projekt, examination = vyšetrenie, skúška.",
+   "ref": "M4.1",
+   "zdroj": "NÚCEM 2015, úloha 21"
+  },
+  {
+   "id": "ks1-35",
+   "q": "She’s sarcastic ___ and definitely has an opinion.",
+   "opts": [
+    "at times",
+    "at the time",
+    "against time",
+    "about time"
+   ],
+   "a": 0,
+   "why": "She’s sarcastic at times = občas je sarkastická. at the time = vtedy, against time = s časom o preteky, about time = najvyšší čas.",
+   "ref": "M4.1",
+   "zdroj": "NÚCEM 2012, úloha 30"
+  },
+  {
+   "id": "ks1-36",
+   "q": "Upon parking at the side of a busy road, I let Peter and his dog Dave (my sidekicks throughout my travels) ___ the car and watched them run into the nearest pub.",
+   "opts": [
+    "off",
+    "along with",
+    "out of",
+    "from"
+   ],
+   "a": 2,
+   "why": "let them out of the car = pustiť ich z auta von. off = z (get off the bus), along with = spolu s, from by potrebovalo iné sloveso.",
+   "ref": "M4.1",
+   "zdroj": "NÚCEM 2016, úloha 27"
+  },
+  {
+   "id": "ks1-1",
+   "q": "We travelled to Vienna ___ train.",
+   "opts": [
+    "by",
+    "on",
+    "with",
+    "in"
+   ],
+   "a": 0,
+   "why": "by train, by bus, by car = dopravným prostriedkom (bez členu). on the train / in the car s členom.",
+   "ref": "M4.1"
+  },
+  {
+   "id": "ks1-2",
+   "q": "The concert was cancelled ___ the bad weather.",
+   "opts": [
+    "thanks to",
+    "because of",
+    "instead of",
+    "in spite of"
+   ],
+   "a": 1,
+   "why": "because of = kvôli. instead of = namiesto, in spite of = napriek.",
+   "ref": "M4.1"
+  }
+ ],
+ "uroven2": [
+  {
+   "id": "ks2-31",
+   "q": "Just as Canada was given permission by Queen Victoria to create the North-West Mounted Police, a confrontation ___ between hunters and the Assiniboine people.",
+   "opts": [
+    "executed",
+    "performed",
+    "took place",
+    "came along"
+   ],
+   "a": 2,
+   "why": "a confrontation took place = odohrala sa konfrontácia. executed, performed potrebujú predmet, came along = objavil sa, prišiel.",
+   "ref": "M4.2",
+   "zdroj": "NÚCEM 2019, úloha 35"
+  },
+  {
+   "id": "ks2-32",
+   "q": "Inspector James Morrow Walsh, after whom the fort was named, became famous when he helped negotiate the exile of Chief Sitting Bull and several thousand Sioux after they had crossed the border into Canada in 1876 ___ the famous Battle of the Little Bighorn.",
+   "opts": [
+    "next",
+    "following",
+    "upcoming",
+    "succeeding"
+   ],
+   "a": 1,
+   "why": "following the Battle = po bitke, v nadväznosti na ňu. next, upcoming = nasledujúci, budúci, succeeding = nasledujúci (za sebou).",
+   "ref": "M4.1",
+   "zdroj": "NÚCEM 2019, úloha 38"
+  },
+  {
+   "id": "ks2-33",
+   "q": "Since the 1920s much of the work in Preseli has ___ a spot known as Carn Menyn.",
+   "opts": [
+    "pointed at",
+    "based on",
+    "focused on",
+    "looked at"
+   ],
+   "a": 2,
+   "why": "the work has focused on a spot = práca sa zamerala na miesto. pointed at = ukázal na, based on = založený na, looked at = pozeral na.",
+   "ref": "M4.2",
+   "zdroj": "NÚCEM 2015, úloha 29"
+  },
+  {
+   "id": "ks2-34",
+   "q": "Greg’s family live a 14-hour drive away, so it’s not ___ they are just around the corner to help.",
+   "opts": [
+    "like",
+    "as",
+    "how",
+    "than"
+   ],
+   "a": 0,
+   "why": "it’s not like they are just around the corner = nie je to tak, že by bývali za rohom. as, how, than sem nepatria.",
+   "ref": "M4.2",
+   "zdroj": "NÚCEM 2013, úloha 27"
+  },
+  {
+   "id": "ks2-35",
+   "q": "She is trying to make a ___ of life in Australia.",
+   "opts": [
+    "line",
+    "go",
+    "circle",
+    "distance"
+   ],
+   "a": 1,
+   "why": "make a go of life in Australia = snažiť sa, aby život v Austrálii vyšiel. line, circle, distance s make a ___ of netvoria spojenie.",
+   "ref": "M4.2",
+   "zdroj": "NÚCEM 2013, úloha 40"
+  },
+  {
+   "id": "ks2-1",
+   "q": "The school prom will ___ in the town hall.",
+   "opts": [
+    "take part",
+    "take place",
+    "make place",
+    "have place"
+   ],
+   "a": 1,
+   "why": "take place = konať sa. take part = zúčastniť sa.",
+   "ref": "M4.2"
+  },
+  {
+   "id": "ks2-2",
+   "q": "Before the exam, our teacher ___ on the most important topics.",
+   "opts": [
+    "pointed",
+    "based",
+    "focused",
+    "looked"
+   ],
+   "a": 2,
+   "why": "focus on = zamerať sa na. point at = ukázať na, based on = založený na.",
+   "ref": "M4.2"
+  }
+ ],
+ "uroven3": [
+  {
+   "id": "ks3-a",
+   "typ": "abcd",
+   "nazov": "Text A · výber zo 4 možností",
+   "pokyn": "Úryvky z maturitných testov a jeden vymyslený odsek. Pre každú medzeru (1–7) vyber jednu správnu možnosť A, B, C alebo D.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2019",
+     "nazov": "NÚCEM 2019 · Canada",
+     "text": "Just as Canada was given permission by Queen Victoria to create the North-West Mounted Police, a confrontation {1} between hunters and the Assiniboine people. The NWMP at Fort Walsh, founded in 1875, worked hard to keep the peace. Inspector James Morrow Walsh, after whom the fort was named, became famous when he helped negotiate the exile of Chief Sitting Bull and several thousand Sioux after they had crossed the border into Canada in 1876 {2} the famous Battle of the Little Bighorn."
+    },
+    {
+     "zdroj": "NÚCEM 2017",
+     "nazov": "NÚCEM 2017 · It’s Never Too Late to Make a Go of It",
+     "text": "They now sell more than 6,000 meals a month – including supplying 87 nurseries – and they are {3} with a major UK supermarket."
+    },
+    {
+     "zdroj": "NÚCEM 2016",
+     "nazov": "NÚCEM 2016 · Hit and Walk!",
+     "text": "I won’t cheapen and belittle myself by naming the book in {4} to sell more copies, but it is available now in all good bookshops. … Upon parking at the side of a busy road, I let Peter and his dog Dave (my sidekicks throughout my travels) {5} the car and watched them run into the nearest pub."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "Our school trip {6} in May. {7} the trip, we wrote an article for the school magazine."
+    }
+   ],
+   "text": "Just as Canada was given permission by Queen Victoria to create the North-West Mounted Police, a confrontation {1} between hunters and the Assiniboine people. The NWMP at Fort Walsh, founded in 1875, worked hard to keep the peace. Inspector James Morrow Walsh, after whom the fort was named, became famous when he helped negotiate the exile of Chief Sitting Bull and several thousand Sioux after they had crossed the border into Canada in 1876 {2} the famous Battle of the Little Bighorn. They now sell more than 6,000 meals a month – including supplying 87 nurseries – and they are {3} with a major UK supermarket. I won’t cheapen and belittle myself by naming the book in {4} to sell more copies, but it is available now in all good bookshops. … Upon parking at the side of a busy road, I let Peter and his dog Dave (my sidekicks throughout my travels) {5} the car and watched them run into the nearest pub. Our school trip {6} in May. {7} the trip, we wrote an article for the school magazine.",
+   "items": [
+    {
+     "n": 1,
+     "opts": [
+      "executed",
+      "performed",
+      "took place",
+      "came along"
+     ],
+     "a": 2,
+     "why": "a confrontation took place = odohrala sa konfrontácia. executed, performed potrebujú predmet, came along = objavil sa, prišiel.",
+     "ref": "M4.2",
+     "zdroj": "NÚCEM 2019, úloha 35"
+    },
+    {
+     "n": 2,
+     "opts": [
+      "next",
+      "following",
+      "upcoming",
+      "succeeding"
+     ],
+     "a": 1,
+     "why": "following the Battle = po bitke, v nadväznosti na ňu. next, upcoming = nasledujúci, budúci, succeeding = nasledujúci (za sebou).",
+     "ref": "M4.1",
+     "zdroj": "NÚCEM 2019, úloha 38"
+    },
+    {
+     "n": 3,
+     "opts": [
+      "at all costs",
+      "by all means",
+      "in talks",
+      "under control"
+     ],
+     "a": 2,
+     "why": "they are in talks with = rokujú s (supermarketom). at all costs = za každú cenu, by all means = určite, under control = pod kontrolou.",
+     "ref": "M4.1",
+     "zdroj": "NÚCEM 2017, úloha 37"
+    },
+    {
+     "n": 4,
+     "opts": [
+      "a trial",
+      "an attempt",
+      "an effect",
+      "a pilot"
+     ],
+     "a": 1,
+     "why": "in an attempt to sell = v snahe predať. trial = skúška, effect = účinok, pilot = pilot, pilotný projekt.",
+     "ref": "M4.1",
+     "zdroj": "NÚCEM 2016, úloha 21"
+    },
+    {
+     "n": 5,
+     "opts": [
+      "off",
+      "along with",
+      "out of",
+      "from"
+     ],
+     "a": 2,
+     "why": "let them out of the car = pustiť ich z auta von. off = z (get off the bus), along with = spolu s, from by potrebovalo iné sloveso.",
+     "ref": "M4.1",
+     "zdroj": "NÚCEM 2016, úloha 27"
+    },
+    {
+     "n": 6,
+     "opts": [
+      "took part",
+      "took place",
+      "came along",
+      "performed"
+     ],
+     "a": 1,
+     "why": "took place = konal sa.",
+     "ref": "M4.2"
+    },
+    {
+     "n": 7,
+     "opts": [
+      "Next",
+      "Upcoming",
+      "Following",
+      "Succeeding"
+     ],
+     "a": 2,
+     "why": "Following the trip = po výlete.",
+     "ref": "M4.1"
+    }
+   ]
+  },
+  {
+   "id": "ks3-b",
+   "typ": "abcd",
+   "nazov": "Text B · výber zo 4 možností",
+   "pokyn": "Úryvky z maturitných testov a jeden vymyslený odsek. Pre každú medzeru (1–7) vyber jednu správnu možnosť A, B, C alebo D.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2023",
+     "nazov": "NÚCEM 2023 · Wexford Love Song",
+     "text": "During the Middle Ages, people living there spoke a distinct form of English known as the Forth and Bargy dialect (once spoken in the Forth and Bargy baronies), or Yola (meaning ‘old’), which was {1} right up to the 19th century."
+    },
+    {
+     "zdroj": "NÚCEM 2015",
+     "nazov": "NÚCEM 2015 · Stonehenge’s Origins",
+     "text": "For almost a century archaeologists have been suffering the wind and rain on an exposed Welsh hillside in {2} to solve one of the key mysteries of Stonehenge’s origin. … Since the 1920s much of the work in Preseli has {3} a spot known as Carn Menyn."
+    },
+    {
+     "zdroj": "NÚCEM 2013",
+     "nazov": "NÚCEM 2013 · Moving is a Process of Loss and Gain",
+     "text": "Greg’s family live a 14-hour drive away, so it’s not {4} they are just around the corner to help. … She is trying to make a {5} of life in Australia."
+    },
+    {
+     "zdroj": "NÚCEM 2012",
+     "nazov": "NÚCEM 2012 · A Perfect Heroine for Hard Times",
+     "text": "She’s sarcastic {6} and definitely has an opinion."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "My aunt has just opened a small café and she is working hard to make a {7} of it."
+    }
+   ],
+   "text": "During the Middle Ages, people living there spoke a distinct form of English known as the Forth and Bargy dialect (once spoken in the Forth and Bargy baronies), or Yola (meaning ‘old’), which was {1} right up to the 19th century. For almost a century archaeologists have been suffering the wind and rain on an exposed Welsh hillside in {2} to solve one of the key mysteries of Stonehenge’s origin. … Since the 1920s much of the work in Preseli has {3} a spot known as Carn Menyn. Greg’s family live a 14-hour drive away, so it’s not {4} they are just around the corner to help. … She is trying to make a {5} of life in Australia. She’s sarcastic {6} and definitely has an opinion. My aunt has just opened a small café and she is working hard to make a {7} of it.",
+   "items": [
+    {
+     "n": 1,
+     "opts": [
+      "in mind",
+      "in use",
+      "in view",
+      "in order"
+     ],
+     "a": 1,
+     "why": "which was in use = ktorý sa používal (dialekt). in mind = na mysli, in view = vzhľadom na, in order = v poriadku.",
+     "ref": "M4.1",
+     "zdroj": "NÚCEM 2023, úloha 32"
+    },
+    {
+     "n": 2,
+     "opts": [
+      "an attempt",
+      "a trial",
+      "a pilot",
+      "an examination"
+     ],
+     "a": 0,
+     "why": "in an attempt to solve = v snahe vyriešiť. trial = skúška, pilot = pilotný projekt, examination = vyšetrenie, skúška.",
+     "ref": "M4.1",
+     "zdroj": "NÚCEM 2015, úloha 21"
+    },
+    {
+     "n": 3,
+     "opts": [
+      "pointed at",
+      "based on",
+      "focused on",
+      "looked at"
+     ],
+     "a": 2,
+     "why": "the work has focused on a spot = práca sa zamerala na miesto. pointed at = ukázal na, based on = založený na, looked at = pozeral na.",
+     "ref": "M4.2",
+     "zdroj": "NÚCEM 2015, úloha 29"
+    },
+    {
+     "n": 4,
+     "opts": [
+      "like",
+      "as",
+      "how",
+      "than"
+     ],
+     "a": 0,
+     "why": "it’s not like they are just around the corner = nie je to tak, že by bývali za rohom. as, how, than sem nepatria.",
+     "ref": "M4.2",
+     "zdroj": "NÚCEM 2013, úloha 27"
+    },
+    {
+     "n": 5,
+     "opts": [
+      "line",
+      "go",
+      "circle",
+      "distance"
+     ],
+     "a": 1,
+     "why": "make a go of life in Australia = snažiť sa, aby život v Austrálii vyšiel. line, circle, distance s make a ___ of netvoria spojenie.",
+     "ref": "M4.2",
+     "zdroj": "NÚCEM 2013, úloha 40"
+    },
+    {
+     "n": 6,
+     "opts": [
+      "at times",
+      "at the time",
+      "against time",
+      "about time"
+     ],
+     "a": 0,
+     "why": "She’s sarcastic at times = občas je sarkastická. at the time = vtedy, against time = s časom o preteky, about time = najvyšší čas.",
+     "ref": "M4.1",
+     "zdroj": "NÚCEM 2012, úloha 30"
+    },
+    {
+     "n": 7,
+     "opts": [
+      "line",
+      "go",
+      "circle",
+      "way"
+     ],
+     "a": 1,
+     "why": "make a go of = snažiť sa, aby niečo vyšlo.",
+     "ref": "M4.2"
+    }
+   ]
+  }
+ ],
+ "realne": {
+  "urovne": {
+   "u1": [
+    6,
+    8
+   ],
+   "u2": [
+    5,
+    7
+   ],
+   "u3a": [
+    5,
+    7
+   ],
+   "u3b": [
+    6,
+    7
+   ]
+  },
+  "spolu": [
+   22,
+   29
+  ],
+  "unikatne_realne": 11
+ }
+}

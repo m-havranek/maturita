@@ -1,0 +1,386 @@
+{
+ "predmet": "sjl",
+ "uvod": "Externá časť maturity zo slovenčiny: 64 úloh, 8 ukážok po 8 úlohách (5 s výberom A–D, 3 s krátkou odpoveďou), 100 minút. Appka je postavená na 15 testoch NÚCEM/NIVaM 2010–2026 a na tvojich poznámkach.",
+ "testov_spolu": 15,
+ "skupiny": [
+  {
+   "id": "diela",
+   "nazov": "Diela",
+   "popis": "Každé dielo má aspoň jednu ukážku v maturitných testoch. Teória, dej, postavy a reálne úlohy k ukážke."
+  },
+  {
+   "id": "teoria",
+   "nazov": "Teória literatúry",
+   "popis": "Druhy a žánre, umelecké prostriedky, verš, kompozícia, obdobia a smery."
+  },
+  {
+   "id": "jazyk",
+   "nazov": "Jazyk",
+   "popis": "Osem jazykových oblastí zo špecifikácie maturity."
+  },
+  {
+   "id": "text",
+   "nazov": "Práca s textom",
+   "popis": "Čítanie s porozumením podľa typu textu. Celé ukážky z testov."
+  },
+  {
+   "id": "sloh",
+   "nazov": "Sloh",
+   "popis": "Osem slohových žánrov z písomnej formy, témy z minulých rokov."
+  }
+ ],
+ "kapitoly": [
+  {
+   "id": "statky",
+   "nazov": "Tajovský – Statky-zmätky",
+   "skupina": "diela",
+   "uloh": 16,
+   "testov": 2,
+   "hotove": true
+  },
+  {
+   "id": "drak",
+   "nazov": "Chrobák – Drak sa vracia",
+   "skupina": "diela",
+   "uloh": 17,
+   "testov": 3,
+   "hotove": true
+  },
+  {
+   "id": "marina",
+   "nazov": "Sládkovič – Marína",
+   "skupina": "diela",
+   "uloh": 16,
+   "testov": 2,
+   "hotove": true
+  },
+  {
+   "id": "lakomec",
+   "nazov": "Molière – Lakomec",
+   "skupina": "diela",
+   "uloh": 9,
+   "testov": 2,
+   "hotove": true
+  },
+  {
+   "id": "bacik",
+   "nazov": "Kukučín – Keď báčik z Chochoľova umrie",
+   "skupina": "diela",
+   "uloh": 8,
+   "testov": 1,
+   "hotove": true
+  },
+  {
+   "id": "akochuti",
+   "nazov": "Mňačko – Ako chutí moc",
+   "skupina": "diela",
+   "uloh": 8,
+   "testov": 1,
+   "hotove": true
+  },
+  {
+   "id": "maco",
+   "nazov": "Tajovský – Maco Mlieč",
+   "skupina": "diela",
+   "uloh": 8,
+   "testov": 1,
+   "hotove": true
+  },
+  {
+   "id": "detvan",
+   "nazov": "Sládkovič – Detvan",
+   "skupina": "diela",
+   "uloh": 8,
+   "testov": 1,
+   "hotove": true
+  },
+  {
+   "id": "valaska",
+   "nazov": "Gavlovič – Valaská škola mravúv stodola",
+   "skupina": "diela",
+   "uloh": 8,
+   "testov": 1,
+   "hotove": true
+  },
+  {
+   "id": "antigona",
+   "nazov": "Sofokles – Antigona",
+   "skupina": "diela",
+   "uloh": 8,
+   "testov": 1,
+   "hotove": true
+  },
+  {
+   "id": "kapitanova",
+   "nazov": "Puškin – Kapitánova dcéra",
+   "skupina": "diela",
+   "uloh": 7,
+   "testov": 1,
+   "hotove": true
+  },
+  {
+   "id": "morho",
+   "nazov": "Chalupka – Mor ho!",
+   "skupina": "diela",
+   "uloh": 9,
+   "testov": 2,
+   "hotove": true
+  },
+  {
+   "id": "janosik",
+   "nazov": "Botto – Smrť Jánošíkova",
+   "skupina": "diela",
+   "uloh": 8,
+   "testov": 1,
+   "hotove": true
+  },
+  {
+   "id": "hamlet",
+   "nazov": "Shakespeare – Hamlet",
+   "skupina": "diela",
+   "uloh": 8,
+   "testov": 1,
+   "hotove": true
+  },
+  {
+   "id": "jozefmak",
+   "nazov": "Hronský – Jozef Mak",
+   "skupina": "diela",
+   "uloh": 8,
+   "testov": 1,
+   "hotove": true
+  },
+  {
+   "id": "godot",
+   "nazov": "Beckett – Čakanie na Godota",
+   "skupina": "diela",
+   "uloh": 8,
+   "testov": 1,
+   "hotove": true
+  },
+  {
+   "id": "gastanove",
+   "nazov": "Figuli – Tri gaštanové kone",
+   "skupina": "diela",
+   "uloh": 8,
+   "testov": 1,
+   "hotove": true
+  },
+  {
+   "id": "druhy",
+   "nazov": "Literárne druhy a žánre",
+   "skupina": "teoria",
+   "uloh": 24,
+   "testov": 14,
+   "hotove": true
+  },
+  {
+   "id": "prostriedky",
+   "nazov": "Umelecké prostriedky",
+   "skupina": "teoria",
+   "uloh": 39,
+   "testov": 15,
+   "hotove": true
+  },
+  {
+   "id": "vers",
+   "nazov": "Verš, rým a rytmus",
+   "skupina": "teoria",
+   "uloh": 18,
+   "testov": 13,
+   "hotove": true
+  },
+  {
+   "id": "kompozicia",
+   "nazov": "Kompozícia, rozprávač, dráma",
+   "skupina": "teoria",
+   "uloh": 36,
+   "testov": 13,
+   "hotove": true
+  },
+  {
+   "id": "postavy",
+   "nazov": "Téma, idea, postavy",
+   "skupina": "teoria",
+   "uloh": 27,
+   "testov": 12,
+   "hotove": true
+  },
+  {
+   "id": "obdobia",
+   "nazov": "Literárne obdobia a smery",
+   "skupina": "teoria",
+   "uloh": 29,
+   "testov": 15,
+   "hotove": true
+  },
+  {
+   "id": "autori",
+   "nazov": "Autori a diela",
+   "skupina": "teoria",
+   "uloh": 12,
+   "testov": 10,
+   "hotove": true
+  },
+  {
+   "id": "morfologia",
+   "nazov": "Morfológia – slovné druhy a tvary",
+   "skupina": "jazyk",
+   "uloh": 81,
+   "testov": 15,
+   "hotove": true
+  },
+  {
+   "id": "lexikologia",
+   "nazov": "Lexikológia – význam a tvorenie slov",
+   "skupina": "jazyk",
+   "uloh": 58,
+   "testov": 15,
+   "hotove": true
+  },
+  {
+   "id": "syntax",
+   "nazov": "Syntax – vety, súvetia, vetné členy",
+   "skupina": "jazyk",
+   "uloh": 70,
+   "testov": 15,
+   "hotove": true
+  },
+  {
+   "id": "stylistika",
+   "nazov": "Štylistika – štýly a slohové útvary",
+   "skupina": "jazyk",
+   "uloh": 57,
+   "testov": 14,
+   "hotove": true
+  },
+  {
+   "id": "ortografia",
+   "nazov": "Ortografia – pravopis a interpunkcia",
+   "skupina": "jazyk",
+   "uloh": 40,
+   "testov": 14,
+   "hotove": true
+  },
+  {
+   "id": "fonetika",
+   "nazov": "Fonetika – hlásky, výslovnosť, prozódia",
+   "skupina": "jazyk",
+   "uloh": 46,
+   "testov": 15,
+   "hotove": true
+  },
+  {
+   "id": "dejinyjazyka",
+   "nazov": "Dejiny jazyka a jazykovedy",
+   "skupina": "jazyk",
+   "uloh": 13,
+   "testov": 8,
+   "hotove": true
+  },
+  {
+   "id": "komunikacia",
+   "nazov": "Komunikácia",
+   "skupina": "jazyk",
+   "uloh": 15,
+   "testov": 9,
+   "hotove": true
+  },
+  {
+   "id": "textumel",
+   "nazov": "Umelecký text",
+   "skupina": "text",
+   "uloh": 29,
+   "testov": 6,
+   "hotove": true
+  },
+  {
+   "id": "textpubl",
+   "nazov": "Publicistický text",
+   "skupina": "text",
+   "uloh": 33,
+   "testov": 9,
+   "hotove": true
+  },
+  {
+   "id": "textnauc",
+   "nazov": "Náučný text",
+   "skupina": "text",
+   "uloh": 33,
+   "testov": 10,
+   "hotove": true
+  },
+  {
+   "id": "textadmin",
+   "nazov": "Administratívny a nesúvislý text",
+   "skupina": "text",
+   "uloh": 14,
+   "testov": 4,
+   "hotove": true
+  },
+  {
+   "id": "uvaha",
+   "nazov": "Úvaha",
+   "skupina": "sloh",
+   "uloh": 4,
+   "testov": 4,
+   "hotove": true
+  },
+  {
+   "id": "rozpravanie",
+   "nazov": "Rozprávanie",
+   "skupina": "sloh",
+   "uloh": 5,
+   "testov": 5,
+   "hotove": true
+  },
+  {
+   "id": "diskusny",
+   "nazov": "Diskusný príspevok",
+   "skupina": "sloh",
+   "uloh": 0,
+   "testov": 0,
+   "hotove": true
+  },
+  {
+   "id": "opis",
+   "nazov": "Umelecký opis",
+   "skupina": "sloh",
+   "uloh": 3,
+   "testov": 3,
+   "hotove": true
+  },
+  {
+   "id": "charakteristika",
+   "nazov": "Charakteristika osoby",
+   "skupina": "sloh",
+   "uloh": 4,
+   "testov": 2,
+   "hotove": true
+  },
+  {
+   "id": "prejav",
+   "nazov": "Slávnostný prejav",
+   "skupina": "sloh",
+   "uloh": 2,
+   "testov": 2,
+   "hotove": true
+  },
+  {
+   "id": "zivotopis",
+   "nazov": "Beletrizovaný životopis",
+   "skupina": "sloh",
+   "uloh": 4,
+   "testov": 3,
+   "hotove": true
+  },
+  {
+   "id": "vyklad",
+   "nazov": "Výklad",
+   "skupina": "sloh",
+   "uloh": 3,
+   "testov": 3,
+   "hotove": true
+  }
+ ]
+}

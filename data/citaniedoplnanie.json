@@ -1,0 +1,1671 @@
+{
+ "id": "citaniedoplnanie",
+ "prefix": "rd",
+ "nazov": "Čítanie 3 – doplnenie slov z textu",
+ "cast": 2,
+ "cislo": 16,
+ "zdroj": "Mimo poznámok – vysvetlenia pripravila appka, texty a úlohy z maturitných testov 2009–2026 (odpovede podľa oficiálnych kľúčov) a 4 vymyslené texty",
+ "mimo_poznamok": true,
+ "citanie": "doplnanie",
+ "rozsah": "74–80",
+ "urovne_nazvy": {
+  "1": "Celý text"
+ },
+ "podkapitoly": {
+  "M16.1": "Čo do medzery patrí",
+  "M16.2": "Hľadanie v texte",
+  "M16.3": "Pravopis a pasce"
+ },
+ "teoria": {
+  "nadpis": "Doplnenie 1–2 slov (úlohy 74–80) na jednu obrazovku",
+  "uvod": "Text je takmer vždy životopis. Doplníš 7 viet, pri každej je napísané, koľko slov máš použiť (1 word, 2 words). Vety nejdú v poradí textu. Pravopisná chyba = 0 bodov. Klikni na riadok a zobrazí sa vysvetlenie s príkladmi.",
+  "stlpce": [
+   "Krok",
+   "Čo robiť",
+   "Príklad z testu",
+   "Kde"
+  ],
+  "akcent": 0,
+  "riadky": [
+   [
+    "1. Pozri, čo do medzery patrí",
+    "Podľa slov okolo urči slovný druh: a / an / the + ___ → podstatné meno; was ___ → prídavné meno alebo príčastie; ___ and ___ → dve veci.",
+    "2026/77: Corrie was a ___ with official permission → podstatné meno (watchmaker).",
+    "M16.1"
+   ],
+   [
+    "2. Dodrž počet slov",
+    "Ak je napísané (1 word), napíš jedno slovo. Viac slov sa nerátá.",
+    "2026/75: (2 words) → youth club.",
+    "M16.1"
+   ],
+   [
+    "3. Nájdi miesto v texte",
+    "Vety nejdú v poradí textu. Hľadaj kľúčové slovo z vety (meno, rok, miesto) a prečítaj okolie.",
+    "2026/76: warn… sound of a ___ → a buzzer in the house signalled danger.",
+    "M16.2"
+   ],
+   [
+    "4. Slovo z textu alebo odvodené",
+    "Väčšinou je odpoveď priamo v texte. Niekedy treba slovo upraviť (sloveso → podstatné meno, prídavné meno → podstatné meno).",
+    "2026/77: licensed as a watchmaker → a watchmaker with official permission.",
+    "M16.2"
+   ],
+   [
+    "5. Skontroluj vetu nahlas",
+    "Po doplnení musí byť veta gramaticky správna a musí znamenať to isté ako text.",
+    "2026/74: a hidden room located behind a false wall.",
+    "M16.3"
+   ],
+   [
+    "6. Pravopis a veľké písmená",
+    "Slovo opíš z textu písmeno po písmene. Mená, krajiny a národnosti píš veľkým písmenom.",
+    "2015/79: Solferino / Italy – s malým písmenom kľúč neuznáva.",
+    "M16.3"
+   ]
+  ],
+  "detaily": [
+   [
+    {
+     "h": "Prečo to funguje",
+     "t": "Slová okolo medzery ti povedia slovný druh. Potom v texte hľadáš len slovo toho druhu.",
+     "ex": [
+      "a ___ with permission → podstatné meno",
+      "was ___ → prídavné meno alebo príčastie"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo to funguje",
+     "t": "Viac slov ako je povolené = nula bodov, aj keď je význam správny.",
+     "ex": [
+      "(2 words) → youth club"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo to funguje",
+     "t": "Vety nejdú v poradí textu. Mená, čísla a roky sa hľadajú najrýchlejšie.",
+     "ex": [
+      "kľúčové slovo z vety → prečítaj okolie"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo to funguje",
+     "t": "Väčšinou slovo opíšeš. Niekedy ho musíš upraviť, aby sedelo gramaticky.",
+     "ex": [
+      "licensed as a watchmaker → a watchmaker with official permission"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo to funguje",
+     "t": "Ak veta po doplnení neznie gramaticky, slovo je zlé alebo v zlom tvare.",
+     "ex": [
+      "a hidden room located behind a false wall"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo to funguje",
+     "t": "Kľúč je prísny. Preklep alebo malé písmeno pri mene = chyba.",
+     "ex": [
+      "Italy ✓ · ✗ italy"
+     ]
+    }
+   ]
+  ]
+ },
+ "sekcie": [],
+ "pomocky_nove": [
+  {
+   "skratka": "A / AN / THE + ___ = PODSTATNÉ MENO",
+   "vyznam": "Keď je pred medzerou člen, doplníš podstatné meno (alebo prídavné meno + podstatné meno pri 2 slovách)."
+  },
+  {
+   "skratka": "POČET SLOV JE ZÁKON",
+   "vyznam": "(1 word) znamená presne jedno slovo. Odpoveď s viac slovami sa neuzná."
+  },
+  {
+   "skratka": "OPÍŠ, NEPREKLADAJ",
+   "vyznam": "Slovo opíš z textu presne. Pravopisná chyba = 0 bodov."
+  }
+ ],
+ "pasce": [
+  {
+   "pravidlo": "Iné poradie ako v texte",
+   "priklad": "2026: úloha 74 (false wall) je v 3. odseku, úloha 75 (youth club) v 2. odseku.",
+   "skratka": null,
+   "ref": "M16.2"
+  },
+  {
+   "pravidlo": "Dve medzery v jednej úlohe",
+   "priklad": "2026/78: ___ and ___ were hidden… → Jews (and) students. Kľúč uzná obe poradia.",
+   "skratka": "POČET SLOV JE ZÁKON",
+   "ref": "M16.1"
+  },
+  {
+   "pravidlo": "Slovo treba odvodiť",
+   "priklad": "2013/78: Less than 1 per cent of Icelanders are ___ → illiterate (v texte je to povedané inak).",
+   "skratka": null,
+   "ref": "M16.2"
+  },
+  {
+   "pravidlo": "Veľké písmeno",
+   "priklad": "2013/79: Lutherans / Lutheran – kľúč neuzná lutherans s malým písmenom.",
+   "skratka": "OPÍŠ, NEPREKLADAJ",
+   "ref": "M16.3"
+  }
+ ],
+ "obrazky": [],
+ "karticky": [
+  {
+   "id": "rdk01",
+   "f": "a / an + ___",
+   "b": "podstatné meno v jednotnom čísle (a watchmaker, a buzzer)",
+   "ref": "M16.1"
+  },
+  {
+   "id": "rdk02",
+   "f": "the ___ of",
+   "b": "podstatné meno (the court of the Mongol Empire)",
+   "ref": "M16.1"
+  },
+  {
+   "id": "rdk03",
+   "f": "was / were + ___",
+   "b": "prídavné meno alebo príčastie (was bankrupt)",
+   "ref": "M16.1"
+  },
+  {
+   "id": "rdk04",
+   "f": "___ and ___",
+   "b": "dve veci rovnakého druhu (Jews and students)",
+   "ref": "M16.1"
+  },
+  {
+   "id": "rdk05",
+   "f": "(1 word)",
+   "b": "presne jedno slovo, inak 0 bodov",
+   "ref": "M16.1"
+  },
+  {
+   "id": "rdk06",
+   "f": "(2 words)",
+   "b": "presne dve slová (youth club, flood danger)",
+   "ref": "M16.1"
+  },
+  {
+   "id": "rdk07",
+   "f": "Pravopisná chyba?",
+   "b": "0 bodov – slovo opíš z textu presne",
+   "ref": "M16.1"
+  },
+  {
+   "id": "rdk08",
+   "f": "Mená a krajiny",
+   "b": "veľkým písmenom (Italy, Lutherans, Down House)",
+   "ref": "M16.1"
+  },
+  {
+   "id": "rdk09",
+   "f": "Vety idú v poradí textu?",
+   "b": "nie – nájdi kľúčové slovo a hľadaj v celom texte",
+   "ref": "M16.1"
+  },
+  {
+   "id": "rdk10",
+   "f": "Typický text v 3. časti",
+   "b": "životopis známej osoby",
+   "ref": "M16.1"
+  }
+ ],
+ "stare_chyby": [],
+ "uroven1": [
+  {
+   "id": "rd-2026",
+   "rok": 2026,
+   "nazov": "Corrie ten Boom",
+   "zdroj": "NIVaM 2026 · úlohy 74–80",
+   "pokyn": "Read the following text and complete the sentences 74–80 with one or two words, using the information from the text. The sentences do not follow in the same order as the information appears in the text.",
+   "text": "Cornelia ten Boom was born on April 15, 1892, in Haarlem, Netherlands, near Amsterdam. Known as ‘Corrie’ all her life, she was the youngest child of a jeweller and watchmaker. The ten Boom family lived in rooms above their shop. Faith inspired the family to serve society, offering shelter, food, and money to those in need. In this tradition, the family deeply respected the Jewish community in Amsterdam, considering them ‘God’s ancient people’.\nAfter her mother’s death and a disappointing romance, Corrie trained as a watchmaker and, in 1922, became the first woman in Holland to be licensed as a watchmaker. Over the next decade, in addition to working in her father’s shop, she established a youth club for teenage girls, offering religious instruction as well as classes in the performing arts and sewing.\nDuring the war, the house of the family became a refuge for Jews and students. The watchmaker’s shop made the house an ideal place for these activities. A secret room, no larger than a small wardrobe, was built into Corrie’s bedroom behind a false wall. The space could accommodate six people, all of whom had to stand quietly and still. A ventilation system was installed to provide them with air. When the guard came through the neighbourhood, a buzzer in the house signalled danger, giving the refugees just over a minute to hide in the secret room. Corrie became the leader of the ‘Beje’ network of safe houses in the country. It is estimated that these activities saved the lives of 800 Jews.\nOn February 28, 1944, a Dutch informant told the Nazis about the ten Booms’ activities, and the Gestapo soon entered the house. The entire ten Boom family was arrested. Although German soldiers searched the house thoroughly, they couldn’t find the Jews. The six remained in the secret room for almost three days before they were rescued.",
+   "items": [
+    {
+     "n": 74,
+     "q": "Corrie’s house had a hidden room located behind a ___ wall.",
+     "w": 1,
+     "a": [
+      "false",
+      "fake"
+     ]
+    },
+    {
+     "n": 75,
+     "q": "In addition to the family business, Corrie founded a ___ before World War II.",
+     "w": 2,
+     "a": [
+      "youth club"
+     ]
+    },
+    {
+     "n": 76,
+     "q": "To warn people on the run from being captured, the sound of a ___ was used.",
+     "w": 1,
+     "a": [
+      "buzzer"
+     ]
+    },
+    {
+     "n": 77,
+     "q": "As the only representative of her gender in Holland, Corrie was a ___ with official permission.",
+     "w": 1,
+     "a": [
+      "watchmaker",
+      "watch-maker"
+     ]
+    },
+    {
+     "n": 78,
+     "q": "___ and ___ were hidden in Corrie ten Boom’s secret room during the war.",
+     "w": 2,
+     "a": [
+      "Jews, students",
+      "students, Jews"
+     ]
+    },
+    {
+     "n": 79,
+     "q": "Motivated by their great ___, the Boom family helped individuals having difficulties.",
+     "w": 1,
+     "a": [
+      "faith"
+     ]
+    },
+    {
+     "n": 80,
+     "q": "Corrie ten Boom was able to help protect ___ people at a time.",
+     "w": 1,
+     "a": [
+      "six",
+      "6"
+     ]
+    }
+   ],
+   "typ": "doplnanie"
+  },
+  {
+   "id": "rd-2025",
+   "rok": 2025,
+   "nazov": "Winston Churchill – Past Prime Minister",
+   "zdroj": "NIVaM 2025 · úlohy 74–80",
+   "pokyn": "Read the following text and complete the sentences 74–80 with one, two or three words, using the information from the text. The sentences do not follow in the same order as the information appears in the text.",
+   "text": "Winston Churchill was an inspirational statesman, writer, orator and leader who led Britain to victory in the Second World War. He served as Conservative Prime Minister twice – from 1940 to 1945 and from 1951 to 1955.\nWinston Churchill was born on 30 November 1874, in Blenheim Palace, Oxfordshire and had rich, aristocratic ancestors. Although achieving poor grades at school, his early fascination with militarism saw him join the Royal Cavalry in 1895. As a part-time journalist, Churchill travelled widely, including trips to Cuba, Afghanistan, Egypt and South Africa.\nChurchill was elected as Conservative Member of Parliament for Oldham in 1900, before defecting to the Liberal Party in 1904. The interwar years saw Churchill again ‘cross the floor’ from the Liberals, back to the Conservative Party. He served as Chancellor of the Exchequer from 1924. In 1929, Churchill lost his seat and spent much of the next 11 years out of office, mainly writing and making speeches. His warnings against the Appeasement of Nazi Germany were proven correct when the Second World War broke out in 1939. Following Neville Chamberlain’s resignation in 1940, Churchill was chosen to succeed him as Prime Minister of an all-party coalition government.\nChurchill, who also adopted the self-created position of Minister of Defence, was active both in administrative and diplomatic functions in supporting the British war effort. Some of his most memorable speeches were given in this period, and are credited with stimulating British morale during periods of great problems. However, Labour leader Clement Attlee’s unexpected General Election victory in 1945 saw Churchill out of office and once again concentrating on public speaking.\nBy his re-election in 1951, Churchill was unfit for office. Ageing and increasingly unwell, he often conducted business from his bedside. His later attempts at decreasing the developing Cold War through personal diplomacy failed to produce significant results, and poor health forced him to resign in 1955, making way for his Foreign Secretary and Deputy Prime Minister, Anthony Eden.\nChurchill died in 1965, and was honoured with a state funeral.",
+   "items": [
+    {
+     "n": 74,
+     "q": "By the end of his career, Churchill was ___ for work.",
+     "w": 1,
+     "a": [
+      "unfit",
+      "unsuited"
+     ]
+    },
+    {
+     "n": 75,
+     "q": "Being without his seat, Winston Churchill devoted his time to preparing various ___.",
+     "w": 1,
+     "a": [
+      "speeches"
+     ]
+    },
+    {
+     "n": 76,
+     "q": "During the Second World War, Churchill created the position of ___.",
+     "w": 3,
+     "a": [
+      "Minister of Defence",
+      "Minister of Defense"
+     ]
+    },
+    {
+     "n": 77,
+     "q": "Winston Churchill was of ___ birth.",
+     "w": 1,
+     "a": [
+      "noble",
+      "aristocratic"
+     ]
+    },
+    {
+     "n": 78,
+     "q": "Despite having low academic achievements, Churchill was able to follow a/an ___ career immediately after completing his studies.",
+     "w": 1,
+     "a": [
+      "military"
+     ]
+    },
+    {
+     "n": 79,
+     "q": "Being a/an ___, Winston Churchill was able to travel around the world.",
+     "w": 2,
+     "a": [
+      "part-time journalist"
+     ]
+    },
+    {
+     "n": 80,
+     "q": "After his re-election, Churchill’s ___ efforts did not have a major effect.",
+     "w": 2,
+     "a": [
+      "personal diplomacy",
+      "personal diplomatic"
+     ]
+    }
+   ],
+   "typ": "doplnanie"
+  },
+  {
+   "id": "rd-2024",
+   "rok": 2024,
+   "nazov": "The History of Elephants",
+   "zdroj": "NIVaM 2024 · úlohy 74–80",
+   "pokyn": "Read the following text and complete the sentences 74–80 with one or two words, using the information from the text. The sentences do not follow in the same order as the information appears in the text.",
+   "text": "Elephants are the largest land mammal and can be found in both Asia and Africa. African elephants live in areas south of the Sahara Desert, while Asian elephants are found mainly in India. Elephants are exciting animals because of the way they travel together and care for their young. They’re also attractive to many people in Asia and Africa because of their size and how they can contribute to the economy.\nAfrican elephants wander either forests or open African plains. Elephants need an extensive range of land to drift to find enough food and water to survive. They often follow elephant trails to get from one area to another to look for more food. Elephants eat grasses, bark, twigs, and leaves from trees and drop seeds in their dung, making them act as gardeners as they travel.\nThe elephant has several adaptations that help it survive in its natural surroundings. An elephant can flap its ears and create a cooling effect to stay comfortable in the heat. An elephant’s trunk has many uses, including picking up food, drinking water, and communicating with other elephants. Elephants also have very low-pitched sounds that allow them to communicate.\nElephants are an essential part of the ecosystems they inhabit, and not only by creating new plant life by dropping seeds with their dung. Their large bodies can also knock down small trees and other obstacles so that smaller animals can get through to find food. If there is a drought, elephants will dig to find water deep beneath the ground surface.\nElephants are very family-centred animals. They travel together under the supervision of a female called a matriarch. The herd’s matriarch has knowledge of food and water sources and is responsible for helping her sisters, cousins, and other family members stay safe and healthy. When it’s time to reproduce, the female elephants mate with bull elephants after a period of courtship. The female is pregnant for 22 months. During birthing, the pregnant elephant is given help by another female elephant. Once a baby elephant is born, it may drink its mother’s milk for up to four years and be cared for by all those in its herd.\nElephants have had several key places in society. Asian elephants have been used as work animals for many years and often pull heavy loads from one place to another. They have also been used as a transportation method in Asian and African countries. Some elephants are taken from Asia and Africa to travel with the circus and provide entertainment. Members of the society have respected elephants and worked to protect them from harm.",
+   "items": [
+    {
+     "n": 74,
+     "q": "Elephants have been used for ___, work, and ___.",
+     "w": 2,
+     "a": [
+      "transport, entertainment",
+      "transportation, entertainment",
+      "entertainment, transport",
+      "entertainment, transportation"
+     ]
+    },
+    {
+     "n": 75,
+     "q": "When looking for food, elephants follow specific ___.",
+     "w": 2,
+     "a": [
+      "elephant trails"
+     ]
+    },
+    {
+     "n": 76,
+     "q": "During ___, elephants can find water deep in soil.",
+     "w": 1,
+     "a": [
+      "drought",
+      "droughts"
+     ]
+    },
+    {
+     "n": 77,
+     "q": "A female elephant helps a mother that is giving ___ to a young elephant.",
+     "w": 1,
+     "a": [
+      "birth"
+     ]
+    },
+    {
+     "n": 78,
+     "q": "Before mating, there is a phase called ___.",
+     "w": 1,
+     "a": [
+      "courtship"
+     ]
+    },
+    {
+     "n": 79,
+     "q": "Even nowadays, elephants make a contribution to the ___ of some countries.",
+     "w": 1,
+     "a": [
+      "economy",
+      "economies"
+     ]
+    },
+    {
+     "n": 80,
+     "q": "A trunk is an example of ___ to help keep elephants alive.",
+     "w": 1,
+     "a": [
+      "adaptation",
+      "adaptations"
+     ]
+    }
+   ],
+   "typ": "doplnanie"
+  },
+  {
+   "id": "rd-2023",
+   "rok": 2023,
+   "nazov": "Golf Caddy – Job Description",
+   "zdroj": "NIVaM 2023 · úlohy 74–80",
+   "pokyn": "Read the following text and complete the sentences 74–80 with one or two words from the text. The sentences do not follow in the same order as the information appears in the text.",
+   "text": "Whilst carrying the bag is part of the caddy’s more traditional role, their actual job description is a whole lot more complicated than that. They are a confidant, a playing partner, a right-hand -man and an advisor to the professional golfer, and the close ties between golfer and caddy are proof of the difference they can make to a game. In short, they can make the difference between winning and losing a tournament, and in a competitive sport, that means everything!\nPart of the role is uninspiring – carrying the bag, cleaning the ball and holding the flag are all basic caddy duties, but the real skill in caddying lies in helping their golfer to determine the distance to the pin, in advising them on club use and informing them how their game is holding up, as well as how they think it could be improved. A lot to do then!\nAt an amateur level, caddies often work for golf clubs, and will walk round with patrons to help them with their game, and are therefore paid in cash by each round they work – usually between £25 and £80 per round, depending on performance and skill. In competitive play, this rises to close to £100 a round. In a professional setting, this changes. A player will often keep their caddy year-round, and on top of a standard salary, that depends on how much the player is making, the caddy is usually given a cut of the winnings.\nWeekends are the most popular time for the game to be played and at club level this is the most profitable time for a caddy to work. Weekday work is available but is far rarer, and it stays weekend-heavy until it reaches a professional level.\nMost golf clubs use a ranking system for caddies, where they must work their way up the rankings. To become a championship level caddy, players are usually in the business for between six and ten years, which is a long time working in an amateur profession but one that does have many rewards.\nA lot of progress is self-made and, as in many sporting activities, practice is the key to success. The more a caddy knows and the more rounds he works, the more knowledgeable he becomes about the game.\nAs caddies are basically recommended by their clubs to the professionals, it is only through regular good performance and a knowledge of the game that you’d get put forward, so it’s a performance-based role and one that can move extremely quickly from amateur to professional. It will take drive and patience, but if you believe, the road to caddying greatness is straight down the fairway.",
+   "items": [
+    {
+     "n": 74,
+     "q": "It is through ___ that caddies are made acceptable to the professionals.",
+     "w": 1,
+     "a": [
+      "clubs"
+     ]
+    },
+    {
+     "n": 75,
+     "q": "The relationship between golfer and caddy is important because of golf’s ___ nature.",
+     "w": 1,
+     "a": [
+      "competitive"
+     ]
+    },
+    {
+     "n": 77,
+     "q": "As a rule, it takes not less than six years for a caddy to move to a/an ___.",
+     "w": 2,
+     "a": [
+      "championship level"
+     ]
+    },
+    {
+     "n": 78,
+     "q": "A really good caddy can also advise their golfer which ___ they should use for a particular shot.",
+     "w": 1,
+     "a": [
+      "club"
+     ]
+    },
+    {
+     "n": 79,
+     "q": "Amateur caddies are paid ___ for separate rounds.",
+     "w": 2,
+     "a": [
+      "in cash"
+     ]
+    },
+    {
+     "n": 80,
+     "q": "___ is more often available for a caddy at a professional level.",
+     "w": 2,
+     "a": [
+      "weekday work"
+     ]
+    }
+   ],
+   "zrusene": [
+    76
+   ],
+   "typ": "doplnanie"
+  },
+  {
+   "id": "rd-2022",
+   "rok": 2022,
+   "nazov": "Michael DeBakey – Inventor, Surgeon, Educator, Doctor",
+   "zdroj": "NÚCEM 2022 · úlohy 74–80",
+   "pokyn": "Read the following text and complete the sentences 74–80 with one or two words from the text. The sentences do not follow in the same order as the information appears in the text.",
+   "text": "Michael DeBakey received a bachelor’s degree from Tulane University in 1930 and a medical degree from Tulane’s School of Medicine in New Orleans two years later. That same year (1932), at age 23, he created the ‘roller pump’, a device that provided continuous blood flow during operations. The pump would find a place in medical history some 20 years later, as a crucial part of the heart-lung machine that made open-heart surgery a reality.\nDeBakey volunteered for service during World War II, and his work for the U.S. Surgeon General’s Office sparked the development of mobile army surgical hospital (MASH) units, as well as the hospital research system employed by the Department of Veterans Affairs. After the war, he became a professor of surgery and chairman of the Department of Surgery at the Baylor College of Medicine in Houston — where he later served as president, from 1969 to 1979; and chancellor, from 1979 to 1996.\nDeBakey’s accomplishments read like a general list of medical breakthroughs: In 1953, he performed the first successful carotid endarterectomy as a treatment for stroke, and in 1964, he accomplished the first successful coronary artery bypass, using a transplanted leg vein to re-route blood beyond blocked coronary arteries. In 1966, he performed the first successful implantation of a ventricular assist device (VAD), the procedure for which he is likely most remembered.\nYears later, teaming with Robert Jarvik, DeBakey created the Jarvik artificial heart, which was first implanted in a human in 1982. In the 1990s, working with NASA engineers, DeBakey helped develop a heart pump that was so small it could be used in children (the blood flow measurements were taken using a computer that usually modelled rocket-fluid flow).\nDeBakey received several awards over the course of his long life, including the Presidential National Medal of Science (1987). In his work with the government, DeBakey was a member of several medical commissions. Additionally, he held a three-year membership on the National Advisory Heart and Lung Council of the National Institutes of Health.\nIn 2006, DeBakey had to have open heart surgery — a procedure that he had pioneered some 50 years earlier — to repair a torn aorta. He died of natural causes in 2008, two months before his 100th birthday.",
+   "items": [
+    {
+     "n": 74,
+     "q": "When working for the ___, DeBakey was associated with a number of commissions and committees.",
+     "w": 1,
+     "a": [
+      "government"
+     ]
+    },
+    {
+     "n": 75,
+     "q": "Surgeon DeBakey pioneered a new system of medical care for ___ personnel.",
+     "w": 1,
+     "a": [
+      "army"
+     ]
+    },
+    {
+     "n": 76,
+     "q": "A/an ___ was named after DeBakey’s colleague.",
+     "w": 2,
+     "a": [
+      "artificial heart"
+     ]
+    },
+    {
+     "n": 77,
+     "q": "DeBakey’s ___ was invented after his graduation, to help with operations.",
+     "w": 1,
+     "a": [
+      "pump"
+     ]
+    },
+    {
+     "n": 78,
+     "q": "Right after the war, DeBakey acted as an educator in the field of ___.",
+     "w": 1,
+     "a": [
+      "surgery"
+     ]
+    },
+    {
+     "n": 79,
+     "q": "In one of his successful coronary surgeries, DeBakey used a/an ___ from a/an ___.",
+     "w": 2,
+     "a": [
+      "vein, leg"
+     ]
+    },
+    {
+     "n": 80,
+     "q": "Having a ___, DeBakey himself underwent an operation.",
+     "w": 2,
+     "a": [
+      "torn aorta"
+     ]
+    }
+   ],
+   "typ": "doplnanie"
+  },
+  {
+   "id": "rd-2019",
+   "rok": 2019,
+   "nazov": "Marco Polo’s Journeys",
+   "zdroj": "NÚCEM 2019 · úlohy 74–80",
+   "pokyn": "Read the text below. Complete the sentences 74–80 below, using the information from the text. Write one or two words in your answers as indicated. The sentences do not follow in the same order as the information appears in the text.",
+   "text": "Marco Polo was an Italian merchant and explorer, famous for introducing Europeans to China and Central Asia. He inspired future travellers, including Christopher Columbus. Born, presumably in the Republic of Venice, around 1254, Marco Polo played an important role in cartography. His pioneering explorations of East Asia, as depicted in his iconic book, led to the 1450 Fra Mauro map which has been considered the greatest memorial of medieval cartography. His father, Niccolo Polo, was a wealthy merchant who traded with the Middle East and travelled with Maffeo Polo, Marco’s uncle, through Asia. While in Constantinople, the Polos foresaw a political shift in 1260 and headed for the Volga River, reaching the court of Berke Khan, the sovereign of the western territories of the Mongol Empire. These skillful merchants doubled their assets while in Bolghar and also became friends with Kublai Khan, the fifth Great Khan of the Mongol Empire. In spite of their similar journeys, Marco Polo only met his father and uncle in 1269, when the Polo brothers returned to Venice. After the death of his mother, Marco was raised by his aunt and received education in trade-related subjects such as foreign currency and managing cargo ships.\nIn 1271, the Polo family decided to embark on a long, adventurous journey in Asia, travelling around 15,000 miles and passing through China, Japan and India. Marco documented all these experiences and adventures in his historic book based on several manuscripts. After 24 years spent on the Asian continent, the Polos returned to Venice, but Marco Polo was captured in 1298 at the Battle of Curzola by the Genoese army. While captive in prison in Genoa, he dictated his travel-related memoirs to Italian Rustichello da Pisa, who was also an inmate. He was eventually released in 1299 and returned to his native Venice, where he became a wealthy tradesman and married a merchant’s daughter.\nPublished around 1300, this travelogue, entitled Il Milione, was divided into four volumes. Considered specialised informal literature, but actually a biography, this famous book describes Marco Polo’s travels between 1276 and 1291 as well as his memorable experiences at Kublai Khan’s court. The first volume depicts the territories of Central Asia and the Middle East. Book two describes China and court of the emperor of the Mongol Empire. Book three depicts the coastal regions of the Far East, including India, Japan, Africa’s eastern coast and Sri Lanka. Book four describes the wars between the Mongol Empire and northern regions such as Russia. Nevertheless, this outstanding body of work is quite controversial, considering that Marco Polo failed to mention important parts of the Chinese culture and traditions such as the Great Wall of China and the use of tea.",
+   "items": [
+    {
+     "n": 74,
+     "q": "One of the results of Marco Polo’s explorations of East Asia was the creation of a world-leading example of ___.",
+     "w": 2,
+     "a": [
+      "medieval cartography"
+     ]
+    },
+    {
+     "n": 75,
+     "q": "___ was one of the subjects in which Marco Polo was educated.",
+     "w": 2,
+     "a": [
+      "foreign currency"
+     ]
+    },
+    {
+     "n": 76,
+     "q": "It is strange that some ___ are not described in Polo’s books.",
+     "w": 2,
+     "a": [
+      "Chinese traditions"
+     ]
+    },
+    {
+     "n": 77,
+     "q": "Marco Polo’s father and ___ travelled together through Asia.",
+     "w": 1,
+     "a": [
+      "uncle"
+     ]
+    },
+    {
+     "n": 78,
+     "q": "Marco Polo’s wife came from a family of a/an ___.",
+     "w": 1,
+     "a": [
+      "merchant"
+     ]
+    },
+    {
+     "n": 79,
+     "q": "Travelling from ___, Marco’s father and uncle reached territories of the Mongol Empire.",
+     "w": 1,
+     "a": [
+      "Constantinople"
+     ]
+    },
+    {
+     "n": 80,
+     "q": "In his book, Marco Polo described his experiences at the court of the ___.",
+     "w": 2,
+     "a": [
+      "Mongol Empire",
+      "Mongol emperor"
+     ]
+    }
+   ],
+   "typ": "doplnanie"
+  },
+  {
+   "id": "rd-2018",
+   "rok": 2018,
+   "nazov": "From the Life of Arthur Ashe",
+   "zdroj": "NÚCEM 2018 · úlohy 74–80",
+   "pokyn": "Read the text below. Complete the sentences 74 – 80 below, using the information from the text. Write one or two words in your answers as indicated. The sentences do not follow in the same order as the information appears in the text. Use words that appear in the text or are derived from them.",
+   "text": "Arthur Robert Ashe Jr. was born on July 10, 1943, in Richmond, Virginia as the elder of Arthur Ashe Sr. and Mattie Cunningham’s two sons. Arthur Ashe’s childhood was marked by hardship. Under his mother’s direction, Ashe was reading by the age of 4. But his life was turned upside-down two years later, when Mattie passed away.\nAbout a year after his mother’s death, Arthur discovered the game of tennis, picking up a racket for the first time at the age of 7, at a park not far from his home. Sticking with the game, Ashe eventually caught the attention of Dr. Robert Walter Johnson Jr., a tennis coach from Lynchburg, Virginia, who was active in the black tennis community. Under Johnson’s direction, Ashe excelled. In his first tournament, Ashe reached the junior national championships. Driven to excel, he eventually moved to St. Louis to work closely with another coach, winning the junior national title in 1960 and again in 1961. Ranked the fifth best junior player in the country, Ashe accepted a scholarship at the University of California, Los Angeles, where he graduated with a degree in business administration.\nIn 1963, Ashe became the first African-American to be recruited by the U.S. Davis Cup team. Thereafter, he continued to refine his game, gaining the attention of his tennis idol, Pancho Gonzales, who further helped Ashe improve his serve-and-volley attack. The training all came together in 1968, when the still-amateur Ashe shocked the world by capturing the U.S. Open title – becoming the first, and still the only, male African-American player to do so. Two years later, he took home the Australian title.\nIn 1975, Ashe registered another upset by beating his fellow countryman Jimmy Connors in the Wimbledon final, marking another pioneering achievement within the African-American community – becoming the first male African-American player to win Wimbledon – which, like his U.S. Open victory, remains unmatched. That same year (1975), Ashe became the first African-American tennis player to be ranked No. 1 in the world. Ten years later, in 1985, he would become the first African-American man to be inducted into the International Tennis Hall of Fame.",
+   "items": [
+    {
+     "n": 74,
+     "q": "Difficult and unpleasant are words that can characterise Ashe’s ___.",
+     "w": 1,
+     "a": [
+      "childhood"
+     ]
+    },
+    {
+     "n": 75,
+     "q": "Being ranked among excellent ___, Ashe was given money to pursue his academic studies.",
+     "w": 2,
+     "a": [
+      "junior players",
+      "tennis players"
+     ]
+    },
+    {
+     "n": 76,
+     "q": "Between capturing the U. S. Open and Wimbledon men’s finals, Ashe won the ___.",
+     "w": 2,
+     "a": [
+      "Australian title"
+     ]
+    },
+    {
+     "n": 77,
+     "q": "Ashe defeated his compatriot in the ___.",
+     "w": 2,
+     "a": [
+      "Wimbledon final"
+     ]
+    },
+    {
+     "n": 78,
+     "q": "Surprising all the world, Ashe won the U. S. Open as a/an ___.",
+     "w": 1,
+     "a": [
+      "amateur"
+     ]
+    },
+    {
+     "n": 79,
+     "q": "Ashe’s ___, Johnson, came from Virginia.",
+     "w": 2,
+     "a": [
+      "first coach",
+      "first trainer",
+      "tennis coach",
+      "tennis trainer"
+     ]
+    },
+    {
+     "n": 80,
+     "q": "Ashe adored ___, who cooperated with him.",
+     "w": 2,
+     "a": [
+      "Pancho Gonzales"
+     ]
+    }
+   ],
+   "typ": "doplnanie"
+  },
+  {
+   "id": "rd-2017",
+   "rok": 2017,
+   "nazov": "My Crazy Family Gap Year",
+   "zdroj": "NÚCEM 2017 · úlohy 74–80",
+   "pokyn": "Read the text about John Tregembo’s exciting trip with his family. Complete the sentences 74–80 below, using the information from the text. Write one or two words in your answers as indicated. The sentences do not follow in the same order as the information appears in the text. Use words that appear in the text or are derived from them.",
+   "text": "We lived in Cornwall in a beautiful barn conversion with stunning valley views and only a short drive to the glorious Atlantic Coast: my wife Nicki, with a beautician’s business in Wadebridge, 15-year-old Michael, addicted to Xbox games, Emmaline, 13, and me, John, full-time artist.\nWanting to see the world had been tempting me for years. In the end we decided to just do it. The kids could be schooled as we travelled and the experiences they’d get would be possibly life-changing.\nHaving sold everything to fund the trip we had just three weeks to prepare, decide where to go and buy our round-the-world tickets: we opted for Japan, south-east Asia, Australia, New Zealand, a stop in the Cook Islands and finally the United States. The furthest we’d ever been prior to this was Bulgaria.\nWe flew to Tokyo the day after Boxing Day, and stayed with a family in rural Japan, eating sushi with them each day and trying to communicate with gesticulations and props. Dressed in a traditional kimono and samurai clothing, we visited Buddhist and Shinto temples on New Year’s Day.\nWe went on to learn to dive in Thailand, helped out at a charitable school in Cambodia, camped in the Australian outback and skied in August in New Zealand. But constantly moving on every few days can be exhausting, especially for kids, so sometimes we’d just relax and watch DVDs in a rented apartment. The experiences have been so many and varied, and have been highly rewarding for the whole family. We’ll have plenty of stories to “entertain” our friends and relatives at Christmas when we return in December.",
+   "items": [
+    {
+     "n": 74,
+     "q": "They assisted at a/an ___ in Asia for some time.",
+     "w": 2,
+     "a": [
+      "charitable school",
+      "Cambodian school"
+     ]
+    },
+    {
+     "n": 75,
+     "q": "Their experiences have been a great ___ for all of them.",
+     "w": 1,
+     "a": [
+      "reward"
+     ]
+    },
+    {
+     "n": 76,
+     "q": "Travel costs were met by ___.",
+     "w": 2,
+     "a": [
+      "selling everything"
+     ]
+    },
+    {
+     "n": 77,
+     "q": "They stopped in the ___ before getting to the USA.",
+     "w": 2,
+     "a": [
+      "Cook Islands"
+     ]
+    },
+    {
+     "n": 78,
+     "q": "John’s family resided close to the ___.",
+     "w": 2,
+     "a": [
+      "Atlantic Coast",
+      "Atlantic coastline",
+      "Cornish Coast",
+      "Cornish coastline"
+     ]
+    },
+    {
+     "n": 79,
+     "q": "Before this long trip, ___ was the farthest place they had visited.",
+     "w": 1,
+     "a": [
+      "Bulgaria"
+     ]
+    },
+    {
+     "n": 80,
+     "q": "John’s son was obsessed with ___.",
+     "w": 2,
+     "a": [
+      "Xbox games"
+     ]
+    }
+   ],
+   "typ": "doplnanie"
+  },
+  {
+   "id": "rd-2016",
+   "rok": 2016,
+   "nazov": "Marriage and the Family of Albert Einstein",
+   "zdroj": "NÚCEM 2016 · úlohy 74–80",
+   "pokyn": "Read the text below. Complete the sentences 74–80 below, using the information from the text. Write one or two words in your answers as indicated. The sentences do not follow in the same order as the information appears in the text.",
+   "text": "Einstein would recall that his years in Zurich (where he studied at the Swiss Federal Polytechnic School) were some of the happiest of his life. He met many students who would become loyal friends, such as Marcel Grossman, a mathematician, and Michele Besso, with whom he enjoyed lengthy conversations about space and time. He also met his future wife, Mileva Maric, a fellow physics student from Serbia.\nAlbert Einstein Zdroj: internet After graduating from the Polytechnic Institute, Albert Einstein faced a series of life crises over the next few years. Because he liked to study on his own, he cut classes and angered some of his professors. One in particular, Heinrich Weber, wrote a letter of recommendation at Einstein’s request but it led to him being rejected for every academic position that he applied to after graduation. Meanwhile, Einstein’s relationship with Maric deepened, but his parents vehemently opposed the relationship, citing her Serbian background and Eastern Orthodox Christian religion. Einstein defied his parents and continued to see Maric. In January, 1902, the couple had a daughter, Lieserl, who either died of sickness or was given up for adoption – the facts are unknown.\nAt this point, Albert Einstein probably reached the lowest point in his life. He could not marry Maric and support a family without a job, and his father’s business was in bankruptcy. Desperate and unemployed, Einstein took lowly jobs tutoring children, but he was unable to hold on to any of them. A turning point came later in 1902, when the father of his lifelong friend, Marcel Grossman, recommended him for a position as a clerk in the Swiss patent office in Bern, Switzerland. About this time, Einstein’s father became seriously ill and just before he died, gave his blessing for him to marry. With a small but steady income, Einstein married Maric on Jan. 6, 1903. In May, 1904 they had their first son, Hans Albert. Their second son, Eduard, was born in 1910.\nAs his fame spread, Einstein’s marriage fell apart. His constant travel and intense study of his work, arguments about their children and the family’s limited finances led Einstein to the conclusion that his marriage was over. Einstein began an affair with a cousin, Elsa Löwenthal, whom he later married. He finally divorced Mileva in 1919 and as a settlement agreed to give her the money he might receive if he ever won a Nobel Prize.",
+   "items": [
+    {
+     "n": 74,
+     "q": "When unemployed, Einstein was a/an ___ from time to time.",
+     "w": 1,
+     "a": [
+      "tutor",
+      "teacher"
+     ]
+    },
+    {
+     "n": 75,
+     "q": "Albert’s father could not help Albert’s family because his business was ___.",
+     "w": 1,
+     "a": [
+      "bankrupt"
+     ]
+    },
+    {
+     "n": 76,
+     "q": "___ and ___ were the topics of talks between Einstein, Besso and Grossman.",
+     "w": 2,
+     "a": [
+      "space, time",
+      "time, space"
+     ]
+    },
+    {
+     "n": 77,
+     "q": "Finally, Einstein managed to find a serious job as a/an ___.",
+     "w": 1,
+     "a": [
+      "clerk"
+     ]
+    },
+    {
+     "n": 78,
+     "q": "Einstein’s first wife was not accepted by his family because of her religion and ___.",
+     "w": 1,
+     "a": [
+      "background",
+      "nationality",
+      "origin"
+     ]
+    },
+    {
+     "n": 79,
+     "q": "After the divorce from Mileva, Einstein married his ___.",
+     "w": 1,
+     "a": [
+      "cousin"
+     ]
+    },
+    {
+     "n": 80,
+     "q": "Einstein annoyed several tutors by skipping ___.",
+     "w": 1,
+     "a": [
+      "classes",
+      "lessons",
+      "school",
+      "lectures"
+     ]
+    }
+   ],
+   "typ": "doplnanie"
+  },
+  {
+   "id": "rd-2015",
+   "rok": 2015,
+   "nazov": "Henri Dunant – The Founder of the Red Cross",
+   "zdroj": "NÚCEM 2015 · úlohy 74–80",
+   "pokyn": "Read the text about Henri Dunant – the founder of the Red Cross. Complete the sentences 74 – 80 below, using the information from the text. Write one or two words in your answers as indicated. The sentences do not follow in the same order as the information appears in the text. You may use words that do not appear in the text.",
+   "text": "Swiss businessman and humanitarian Henri Dunant was forced to drop out from high school when his family could not afford his tuition, and he was later apprenticed as a bank executive where he gained decision-making and organisational competences. In 1856, he created a business to operate in foreign colonies and he was granted a land concession by French-occupied Algeria. However, the land rights were not clearly assigned and the colonial authorities were not especially cooperative. Therefore Dunant travelled to the Italian town of Solferino, where he had hoped to obtain business permits from Napoleon III, the French emperor, who was commanding Franco-Sardinian troops there. Arriving on 24 June 1859, Dunant witnessed the consequences of Napoleon’s huge military confrontation against the Austrians, the Battle of Solferino. More than 20,000 wounded, dead and dying remained on the battlefield.\nThe sight shocked his conscience and inspired Dunant to write his best-known book, A Memory of Solferino. More than merely describing the horrors of war, he used the last third of the book to propose a solution – that relief societies should be formed in every nation of the world, to provide care and comfort to the wounded in war and catastrophe.\nIn 1863, Dunant joined the Geneva Society for Public Welfare, which became the International Committee of the Red Cross. This group hosted its first Geneva Convention in 1864, laying the foundation for the concept of international law, as twelve nations agreed to allow wartime movement of medical and sanitary personnel and to ease their access to needed supplies.\nDuring the Franco-Prussian War of 1870, Dunant personally led Red Cross delegations that treated soldiers. Building on this success, Dunant called a second Geneva Convention in 1872, which led to agreements on the treatment of prisoners of war and pioneered the concept of settling international disputes in courtrooms instead of on battlefields.\nBeyond his work with the Red Cross, Dunant pursued at least three other charitable projects – none of which had any noteworthy success. Both he and his business were driven to bankruptcy in 1867, and Dunant found himself over a million Swiss francs in debt.\nOver subsequent decades, even as the Red Cross made significant humanitarian gains, Dunant spent many years virtually homeless.\nIn 1892, he was located by a Red Cross volunteer, who arranged for the aging Dunant to be admitted to a hospice in Heiden, where he spent the remainder of his life. In 1901, Dunant together with Frédéric Passy, was awarded the first Nobel Peace Prize, and Dunant gave his share of the cash stipend to charity.",
+   "items": [
+    {
+     "n": 74,
+     "q": "Henri Dunant became a member of society which turned into the ___ of the Red Cross.",
+     "w": 2,
+     "a": [
+      "International Committee"
+     ]
+    },
+    {
+     "n": 75,
+     "q": "With the help of a/an ___ Henri Dunant spent his last days in a nursing home.",
+     "w": 1,
+     "a": [
+      "volunteer",
+      "humanitarian"
+     ]
+    },
+    {
+     "n": 76,
+     "q": "Although Dunant was made ___, the Red Cross achieved noticeable successes as a humanitarian organization.",
+     "w": 1,
+     "a": [
+      "bankrupt",
+      "homeless"
+     ]
+    },
+    {
+     "n": 77,
+     "q": "Dunant’s parents had no money to cover his ___ fees.",
+     "w": 1,
+     "a": [
+      "tuition",
+      "school",
+      "student",
+      "education"
+     ]
+    },
+    {
+     "n": 78,
+     "q": "For some time Dunant learnt managerial skills in a/an ___.",
+     "w": 1,
+     "a": [
+      "bank"
+     ]
+    },
+    {
+     "n": 79,
+     "q": "Dunant journeyed to ___ to appeal directly to the French commander.",
+     "w": 1,
+     "a": [
+      "Solferino",
+      "Italy"
+     ],
+     "cs": true
+    },
+    {
+     "n": 80,
+     "q": "The idea of replacing battlefields with courtrooms for solving problems was introduced by Dunant in ___.",
+     "w": 1,
+     "a": [
+      "Geneva",
+      "1872",
+      "Switzerland"
+     ],
+     "cs": true
+    }
+   ],
+   "typ": "doplnanie"
+  },
+  {
+   "id": "rd-2014",
+   "rok": 2014,
+   "nazov": "Kate Middleton",
+   "zdroj": "NÚCEM 2014 · úlohy 74–80",
+   "pokyn": "Read the text below. Complete the sentences 74 – 80 below, using the information from the text. Write one or two words in your answers as indicated. The sentences do not follow in the same order as the information appears in the text. You may use words that do not appear in the text.",
+   "text": "Kate Middleton was born Catherine Elizabeth Middleton on January 9, 1982, in Berkshire, England, to pilot Michael and flight attendant Carole Middleton. Kate came from a humble family of miners and builders. Her maternal grandmother, Dorothy Goldsmith, became the first member of the family to try to improve the family’s social and economic status. Dorothy pushed her children to aim high and, as a result, Kate’s mother became an airline hostess – at that time, a glamorous job. It was on this job that Carole met her future husband.\nBy the time Kate was born, her mother was already looking for new ways to climb the social ladder. In 1987, Kate’s mother founded her own mail-order party goods company, with ambitions of sending her children to private schools. The business was a surprise success, eventually making the Middleton family multi-millionaires.\nAs a result of this new-found income, Kate and her siblings didn’t want for much. Kate attended exclusive boarding schools, including St. Andrew’s Prep School, Down House, and Marlborough College, but her time at boarding school did not come without its conflicts. Kate left the exclusive Down House all-girls boarding school at the age of 13, due to bullying from other students there. She continued at co-educational Marlborough, where she did well in her studies, passing eleven GCSEs and three A-level exams.\nIn 2001, Kate became a student at the University of St Andrews in Fife, Scotland – the first in her family to attend college. In her first year at the university, she was placed in the same building as Prince William of Wales. Kate and Prince William shared several classes in their course schedule as well, and soon became friends. But while they often shared breakfast and walked to classes together, the two were not interested in each other romantically at first. Kate was dating senior Rupert Finch, and William was busy dealing with the press and struggling with his feelings about his new school.\nHowever in 2002, Kate appeared in an exclusive fashion show wearing a revealing dress. William was also present at the charity event, and became intrigued and interested in Kate in a new way. He attempted to engage her romantically that evening but, still in a relationship with Finch, Kate rejected the future king’s advances.",
+   "items": [
+    {
+     "n": 74,
+     "q": "Prince William was not able to date Kate after a/an ___.",
+     "w": 2,
+     "a": [
+      "charity event",
+      "fashion show",
+      "fashion event",
+      "catwalk show"
+     ]
+    },
+    {
+     "n": 75,
+     "q": "In his first year at the college, William was occupied with his feelings and by the ___.",
+     "w": 1,
+     "a": [
+      "press",
+      "media",
+      "newspapers",
+      "tabloids",
+      "paparazzi"
+     ]
+    },
+    {
+     "n": 76,
+     "q": "To get higher on the ___, Kate’s mother set up her own company.",
+     "w": 2,
+     "a": [
+      "social ladder",
+      "social scale"
+     ]
+    },
+    {
+     "n": 77,
+     "q": "Unpleasant social relations made Kate leave ___.",
+     "w": 2,
+     "a": [
+      "Down House",
+      "Down house",
+      "boarding school",
+      "secondary school",
+      "high school"
+     ],
+     "cs": true
+    },
+    {
+     "n": 78,
+     "q": "Kate’s mother’s business specialises in ___ party goods.",
+     "w": 1,
+     "a": [
+      "delivering",
+      "selling",
+      "mail-order",
+      "supplying"
+     ]
+    },
+    {
+     "n": 79,
+     "q": "Some of Kate’s ancestors worked as ___.",
+     "w": 1,
+     "a": [
+      "miners",
+      "builders"
+     ]
+    },
+    {
+     "n": 80,
+     "q": "When Carole met her future husband, he was working as a/an ___.",
+     "w": 1,
+     "a": [
+      "pilot"
+     ]
+    }
+   ],
+   "typ": "doplnanie"
+  },
+  {
+   "id": "rd-2013",
+   "rok": 2013,
+   "nazov": "A Few Facts about Iceland",
+   "zdroj": "NÚCEM 2013 · úlohy 74–80",
+   "pokyn": "Read the text about Iceland. Complete the sentences 74 – 80 below, using the information from the text. Write one or two words in your answers as indicated. The sentences do not follow in the same order as the information appears in the text. You may use words that do not appear in the text.",
+   "text": "The official language is Icelandic, which is considered a Nordic language. It has not changed much from the first settlers of Iceland. Danish and English are mandatory languages to learn, and the literacy rate is over 99 %, which is the highest percentage in the world. Many people are known by their first names, as opposed to their surnames; for example, Horoson means the son of Horo; this can make it difficult to look someone up in the phonebook.\nThe majority of Icelanders are of Lutheran faith, although there are other believers throughout the region, such as Catholics, Mormons, Baptists as well as Muslims.\nIceland is a republic, with a written constitution and a parliamentary government. The head of state is the president, who is elected by popular vote and serves a term of four years. The leader of the parliamentary government is the prime minister.\nBecause it is an Atlantic island, one of the Iceland’s food staples is fish; other popular food includes lamb, cured meat and dairy products. Various types of meat will always be found in buffets and private homes alike.\nThere is a popular saying in Iceland, “If you don’t like the weather, just wait five minutes.” The weather can vary greatly due to its proximity to the ocean. Northern Iceland summer temperatures don’t get much warmer than its winter temperatures; Southern Iceland can get considerably warmer, sometimes reaching as much as 30 degrees Celsius.\nThe main exports are marine products, aluminum, machinery, software and woollen goods. Most of the exports go to the European Union, Japan and the United States.",
+   "items": [
+    {
+     "n": 74,
+     "q": "Besides fish and dairy products, Icelanders like to eat ___.",
+     "w": 1,
+     "a": [
+      "lamb",
+      "meat"
+     ]
+    },
+    {
+     "n": 75,
+     "q": "Apart from Icelandic, ___ and ___ are required in schools.",
+     "w": 2,
+     "a": [
+      "Danish, English",
+      "English, Danish"
+     ]
+    },
+    {
+     "n": 76,
+     "q": "One term of ___ lasts four years.",
+     "w": 1,
+     "a": [
+      "presidency",
+      "office"
+     ]
+    },
+    {
+     "n": 77,
+     "q": "One of the main importers from Iceland is ___.",
+     "w": 1,
+     "a": [
+      "Japan"
+     ]
+    },
+    {
+     "n": 78,
+     "q": "Less than 1 per cent of Icelanders are ___.",
+     "w": 1,
+     "a": [
+      "illiterate",
+      "illiterates",
+      "analphabets"
+     ]
+    },
+    {
+     "n": 79,
+     "q": "From the religious point of view, most Icelanders are ___.",
+     "w": 1,
+     "a": [
+      "Lutherans",
+      "Lutheran"
+     ],
+     "cs": true
+    },
+    {
+     "n": 80,
+     "q": "The weather changes very often and this is reflected in a commonly known ___.",
+     "w": 1,
+     "a": [
+      "saying",
+      "proverb",
+      "sentence"
+     ]
+    }
+   ],
+   "typ": "doplnanie"
+  },
+  {
+   "id": "rd-2012",
+   "rok": 2012,
+   "nazov": "The Disposable Razor of King Gillette",
+   "zdroj": "NÚCEM 2012 · úlohy 74–80",
+   "pokyn": "Read some facts from the life of King Gillette who invented the disposable razor. Complete the sentence 74–80 below, using the information from the text. Write one or two words in your answers. The sentences do not follow in the same order as the information appears in the text. You may use words that do not appear in the text.",
+   "text": "King Camp Gillette was born in 1855 in a small town in central Wisconsin. His parents were innovators, who were always seeking to do things better. His father worked at various inventions and his mother created numerous recipes through experimentation.\nAt the age of 18, King left school to begin working for a living as a traveling salesman. He did this work for years, often trying his hand at various inventions to improve the products he sold.\nBy 1890, he had accumulated four patents, but none of the inventions gathered much interest. Meanwhile, his parents seemed so much more successful than he.\nAt the age of 40, Gillette went back to his roots in Wisconsin, working as a salesman for Crown Cork & Seal Co. The owner of the company had invented the cork-lined bottle cap. He knew Gillette wanted to be a successful inventor, so he told him to invent something people could use and throw away. This thought stuck in the back of Gillette’s mind.\nShortly afterwards, as he was getting ready to shave before going to work, King became irritated that his straight-edge razor was dull and would no longer cut. It was so worn out that he could no longer sharpen it. The straight-edge razor was also called the “cut-throat razor” because it was dangerous enough to cut a man’s throat. Salesmen traveling in swaying trains had to be especially careful when trying to shave.\nGillette suddenly had a flash of inspiration for a razor that would not need re-sharpening. He had the idea of disposable razor blades that were sharpened by the manufacturer and thrown away when dull. It would also be a razor that was safe to use, as opposed to the dangerous straight-edge razor.\nExcited by his idea, he went to the Massachusetts Institute of Technology (MIT) and asked their metallurgists if it were possible to make a small piece of steel that would hold its sharp edge and be affordable enough to throw away. They said it was impossible.\nStill determined, he spent evenings working on his idea. He then partnered with inventor William Emery Nickerson to perfect the method. Ironically, Nickerson had been educated at MIT. It took them 5 years and much of their own money to finally find someone who could provide a machine that would automatically sharpen thin sheets of metal so they could be used to shave. Gillette was now 45 years old.\nThey eventually perfected the double-edged safety razor blade, which fit into a specially designed holder with a handle and an adjustable head. Gillette and Nickerson set up the American Safety Razor Company and got their patent in 1901.",
+   "items": [
+    {
+     "n": 74,
+     "q": "Some specialists at MIT were asked about manufacturing a piece of ___ suitable for Gillette’s demands.",
+     "w": 1,
+     "a": [
+      "steel",
+      "metal"
+     ]
+    },
+    {
+     "n": 75,
+     "q": "Nickerson and Gillette received ___ at the dawn of the 20th century.",
+     "w": 2,
+     "a": [
+      "their patent",
+      "a patent"
+     ]
+    },
+    {
+     "n": 76,
+     "q": "The new razor blades were made to be ___.",
+     "w": 1,
+     "a": [
+      "disposable",
+      "safe",
+      "safer"
+     ]
+    },
+    {
+     "n": 77,
+     "q": "Gillette’s mother experimented on new ___.",
+     "w": 1,
+     "a": [
+      "recipes"
+     ]
+    },
+    {
+     "n": 78,
+     "q": "When he was a/an ___ King often wanted to improve products.",
+     "w": 1,
+     "a": [
+      "salesman",
+      "salesperson"
+     ]
+    },
+    {
+     "n": 79,
+     "q": "King’s employer in Wisconsin created a special ___ for a bottle.",
+     "w": 1,
+     "a": [
+      "cap"
+     ]
+    },
+    {
+     "n": 80,
+     "q": "Before partnering with Nickerson, Gillette approached ___ for help.",
+     "w": 1,
+     "a": [
+      "metallurgists",
+      "MIT"
+     ]
+    }
+   ],
+   "typ": "doplnanie"
+  },
+  {
+   "id": "rd-2011",
+   "rok": 2011,
+   "nazov": "Slot Canyons",
+   "zdroj": "NÚCEM 2011 · úlohy 74–80",
+   "pokyn": "Read the text about some slot canyons of the American Southwest. Complete the sentences 74–80 below, using the information from the text. Write one or two words in your answers. The sentences do not follow in the same order as the information appears in the text.",
+   "text": "Slot canyons are a unique natural phenomenon formed in areas with relatively low rainfall. These narrow canyons have been carved over millions of years, forming an unmistakable imprint in the surrounding desert.\nBecause of the manner in which they are shaped, slot canyons can be thousands of feet deep, and yet narrow to no more than a few feet. Because these types of canyons are especially likely to flood during rainy weather, be sure to plan any visits during the dry season.\nNestled on part of the Navajo reservation land, Antelope Canyon is located near Page, Arizona. Antelope has the honour of being the most photographed of the slot canyons, so it may be the image which leaps to mind if you’re already familiar with these types of canyons. Antelope Canyon is a popular choice because it is reasonably accessible, making it attractive to the public at large.\nSituated in Zion National Park, Echo Canyon is accessible via the Hidden Canyon Trail. If you wish to travel the entire length of Echo, some fairly advanced skills are required. While the lower part of the canyon can be explored easily enough by the novice outdoorsman, traversing all of it requires a technique called rappelling using ropes (for which a permit is required) and swimming in some sections.\nNeighbouring Echo, Zion Canyon is also located in Zion National Park. Formed by the Virgin River, the entire canyon bottom is submerged, so you will have to be willing to get a bit wet. The best time to hike this canyon is from summer into the autumn months, because the water level is generally lower. However, it is important to be safety-conscious, and always note the flood danger, which is posted daily by the National Park Service (NPS).\nBuckskin Gulch meets the Paria River, making it an excellent side hike while traversing the main Paria Canyon. Buckskin Gulch is the longest slot canyon in the world. Often, the floor of the canyon is damp, with water pooling in certain areas. When planning your trip to Buckskin, it is important to take this into account and select your equipment accordingly. The canyon walls rise to five hundred feet at some points, lending a grandiose feeling to Buckskin Gulch.",
+   "items": [
+    {
+     "n": 74,
+     "q": "Antelope Canyon takes up part of the ___ reservation.",
+     "w": 1,
+     "a": [
+      "Navajo"
+     ]
+    },
+    {
+     "n": 75,
+     "q": "When planning a trip to Zion, it is advisable to note the ___ issued by the NPS daily.",
+     "w": 2,
+     "a": [
+      "flood danger"
+     ]
+    },
+    {
+     "n": 76,
+     "q": "A splendid hike may be made where Buckskin joins the ___.",
+     "w": 2,
+     "a": [
+      "Paria River"
+     ]
+    },
+    {
+     "n": 77,
+     "q": "A slot canyon is significantly deeper than it is ___.",
+     "w": 1,
+     "a": [
+      "wide",
+      "broad"
+     ]
+    },
+    {
+     "n": 78,
+     "q": "The most popular canyon to photograph is ___.",
+     "w": 2,
+     "a": [
+      "Antelope Canyon"
+     ]
+    },
+    {
+     "n": 79,
+     "q": "Slot canyons are found in areas with almost ___.",
+     "w": 2,
+     "a": [
+      "no rain",
+      "no rainfall"
+     ]
+    },
+    {
+     "n": 80,
+     "q": "It is not suitable for a/an ___ to go through the entire Echo Canyon.",
+     "w": 1,
+     "a": [
+      "novice",
+      "beginner"
+     ]
+    }
+   ],
+   "typ": "doplnanie"
+  },
+  {
+   "id": "rd-2010",
+   "rok": 2010,
+   "nazov": "A Part of the History of New Zealand",
+   "zdroj": "NÚCEM 2010 · úlohy 74–80",
+   "pokyn": "Read the text about New Zealand. Complete the sentence 74–80 below, using the information from the text. Write one or two words in your answers. The sentences do not follow in the same order as the information appears in the text.",
+   "text": "New Zealand is one of the most recently-settled major landmasses. The first settlers were Eastern Polynesians who went to New Zealand at some time between 700 and 2000 years ago. Over the following centuries these settlers developed into a distinct culture now known as Māori. At some point a group of Māori migrated to the Chatham Islands where they developed their own distinct Moriori culture.\nThe first Europeans known to have reached New Zealand were Dutch explorer Tasman and his crew in 1642. The Māori killed several of the crew and no Europeans returned to New Zealand until British explorer James Cook’s voyage of 1768–71. Cook reached New Zealand in 1769 and mapped almost the entire coastline. Following Cook, New Zealand was visited by numerous Europeans. They traded European food and goods, especially metal tools and weapons, for Māori timber, food, artefacts and water. From the early nineteenth century, Christian missionaries began to settle New Zealand, eventually converting most of the Māori population, who had become disillusioned by the introduction of Western culture.\nBecoming aware of the lawless nature of European settlement and increasing interest in the territory by the French, the British government sent William Hobson to New Zealand to claim sovereignty and negotiate a treaty with the Māori. The Treaty of Waitangi was signed in 1840. It is regarded as New Zealand’s foundation as a nation and is respected by the Māori as a guarantee of their rights.\nIn 1841 New Zealand became a separate colony, comprising North Island and South Island. In 1863 Wellington was suggested as the capital because of its harbour and central location, and parliament officially sat there for the first time in 1865. In 1893, the country became the first nation in the world to grant women the right to vote. In 1907, New Zealand became a Dominion within the British Empire, and an independent Commonwealth country in 1947, although in practice Britain had ceased to play any real role in the government of New Zealand much earlier than this.",
+   "items": [
+    {
+     "n": 74,
+     "q": "European settlers in New Zealand began to behave ___.",
+     "w": 1,
+     "a": [
+      "lawlessly",
+      "uncontrollably",
+      "badly",
+      "unlawfully"
+     ]
+    },
+    {
+     "n": 75,
+     "q": "The culture in the Chatham Islands is known as ___ culture.",
+     "w": 1,
+     "a": [
+      "Moriori"
+     ]
+    },
+    {
+     "n": 76,
+     "q": "Māori culture originated in the east of ___.",
+     "w": 1,
+     "a": [
+      "Polynesia"
+     ]
+    },
+    {
+     "n": 77,
+     "q": "Christianity was introduced from the ___ century.",
+     "w": 2,
+     "a": [
+      "early 19th",
+      "early nineteenth"
+     ]
+    },
+    {
+     "n": 78,
+     "q": "Māori timber was exchanged for metal tools from ___.",
+     "w": 1,
+     "a": [
+      "Europe"
+     ]
+    },
+    {
+     "n": 79,
+     "q": "New Zealand became a ___ a year after the Treaty of Waitangi.",
+     "w": 2,
+     "a": [
+      "separate colony"
+     ]
+    },
+    {
+     "n": 80,
+     "q": "In reality, Britain had not influenced the government of New Zealand long before its ___ in 1947.",
+     "w": 1,
+     "a": [
+      "independence"
+     ]
+    }
+   ],
+   "typ": "doplnanie"
+  },
+  {
+   "id": "rd-2009",
+   "rok": 2009,
+   "nazov": "Young ‘Dreaming of Living Abroad’",
+   "zdroj": "NÚCEM 2009 · úlohy 74–80",
+   "pokyn": "Read the text about learning foreign languages in Britain and complete the sentences 74 – 80 below, using the information from the text. Write one or two words in your answers. The sentences do not follow in the same order as the information appears in the text.",
+   "text": "Seven out of ten young people want to live and work abroad one day - but most do not have a second language, research for the government suggests. A survey of 560 UK students aged from 11 to 18 found enthusiasm for the US, Australia, Spain, Italy and France. Ministers are using the research to encourage more young people to take up a language. GSCE results out last week show a continued decline in language learning among teenagers.\nThe poll found 58 % of those questioned did not speak a second language, while 71 % wished they could. Asked which countries they would consider living in, the US proved to be the most popular (55 %), followed by Australia (52 %). Among European countries, Spain was the most popular, with 47 % opting for that. Italy and France attracted 35 % of those asked, with Germany and Portugal on 20 % and 17 % respectively.\nYoung people rated the residents of Italy and Spain as the coolest and most fashionable in Europe, ahead of France and Britain. A majority of teenagers questioned (62 %) said ‘better weather’ was a reason for moving abroad. More than half (53 %) said a lower cost of living would attract them.\nThis research has shown that there is a need to equip today’s youth with the tools to succeed in the international marketplace. This definitely means encouraging all young people to improve their language skills. Having more young people able to speak a second language is vital to the future success of the UK economy. The government is taking steps to ensure that all young people have the opportunity to learn a language.\nThe government has come under strong criticism by language enthusiasts for removing the compulsion for all 14- to 16-year-olds to study a foreign language at school. The main reason for a continuing fall in numbers of students taking languages is that they were made non-compulsory from the age of 14 in 2004. The Westminster government has shifted the emphasis to primary schools. It expects to meet its target of giving all primary pupils the chance to learn a language by 2010. Earlier this year, figures were released which said the proportion of primary schools teaching a language had risen from 70 % in 2006 to 84 % last year.",
+   "items": [
+    {
+     "n": 74,
+     "q": "The opportunities for learning foreign languages have improved in ___.",
+     "w": 2,
+     "a": [
+      "primary schools"
+     ]
+    },
+    {
+     "n": 75,
+     "q": "In Europe, 17 % of those questioned thought of living in ___.",
+     "w": 1,
+     "a": [
+      "Portugal"
+     ]
+    },
+    {
+     "n": 76,
+     "q": "The ___ arranged for research into the knowledge of foreign languages.",
+     "w": 1,
+     "a": [
+      "government"
+     ]
+    },
+    {
+     "n": 77,
+     "q": "An increasing number of foreign language speakers is vital to the positive development of British ___.",
+     "w": 1,
+     "a": [
+      "business"
+     ]
+    },
+    {
+     "n": 78,
+     "q": "Figures showed a/an ___ of 14 % in the proportions of primary schools teaching foreign languages.",
+     "w": 1,
+     "a": [
+      "rise",
+      "increase"
+     ]
+    },
+    {
+     "n": 79,
+     "q": "Spanish people are considered among the most ___ by British youngsters.",
+     "w": 1,
+     "a": [
+      "fashionable"
+     ]
+    },
+    {
+     "n": 80,
+     "q": "Lower ___ are attractive for young people to settle down in a foreign country.",
+     "w": 2,
+     "a": [
+      "living costs",
+      "living expenditure",
+      "living expenditures",
+      "living expenses"
+     ]
+    }
+   ],
+   "typ": "doplnanie"
+  },
+  {
+   "id": "rd-v1",
+   "typ": "doplnanie",
+   "vymyslena": true,
+   "nazov": "Clara Novak – Mountain Photographer",
+   "zdroj": "vymyslený text",
+   "pokyn": "Read the following text and complete the sentences 74–80 with one or two words, using the information from the text. The sentences do not follow in the same order as the information appears in the text.",
+   "text": "Clara Novak was born in 1984 in a small village at the foot of the mountains. Her father was a forester, and as a child she spent most of her free time walking in the forests with him. When she was twelve, her uncle gave her an old camera, and she started taking pictures of animals and plants.\nAfter finishing secondary school, Clara studied geography at university. During her studies she worked part-time as a waitress to pay for new photographic equipment. Her first exhibition took place in a university café, and she sold almost all of the photographs on the first evening.\nIn 2010, Clara spent six months in the Himalayas, working as an assistant to a famous wildlife photographer. It was there that she learned to work in extreme conditions, sometimes waiting for days in the cold for the right moment. She later said that patience was the most valuable lesson of the whole trip.\nHer book Above the Clouds, published in 2015, became a bestseller. It contains one hundred photographs of mountain landscapes taken at sunrise. Part of the money from the book was given to an organisation that protects endangered mountain animals.\nToday Clara lives with her husband and two children in the same village where she grew up. She runs photography courses for teenagers and is working on a new project about the disappearing glaciers of Europe.",
+   "items": [
+    {
+     "n": 74,
+     "q": "Clara received her first camera from her ___.",
+     "w": 1,
+     "a": [
+      "uncle"
+     ]
+    },
+    {
+     "n": 75,
+     "q": "To buy new equipment, Clara worked as a ___ while studying.",
+     "w": 1,
+     "a": [
+      "waitress"
+     ]
+    },
+    {
+     "n": 76,
+     "q": "Clara learned how important ___ is during her stay in Asia.",
+     "w": 1,
+     "a": [
+      "patience"
+     ]
+    },
+    {
+     "n": 77,
+     "q": "Some of the profit from her book went to the protection of ___.",
+     "w": 2,
+     "a": [
+      "mountain animals",
+      "endangered animals"
+     ]
+    },
+    {
+     "n": 78,
+     "q": "Clara’s first exhibition was held in a ___.",
+     "w": 2,
+     "a": [
+      "university café",
+      "university cafe"
+     ]
+    },
+    {
+     "n": 79,
+     "q": "All the photographs in Clara’s bestseller were taken at ___.",
+     "w": 1,
+     "a": [
+      "sunrise",
+      "dawn"
+     ]
+    },
+    {
+     "n": 80,
+     "q": "Clara’s next project focuses on European ___.",
+     "w": 1,
+     "a": [
+      "glaciers"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rd-v2",
+   "typ": "doplnanie",
+   "vymyslena": true,
+   "nazov": "The Greystone Bridge",
+   "zdroj": "vymyslený text",
+   "pokyn": "Read the following text and complete the sentences 74–80 with one or two words, using the information from the text. The sentences do not follow in the same order as the information appears in the text.",
+   "text": "The Greystone Bridge, which crosses the river in the centre of Millford, is the town’s best-known landmark. It was built in 1842 to replace an old wooden bridge that had been destroyed by a flood two years earlier.\nThe bridge was designed by a young engineer called Henry Walsh. He was only twenty-six years old, and many people doubted that someone so young could manage such a large project. Walsh proved them wrong, and the bridge was finished six months ahead of schedule.\nThe stone for the bridge came from a quarry about ten miles away. It was transported down the river on flat boats, as the roads at that time were too poor for heavy carts. Around two hundred workers took part in the construction.\nFor almost a century, the bridge was used by horses, carts and pedestrians. In the 1930s, however, the growing number of cars began to damage the old structure. The town council decided to close the bridge to traffic, and a new concrete bridge was built further down the river.\nToday the Greystone Bridge is open only to pedestrians and cyclists. Every year in June, the town holds a festival on the bridge, with music, food stalls and a boat race. In 2012, the bridge was carefully restored, and it now looks almost exactly as it did when it was first opened.",
+   "items": [
+    {
+     "n": 74,
+     "q": "The original bridge in Millford was made of ___.",
+     "w": 1,
+     "a": [
+      "wood"
+     ]
+    },
+    {
+     "n": 75,
+     "q": "Because of the bad ___, the stone was brought by river.",
+     "w": 1,
+     "a": [
+      "roads"
+     ]
+    },
+    {
+     "n": 76,
+     "q": "Some people did not trust Henry Walsh because of his ___.",
+     "w": 1,
+     "a": [
+      "age",
+      "youth"
+     ]
+    },
+    {
+     "n": 77,
+     "q": "The bridge was completed earlier than ___.",
+     "w": 1,
+     "a": [
+      "planned",
+      "scheduled",
+      "expected"
+     ]
+    },
+    {
+     "n": 78,
+     "q": "In the 1930s, the bridge was harmed by increasing numbers of ___.",
+     "w": 1,
+     "a": [
+      "cars"
+     ]
+    },
+    {
+     "n": 79,
+     "q": "Nowadays, only ___ and cyclists can use the bridge.",
+     "w": 1,
+     "a": [
+      "pedestrians"
+     ]
+    },
+    {
+     "n": 80,
+     "q": "Part of the summer festival is a ___.",
+     "w": 2,
+     "a": [
+      "boat race"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rd-v3",
+   "typ": "doplnanie",
+   "vymyslena": true,
+   "nazov": "Tom Ashby – Chef with a Mission",
+   "zdroj": "vymyslený text",
+   "pokyn": "Read the following text and complete the sentences 74–80 with one or two words, using the information from the text. The sentences do not follow in the same order as the information appears in the text.",
+   "text": "Tom Ashby grew up in a large family in a port town in the north of England. His mother worked long hours in a factory, so from the age of nine Tom often cooked dinner for his four younger sisters. He later said that this was the best cooking school he could have had.\nAt sixteen he left school and got a job washing dishes in a seafood restaurant. The head chef noticed his interest in food and allowed him to help in the kitchen. Within three years, Tom had become the restaurant’s youngest ever assistant chef.\nIn his twenties, Tom worked in restaurants in Paris and Rome. He was impressed by how much attention people there paid to fresh, local ingredients. When he returned to England, he opened his own small restaurant, serving only food produced within fifty miles of the kitchen.\nThe restaurant was a success, but Tom was worried about the amount of food that was being thrown away in the town. In 2016 he started a project called Second Plate, which collects unsold food from supermarkets and turns it into free meals for people in need.\nSecond Plate now operates in twelve towns and serves more than five thousand meals every week. Tom has written two cookbooks about cooking with leftovers and regularly visits schools to teach children how to prepare cheap, healthy meals.",
+   "items": [
+    {
+     "n": 74,
+     "q": "As a boy, Tom regularly prepared meals for his ___.",
+     "w": 2,
+     "a": [
+      "younger sisters",
+      "four sisters",
+      "sisters"
+     ]
+    },
+    {
+     "n": 75,
+     "q": "Tom’s first job in a restaurant was ___.",
+     "w": 2,
+     "a": [
+      "washing dishes"
+     ]
+    },
+    {
+     "n": 76,
+     "q": "Abroad, Tom admired the importance given to fresh, ___ ingredients.",
+     "w": 1,
+     "a": [
+      "local"
+     ]
+    },
+    {
+     "n": 77,
+     "q": "Tom’s restaurant only uses food from within fifty ___.",
+     "w": 1,
+     "a": [
+      "miles"
+     ]
+    },
+    {
+     "n": 78,
+     "q": "Second Plate was created to reduce the amount of wasted ___.",
+     "w": 1,
+     "a": [
+      "food"
+     ]
+    },
+    {
+     "n": 79,
+     "q": "Tom’s cookbooks show readers how to cook with ___.",
+     "w": 1,
+     "a": [
+      "leftovers"
+     ]
+    },
+    {
+     "n": 80,
+     "q": "Tom teaches pupils to make healthy meals that are also ___.",
+     "w": 1,
+     "a": [
+      "cheap",
+      "inexpensive"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rd-v4",
+   "typ": "doplnanie",
+   "vymyslena": true,
+   "nazov": "Maria Lind – The Woman Who Mapped Caves",
+   "zdroj": "vymyslený text",
+   "pokyn": "Read the following text and complete the sentences 74–80 with one or two words, using the information from the text. The sentences do not follow in the same order as the information appears in the text.",
+   "text": "Maria Lind was born in 1902 in a mining town in the north of Sweden. Her father was a mining engineer, and he often took her underground with him. These early visits gave her a lifelong love of dark, hidden places.\nAt a time when few women went to university, Maria studied geology in Stockholm. She was the only woman in her year, and some of her professors refused to let her take part in field trips. She did not give up, and in 1926 she finished her studies with the best results of her class.\nMaria became interested in caves after a holiday in Slovenia, where she visited several large cave systems. She was surprised to find that many of them had never been properly mapped. Back home, she began exploring caves in the Swedish mountains, often spending several days underground.\nHer method was simple but slow. She measured every passage with a rope and a compass and drew the maps by hand, using only the light of a small lamp. Over thirty years she mapped more than ninety caves, some of which had been completely unknown before.\nMaria never married. She spent her last years teaching young researchers and writing a guide to cave exploration, which is still used today. She died in 1979, and a cave she discovered in 1951 now carries her name.",
+   "items": [
+    {
+     "n": 74,
+     "q": "Maria’s father worked as a ___.",
+     "w": 2,
+     "a": [
+      "mining engineer"
+     ]
+    },
+    {
+     "n": 75,
+     "q": "Some professors did not allow Maria to go on ___.",
+     "w": 2,
+     "a": [
+      "field trips"
+     ]
+    },
+    {
+     "n": 76,
+     "q": "Maria’s interest in caves began during a ___ abroad.",
+     "w": 1,
+     "a": [
+      "holiday",
+      "vacation"
+     ]
+    },
+    {
+     "n": 77,
+     "q": "To measure the passages, Maria used a rope and a ___.",
+     "w": 1,
+     "a": [
+      "compass"
+     ]
+    },
+    {
+     "n": 78,
+     "q": "Maria drew her maps by the light of a ___.",
+     "w": 2,
+     "a": [
+      "small lamp"
+     ]
+    },
+    {
+     "n": 79,
+     "q": "In total, Maria mapped over ___ caves.",
+     "w": 1,
+     "a": [
+      "ninety",
+      "90"
+     ]
+    },
+    {
+     "n": 80,
+     "q": "Maria wrote a ___ that researchers still use.",
+     "w": 1,
+     "a": [
+      "guide"
+     ]
+    }
+   ]
+  }
+ ],
+ "realne": {
+  "spolu": [
+   111,
+   139
+  ],
+  "textov": [
+   16,
+   20
+  ]
+ }
+}

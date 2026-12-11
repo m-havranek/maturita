@@ -1,0 +1,916 @@
+{
+ "id": "tahak",
+ "prefix": "h",
+ "nazov": "Rýchly ťahák (deň pred testom)",
+ "kap": 17,
+ "zdroj": "Poznámky, kap. 17",
+ "podkapitoly": {
+  "17": "Rýchly ťahák"
+ },
+ "teoria": {
+  "nadpis": "Ťahák na jednu obrazovku",
+  "uvod": "Všetko najdôležitejšie na jednom mieste. Cvičenia sú mix úloh z maturít zo všetkých tém. Klikni na riadok a zobrazí sa vysvetlenie s príkladmi.",
+  "stlpce": [
+   "Téma",
+   "Pravidlo",
+   "Kde"
+  ],
+  "akcent": 0,
+  "riadky": [
+   [
+    "Časy",
+    "kedy → past simple · výsledok / skúsenosť → have + 3 · ako dlho → have been + -ing · skôr v minulosti → had + 3 · teraz → am/is/are + -ing · zvyk → present simple",
+    "kap. 17, 2"
+   ],
+   [
+    "Signály",
+    "yesterday, ago, last, in 2020 → past simple · ever, never, yet, just, already, since, for, so far, recently → present perfect",
+    "kap. 17, 2.7"
+   ],
+   [
+    "Budúcnosť",
+    "rozhodnutie teraz / predpoveď → will · plán / dôkaz → going to · dohoda → present continuous · rozvrh → present simple",
+    "kap. 17, 2.10"
+   ],
+   [
+    "Podmienky",
+    "1 = if + prítomný, will · 2 = if + minulý, would · 3 = if + had + 3, would have + 3 · If I were you",
+    "kap. 17, 5"
+   ],
+   [
+    "Trpný rod",
+    "be (v správnom čase) + 3. tvar",
+    "kap. 17, 6"
+   ],
+   [
+    "Modály",
+    "must (ja) / have to (pravidlo) / mustn't (zákaz) / don't have to (netreba) / should (rada) / can = be able to = be allowed to / must – may – might – could – can't (pravdepodobnosť) / should have + 3 (výčitka)",
+    "kap. 17, 4"
+   ],
+   [
+    "Otázky",
+    "QW + pomocné + podmet + sloveso · na podmet bez do · nepriama bez prevrátenia · predložka na konci · tag: + → −, − → +",
+    "kap. 17, 3"
+   ],
+   [
+    "Väzby",
+    "enjoy / mind / suggest / avoid / finish / keep / spend + -ing · want / decide / hope / manage + to · make / let / would rather / had better + holé · stop / remember: -ing = minulosť / prestať, to = cieľ / budúcnosť",
+    "kap. 17, 8"
+   ],
+   [
+    "Členy",
+    "a = prvýkrát, povolanie · the = konkrétne, jedinečné, rieky, pohoria, the UK · nič = všeobecne, mestá, krajiny, jedlá, by car, at school",
+    "kap. 17, 11"
+   ],
+   [
+    "so / such",
+    "so + príd. m. · such (a) + podst. m. · so much (U) / so many (C)",
+    "kap. 17, 10.4"
+   ],
+   [
+    "-ed / -ing",
+    "bored (ja) / boring (vec)",
+    "kap. 17, 10.3"
+   ]
+  ],
+  "detaily": [
+   [
+    {
+     "h": "Rýchla otázka",
+     "t": "Opýtaj sa, čo veta hovorí: kedy, výsledok, ako dlho, čo bolo skôr, teraz, alebo zvyk. Podrobne kap. 2.",
+     "ex": [
+      "When? → I bought it yesterday.",
+      "Result? → I have bought it.",
+      "How long? → I have been waiting for an hour.",
+      "Earlier? → I had bought it before he came."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "WHEN KILLS PERFECT",
+     "t": "Časový údaj z minulosti vždy znamená past simple, aj keby výsledok platil dodnes.",
+     "ex": [
+      "I saw it last week. ✓ · ✗ I have seen it last week.",
+      "I have never seen it. ✓"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Kedy si sa rozhodol?",
+     "t": "Teraz → will. Predtým → going to. Dohodnuté s niekým → present continuous. Rozvrh → present simple.",
+     "ex": [
+      "I'll get it! · I'm going to buy it. · I'm meeting him at 5. · The train leaves at 6."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Čo je po if",
+     "t": "Po if nikdy will ani would. Čas po if určí typ.",
+     "ex": [
+      "if + is → will",
+      "if + was/were → would",
+      "if + had been → would have"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Ako na to",
+     "t": "Urči čas aktívnej vety, daj be do toho času a pridaj 3. tvar.",
+     "ex": [
+      "They are building it. → It is being built.",
+      "They built it. → It was built."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Najčastejšie pasce",
+     "t": "",
+     "ex": [
+      "mustn't = nesmieš × don't have to = nemusíš",
+      "It can't be true. (určite nie) · ✗ It mustn't be true.",
+      "Možno: may/might/could, nie can"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Skontroluj tri veci",
+     "t": "Je tam pomocné sloveso? Nie je to otázka na podmet? Nie je to nepriama otázka?",
+     "ex": [
+      "Where do you live?",
+      "Who lives here? (podmet, bez do)",
+      "Do you know where he lives? (nepriama, bez prevrátenia)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "stop a remember",
+     "t": "Pri týchto dvoch sa mení význam.",
+     "ex": [
+      "stop smoking = prestať · stop to smoke = zastaviť sa, aby si zapálil",
+      "remember to call = nezabudni · remember calling = pamätám si, že som volal"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Rýchly test",
+     "t": "Všeobecne → bez člena. Konkrétne alebo jedinečné → the. Prvýkrát a jedno z mnohých → a.",
+     "ex": [
+      "Dogs are friendly. · The dog next door barks. · I saw a dog."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Čo nasleduje?",
+     "t": "Iba prídavné meno → so. Podstatné meno → such.",
+     "ex": [
+      "so nice · such a nice day · such nice people"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Kto cíti?",
+     "t": "Osoba cíti → -ed. Vec spôsobuje → -ing.",
+     "ex": [
+      "I'm bored. · It's boring."
+     ]
+    }
+   ]
+  ]
+ },
+ "pomocky_nove": [],
+ "pasce": [],
+ "obrazky": [],
+ "karticky": [
+  {
+   "id": "hk01",
+   "f": "Kedy? / Výsledok? / Ako dlho? / Skôr v minulosti?",
+   "b": "past simple / have + 3 / have been + -ing / had + 3",
+   "ref": "17"
+  },
+  {
+   "id": "hk02",
+   "f": "Signály past simple",
+   "b": "yesterday, ago, last, in 2020",
+   "ref": "17"
+  },
+  {
+   "id": "hk03",
+   "f": "Signály present perfect",
+   "b": "ever, never, yet, just, already, since, for, so far, recently",
+   "ref": "17"
+  },
+  {
+   "id": "hk04",
+   "f": "Budúcnosť",
+   "b": "will = rozhodnutie teraz, predpoveď · going to = plán, dôkaz · present continuous = dohoda · present simple = rozvrh",
+   "ref": "17"
+  },
+  {
+   "id": "hk05",
+   "f": "Podmienky 1 – 2 – 3",
+   "b": "if + prítomný, will · if + minulý, would · if + had + 3, would have + 3",
+   "ref": "17"
+  },
+  {
+   "id": "hk06",
+   "f": "Trpný rod",
+   "b": "be (v správnom čase) + 3. tvar",
+   "ref": "17"
+  },
+  {
+   "id": "hk07",
+   "f": "must / have to / mustn't / don't have to",
+   "b": "ja / pravidlo / zákaz / netreba",
+   "ref": "17"
+  },
+  {
+   "id": "hk08",
+   "f": "Pravdepodobnosť",
+   "b": "must – may – might – could – can't",
+   "ref": "17"
+  },
+  {
+   "id": "hk09",
+   "f": "Otázky",
+   "b": "QW + pomocné + podmet + sloveso · na podmet bez do · nepriama bez prevrátenia",
+   "ref": "17"
+  },
+  {
+   "id": "hk10",
+   "f": "+ -ing / + to / holé",
+   "b": "enjoy, mind, suggest, avoid, finish, keep, spend · want, decide, hope, manage · make, let, would rather, had better",
+   "ref": "17"
+  },
+  {
+   "id": "hk11",
+   "f": "a / the / nič",
+   "b": "a = prvýkrát, povolanie · the = konkrétne, jedinečné · nič = všeobecne, mestá, krajiny, jedlá",
+   "ref": "17"
+  },
+  {
+   "id": "hk12",
+   "f": "so / such · -ed / -ing",
+   "b": "so + príd. m., such (a) + podst. m. · bored (ja) / boring (vec)",
+   "ref": "17"
+  }
+ ],
+ "stare_chyby": [],
+ "uroven1": [
+  {
+   "id": "h1-31",
+   "q": "It ___ the Palme d’Or at the 2006 Cannes Film Festival.",
+   "opts": [
+    "has won",
+    "had won",
+    "won",
+    "would win"
+   ],
+   "a": 2,
+   "why": "Konkrétny čas (at the 2006 festival) = past simple, nie present perfect. Ako ✗ I have bought a car last week.",
+   "ref": "16, 2.5",
+   "zdroj": "NÚCEM 2024, úloha 39"
+  },
+  {
+   "id": "h1-32",
+   "q": "It was in November last year that a package which had been dispatched by Amazon, where she ___ a regular customer for more than a decade, turned up unexpectedly at her door.",
+   "opts": [
+    "was",
+    "has been",
+    "is",
+    "would be"
+   ],
+   "a": 1,
+   "why": "for more than a decade a zákazníčkou je stále → present perfect. be je stavové sloveso, preto nie continuous. SURE: Since/for.",
+   "ref": "16, 2.7",
+   "zdroj": "NÚCEM 2022, úloha 23"
+  },
+  {
+   "id": "h1-33",
+   "q": "In addition, Australian children start school later than Brits, so, as a result Poppy ___ her first year.",
+   "opts": [
+    "could repeat",
+    "has to repeat",
+    "should repeat",
+    "can repeat"
+   ],
+   "a": 1,
+   "why": "Pravidlo školského systému, povinnosť zvonku → have to: Poppy has to repeat her first year.",
+   "ref": "4.2",
+   "zdroj": "NÚCEM 2013, úloha 35"
+  },
+  {
+   "id": "h1-34",
+   "q": "If the research was conducted earlier, nobody ___ waste their time.",
+   "opts": [
+    "will",
+    "would",
+    "won’t",
+    "wouldn’t"
+   ],
+   "a": 1,
+   "why": "2. typ: If + minulý čas (was conducted), would + holé sloveso. nobody je už zápor, preto would, nie wouldn't.",
+   "ref": "5.1",
+   "zdroj": "NÚCEM 2015, úloha 35"
+  },
+  {
+   "id": "h1-35",
+   "q": "She climbed through the ranks and ___ to inspector in 2003, before taking firearms training.",
+   "opts": [
+    "promoted",
+    "has promoted",
+    "has been promoted",
+    "was promoted"
+   ],
+   "a": 3,
+   "why": "Ju povýšili (niekto iný), in 2003 = konkrétny čas → past simple passive: was + 3. tvar.",
+   "ref": "6.1",
+   "zdroj": "NÚCEM 2025, úloha 23"
+  },
+  {
+   "id": "h1-36",
+   "q": "The film was received well in the UK and around the world, shortly after ___.",
+   "opts": [
+    "released",
+    "releasing",
+    "been released",
+    "being released"
+   ],
+   "a": 3,
+   "why": "Po predložke after → being + 3. tvar: after being released.",
+   "ref": "6.4",
+   "zdroj": "NÚCEM 2024, úloha 35"
+  },
+  {
+   "id": "h1-37",
+   "q": "Nicky was fascinated ___ the negotiators formed a relationship with the protestors.",
+   "opts": [
+    "how",
+    "why",
+    "which",
+    "where"
+   ],
+   "a": 0,
+   "why": "Nepriama otázka (ako vytvárali vzťah) → oznamovací slovosled: how the negotiators formed, bez did.",
+   "ref": "3.5",
+   "zdroj": "NÚCEM 2025, úloha 29"
+  },
+  {
+   "id": "h1-38",
+   "q": "‘I knew that wearing a fabulous outfit would make me ___ special.’",
+   "opts": [
+    "feel",
+    "feeling",
+    "to feel",
+    "felt"
+   ],
+   "a": 0,
+   "why": "make (prinútiť, spôsobiť) + niekto + holé sloveso: make me feel. Ako Charlie Chaplin films make me laugh.",
+   "ref": "8.3",
+   "zdroj": "NÚCEM 2009, úloha 27"
+  },
+  {
+   "id": "h1-39",
+   "q": "The daughter of ___ university professor and a toxicologist from Bratislava, Hantuchova began her tennis education aged six.",
+   "opts": [
+    "a",
+    "an",
+    "the",
+    "-"
+   ],
+   "a": 0,
+   "why": "university sa vyslovuje [ju:] → a university, nie an university.",
+   "ref": "16, 11.3",
+   "zdroj": "NÚCEM 2011, úloha 33"
+  },
+  {
+   "id": "h1-40",
+   "q": "But her looks continue to earn her more fame and fortune ___ her performances on court, costing her credibility as a serious contender.",
+   "opts": [
+    "like",
+    "as",
+    "than",
+    "-"
+   ],
+   "a": 2,
+   "why": "2. stupeň + than: more fame and fortune than.",
+   "ref": "10.1",
+   "zdroj": "NÚCEM 2011, úloha 38"
+  },
+  {
+   "id": "h1-41",
+   "q": "During these two years, Cillian got an agent and was soon offered parts in ___ theatre productions.",
+   "opts": [
+    "another",
+    "other",
+    "the other",
+    "others"
+   ],
+   "a": 1,
+   "why": "other + podst. meno v mn. č. (productions). another je iba j. č., others stojí bez podst. mena.",
+   "ref": "12",
+   "zdroj": "NÚCEM 2024, úloha 32"
+  },
+  {
+   "id": "h1-42",
+   "q": "There have been times when Sasha has felt so miserable that she ___ back home.",
+   "opts": [
+    "could easily have moved",
+    "easily could be moving",
+    "should easily move",
+    "should have easily moved"
+   ],
+   "a": 0,
+   "why": "Mohla sa vrátiť domov, ale neurobila to → could have + 3. tvar. easily stojí pred have: could easily have moved.",
+   "ref": "4.5",
+   "zdroj": "NÚCEM 2013, úloha 39"
+  },
+  {
+   "q": "I'm really ___. Let's do something else.",
+   "opts": [
+    "bored",
+    "boring",
+    "bore",
+    "boredom"
+   ],
+   "a": 0,
+   "why": "Ako sa cítim → -ed: bored.",
+   "ref": "17, 10.3",
+   "id": "h1-43"
+  },
+  {
+   "q": "They are ___ nice people.",
+   "opts": [
+    "so",
+    "such",
+    "such a",
+    "so much"
+   ],
+   "a": 1,
+   "why": "such + mn. č. (bez a).",
+   "ref": "17, 10.4",
+   "id": "h1-44"
+  },
+  {
+   "q": "I ___ my keys. I can't open the door.",
+   "opts": [
+    "lost",
+    "have lost",
+    "had lost",
+    "was losing"
+   ],
+   "a": 1,
+   "why": "Výsledok teraz (nemôžem otvoriť) → have + 3. tvar.",
+   "ref": "17, 2.7",
+   "id": "h1-45"
+  }
+ ],
+ "uroven2": [
+  {
+   "id": "h2-31",
+   "q": "Designed originally as an economy car – the Suez Crisis of 1956 ___ caused a fuel shortage – the Mini soon became popular with the young and trendy in Britain.",
+   "a": [
+    "had"
+   ],
+   "why": "had patrí k skoršiemu deju: kríza spôsobila nedostatok skôr, než sa Mini stalo populárnym.",
+   "ref": "16, 2.9",
+   "zdroj": "NÚCEM 2017, úloha 56"
+  },
+  {
+   "id": "h2-32",
+   "q": "With its museums and galleries, architecture, cool bars and hot restaurants, Copenhagen ___ been slowly working its way up the hit parade of city breaks.",
+   "a": [
+    "has"
+   ],
+   "why": "been + -ing a dej trvá doteraz → has been + -ing. HOLD.",
+   "ref": "2.8",
+   "zdroj": "NÚCEM 2013, úloha 51"
+  },
+  {
+   "id": "h2-33",
+   "q": "Her first book has now sold more than a million copies in 37 countries and ___ adapted for television last Christmas.",
+   "a": [
+    "was"
+   ],
+   "why": "Knihu adaptovali (niekto), last Christmas → past simple passive: was + 3. tvar.",
+   "ref": "6.1",
+   "zdroj": "NÚCEM 2022, úloha 56"
+  },
+  {
+   "id": "h2-34",
+   "q": "Increasing occurrences of armed robberies and civilian gun ownership soon led to the police in certain districts ___ armed with small guns.",
+   "a": [
+    "being"
+   ],
+   "why": "Po predložke to (led to) → being + 3. tvar: led to the police being armed.",
+   "ref": "6.4",
+   "zdroj": "NÚCEM 2023, úloha 59"
+  },
+  {
+   "id": "h2-35",
+   "q": "People recall how, after Diana’s death, she took quite a while to realize that she had ___ change her royal self-image – which she subsequently did.",
+   "a": [
+    "to"
+   ],
+   "why": "had to = musela (must nemá minulý čas): she had to change.",
+   "ref": "4.2",
+   "zdroj": "NÚCEM 2025, úloha 56"
+  },
+  {
+   "id": "h2-36",
+   "q": "It ___ have been wrong to think we would ever match up.",
+   "a": [
+    "would"
+   ],
+   "why": "would have + 3. tvar: It would have been wrong (bolo by bývalo zlé).",
+   "ref": "5.1",
+   "zdroj": "NÚCEM 2016, úloha 60"
+  },
+  {
+   "id": "h2-37",
+   "q": "There were times when they thought of their old apartment and wondered ___ they hadn’t just retired there.",
+   "a": [
+    "why"
+   ],
+   "why": "Rozmýšľali, prečo tam neostali → nepriama otázka why + oznamovací slovosled (why they hadn't…).",
+   "ref": "3.5",
+   "zdroj": "NÚCEM 2019, úloha 59"
+  },
+  {
+   "id": "h2-38",
+   "q": "It’s also spectacularly located in gardens overlooking ___ sea with Sweden on the horizon.",
+   "a": [
+    "the"
+   ],
+   "why": "Moria majú the: the sea.",
+   "ref": "11.4",
+   "zdroj": "NÚCEM 2013, úloha 60"
+  },
+  {
+   "id": "h2-39",
+   "q": "One reason for this is self-policing: try cycling down a path on the wrong side of the road, even in ___ alternative district such as Kreuzberg, and you will soon be shouted at by other cyclists or by pedestrians.",
+   "a": [
+    "an"
+   ],
+   "why": "a/an podľa výslovnosti: an alternative. Opačne a university.",
+   "ref": "16, 11.3",
+   "zdroj": "NÚCEM 2015, úloha 59"
+  },
+  {
+   "id": "h2-40",
+   "q": "For example, last summer in less ___ an hour after their flight touched down, Lindsay Nicholson and her friend were checking in to their hotel, the Kong Arthur.",
+   "a": [
+    "than"
+   ],
+   "why": "2. stupeň + than: less than an hour (little – less – the least).",
+   "ref": "10.1",
+   "zdroj": "NÚCEM 2013, úloha 52"
+  },
+  {
+   "id": "h2-41",
+   "q": "While this is the first recorded example of acoustic mimicry, any time scientists find examples where evolution may have led to adaptation, it’s more evidence for how ___ (amaze) life is.",
+   "a": [
+    "amazing"
+   ],
+   "why": "Opisuje, aký je život (vec) → -ing: amazing. amazed = ako sa cítim.",
+   "ref": "10.3",
+   "zdroj": "NÚCEM 2025, úloha 50"
+  },
+  {
+   "id": "h2-42",
+   "q": "It also proved to ___ an excellent rally car and won the Monte Carlo Rally three times in the 1960s.",
+   "a": [
+    "be"
+   ],
+   "why": "proved + to + holé sloveso (ako seem to): proved to be.",
+   "ref": "8.2",
+   "zdroj": "NÚCEM 2017, úloha 58"
+  },
+  {
+   "q": "I'm interested ___ music.",
+   "a": [
+    "in"
+   ],
+   "why": "be interested in.",
+   "ref": "17, 8.1",
+   "id": "h2-43"
+  },
+  {
+   "q": "When I ___ home, I'll call you. (get)",
+   "a": [
+    "get"
+   ],
+   "why": "Časová veta → prítomný čas, nie will.",
+   "ref": "17, 2.10",
+   "id": "h2-44"
+  },
+  {
+   "q": "He suggested ___ out. (go)",
+   "a": [
+    "going"
+   ],
+   "why": "suggest + -ing.",
+   "ref": "17, 8",
+   "id": "h2-45"
+  }
+ ],
+ "uroven3": [
+  {
+   "id": "h3-a",
+   "typ": "abcd",
+   "nazov": "Text A · výber zo 4 možností",
+   "pokyn": "Úryvky z maturitných testov. Pre každú medzeru (1–10) vyber jednu správnu možnosť A, B, C alebo D.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2024",
+     "nazov": "NÚCEM 2024 · Cillian Murphy",
+     "text": "The opportunity came when the duo {1} a record deal with Acid Jazz Records, but as Páidi was still in school, the Murphy brothers declined the deal. Cillian started studying law at university, but struggled with motivation. Meanwhile, his interest in acting developed. He {2} to follow an acting career by his English teacher, so when the chance to join the Drama Society at University College Cork came, he took it."
+    },
+    {
+     "zdroj": "NÚCEM 2015",
+     "nazov": "NÚCEM 2015 · Stonehenge’s Origins",
+     "text": "Now researchers {3} that in fact the Stonehenge bluestone actually came from Carn Goedog – almost a mile away. Using geochemical techniques, experts from National Museum of Wales have compared samples of rock from Stonehenge with data from the Preseli site and have concluded the bluestones in fact came from Carn Goedog. Richard Bevins, one of those involved in the study, pointed out that they were not going to be terribly popular with some fellow experts. “We don’t expect to get recognition from the archaeologists who {4} at the wrong place over all these years. If the research was conducted earlier, nobody would waste their time. We hope that our recent scientific findings {5} influence the continually debated question of Stonehenge’s origin,” he said."
+    },
+    {
+     "zdroj": "NÚCEM 2023",
+     "nazov": "NÚCEM 2023 · Wexford Love Song",
+     "text": "Tucked away a short distance from the coast, the 13-century Tintern Abbey {6} overlooked but it would be a shame to skip it on your trip to County Wexford. The former abbey manages to convey an idea of just how important the religious orders were in the medieval times when it {7}. Its solitary setting lets the modern visitor take in the massive scale of the former monastery, without {8} by modern developments that encroach upon the historic setting."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "If I {9} you, I would start revising today. You {10} to learn everything, just the most important rules."
+    }
+   ],
+   "text": "The opportunity came when the duo {1} a record deal with Acid Jazz Records, but as Páidi was still in school, the Murphy brothers declined the deal. Cillian started studying law at university, but struggled with motivation. Meanwhile, his interest in acting developed. He {2} to follow an acting career by his English teacher, so when the chance to join the Drama Society at University College Cork came, he took it. Now researchers {3} that in fact the Stonehenge bluestone actually came from Carn Goedog – almost a mile away. Using geochemical techniques, experts from National Museum of Wales have compared samples of rock from Stonehenge with data from the Preseli site and have concluded the bluestones in fact came from Carn Goedog. Richard Bevins, one of those involved in the study, pointed out that they were not going to be terribly popular with some fellow experts. “We don’t expect to get recognition from the archaeologists who {4} at the wrong place over all these years. If the research was conducted earlier, nobody would waste their time. We hope that our recent scientific findings {5} influence the continually debated question of Stonehenge’s origin,” he said. Tucked away a short distance from the coast, the 13-century Tintern Abbey {6} overlooked but it would be a shame to skip it on your trip to County Wexford. The former abbey manages to convey an idea of just how important the religious orders were in the medieval times when it {7}. Its solitary setting lets the modern visitor take in the massive scale of the former monastery, without {8} by modern developments that encroach upon the historic setting. If I {9} you, I would start revising today. You {10} to learn everything, just the most important rules.",
+   "items": [
+    {
+     "n": 1,
+     "opts": [
+      "offered",
+      "were offered",
+      "would offer",
+      "would be offered"
+     ],
+     "a": 1,
+     "why": "Dva predmety: duu ponúkli zmluvu → the duo were offered a record deal.",
+     "ref": "6.3",
+     "zdroj": "NÚCEM 2024, úloha 26"
+    },
+    {
+     "n": 2,
+     "opts": [
+      "had previously encouraged",
+      "previously had been encouraged",
+      "had encouraged previously",
+      "had previously been encouraged"
+     ],
+     "a": 3,
+     "why": "Učiteľ ho povzbudil (by his English teacher) skôr, než prišla šanca → had been + 3. tvar. previously stojí pred been.",
+     "ref": "6.1",
+     "zdroj": "NÚCEM 2024, úloha 29"
+    },
+    {
+     "n": 3,
+     "opts": [
+      "claimed",
+      "should claim",
+      "will claim",
+      "are claiming"
+     ],
+     "a": 3,
+     "why": "Now = teraz, nové tvrdenie → present continuous. TANGO: Now.",
+     "ref": "2.3",
+     "zdroj": "NÚCEM 2015, úloha 30"
+    },
+    {
+     "n": 4,
+     "opts": [
+      "had excavated",
+      "excavated",
+      "were excavating",
+      "have been excavating"
+     ],
+     "a": 3,
+     "why": "over all these years = celé roky až doteraz, činnosť → present perfect continuous. HOLD: How long?, Ongoing.",
+     "ref": "2.8",
+     "zdroj": "NÚCEM 2015, úloha 34"
+    },
+    {
+     "n": 5,
+     "opts": [
+      "would",
+      "should",
+      "will",
+      "is going to"
+     ],
+     "a": 2,
+     "why": "Po hope ide budúcnosť → will + holé sloveso. is going to nesedí, findings je množné číslo (are going to).",
+     "ref": "2.10",
+     "zdroj": "NÚCEM 2015, úloha 36"
+    },
+    {
+     "n": 6,
+     "opts": [
+      "often is",
+      "had often been",
+      "is often",
+      "had been often"
+     ],
+     "a": 2,
+     "why": "Opátstvo ľudia prehliadajú, platí to stále → is + 3. tvar. often stojí za be: is often overlooked.",
+     "ref": "6.1, 10.2",
+     "zdroj": "NÚCEM 2023, úloha 37"
+    },
+    {
+     "n": 7,
+     "opts": [
+      "had been built",
+      "built",
+      "had built",
+      "was built"
+     ],
+     "a": 3,
+     "why": "Opátstvo postavili v stredoveku → past simple passive: was built.",
+     "ref": "6.1",
+     "zdroj": "NÚCEM 2023, úloha 38"
+    },
+    {
+     "n": 8,
+     "opts": [
+      "distract",
+      "being distracted",
+      "distracting",
+      "distracted"
+     ],
+     "a": 1,
+     "why": "Po predložke without → being + 3. tvar: without being distracted.",
+     "ref": "6.4",
+     "zdroj": "NÚCEM 2023, úloha 39"
+    },
+    {
+     "opts": [
+      "was being",
+      "am",
+      "were",
+      "would be"
+     ],
+     "a": 2,
+     "why": "If I were you – were pre všetky osoby.",
+     "ref": "17, 5",
+     "n": 9
+    },
+    {
+     "opts": [
+      "mustn't",
+      "don't have",
+      "shouldn't",
+      "can't"
+     ],
+     "a": 1,
+     "why": "don't have to = netreba. Za medzerou je to, preto iba don't have.",
+     "ref": "17, 4.2",
+     "n": 10
+    }
+   ]
+  },
+  {
+   "id": "h3-b",
+   "typ": "slovo",
+   "nazov": "Text B · správny tvar slovesa",
+   "pokyn": "Úryvky z maturitného testu 2011. Do každej medzery (1–8) napíš správny tvar slovesa v zátvorke. Pravopisná chyba sa ráta ako chyba.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2011",
+     "nazov": "NÚCEM 2011 · St. Patrick’s Day",
+     "text": "More than one-half of the soldiers who {1} (fight) in the Revolutionary War had Irish ancestors. Today, it {2} (say), Irish descendants in the United States put on a noisier and bigger St. Patrick’s Day celebration than the people in Ireland."
+    },
+    {
+     "zdroj": "NÚCEM 2011",
+     "nazov": "NÚCEM 2011 · St. Patrick’s Day",
+     "text": "Green stripes {3} (paint) on the streets where the parade will travel. People {4} (wear) green shirts, ties, hair ribbons and hats since the first ceremony was organised."
+    },
+    {
+     "zdroj": "NÚCEM 2011",
+     "nazov": "NÚCEM 2011 · St. Patrick’s Day",
+     "text": "A young boy named Patrick lived in the British Isles, a land that {5} (invade) and conquered first by the Romans and then by Germanic tribes. Patrick {6} (capture) and taken as a slave from the British Isles to what is now Ireland. He lived there for several years herding sheep. He was a religious boy, and he prayed that he {7} (return) to his homeland some day."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "I {8} (know) my best friend for ten years."
+    }
+   ],
+   "text": "More than one-half of the soldiers who {1} (fight) in the Revolutionary War had Irish ancestors. Today, it {2} (say), Irish descendants in the United States put on a noisier and bigger St. Patrick’s Day celebration than the people in Ireland. Green stripes {3} (paint) on the streets where the parade will travel. People {4} (wear) green shirts, ties, hair ribbons and hats since the first ceremony was organised. A young boy named Patrick lived in the British Isles, a land that {5} (invade) and conquered first by the Romans and then by Germanic tribes. Patrick {6} (capture) and taken as a slave from the British Isles to what is now Ireland. He lived there for several years herding sheep. He was a religious boy, and he prayed that he {7} (return) to his homeland some day. I {8} (know) my best friend for ten years.",
+   "items": [
+    {
+     "n": 1,
+     "a": [
+      "fought"
+     ],
+     "why": "História = past simple (ako The Chinese invented printing): fought.",
+     "ref": "16, 2.5",
+     "zdroj": "NÚCEM 2011, úloha 51"
+    },
+    {
+     "n": 2,
+     "a": [
+      "is said"
+     ],
+     "why": "Hovorí sa (ľudia hovoria) → present simple passive: it is said.",
+     "ref": "6.1",
+     "zdroj": "NÚCEM 2011, úloha 52"
+    },
+    {
+     "n": 3,
+     "a": [
+      "are painted"
+     ],
+     "why": "Pruhy niekto namaľuje, opakuje sa to každý rok → present simple passive: are painted.",
+     "ref": "6.1",
+     "zdroj": "NÚCEM 2011, úloha 54"
+    },
+    {
+     "n": 4,
+     "a": [
+      "have worn",
+      "have been wearing"
+     ],
+     "why": "since + začiatok a trvá to doteraz → present perfect (aj continuous).",
+     "ref": "2.7, 2.8",
+     "zdroj": "NÚCEM 2011, úloha 55"
+    },
+    {
+     "n": 5,
+     "a": [
+      "had been invaded",
+      "was invaded"
+     ],
+     "why": "Krajinu dobyli Rimania (by the Romans), skôr než tam Patrick žil → had been invaded (kľúč uznáva aj was invaded).",
+     "ref": "6.1, 2.9",
+     "zdroj": "NÚCEM 2011, úloha 57"
+    },
+    {
+     "n": 6,
+     "a": [
+      "was captured"
+     ],
+     "why": "Patricka zajali, minulosť → past simple passive: was captured.",
+     "ref": "6.1",
+     "zdroj": "NÚCEM 2011, úloha 58"
+    },
+    {
+     "n": 7,
+     "a": [
+      "would return"
+     ],
+     "why": "Prosil (prayed) → will sa posúva na would: he would return.",
+     "ref": "7",
+     "zdroj": "NÚCEM 2011, úloha 60"
+    },
+    {
+     "a": [
+      "have known",
+      "'ve known"
+     ],
+     "why": "Trvá doteraz, ale know je stavové sloveso → have known, nie have been knowing.",
+     "ref": "17, 2.4",
+     "n": 8
+    }
+   ]
+  }
+ ],
+ "realne": {
+  "urovne": {
+   "u1": [
+    12,
+    15
+   ],
+   "u2": [
+    12,
+    15
+   ],
+   "u3a": [
+    8,
+    10
+   ],
+   "u3b": [
+    7,
+    8
+   ]
+  },
+  "spolu": [
+   39,
+   48
+  ]
+ }
+}

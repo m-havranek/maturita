@@ -1,0 +1,968 @@
+{
+ "id": "kolpridavne",
+ "prefix": "ka",
+ "nazov": "Kolokácie 3 – prídavné mená a príslovky",
+ "cast": 2,
+ "cislo": 3,
+ "zdroj": "Mimo poznámok – vysvetlenia pripravila appka, úlohy z maturitných testov 2009–2026 (odpovede podľa oficiálnych kľúčov)",
+ "mimo_poznamok": true,
+ "urovne_nazvy": {
+  "1": "1 · Výber – spojenia",
+  "2": "2 · Výber – podobné slová",
+  "3a": "3A · Text z testu A–D",
+  "3b": "3B · Text z testu A–D"
+ },
+ "podkapitoly": {
+  "M3.1": "Prídavné meno v pevnom spojení",
+  "M3.2": "Podobné prídavné mená (rozdiel vo význame)",
+  "M3.3": "Príslovky (význam a spojenia)"
+ },
+ "teoria": {
+  "nadpis": "Prídavné mená a príslovky v kolokáciách na jednu obrazovku",
+  "uvod": "Všetky štyri možnosti sú zvyčajne prídavné mená alebo príslovky, takže gramatika nepomôže. Rozhoduje význam a to, s čím sa slovo spája (determined to, passionate about, widely available). Klikni na riadok a zobrazí sa vysvetlenie s príkladmi.",
+  "stlpce": [
+   "Skupina",
+   "Spojenia z testov",
+   "Pozor",
+   "Kde"
+  ],
+  "akcent": 0,
+  "riadky": [
+   [
+    "prídavné meno + predložka / to",
+    "determined to succeed · passionate about something · not uncommon for people to · tempting to bring · essential when packing",
+    "",
+    "časť 2 · 3.1"
+   ],
+   [
+    "prídavné meno + podstatné meno",
+    "internal dialogue · a distinct form of English · whipped ice-cream · regular trunks · extensive research · a tough place to live · a newborn baby · the absolute model of · the latest member · bare mountains · holy lands · the essential topping",
+    "",
+    "časť 2 · 3.1"
+   ],
+   [
+    "alone / lonely",
+    "alone = sám (bez ľudí) · lonely = osamelý (smutný z toho)",
+    "a spoiled, lonely only child",
+    "časť 2 · 3.2"
+   ],
+   [
+    "alive / live / living",
+    "alive = nažive (za slovesom: keep them alive) · live = živý (pred podstatným menom: live music) · living = žijúci",
+    "keep the settlers alive",
+    "časť 2 · 3.2"
+   ],
+   [
+    "available / accessible",
+    "available = k dispozícii, dá sa kúpiť (widely available, available in all good bookshops) · accessible = prístupný (miesto)",
+    "",
+    "časť 2 · 3.2"
+   ],
+   [
+    "ďalšie dvojice",
+    "quiet (pokojný, tichý život) × silent (mlčiaci) × still (nehybný) · lost (stratená, bez rodiny) × missed · various (rôzne) × varied (rozmanitý) · simple (jednoduchý) × plain (obyčajný) · tough (ťažký, drsný) × strict (prísny) · regular (bežný) × common (častý)",
+    "",
+    "časť 2 · 3.2"
+   ],
+   [
+    "príslovky",
+    "eventually = nakoniec (po dlhom čase) · fortunately = našťastie · unexpectedly = nečakane · loosely = voľne (kept loosely in touch) · just happens to = náhodou · once again = ešte raz · first ever = vôbec prvý",
+    "eventually ≠ eventuálne!",
+    "časť 2 · 3.3"
+   ]
+  ],
+  "detaily": [
+   [
+    {
+     "h": "Čo ide za prídavným menom",
+     "t": "Niektoré prídavné mená majú pevnú predložku alebo to.",
+     "ex": [
+      "determined to succeed (odhodlaný uspieť)",
+      "passionate about music (zanietený pre)",
+      "It's not uncommon for people to… (nie je nezvyčajné, aby)",
+      "essential when packing (nevyhnutný pri balení)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Spojenia z testov",
+     "t": "Prídavné meno, ktoré sa s podstatným menom bežne spája.",
+     "ex": [
+      "extensive research (rozsiahly výskum)",
+      "a tough place to live (ťažké miesto na život)",
+      "the latest member (najnovší člen)",
+      "a newborn baby (novorodenec)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Fakt vs. pocit",
+     "t": "alone = sám, nikto iný tam nie je (fakt). lonely = osamelý, je mu z toho smutno (pocit).",
+     "ex": [
+      "I live alone. (bývam sám)",
+      "I feel lonely. (cítim sa osamelo)",
+      "a lonely only child"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Kde stojí vo vete",
+     "t": "alive stojí za slovesom (be, keep, stay). live stojí pred podstatným menom. living = žijúci (aj pred podstatným menom).",
+     "ex": [
+      "The fish is still alive. · keep them alive",
+      "live music, a live broadcast",
+      "living people, the living",
+      "✗ an alive fish → a live fish"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Rozdiel",
+     "t": "available = k dispozícii, dá sa kúpiť alebo použiť. accessible = dá sa tam dostať (miesto, budova).",
+     "ex": [
+      "The book is available in all good bookshops.",
+      "The castle is accessible by car."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Jemné rozdiely",
+     "t": "",
+     "ex": [
+      "quiet = tichý, pokojný (a quiet life) · silent = mlčiaci, úplne tichý · still = nehybný",
+      "various = rôzne (various reasons) · varied = rozmanitý (a varied diet)",
+      "tough = ťažký, drsný · strict = prísny (a strict teacher)",
+      "regular = bežný, pravidelný · common = častý, rozšírený"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Pasca: eventually ≠ eventuálne",
+     "t": "eventually = nakoniec, po dlhom čase. Slovenské „eventuálne“ je possibly.",
+     "ex": [
+      "After many attempts, he eventually passed. (nakoniec)",
+      "Possibly we will come. (eventuálne)"
+     ]
+    },
+    {
+     "h": "Ďalšie",
+     "t": "",
+     "ex": [
+      "fortunately = našťastie",
+      "unexpectedly = nečakane",
+      "just happens to = náhodou",
+      "first ever = vôbec prvý"
+     ]
+    }
+   ]
+  ]
+ },
+ "pomocky_nove": [
+  {
+   "skratka": "EVENTUALLY = NAKONIEC",
+   "vyznam": "Falošný priateľ: eventually neznamená eventuálne (možno). It took several hours but she eventually talked him into it."
+  },
+  {
+   "skratka": "ALONE BEZ ĽUDÍ, LONELY BEZ RADOSTI",
+   "vyznam": "I live alone (sám) · I feel lonely (osamelý, smutný)."
+  },
+  {
+   "skratka": "ALIVE ZA SLOVESOM",
+   "vyznam": "keep them alive, stay alive, is alive · ale a live concert, living things."
+  }
+ ],
+ "pasce": [
+  {
+   "pravidlo": "eventually ≠ eventuálne",
+   "priklad": "she eventually talked him into dropping the knife = nakoniec ho prehovorila",
+   "skratka": "EVENTUALLY = NAKONIEC",
+   "ref": "M3.3"
+  },
+  {
+   "pravidlo": "alone × lonely",
+   "priklad": "a spoiled, lonely only child = osamelé dieťa · alone = sám",
+   "skratka": "ALONE BEZ ĽUDÍ, LONELY BEZ RADOSTI",
+   "ref": "M3.2"
+  },
+  {
+   "pravidlo": "alive × live × living",
+   "priklad": "Sheep helped keep the settlers alive (za slovesom) · live music (pred podstatným menom)",
+   "skratka": "ALIVE ZA SLOVESOM",
+   "ref": "M3.2"
+  },
+  {
+   "pravidlo": "available × accessible",
+   "priklad": "sweaters are widely available · the book is available in all good bookshops · accessible = prístupný (budova, miesto)",
+   "skratka": null,
+   "ref": "M3.2"
+  },
+  {
+   "pravidlo": "quiet × silent",
+   "priklad": "life was so quiet, the camp soon closed = pokojný, nič sa nedialo · silent = mlčiaci, tichý (bez zvuku)",
+   "skratka": null,
+   "ref": "M3.2"
+  },
+  {
+   "pravidlo": "not uncommon",
+   "priklad": "it is not uncommon for people to keep sweaters for years = nie je nezvyčajné (je to bežné). Dvojitý zápor = kladný význam.",
+   "skratka": null,
+   "ref": "M3.1"
+  }
+ ],
+ "obrazky": [],
+ "karticky": [
+  {
+   "id": "kak01",
+   "f": "She was ___ to succeed.",
+   "b": "determined (odhodlaná)",
+   "ref": "M3.1"
+  },
+  {
+   "id": "kak02",
+   "f": "___ about something",
+   "b": "passionate (zanietený pre)",
+   "ref": "M3.1"
+  },
+  {
+   "id": "kak03",
+   "f": "___ research",
+   "b": "extensive (rozsiahly)",
+   "ref": "M3.1"
+  },
+  {
+   "id": "kak04",
+   "f": "a very ___ place to live",
+   "b": "tough (ťažký, drsný)",
+   "ref": "M3.1"
+  },
+  {
+   "id": "kak05",
+   "f": "sweaters are widely ___",
+   "b": "available (dostupné)",
+   "ref": "M3.2"
+  },
+  {
+   "id": "kak06",
+   "f": "keep the settlers ___",
+   "b": "alive (nažive)",
+   "ref": "M3.2"
+  },
+  {
+   "id": "kak07",
+   "f": "alone × lonely",
+   "b": "sám × osamelý",
+   "ref": "M3.2"
+  },
+  {
+   "id": "kak08",
+   "f": "quiet × silent × still",
+   "b": "pokojný × mlčiaci × nehybný",
+   "ref": "M3.2"
+  },
+  {
+   "id": "kak09",
+   "f": "lost × missed",
+   "b": "she feels lost (stratená) × I missed the bus",
+   "ref": "M3.2"
+  },
+  {
+   "id": "kak10",
+   "f": "eventually",
+   "b": "nakoniec (nie eventuálne)",
+   "ref": "M3.3"
+  },
+  {
+   "id": "kak11",
+   "f": "kept ___ in touch",
+   "b": "loosely (voľne, občas)",
+   "ref": "M3.3"
+  },
+  {
+   "id": "kak12",
+   "f": "his first ___ performance",
+   "b": "ever (vôbec prvý)",
+   "ref": "M3.3"
+  }
+ ],
+ "stare_chyby": [],
+ "uroven1": [
+  {
+   "id": "ka1-31",
+   "q": "One of the oldest companies in the world, founded in 894 by the King of France, the opulent Paris Mint building contains a fascinating and ___ museum.",
+   "opts": [
+    "underachieved",
+    "undertaken",
+    "undergone",
+    "underrated"
+   ],
+   "a": 3,
+   "why": "a fascinating and underrated museum = podceňované múzeum (zaslúžilo by si viac pozornosti). undertaken = podniknutý, undergone = podstúpený, underachieved sem nesedí.",
+   "ref": "M3.1",
+   "zdroj": "NÚCEM 2026, úloha 27"
+  },
+  {
+   "id": "ka1-32",
+   "q": "He was offered the role of a Cork teenager as his first ___ professional performance.",
+   "opts": [
+    "ever",
+    "never",
+    "forever",
+    "whatever"
+   ],
+   "a": 0,
+   "why": "his first ever professional performance = jeho vôbec prvé profesionálne vystúpenie. never, forever, whatever sa sem nehodia.",
+   "ref": "M3.3",
+   "zdroj": "NÚCEM 2024, úloha 31"
+  },
+  {
+   "id": "ka1-33",
+   "q": "The Irish actor returned to theatre ___ again, before reuniting with director Danny Boyle for the film Sunshine.",
+   "opts": [
+    "one",
+    "then",
+    "once",
+    "far"
+   ],
+   "a": 2,
+   "why": "returned to theatre once again = opäť sa vrátil. one, then, far nevytvárajú spojenie s again.",
+   "ref": "M3.3",
+   "zdroj": "NÚCEM 2024, úloha 40"
+  },
+  {
+   "id": "ka1-34",
+   "q": "Ruby and Lena were seven weeks premature. ___, they were fine – but even when they were toddlers they couldn’t eat a lot of food.",
+   "opts": [
+    "Consequently",
+    "Deliberately",
+    "Fortunately",
+    "Frankly"
+   ],
+   "a": 2,
+   "why": "were seven weeks premature. Fortunately, they were fine = našťastie. consequently = preto, deliberately = úmyselne, frankly = úprimne.",
+   "ref": "M3.3",
+   "zdroj": "NÚCEM 2017, úloha 21"
+  },
+  {
+   "id": "ka1-35",
+   "q": "But she feels so empowered and she believes if everyone is ___ about something, he/she should go for it.",
+   "opts": [
+    "relaxed",
+    "passionate",
+    "obstinate",
+    "envious"
+   ],
+   "a": 1,
+   "why": "be passionate about something = byť zanietený pre niečo. relaxed = uvoľnený, obstinate = tvrdohlavý, envious = závistlivý.",
+   "ref": "M3.1",
+   "zdroj": "NÚCEM 2017, úloha 40"
+  },
+  {
+   "id": "ka1-36",
+   "q": "I won’t cheapen and belittle myself by naming the book in an attempt to sell more copies, but it is ___ now in all good bookshops.",
+   "opts": [
+    "reachable",
+    "accessible",
+    "available",
+    "comprehensible"
+   ],
+   "a": 2,
+   "why": "it is available now in all good bookshops = dá sa kúpiť. reachable = dosiahnuteľný, accessible = prístupný, comprehensible = zrozumiteľný.",
+   "ref": "M3.2",
+   "zdroj": "NÚCEM 2016, úloha 22"
+  },
+  {
+   "id": "ka1-37",
+   "q": "Professor Timothy Darvill, an expert from Bournemouth University, who has carried out ___ research on Carn Menyn’s geology, softened the finding.",
+   "opts": [
+    "extensive",
+    "extreme",
+    "indefinite",
+    "unlimited"
+   ],
+   "a": 0,
+   "why": "carried out extensive research = robil rozsiahly výskum. extreme = extrémny, indefinite = neurčitý, unlimited = neobmedzený.",
+   "ref": "M3.1",
+   "zdroj": "NÚCEM 2015, úloha 37"
+  },
+  {
+   "id": "ka1-38",
+   "q": "Although it is home to quite a few people and animals, it’s a very ___ place to live.",
+   "opts": [
+    "tough",
+    "sharp",
+    "rigid",
+    "strict"
+   ],
+   "a": 0,
+   "why": "a very tough place to live = veľmi ťažké miesto na život. sharp = ostrý, rigid = tuhý, strict = prísny (človek, pravidlá).",
+   "ref": "M3.1",
+   "zdroj": "NÚCEM 2010, úloha 36"
+  },
+  {
+   "id": "ka1-39",
+   "q": "Over the years, Jane and Michelle had kept ___ in touch.",
+   "opts": [
+    "slightly",
+    "singly",
+    "loosely",
+    "mildly"
+   ],
+   "a": 2,
+   "why": "kept loosely in touch = boli v občasnom (voľnom) kontakte. slightly, mildly = trochu, mierne, singly = jednotlivo.",
+   "ref": "M3.3",
+   "zdroj": "NÚCEM 2009, úloha 36"
+  },
+  {
+   "id": "ka1-1",
+   "q": "I’m really ___ in history, especially the Second World War.",
+   "opts": [
+    "interested",
+    "keen",
+    "fond",
+    "interesting"
+   ],
+   "a": 0,
+   "why": "interested in = zaujíma ma. keen on, fond of majú iné predložky, interesting = zaujímavý (vec).",
+   "ref": "M3.1"
+  },
+  {
+   "id": "ka1-2",
+   "q": "Bratislava is ___ for its castle and its old town.",
+   "opts": [
+    "popular",
+    "famous",
+    "proud",
+    "full"
+   ],
+   "a": 1,
+   "why": "famous for = známy čím. popular with = obľúbený u, proud of = hrdý na.",
+   "ref": "M3.1"
+  }
+ ],
+ "uroven2": [
+  {
+   "id": "ka2-31",
+   "q": "Visit the Bois de Boulogne, a/an ___ hunting ground set over 865 acres.",
+   "opts": [
+    "final",
+    "latter",
+    "former",
+    "later"
+   ],
+   "a": 2,
+   "why": "a former hunting ground = bývalé poľovné územie. final = posledný, latter = druhý z dvoch, later = neskorší.",
+   "ref": "M3.2",
+   "zdroj": "NÚCEM 2026, úloha 24"
+  },
+  {
+   "id": "ka2-32",
+   "q": "They believe that the lands around the Milk River and the Sweet Grass Hills are ___.",
+   "opts": [
+    "sacrificed",
+    "saint",
+    "holy",
+    "faithful"
+   ],
+   "a": 2,
+   "why": "the lands are holy = posvätné. sacrificed = obetovaný, saint = svätec, faithful = verný.",
+   "ref": "M3.2",
+   "zdroj": "NÚCEM 2019, úloha 27"
+  },
+  {
+   "id": "ka2-33",
+   "q": "But life was so ___, the camp soon closed.",
+   "opts": [
+    "quiet",
+    "silent",
+    "still",
+    "soft"
+   ],
+   "a": 0,
+   "why": "life was so quiet, the camp soon closed = život bol taký pokojný (nič sa nedialo). silent = mlčiaci, still = nehybný, soft = mäkký.",
+   "ref": "M3.2",
+   "zdroj": "NÚCEM 2019, úloha 29"
+  },
+  {
+   "id": "ka2-34",
+   "q": "Suddenly and ___, the area reminded me of the battlefield I’d originally been hoping for.",
+   "opts": [
+    "expectedly",
+    "unexpectedly",
+    "awaited",
+    "unawaited"
+   ],
+   "a": 1,
+   "why": "Suddenly and unexpectedly = náhle a nečakane. expectedly = podľa očakávania, awaited = očakávaný (prídavné meno), unawaited nie je bežné slovo.",
+   "ref": "M3.3",
+   "zdroj": "NÚCEM 2016, úloha 37"
+  },
+  {
+   "id": "ka2-35",
+   "q": "There are times she feels ___ without her family and friends.",
+   "opts": [
+    "missed",
+    "led",
+    "left",
+    "lost"
+   ],
+   "a": 3,
+   "why": "she feels lost without her family = cíti sa stratená. missed = zmeškaný, chýbajúci (She misses them), led = vedený, left = ponechaný.",
+   "ref": "M3.2",
+   "zdroj": "NÚCEM 2013, úloha 26"
+  },
+  {
+   "id": "ka2-36",
+   "q": "They are formed in ___ ways.",
+   "opts": [
+    "various",
+    "variant",
+    "varied",
+    "variable"
+   ],
+   "a": 0,
+   "why": "formed in various ways = rôznymi spôsobmi. varied = rozmanitý (a varied diet), variant = variant, variable = premenlivý.",
+   "ref": "M3.2",
+   "zdroj": "NÚCEM 2010, úloha 21"
+  },
+  {
+   "id": "ka2-37",
+   "q": "This desert has lots of ___ mountains as well as rocky plains.",
+   "opts": [
+    "hollow",
+    "plated",
+    "plain",
+    "bare"
+   ],
+   "a": 3,
+   "why": "bare mountains = holé hory (bez stromov). hollow = dutý, plated = pokovovaný, plain = obyčajný, rovina.",
+   "ref": "M3.2",
+   "zdroj": "NÚCEM 2010, úloha 34"
+  },
+  {
+   "id": "ka2-38",
+   "q": "Meanwhile, Jane had also split up with her husband, got into debt, and ended up cleaning to make ends meet. ___ and frustrated, she suffered from depression for many years, until a holiday in India.",
+   "opts": [
+    "Miserable",
+    "Amused",
+    "Obliged",
+    "Furious"
+   ],
+   "a": 0,
+   "why": "Miserable and frustrated = nešťastná a frustrovaná (dlhy, depresia). amused = pobavená, obliged = zaviazaná, furious = zúrivá.",
+   "ref": "M3.2",
+   "zdroj": "NÚCEM 2009, úloha 34"
+  },
+  {
+   "id": "ka2-39",
+   "q": "The question was ___: ‘I want to create my own label.",
+   "opts": [
+    "simple",
+    "plain",
+    "common",
+    "ordinary"
+   ],
+   "a": 0,
+   "why": "The question was simple = otázka bola jednoduchá. plain = obyčajný, jasný (vzhľad), common = bežný, ordinary = všedný.",
+   "ref": "M3.2",
+   "zdroj": "NÚCEM 2009, úloha 38"
+  },
+  {
+   "id": "ka2-1",
+   "q": "My grandmother lives ___, but she isn’t lonely – she has lots of friends.",
+   "opts": [
+    "alone",
+    "lonely",
+    "single",
+    "only"
+   ],
+   "a": 0,
+   "why": "live alone = žiť sám. lonely = osamelý (smutný), to práve veta popiera.",
+   "ref": "M3.2"
+  },
+  {
+   "id": "ka2-2",
+   "q": "Your bus ticket is ___ for one month.",
+   "opts": [
+    "real",
+    "valid",
+    "true",
+    "right"
+   ],
+   "a": 1,
+   "why": "valid = platný (lístok, doklad). real = skutočný, true = pravdivý.",
+   "ref": "M3.2"
+  }
+ ],
+ "uroven3": [
+  {
+   "id": "ka3-a",
+   "typ": "abcd",
+   "nazov": "Text A · výber zo 4 možností",
+   "pokyn": "Úryvky z maturitných testov a jeden vymyslený odsek. Pre každú medzeru (1–12) vyber jednu správnu možnosť A, B, C alebo D.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2025",
+     "nazov": "NÚCEM 2025 · My Job Was Dangerous but I Loved It",
+     "text": "After training at Hendon Police College, her first posting was Catford, south-east London, and she was {1} to succeed. … It took several hours but she {2} talked him into dropping the knife and walking calmly to the ambulance with her. The following day, she knew she had saved a life that day. A good negotiator can quieten their {3} dialogue and judgements about a person."
+    },
+    {
+     "zdroj": "NÚCEM 2023",
+     "nazov": "NÚCEM 2023 · Wexford Love Song",
+     "text": "The perfect spud should be of an almost powdery consistency, with flesh that melts away when you add the {4} topping – a big dollop of Irish butter produced from the rich milk of grass-fed cows. … During the Middle Ages, people living there spoke a {5} form of English known as the Forth and Bargy dialect (once spoken in the Forth and Bargy baronies), or Yola (meaning ‘old’), which was in use right up to the 19th century. … The harbour is alive with activity in the summer months, and a snowy-white {6} ice-cream cone with a chocolate ‘Flake’ on top, known as a ’99’, is a must as you walk along the pier or the coastal path to take in the views."
+    },
+    {
+     "zdroj": "NÚCEM 2018",
+     "nazov": "NÚCEM 2018 · Santa Monica",
+     "text": "It’s a good idea to layer your clothing so you can remove extra pieces if temperatures are a bit warmer than you expect, but sweaters and hoodies are widely {7} at one of Santa Monica’s many unique boutiques. … The ocean may be too cold for swimming in {8} trunks during winter months, but you’ll see plenty of people wearing a wetsuit for added warmth (you can rent these from surf shops along the waterfront). … Comfortable shoes are {9} when packing for Santa Monica. Because the city encompasses just 8.3 square miles, you can get almost everywhere you want to go on foot (which makes it {10} to bring nothing more than flip-flops)."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "Our new flat is very {11} – it’s only five minutes from school. The rooms are small but {12}."
+    }
+   ],
+   "text": "After training at Hendon Police College, her first posting was Catford, south-east London, and she was {1} to succeed. … It took several hours but she {2} talked him into dropping the knife and walking calmly to the ambulance with her. The following day, she knew she had saved a life that day. A good negotiator can quieten their {3} dialogue and judgements about a person. The perfect spud should be of an almost powdery consistency, with flesh that melts away when you add the {4} topping – a big dollop of Irish butter produced from the rich milk of grass-fed cows. … During the Middle Ages, people living there spoke a {5} form of English known as the Forth and Bargy dialect (once spoken in the Forth and Bargy baronies), or Yola (meaning ‘old’), which was in use right up to the 19th century. … The harbour is alive with activity in the summer months, and a snowy-white {6} ice-cream cone with a chocolate ‘Flake’ on top, known as a ’99’, is a must as you walk along the pier or the coastal path to take in the views. It’s a good idea to layer your clothing so you can remove extra pieces if temperatures are a bit warmer than you expect, but sweaters and hoodies are widely {7} at one of Santa Monica’s many unique boutiques. … The ocean may be too cold for swimming in {8} trunks during winter months, but you’ll see plenty of people wearing a wetsuit for added warmth (you can rent these from surf shops along the waterfront). … Comfortable shoes are {9} when packing for Santa Monica. Because the city encompasses just 8.3 square miles, you can get almost everywhere you want to go on foot (which makes it {10} to bring nothing more than flip-flops). Our new flat is very {11} – it’s only five minutes from school. The rooms are small but {12}.",
+   "items": [
+    {
+     "n": 1,
+     "opts": [
+      "obliged",
+      "chosen",
+      "concerned",
+      "determined"
+     ],
+     "a": 3,
+     "why": "be determined to succeed = byť odhodlaná uspieť. obliged to = povinná, chosen = vybraná, concerned = znepokojená.",
+     "ref": "M3.1",
+     "zdroj": "NÚCEM 2025, úloha 22"
+    },
+    {
+     "n": 2,
+     "opts": [
+      "really",
+      "definitely",
+      "reasonably",
+      "eventually"
+     ],
+     "a": 3,
+     "why": "It took several hours but she eventually talked him into = nakoniec (po dlhom čase). really, definitely, reasonably sa s but po dlhom čase nehodia.",
+     "ref": "M3.3",
+     "zdroj": "NÚCEM 2025, úloha 33"
+    },
+    {
+     "n": 3,
+     "opts": [
+      "inmost",
+      "interior",
+      "inside",
+      "internal"
+     ],
+     "a": 3,
+     "why": "their internal dialogue = vnútorný monológ. inmost = najvnútornejší (pocity), interior = interiér, vnútro budovy, inside = vnútri.",
+     "ref": "M3.1",
+     "zdroj": "NÚCEM 2025, úloha 35"
+    },
+    {
+     "n": 4,
+     "opts": [
+      "essential",
+      "fundamental",
+      "central",
+      "substantial"
+     ],
+     "a": 0,
+     "why": "the essential topping = nevyhnutná poleva (bez nej to nejde). fundamental = základný (princíp), central = ústredný, substantial = podstatný, veľký.",
+     "ref": "M3.1",
+     "zdroj": "NÚCEM 2023, úloha 22"
+    },
+    {
+     "n": 5,
+     "opts": [
+      "varied",
+      "pure",
+      "diverse",
+      "distinct"
+     ],
+     "a": 3,
+     "why": "a distinct form of English = osobitá, odlišná forma angličtiny. varied, diverse = rozmanitý, pure = čistý.",
+     "ref": "M3.1",
+     "zdroj": "NÚCEM 2023, úloha 31"
+    },
+    {
+     "n": 6,
+     "opts": [
+      "lashed",
+      "whipped",
+      "beaten",
+      "whisked"
+     ],
+     "a": 1,
+     "why": "whipped ice-cream = šľahaná zmrzlina. lashed = zbičovaný, beaten = zbitý, vyšľahaný (vajcia), whisked = vyšľahaný metličkou.",
+     "ref": "M3.1",
+     "zdroj": "NÚCEM 2023, úloha 36"
+    },
+    {
+     "n": 7,
+     "opts": [
+      "suitable",
+      "accessible",
+      "available",
+      "possible"
+     ],
+     "a": 2,
+     "why": "widely available = bežne dostupné (dajú sa kúpiť). suitable = vhodný, accessible = prístupný (miesto), possible = možný.",
+     "ref": "M3.2",
+     "zdroj": "NÚCEM 2018, úloha 27"
+    },
+    {
+     "n": 8,
+     "opts": [
+      "common",
+      "average",
+      "typical",
+      "regular"
+     ],
+     "a": 3,
+     "why": "regular trunks = obyčajné plavky (nie neoprén). common = častý, average = priemerný, typical = typický.",
+     "ref": "M3.2",
+     "zdroj": "NÚCEM 2018, úloha 29"
+    },
+    {
+     "n": 9,
+     "opts": [
+      "basic",
+      "primary",
+      "essential",
+      "main"
+     ],
+     "a": 2,
+     "why": "Comfortable shoes are essential = sú nevyhnutné. basic = základný, primary = prvotný, main = hlavný (pred podstatným menom).",
+     "ref": "M3.1",
+     "zdroj": "NÚCEM 2018, úloha 36"
+    },
+    {
+     "n": 10,
+     "opts": [
+      "challenging",
+      "demanding",
+      "tempting",
+      "stimulating"
+     ],
+     "a": 2,
+     "why": "which makes it tempting to = láka to (zbaliť si len žabky). challenging, demanding = náročný, stimulating = podnetný.",
+     "ref": "M3.1",
+     "zdroj": "NÚCEM 2018, úloha 37"
+    },
+    {
+     "n": 11,
+     "opts": [
+      "comfortable",
+      "convenient",
+      "careful",
+      "considerable"
+     ],
+     "a": 1,
+     "why": "convenient = výhodne položený, praktický (blízko školy). comfortable = pohodlný.",
+     "ref": "M3.1"
+    },
+    {
+     "n": 12,
+     "opts": [
+      "cosy",
+      "lonely",
+      "empty",
+      "bare"
+     ],
+     "a": 0,
+     "why": "small but cosy = malé, ale útulné (but = kladná vlastnosť).",
+     "ref": "M3.2"
+    }
+   ]
+  },
+  {
+   "id": "ka3-b",
+   "typ": "abcd",
+   "nazov": "Text B · výber zo 4 možností",
+   "pokyn": "Úryvky z maturitných testov a jeden vymyslený odsek. Pre každú medzeru (1–10) vyber jednu správnu možnosť A, B, C alebo D.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2014",
+     "nazov": "NÚCEM 2014 · From Home to Market",
+     "text": "Living conditions were very basic and especially {1} in the cold and dark winter months. Sheep helped keep the settlers {2}. … Today there is a wide range of items in sizes to fit everyone from a farmer to a pretty fashion model or a {3} baby. … Icelandic wool wears very well and it is not {4} for people to keep sweaters for many years and for them to still look fresh."
+    },
+    {
+     "zdroj": "NÚCEM 2012",
+     "nazov": "NÚCEM 2012 · A Perfect Heroine for Hard Times",
+     "text": "With her shock of blue hair and independent attitude, Coraline is the {5} member of an exclusive club of young fantasy heroines who not only explore alternate universes populated by bizarre beings but also have made the leap from printed page to silver screen. … But whereas the proper and very British Alice and the pig-tailed and very Midwestern Dorothy are relics of the past despite the timelessness of their tales, 11-year-old Coraline is the {6} model of a 21st century adolescent. She’s a spoiled, {7} only child with boyish tendencies who needs attention and lets everyone know it. … Coraline’s home life {8} happens to reflect the economic crisis that many families are struggling with."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "{9}, the weather was perfect during our school trip, but we were {10} tired after the long walk."
+    }
+   ],
+   "text": "Living conditions were very basic and especially {1} in the cold and dark winter months. Sheep helped keep the settlers {2}. … Today there is a wide range of items in sizes to fit everyone from a farmer to a pretty fashion model or a {3} baby. … Icelandic wool wears very well and it is not {4} for people to keep sweaters for many years and for them to still look fresh. With her shock of blue hair and independent attitude, Coraline is the {5} member of an exclusive club of young fantasy heroines who not only explore alternate universes populated by bizarre beings but also have made the leap from printed page to silver screen. … But whereas the proper and very British Alice and the pig-tailed and very Midwestern Dorothy are relics of the past despite the timelessness of their tales, 11-year-old Coraline is the {6} model of a 21st century adolescent. She’s a spoiled, {7} only child with boyish tendencies who needs attention and lets everyone know it. … Coraline’s home life {8} happens to reflect the economic crisis that many families are struggling with. {9}, the weather was perfect during our school trip, but we were {10} tired after the long walk.",
+   "items": [
+    {
+     "n": 1,
+     "opts": [
+      "raw",
+      "tough",
+      "rude",
+      "sharp"
+     ],
+     "a": 1,
+     "why": "especially tough in winter = obzvlášť ťažké, drsné. raw = surový, rude = hrubý (správanie), sharp = ostrý.",
+     "ref": "M3.1",
+     "zdroj": "NÚCEM 2014, úloha 21"
+    },
+    {
+     "n": 2,
+     "opts": [
+      "alive",
+      "live",
+      "living",
+      "lives"
+     ],
+     "a": 0,
+     "why": "keep the settlers alive = udržať osadníkov nažive (alive za slovesom). live, living stoja pred podstatným menom, lives = životy.",
+     "ref": "M3.2",
+     "zdroj": "NÚCEM 2014, úloha 22"
+    },
+    {
+     "n": 3,
+     "opts": [
+      "new-found",
+      "newcoming",
+      "newborn",
+      "new-aged"
+     ],
+     "a": 2,
+     "why": "a newborn baby = novorodenec. new-found = novoobjavený, newcoming, new-aged nie sú bežné slová.",
+     "ref": "M3.1",
+     "zdroj": "NÚCEM 2014, úloha 37"
+    },
+    {
+     "n": 4,
+     "opts": [
+      "common",
+      "uncommon",
+      "suitable",
+      "unsuitable"
+     ],
+     "a": 1,
+     "why": "it is not uncommon for people to = nie je nezvyčajné (je bežné), že. Vlna dlho vydrží, takže svetre nosia roky.",
+     "ref": "M3.1",
+     "zdroj": "NÚCEM 2014, úloha 40"
+    },
+    {
+     "n": 5,
+     "opts": [
+      "last",
+      "later",
+      "latest",
+      "least"
+     ],
+     "a": 2,
+     "why": "the latest member = najnovší člen. last = posledný (už nebude ďalší), later = neskorší, least = najmenší.",
+     "ref": "M3.2",
+     "zdroj": "NÚCEM 2012, úloha 21"
+    },
+    {
+     "n": 6,
+     "opts": [
+      "absolute",
+      "pretty",
+      "total",
+      "final"
+     ],
+     "a": 0,
+     "why": "the absolute model of = dokonalý vzor. pretty = pekný, total = celkový, final = konečný.",
+     "ref": "M3.1",
+     "zdroj": "NÚCEM 2012, úloha 27"
+    },
+    {
+     "n": 7,
+     "opts": [
+      "alone",
+      "lonely",
+      "single",
+      "orphaned"
+     ],
+     "a": 1,
+     "why": "a spoiled, lonely only child = rozmaznaný, osamelý jedináčik. alone = sám (nestojí pred podstatným menom), single = slobodný, orphaned = osirelý.",
+     "ref": "M3.2",
+     "zdroj": "NÚCEM 2012, úloha 28"
+    },
+    {
+     "n": 8,
+     "opts": [
+      "only",
+      "just",
+      "really",
+      "almost"
+     ],
+     "a": 1,
+     "why": "just happens to reflect = náhodou odráža. only, really, almost sa s happens to takto nespájajú.",
+     "ref": "M3.3",
+     "zdroj": "NÚCEM 2012, úloha 32"
+    },
+    {
+     "n": 9,
+     "opts": [
+      "Luckily",
+      "Sadly",
+      "Hardly",
+      "Lately"
+     ],
+     "a": 0,
+     "why": "Luckily = našťastie (počasie bolo dokonalé). Sadly = žiaľ, hardly = sotva, lately = v poslednom čase.",
+     "ref": "M3.3"
+    },
+    {
+     "n": 10,
+     "opts": [
+      "highly",
+      "extremely",
+      "deeply",
+      "strongly"
+     ],
+     "a": 1,
+     "why": "extremely tired = veľmi unavení. highly sa spája s inými slovami (highly unlikely).",
+     "ref": "M3.3"
+    }
+   ]
+  }
+ ],
+ "realne": {
+  "urovne": {
+   "u1": [
+    9,
+    11
+   ],
+   "u2": [
+    9,
+    11
+   ],
+   "u3a": [
+    10,
+    12
+   ],
+   "u3b": [
+    8,
+    10
+   ]
+  },
+  "spolu": [
+   36,
+   44
+  ],
+  "unikatne_realne": 36
+ }
+}

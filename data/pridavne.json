@@ -1,0 +1,1050 @@
+{
+ "id": "pridavne",
+ "prefix": "a",
+ "nazov": "Prídavné mená a príslovky",
+ "kap": 10,
+ "zdroj": "Poznámky, kap. 10, 1.6, 16 a 17",
+ "podkapitoly": {
+  "1.6": "Prídavné mená, príslovky, so/such (Debilníček)",
+  "10.1": "Stupňovanie",
+  "10.2": "Príslovky",
+  "10.3": "-ed vs -ing",
+  "10.4": "so / such",
+  "10.5": "Zložené prídavné mená",
+  "16": "Časté chyby"
+ },
+ "teoria": {
+  "nadpis": "Prídavné mená a príslovky na jednu obrazovku",
+  "uvod": "Prídavné meno opisuje podstatné meno (a fast driver), príslovka opisuje sloveso alebo prídavné meno (he drives fast, seriously ill). Klikni na riadok a zobrazí sa vysvetlenie s príkladmi.",
+  "stlpce": [
+   "Čo",
+   "Pravidlo",
+   "Príklad",
+   "Kde"
+  ],
+  "akcent": 0,
+  "riadky": [
+   [
+    "rovnaký stupeň",
+    "as … as / not as (so) … as",
+    "as tall as, as interesting as",
+    "kap. 10.1"
+   ],
+   [
+    "2. stupeň",
+    "krátke -er than, dlhé more … than",
+    "taller than, prettier than, more interesting than",
+    "kap. 10.1"
+   ],
+   [
+    "3. stupeň",
+    "the -est, the most …",
+    "the tallest (in the class), the most interesting",
+    "kap. 10.1"
+   ],
+   [
+    "oveľa",
+    "much + 2. stupeň",
+    "She is much prettier than her mother.",
+    "kap. 10.1"
+   ],
+   [
+    "nepravidelné",
+    "good – better – the best · bad – worse – the worst · far – further – the furthest · little – less – the least · much/many – more – the most",
+    "",
+    "kap. 10.1"
+   ],
+   [
+    "príslovky",
+    "príd. meno + -ly: bad → badly, quick → quickly, careful → carefully · 2. stupeň more carefully",
+    "He drives carefully.",
+    "kap. 10.2"
+   ],
+   [
+    "rovnaký tvar",
+    "fast, hard, early, late · pozor: hardly = sotva, nearly = takmer, lately = v poslednej dobe",
+    "He is a fast driver. He drives fast.",
+    "kap. 10.2"
+   ],
+   [
+    "friendly",
+    "je prídavné meno → príslovka in a friendly way",
+    "",
+    "kap. 10.2"
+   ],
+   [
+    "frekvencia",
+    "always, usually, often, sometimes, never – pred hlavným slovesom, za be",
+    "I usually go by car. She is always late.",
+    "kap. 10.2"
+   ],
+   [
+    "-ed / -ing",
+    "-ed = ako sa cítim, -ing = aké to je",
+    "I am bored. The lesson is boring.",
+    "kap. 10.3"
+   ],
+   [
+    "so / such",
+    "so + príd. meno / príslovka · such a + príd. meno + podst. meno (j. č.) · such + mn. č. / nepočítateľné · so much / so many",
+    "It was so late. We had such a good time. such nice people",
+    "kap. 10.4"
+   ],
+   [
+    "zložené prídavné mená",
+    "bez -s",
+    "a six-month holiday, a five-star hotel",
+    "kap. 10.5"
+   ],
+   [
+    "either … or / neither … nor · whereas",
+    "buď – alebo / ani – ani · whereas = while (zatiaľ čo)",
+    "",
+    "kap. 1.6"
+   ]
+  ],
+  "detaily": [
+   [
+    {
+     "h": "as … as = taký istý ako",
+     "t": "Porovnávaš dve rovnaké veci. V zápore not as … as alebo not so … as = nie taký ako.",
+     "ex": [
+      "She is as tall as her brother. (rovnako vysoká)",
+      "This film is not as interesting as the book. (menej zaujímavý)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Krátke vs. dlhé prídavné mená",
+     "t": "Krátke (jedna slabika, alebo dve na -y) dostanú -er. Dlhé dostanú more. Za 2. stupňom ide than.",
+     "ex": [
+      "tall → taller than",
+      "pretty → prettier than (y → i)",
+      "interesting → more interesting than",
+      "✗ more taller · ✗ interestinger"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "the -est / the most",
+     "t": "Pred 3. stupňom je vždy the. Často nasleduje in (miesto, skupina) alebo of (all).",
+     "ex": [
+      "Peter is the fastest driver in Trenčín.",
+      "the tallest in the class",
+      "the most interesting of all"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "much + 2. stupeň",
+     "t": "Keď chceš povedať „oveľa“, daj much pred 2. stupeň. Nie very.",
+     "ex": [
+      "She is much prettier than her mother. ✓",
+      "✗ She is very prettier than…",
+      "much cleverer, much more hard-working"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Treba sa ich naučiť naspamäť",
+     "t": "Tieto sa nestupňujú pomocou -er ani more.",
+     "ex": [
+      "good – better – the best",
+      "bad – worse – the worst",
+      "far – further – the furthest",
+      "little – less – the least",
+      "much/many – more – the most"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prídavné meno vs. príslovka",
+     "t": "Prídavné meno opisuje podstatné meno (aký?). Príslovka opisuje sloveso (ako?) a väčšinou má -ly.",
+     "ex": [
+      "He is a careful driver. (aký vodič?)",
+      "He drives carefully. (ako jazdí?)",
+      "✗ He drives careful."
+     ]
+    },
+    {
+     "h": "Stupňovanie prísloviek",
+     "t": "",
+     "ex": [
+      "more carefully, more quickly, the most carefully"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "fast, hard, early, late",
+     "t": "Prídavné meno aj príslovka majú rovnaký tvar.",
+     "ex": [
+      "He is a fast driver. He drives fast. ✓ · ✗ fastly"
+     ]
+    },
+    {
+     "h": "Pasca: -ly mení význam",
+     "t": "hardly, nearly a lately nie sú príslovky od hard, near, late. Majú iný význam.",
+     "ex": [
+      "He works hard. (tvrdo) · He hardly works. (sotva pracuje)",
+      "nearly = takmer · lately = v poslednej dobe"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prídavné meno na -ly",
+     "t": "friendly už -ly má, ale je to prídavné meno. Príslovka sa tvorí opisom in a friendly way.",
+     "ex": [
+      "She is friendly. ✓",
+      "She smiled in a friendly way. ✓ · ✗ friendlily"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Kam patrí always, usually, never",
+     "t": "Pred hlavné sloveso, ale ZA be.",
+     "ex": [
+      "I usually go by car. (pred go)",
+      "She is always late. (za is)",
+      "✗ I go usually by car."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "-ed = ako sa cítim, -ing = aké to je",
+     "t": "Osoba sa cíti -ed. Vec alebo osoba, ktorá ten pocit spôsobuje, je -ing.",
+     "ex": [
+      "I am bored. (nudím sa)",
+      "The lesson is boring. (hodina je nudná)",
+      "I was shocked. The news was shocking.",
+      "interested / interesting, tired / tiring, confused / confusing"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "so + prídavné meno, such + podstatné meno",
+     "t": "Za so nie je podstatné meno. Pri such je podstatné meno. Pri jednotnom čísle such a.",
+     "ex": [
+      "It was so late.",
+      "We had such a good time. (j. č. → such a)",
+      "They're such nice people. (mn. č. → bez a)",
+      "such awful food (nepočítateľné → bez a)"
+     ]
+    },
+    {
+     "h": "so much / so many",
+     "t": "much = nepočítateľné, many = počítateľné.",
+     "ex": [
+      "so much money",
+      "so many people"
+     ]
+    },
+    {
+     "h": "… that",
+     "t": "Na vyjadrenie následku.",
+     "ex": [
+      "She worked so hard (that) she made herself ill.",
+      "It was such a beautiful day (that) we went to the beach."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Bez -s",
+     "t": "Keď je číslo s podstatným menom pred iným podstatným menom, slúži ako prídavné meno a nemá množné číslo.",
+     "ex": [
+      "a six-month holiday ✓ · ✗ a six-months holiday",
+      "a five-star hotel",
+      "ale: The holiday lasted six months. (tu je to podstatné meno, s -s)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Dvojice",
+     "t": "either … or = buď – alebo. neither … nor = ani – ani. Pri neither je zápor už v slove, ďalšie not nepridávaš.",
+     "ex": [
+      "You can either stay or go.",
+      "Neither Tom nor Anne came. ✓ · ✗ Neither Tom nor Anne didn't come."
+     ]
+    },
+    {
+     "h": "whereas = while (zatiaľ čo)",
+     "t": "Porovnáva dve odlišné veci.",
+     "ex": [
+      "I like tea, whereas my sister likes coffee."
+     ]
+    }
+   ]
+  ]
+ },
+ "pomocky_nove": [
+  {
+   "skratka": "-LY ANSWERS HOW?",
+   "vyznam": "Ak sa pýtaš „ako to robí?“ alebo „ako veľmi?“, treba príslovku: drives carefully, seriously damage."
+  },
+  {
+   "skratka": "SO + ADJ, SUCH + NOUN",
+   "vyznam": "so nice · such a nice girl. Keď za medzerou príde podstatné meno, je to such."
+  }
+ ],
+ "pasce": [
+  {
+   "pravidlo": "-ed = ja, -ing = vec",
+   "priklad": "I am bored. This lesson is boring. ✗ I am boring (= som nudný).",
+   "skratka": null,
+   "ref": "10.3, 17"
+  },
+  {
+   "pravidlo": "so vs such",
+   "priklad": "✓ It was so late. ✓ It was such a boring film. ✓ They're such nice people.",
+   "skratka": "SO + ADJ, SUCH + NOUN",
+   "ref": "10.4"
+  },
+  {
+   "pravidlo": "Zložené prídavné meno bez -s",
+   "priklad": "✓ a six-month holiday ✗ a six-months holiday",
+   "skratka": null,
+   "ref": "10.5, 16"
+  },
+  {
+   "pravidlo": "hard ≠ hardly",
+   "priklad": "He works hard (tvrdo). I can hardly hear you (sotva).",
+   "skratka": null,
+   "ref": "10.2, 1.6"
+  },
+  {
+   "pravidlo": "oveľa = much + 2. stupeň",
+   "priklad": "✓ much cleverer, much more hard-working",
+   "skratka": null,
+   "ref": "10.1, 1.6"
+  },
+  {
+   "pravidlo": "friendly nemá -ly príslovku",
+   "priklad": "✓ He spoke in a friendly way. ✗ friendlily",
+   "skratka": null,
+   "ref": "10.2"
+  },
+  {
+   "pravidlo": "Príslovky frekvencie: pred slovesom, za be",
+   "priklad": "✓ I usually go by car. ✓ She is always late.",
+   "skratka": null,
+   "ref": "10.2"
+  }
+ ],
+ "obrazky": [],
+ "karticky": [
+  {
+   "id": "ak01",
+   "f": "Stupňovanie – krátke a dlhé",
+   "b": "tall – taller – the tallest · interesting – more interesting – the most interesting",
+   "ref": "10.1"
+  },
+  {
+   "id": "ak02",
+   "f": "good, bad, far",
+   "b": "good – better – the best · bad – worse – the worst · far – further – the furthest",
+   "ref": "10.1"
+  },
+  {
+   "id": "ak03",
+   "f": "little, much/many",
+   "b": "little – less – the least · much/many – more – the most",
+   "ref": "10.1"
+  },
+  {
+   "id": "ak04",
+   "f": "oveľa múdrejší",
+   "b": "much cleverer (much + 2. stupeň)",
+   "ref": "10.1, 1.6"
+  },
+  {
+   "id": "ak05",
+   "f": "as … as",
+   "b": "rovnaký stupeň: as tall as · not as (so) tall as",
+   "ref": "10.1"
+  },
+  {
+   "id": "ak06",
+   "f": "Príslovka od prídavného mena",
+   "b": "+ -ly: bad → badly, quick → quickly, careful → carefully",
+   "ref": "10.2"
+  },
+  {
+   "id": "ak07",
+   "f": "fast, hard, early, late",
+   "b": "Príslovka má rovnaký tvar: He drives fast. He works hard.",
+   "ref": "10.2"
+  },
+  {
+   "id": "ak08",
+   "f": "hardly, nearly, lately",
+   "b": "hardly = sotva, nearly = takmer, lately = v poslednej dobe",
+   "ref": "10.2"
+  },
+  {
+   "id": "ak09",
+   "f": "Kam idú always, usually, often?",
+   "b": "Pred hlavné sloveso, za be: I usually go by car. She is always late.",
+   "ref": "10.2"
+  },
+  {
+   "id": "ak10",
+   "f": "bored vs boring",
+   "b": "-ed = ako sa cítim (I am bored), -ing = aké to je (The lesson is boring).",
+   "ref": "10.3"
+  },
+  {
+   "id": "ak11",
+   "f": "so vs such",
+   "b": "so + príd. meno · such a + príd. meno + podst. meno · such + mn. č. / nepočítateľné",
+   "ref": "10.4"
+  },
+  {
+   "id": "ak12",
+   "f": "so much / so many",
+   "b": "so much + nepočítateľné (so much money) · so many + počítateľné (so many people)",
+   "ref": "10.4"
+  },
+  {
+   "id": "ak13",
+   "f": "a six-month holiday",
+   "b": "Zložené prídavné meno bez -s: a five-star hotel, a six-month holiday.",
+   "ref": "10.5"
+  },
+  {
+   "id": "ak14",
+   "f": "either … or / neither … nor",
+   "b": "buď – alebo / ani – ani · whereas = while (zatiaľ čo)",
+   "ref": "1.6"
+  }
+ ],
+ "stare_chyby": [
+  {
+   "id": "as1",
+   "zle": "a six-months holiday",
+   "dobre": "a six-month holiday",
+   "why": "zložené príd. meno bez -s.",
+   "ref": "16"
+  }
+ ],
+ "uroven1": [
+  {
+   "id": "a1-46",
+   "q": "You’ll emerge knowing ___ much more about Paris.",
+   "opts": [
+    "too",
+    "even",
+    "very",
+    "so"
+   ],
+   "a": 3,
+   "why": "so much more = o toľko viac: much + 2. stupeň = oveľa (10.1), so ho zosilní (10.4). too much more, very much more ani even much more sa nepoužíva.",
+   "ref": "10.1, 10.4",
+   "zdroj": "NÚCEM 2026, úloha 40"
+  },
+  {
+   "id": "a1-45",
+   "q": "Many first-time visitors to Paris head for the famous Jardin du Luxembourg, but the capital has several other ___ crowded green spaces to explore.",
+   "opts": [
+    "more",
+    "most",
+    "less",
+    "least"
+   ],
+   "a": 2,
+   "why": "less crowded = menej preplnené (little – less – the least). Oproti slávnej záhrade ide o tichšie miesta → less.",
+   "ref": "10.1",
+   "zdroj": "NÚCEM 2026, úloha 23"
+  },
+  {
+   "id": "a1-31",
+   "q": "But her looks continue to earn her more fame and fortune ___ her performances on court, costing her credibility as a serious contender.",
+   "opts": [
+    "like",
+    "as",
+    "than",
+    "-"
+   ],
+   "a": 2,
+   "why": "2. stupeň + than: more fame and fortune than.",
+   "ref": "10.1",
+   "zdroj": "NÚCEM 2011, úloha 38"
+  },
+  {
+   "id": "a1-32",
+   "q": "Her serve is rated as one of the best in the game, as ___ for its movement and variation as its raw speed.",
+   "opts": [
+    "much",
+    "many",
+    "little",
+    "few"
+   ],
+   "a": 0,
+   "why": "Rovnaký stupeň: as … as. Ide o mieru (koľko), preto much: as much for its movement as its raw speed.",
+   "ref": "10.1",
+   "zdroj": "NÚCEM 2011, úloha 36"
+  },
+  {
+   "q": "Peter is the ___ driver in Trenčín.",
+   "opts": [
+    "fast",
+    "faster",
+    "fastest",
+    "most fast"
+   ],
+   "a": 2,
+   "why": "3. stupeň krátkeho príd. mena: the fastest.",
+   "ref": "10.1",
+   "id": "a1-33"
+  },
+  {
+   "q": "This film is ___ than the book.",
+   "opts": [
+    "more interesting",
+    "interestinger",
+    "most interesting",
+    "the more interesting"
+   ],
+   "a": 0,
+   "why": "Dlhé príd. meno: more … than.",
+   "ref": "10.1",
+   "id": "a1-34"
+  },
+  {
+   "q": "She is ___ prettier than her mother.",
+   "opts": [
+    "more",
+    "much",
+    "very",
+    "most"
+   ],
+   "a": 1,
+   "why": "oveľa = much + 2. stupeň.",
+   "ref": "10.1",
+   "id": "a1-35"
+  },
+  {
+   "q": "My cold is ___ today than yesterday.",
+   "opts": [
+    "bad",
+    "worse",
+    "worst",
+    "badder"
+   ],
+   "a": 1,
+   "why": "Nepravidelné: bad – worse – the worst.",
+   "ref": "10.1",
+   "id": "a1-36"
+  },
+  {
+   "q": "I was really ___ during the lesson.",
+   "opts": [
+    "bored",
+    "boring",
+    "bore",
+    "boredly"
+   ],
+   "a": 0,
+   "why": "Ako sa cítim → -ed: bored.",
+   "ref": "10.3",
+   "id": "a1-37"
+  },
+  {
+   "q": "It was ___ a beautiful day that we went to the beach.",
+   "opts": [
+    "so",
+    "such",
+    "very",
+    "too"
+   ],
+   "a": 1,
+   "why": "such a + príd. meno + podst. meno.",
+   "ref": "10.4",
+   "id": "a1-38"
+  },
+  {
+   "q": "He speaks ___ quickly that I can't understand him.",
+   "opts": [
+    "such",
+    "such a",
+    "so",
+    "so much"
+   ],
+   "a": 2,
+   "why": "so + príslovka (bez podst. mena).",
+   "ref": "10.4",
+   "id": "a1-39"
+  },
+  {
+   "q": "They're ___ nice people.",
+   "opts": [
+    "such",
+    "so",
+    "such a",
+    "so a"
+   ],
+   "a": 0,
+   "why": "such + mn. č. (bez a): such nice people.",
+   "ref": "10.4",
+   "id": "a1-40"
+  },
+  {
+   "q": "We went on a ___ holiday.",
+   "opts": [
+    "six-months",
+    "six-month",
+    "six month's",
+    "sixth-month"
+   ],
+   "a": 1,
+   "why": "Zložené príd. meno bez -s: a six-month holiday.",
+   "ref": "10.5, 16",
+   "id": "a1-41"
+  },
+  {
+   "q": "He is a fast driver. He drives ___.",
+   "opts": [
+    "fastly",
+    "fast",
+    "faster",
+    "fastest"
+   ],
+   "a": 1,
+   "why": "fast má ako príslovka rovnaký tvar.",
+   "ref": "10.2",
+   "id": "a1-42"
+  },
+  {
+   "q": "I'm so tired, I can ___ walk.",
+   "opts": [
+    "hard",
+    "hardly",
+    "hardest",
+    "harder"
+   ],
+   "a": 1,
+   "why": "hardly = sotva (hard = tvrdo).",
+   "ref": "10.2",
+   "id": "a1-43"
+  },
+  {
+   "q": "There were so ___ people at the concert.",
+   "opts": [
+    "much",
+    "many",
+    "more",
+    "such"
+   ],
+   "a": 1,
+   "why": "so many + počítateľné (people).",
+   "ref": "10.4",
+   "id": "a1-44"
+  }
+ ],
+ "uroven2": [
+  {
+   "id": "a2-31",
+   "q": "For example, last summer in less ___ an hour after their flight touched down, Lindsay Nicholson and her friend were checking in to their hotel, the Kong Arthur.",
+   "a": [
+    "than"
+   ],
+   "why": "2. stupeň + than: less than an hour (little – less – the least).",
+   "ref": "10.1",
+   "zdroj": "NÚCEM 2013, úloha 52"
+  },
+  {
+   "id": "a2-32",
+   "q": "The city is a large, creative melting pot, with art on every street corner, music everywhere, and a choice of ___ than 2,000 cultural events a day.",
+   "a": [
+    "more"
+   ],
+   "why": "Pred than ide 2. stupeň: more than (much/many – more – the most).",
+   "ref": "10.1",
+   "zdroj": "NÚCEM 2014, úloha 53"
+  },
+  {
+   "id": "a2-33",
+   "q": "For ___ information and opening times, visit the official BMW website.",
+   "a": [
+    "more",
+    "further"
+   ],
+   "why": "information je nepočítateľné: much – more → more information. Kľúč uznáva aj further.",
+   "ref": "10.1, 11.2",
+   "zdroj": "NÚCEM 2017, úloha 60"
+  },
+  {
+   "id": "a2-34",
+   "q": "Joe told them ‘you’ll be seeing a lot ___ of us in Italy than if you stayed in rainy Britain!’",
+   "a": [
+    "more"
+   ],
+   "why": "Za medzerou je than → 2. stupeň: a lot more of us … than.",
+   "ref": "10.1",
+   "zdroj": "NÚCEM 2019, úloha 56"
+  },
+  {
+   "id": "a2-35",
+   "q": "But the taste is uniquely Hopi, with a stronger flavour ___ conventional yellow corn.",
+   "a": [
+    "than"
+   ],
+   "why": "2. stupeň + than: stronger than.",
+   "ref": "10.1",
+   "zdroj": "NÚCEM 2024, úloha 57"
+  },
+  {
+   "id": "a2-36",
+   "q": "Many mammals in Britain are ___ (comparative) difficult to spot, unless they happen to be squirrels, rabbits or domestic livestock, or unless you go somewhere specific to see the ponies or deer in parks.",
+   "a": [
+    "comparatively"
+   ],
+   "why": "Pred prídavným menom difficult treba príslovku: comparative + -ly → comparatively.",
+   "ref": "10.2",
+   "zdroj": "NÚCEM 2009, úloha 41"
+  },
+  {
+   "id": "a2-37",
+   "q": "But beware: online diagnoses can ___ (serious) damage your health … Going online sounds like the perfect solution for busy young women.",
+   "a": [
+    "seriously"
+   ],
+   "why": "Opisuje sloveso damage (ako veľmi?) → príslovka: seriously.",
+   "ref": "10.2",
+   "zdroj": "NÚCEM 2012, úloha 41"
+  },
+  {
+   "id": "a2-38",
+   "q": "This ties in ___ (neat) with his passion to set up the next Invictus Games.",
+   "a": [
+    "neatly"
+   ],
+   "why": "Opisuje sloveso ties in (ako?) → príslovka: neatly.",
+   "ref": "10.2",
+   "zdroj": "NÚCEM 2018, úloha 43"
+  },
+  {
+   "id": "a2-39",
+   "q": "Research ___ (excited) demonstrates that cabbage has been proven to be an excellent anti-inflammatory agent, and reduces allergy problems, and joint pain.",
+   "a": [
+    "excitedly"
+   ],
+   "why": "Opisuje sloveso demonstrates (ako?) → príslovka: excitedly.",
+   "ref": "10.2",
+   "zdroj": "NÚCEM 2022, úloha 50"
+  },
+  {
+   "id": "a2-40",
+   "q": "It is structured around a ___ (mad) complicated model that includes government money, commercial partnerships, advertising sales, programme sales and even magazines and hardback books.",
+   "a": [
+    "madly",
+    "maddeningly"
+   ],
+   "why": "Opisuje prídavné meno complicated (ako veľmi?) → príslovka: madly (kľúč uznáva aj maddeningly).",
+   "ref": "10.2",
+   "zdroj": "NÚCEM 2024, úloha 42"
+  },
+  {
+   "id": "a2-41",
+   "q": "While this is the first recorded example of acoustic mimicry, any time scientists find examples where evolution may have led to adaptation, it’s more evidence for how ___ (amaze) life is.",
+   "a": [
+    "amazing"
+   ],
+   "why": "Opisuje, aký je život (vec) → -ing: amazing. amazed = ako sa cítim.",
+   "ref": "10.3",
+   "zdroj": "NÚCEM 2025, úloha 50"
+  },
+  {
+   "q": "She is much ___ than her mother. (pretty)",
+   "a": [
+    "prettier"
+   ],
+   "why": "2. stupeň: pretty → prettier (y → i).",
+   "ref": "10.1",
+   "id": "a2-42"
+  },
+  {
+   "q": "It was ___ a boring film that I fell asleep.",
+   "a": [
+    "such"
+   ],
+   "why": "such a + príd. meno + podst. meno.",
+   "ref": "10.4",
+   "id": "a2-43"
+  },
+  {
+   "q": "I ___ go by car, but today I walked. (usually / zvyčajne)",
+   "a": [
+    "usually"
+   ],
+   "why": "Príslovka frekvencie stojí pred hlavným slovesom.",
+   "ref": "10.2",
+   "id": "a2-44"
+  }
+ ],
+ "uroven3": [
+  {
+   "id": "a3-a",
+   "typ": "abcd",
+   "nazov": "Text A · výber zo 4 možností",
+   "pokyn": "Pre každú medzeru (1–8) vyber jednu správnu možnosť A, B, C alebo D.",
+   "odseky": [
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "Last weekend my family stayed in a {1} hotel in the Tatras. It was {2} than our flat and {3} more expensive than we expected. The food was {4} good that I ate three desserts. On Saturday it rained, so we stayed inside and played cards, which was quite {5}. My little brother was {6} because he lost every game. Dad is the {7} player in our family. On Sunday we drove home {8} because the roads were icy."
+    }
+   ],
+   "text": "Last weekend my family stayed in a {1} hotel in the Tatras. It was {2} than our flat and {3} more expensive than we expected. The food was {4} good that I ate three desserts. On Saturday it rained, so we stayed inside and played cards, which was quite {5}. My little brother was {6} because he lost every game. Dad is the {7} player in our family. On Sunday we drove home {8} because the roads were icy.",
+   "items": [
+    {
+     "opts": [
+      "five-stars",
+      "five-star",
+      "five stars",
+      "fifth-star"
+     ],
+     "a": 1,
+     "why": "Zložené príd. meno bez -s: a five-star hotel.",
+     "ref": "10.5",
+     "n": 1
+    },
+    {
+     "opts": [
+      "big",
+      "more big",
+      "bigger",
+      "biggest"
+     ],
+     "a": 2,
+     "why": "2. stupeň krátkeho príd. mena + than: bigger than.",
+     "ref": "10.1",
+     "n": 2
+    },
+    {
+     "opts": [
+      "much",
+      "many",
+      "very",
+      "most"
+     ],
+     "a": 0,
+     "why": "oveľa = much + 2. stupeň: much more expensive.",
+     "ref": "10.1",
+     "n": 3
+    },
+    {
+     "opts": [
+      "such",
+      "such a",
+      "so",
+      "very much"
+     ],
+     "a": 2,
+     "why": "so + príd. meno (bez podst. mena): so good that…",
+     "ref": "10.4",
+     "n": 4
+    },
+    {
+     "opts": [
+      "amused",
+      "amusing",
+      "amuse",
+      "amusedly"
+     ],
+     "a": 1,
+     "why": "Aká bola hra (vec) → -ing: amusing.",
+     "ref": "10.3",
+     "n": 5
+    },
+    {
+     "opts": [
+      "annoying",
+      "annoy",
+      "annoyed",
+      "annoyance"
+     ],
+     "a": 2,
+     "why": "Ako sa cítil → -ed: annoyed.",
+     "ref": "10.3",
+     "n": 6
+    },
+    {
+     "opts": [
+      "good",
+      "better",
+      "best",
+      "most good"
+     ],
+     "a": 2,
+     "why": "3. stupeň: good – better – the best.",
+     "ref": "10.1",
+     "n": 7
+    },
+    {
+     "opts": [
+      "careful",
+      "carefully",
+      "more careful",
+      "care"
+     ],
+     "a": 1,
+     "why": "Ako sme šoférovali? → príslovka: carefully.",
+     "ref": "10.2",
+     "n": 8
+    }
+   ]
+  },
+  {
+   "id": "a3-b",
+   "typ": "slovo",
+   "nazov": "Text B · doplň slovo alebo tvar slova",
+   "pokyn": "Úryvky z maturitných testov. Do každej medzery (1–9) napíš jedno slovo, pri slove v zátvorke jeho správny tvar. Pravopisná chyba sa ráta ako chyba.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2013",
+     "nazov": "NÚCEM 2013 · The Women of the Year",
+     "text": "The law now has changed {1} (significant) but women have still got a long way to go. Women of the Year is an extension of that fight, keeping women and their achievements on the agenda, and showing what they can do if they put their minds to it. The {2} (amaze) thing about the lunch is that it brings together such an incredible cross-section of women, recognising the exceptional in all forms – whether it’s high-achievers succeeding in a very male world, or those who might call themselves ordinary women, who by their commitment to their community make a huge difference to the lives of the others."
+    },
+    {
+     "zdroj": "NÚCEM 2013",
+     "nazov": "NÚCEM 2013 · The Women of the Year",
+     "text": "The nomination process involves a council with women from all over the country who put out the message, connect to local women’s organisations, and scan local newspapers for {3} (inspire) stories."
+    },
+    {
+     "zdroj": "NÚCEM 2019",
+     "nazov": "NÚCEM 2019 · For the Love of a River",
+     "text": "For at least 150 years, the Maori people have been fighting to have New Zealand’s third-longest river, the Whanganui, recognised {4} (legal) as a living being. The river – of enormous spiritual meaning to the indigenous peoples – was, in fact, recently granted official recognition as a legal entity by New Zealand’s parliament. The Maori people have fought to find an approximation in law so that all others can understand that, from their perspective, treating the river as an indivisible and living whole, instead of the traditional model for the last 100 years of treating it from a perspective of ownership and management. The river will be {5} (joint) represented by one member appointed by the Maori community, or Iwi, and one appointed by the government."
+    },
+    {
+     "zdroj": "NÚCEM 2015",
+     "nazov": "NÚCEM 2015 · Life in the Bike Lane",
+     "text": "Most major roads have clearly marked cycling lanes, {6} on the pavement or on the road itself. The age range of cyclists is broader than in London: because there are old ladies and kids sharing lanes with bike couriers and not fighting for space with car drivers, road behaviour tends to be {7} aggressive."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "The film was so long that I was really {8} (bore) at the end. My friend, on the other hand, watched it {9} (careful) and loved every minute."
+    }
+   ],
+   "text": "The law now has changed {1} (significant) but women have still got a long way to go. Women of the Year is an extension of that fight, keeping women and their achievements on the agenda, and showing what they can do if they put their minds to it. The {2} (amaze) thing about the lunch is that it brings together such an incredible cross-section of women, recognising the exceptional in all forms – whether it’s high-achievers succeeding in a very male world, or those who might call themselves ordinary women, who by their commitment to their community make a huge difference to the lives of the others. The nomination process involves a council with women from all over the country who put out the message, connect to local women’s organisations, and scan local newspapers for {3} (inspire) stories. For at least 150 years, the Maori people have been fighting to have New Zealand’s third-longest river, the Whanganui, recognised {4} (legal) as a living being. The river – of enormous spiritual meaning to the indigenous peoples – was, in fact, recently granted official recognition as a legal entity by New Zealand’s parliament. The Maori people have fought to find an approximation in law so that all others can understand that, from their perspective, treating the river as an indivisible and living whole, instead of the traditional model for the last 100 years of treating it from a perspective of ownership and management. The river will be {5} (joint) represented by one member appointed by the Maori community, or Iwi, and one appointed by the government. Most major roads have clearly marked cycling lanes, {6} on the pavement or on the road itself. The age range of cyclists is broader than in London: because there are old ladies and kids sharing lanes with bike couriers and not fighting for space with car drivers, road behaviour tends to be {7} aggressive. The film was so long that I was really {8} (bore) at the end. My friend, on the other hand, watched it {9} (careful) and loved every minute.",
+   "items": [
+    {
+     "n": 1,
+     "a": [
+      "significantly"
+     ],
+     "why": "Opisuje sloveso has changed (ako veľmi?) → príslovka: significantly.",
+     "ref": "10.2",
+     "zdroj": "NÚCEM 2013, úloha 42"
+    },
+    {
+     "n": 2,
+     "a": [
+      "amazing"
+     ],
+     "why": "Opisujeme vec (the thing) → -ing: amazing.",
+     "ref": "10.3",
+     "zdroj": "NÚCEM 2013, úloha 45"
+    },
+    {
+     "n": 3,
+     "a": [
+      "inspiring",
+      "inspirational"
+     ],
+     "why": "Príbehy, ktoré inšpirujú (opis veci) → -ing: inspiring (kľúč uznáva aj inspirational).",
+     "ref": "10.3",
+     "zdroj": "NÚCEM 2013, úloha 50"
+    },
+    {
+     "n": 4,
+     "a": [
+      "legally"
+     ],
+     "why": "Opisuje sloveso recognised (ako?) → príslovka: legally.",
+     "ref": "10.2",
+     "zdroj": "NÚCEM 2019, úloha 42"
+    },
+    {
+     "n": 5,
+     "a": [
+      "jointly"
+     ],
+     "why": "Opisuje sloveso represented (ako?) → príslovka: jointly.",
+     "ref": "10.2",
+     "zdroj": "NÚCEM 2019, úloha 47"
+    },
+    {
+     "n": 6,
+     "a": [
+      "either",
+      "whether"
+     ],
+     "why": "either … or = buď – alebo: either on the pavement or on the road (kľúč uznáva aj whether).",
+     "ref": "1.6",
+     "zdroj": "NÚCEM 2015, úloha 51"
+    },
+    {
+     "n": 7,
+     "a": [
+      "less"
+     ],
+     "why": "Menej agresívne: little – less – the least → less aggressive.",
+     "ref": "10.1",
+     "zdroj": "NÚCEM 2015, úloha 52"
+    },
+    {
+     "a": [
+      "bored"
+     ],
+     "why": "Ako som sa cítil → -ed: bored.",
+     "ref": "10.3",
+     "n": 8
+    },
+    {
+     "a": [
+      "carefully"
+     ],
+     "why": "Ako pozeral? → príslovka: careful + -ly.",
+     "ref": "10.2",
+     "n": 9
+    }
+   ]
+  }
+ ],
+ "realne": {
+  "urovne": {
+   "u1": [
+    4,
+    16
+   ],
+   "u2": [
+    11,
+    14
+   ],
+   "u3a": [
+    0,
+    8
+   ],
+   "u3b": [
+    7,
+    9
+   ]
+  },
+  "spolu": [
+   22,
+   47
+  ]
+ }
+}

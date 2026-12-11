@@ -1,0 +1,1305 @@
+{
+ "id": "casy",
+ "nazov": "Časy (Tenses)",
+ "kap": 2,
+ "zdroj": "Poznámky, kap. 2 a 16",
+ "teoria": {
+  "nadpis": "Časy na jednu obrazovku",
+  "uvod": "Tvar, použitie, signálne slová a pomôcka pre každý čas. Klikni na riadok a zobrazí sa vysvetlenie s príkladmi.",
+  "stlpce": [
+   "Čas",
+   "Tvar",
+   "Kedy",
+   "Signály",
+   "Pomôcka",
+   "Kde"
+  ],
+  "akcent": 4,
+  "riadky": [
+   [
+    "Present simple",
+    "I work, he works · do/does",
+    "fakt, zvyk, rozvrh, osobné info",
+    "every day, often, usually, always, on Mondays",
+    "FAST\nFacts, Always (habits), Schedules, Tell about yourself",
+    "kap. 2.2"
+   ],
+   [
+    "Present continuous",
+    "am/is/are + -ing",
+    "teraz, dočasne, otravný zvyk (always + -ing), zmena, dohodnutá budúcnosť",
+    "now, right now, this week, Look!",
+    "TANGO\nTemporary, Annoying, Now, Getting (change), Organised future",
+    "kap. 2.3"
+   ],
+   [
+    "Past simple",
+    "-ed / 2. tvar · didn't + holé sloveso",
+    "ukončený dej s časom, dej za dejom, história",
+    "yesterday, ago, last, in 2020, When?",
+    "STOP\nSequence of actions, Time word, Over (finished), Past history",
+    "kap. 2.5"
+   ],
+   [
+    "Past continuous",
+    "was/were + -ing",
+    "priebeh v minulosti, dva deje naraz, prerušený dej, pozadie príbehu",
+    "while, at 5 yesterday, all evening",
+    "BIPS\nBackground, Interrupted, Parallel, Specific time in progress",
+    "kap. 2.6"
+   ],
+   [
+    "Present perfect",
+    "have/has + 3. tvar",
+    "výsledok teraz, skúsenosť, platí doteraz, neukončené obdobie",
+    "just, already, yet, ever, never, for, since, so far, recently",
+    "SURE\nSince/for (still true), Unfinished time, Result now, Experience",
+    "kap. 2.7"
+   ],
+   [
+    "Present perfect continuous",
+    "have/has been + -ing",
+    "dej trvá doteraz alebo práve skončil a vidno stopy",
+    "How long?, for, since",
+    "HOLD\nHow long?, Ongoing, Looks like (vidno stopy), Doing (činnosť, nie stav)",
+    "kap. 2.8"
+   ],
+   [
+    "Past perfect",
+    "had + 3. tvar",
+    "dej, ktorý sa stal skôr než iný minulý dej",
+    "before, after, by the time, already, never … before",
+    "FIRST GETS HAD\nprvý z dvoch minulých dejov dostane had + 3. tvar",
+    "kap. 2.9"
+   ],
+   [
+    "will",
+    "will + holé sloveso",
+    "náhle rozhodnutie, ponuka, prosba, „raz“, predpoveď",
+    "I think, probably, one day",
+    "SOFT\nSudden decision, Offers/promises/requests, Future facts, Think (prediction)",
+    "kap. 2.10"
+   ],
+   [
+    "going to",
+    "am/is/are going to + holé sloveso",
+    "plán už rozhodnutý, dôkaz, že sa to stane",
+    "Look!, tento víkend (plán)",
+    "PLAN & PROOF\nplán / dôkaz",
+    "kap. 2.10"
+   ],
+   [
+    "Present continuous / simple o budúcnosti",
+    "am flying on Monday · the train leaves at 5",
+    "dohoda (čas, miesto, s kým) / rozvrh, cestovný poriadok",
+    "on Monday, next week, at 5",
+    "DIARY / TIMETABLE\ndá sa zapísať do diára / cestovný poriadok",
+    "kap. 2.10"
+   ]
+  ],
+  "detaily": [
+   [
+    {
+     "h": "Kedy ho použiješ",
+     "t": "Keď niečo platí stále alebo sa opakuje: fakty, zvyky, rozvrhy a informácie o sebe. Pomôcka z poznámok: Simple = FOTKA, zamrznuté, platí stále.",
+     "ex": [
+      "I live in Trenčín. (osobné info)",
+      "I study every day. (zvyk)",
+      "Water boils at 100 degrees. (fakt)",
+      "The train leaves at 5. (rozvrh)"
+     ]
+    },
+    {
+     "h": "Pozor na -s pri he/she/it",
+     "t": "V 3. osobe jednotného čísla sa pridáva -s. V otázke a zápore sa -s presunie na does/doesn't a sloveso ostane holé.",
+     "ex": [
+      "He works. · Does he work? · He doesn't work.",
+      "✗ Does he works? · ✗ He don't work."
+     ]
+    },
+    {
+     "h": "Rozdiel oproti present continuous",
+     "t": "Fakt alebo zvyk → simple. Práve teraz → continuous.",
+     "ex": [
+      "The water boils at 100 °C. (fakt)",
+      "The water is boiling. Can you turn it off? (deje sa teraz)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Kedy ho použiješ",
+     "t": "Dej, ktorý práve beží alebo je len dočasný. Continuous = VIDEO: beží a raz skončí. Skratka TANGO, slovensky DOTAZ.",
+     "ex": [
+      "I am writing now. (teraz)",
+      "This week we are writing a lot of tests. (dočasne)",
+      "He is always making mistakes. (otravný zvyk)",
+      "It's getting cold. (zmena)",
+      "I am flying to Paris on Monday. (dohodnutá budúcnosť)"
+     ]
+    },
+    {
+     "h": "Simple alebo continuous?",
+     "t": "Opýtaj sa: je to fotka (platí stále), alebo video (deje sa teraz alebo dočasne)?",
+     "ex": [
+      "I work in a bank. (stále, simple)",
+      "I am working in a bank this summer. (dočasne, continuous)"
+     ],
+     "m": true
+    },
+    {
+     "h": "Stavové slovesá nemajú -ing",
+     "t": "Slovesá „hlavy, srdca, vrecka a zmyslov“ (know, like, want, have = vlastniť, see…) opisujú stav, nie činnosť.",
+     "ex": [
+      "Do you believe in God? ✓ · ✗ Are you believing in God?",
+      "I think this is your key. (názor) · I'm thinking of selling my car. (premýšľam)",
+      "He is selfish. (je taký vždy) · He's being selfish. (správa sa tak teraz)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Kedy ho použiješ",
+     "t": "Dej je skončený a vieš alebo sa pýtaš, KEDY sa stal. Aj príbeh, kde ide dej za dejom, a história. Past simple = BOD na časovej osi (cvak, hotovo).",
+     "ex": [
+      "I bought a car yesterday.",
+      "When I got home, I had a rest and then I went out. (dej za dejom)",
+      "The Chinese invented printing. (história)"
+     ]
+    },
+    {
+     "h": "Zápor a otázka",
+     "t": "Did/didn't + holé sloveso. Minulý tvar je už v did, preto sloveso ostane v základnom tvare.",
+     "ex": [
+      "Did you see the news last night?",
+      "✗ Did you saw…? · ✗ I didn't went."
+     ]
+    },
+    {
+     "h": "Past simple vs. present perfect",
+     "t": "Ak je vo vete časový údaj z minulosti (yesterday, ago, last, in 2020) alebo otázka When?, vždy past simple. Skratka WHEN KILLS PERFECT.",
+     "ex": [
+      "I bought a Porsche 2 weeks ago. (past simple)",
+      "I have bought a Porsche. (nevieme kedy, present perfect)",
+      "✗ I have bought a car last week."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Kedy ho použiješ",
+     "t": "Dej, ktorý v minulosti práve prebiehal. Past continuous = ČIARA, video z minulosti. Skratka BIPS, slovensky 4P.",
+     "ex": [
+      "What were you doing at 5? (priebeh v určitom čase)",
+      "My mother was cooking and I was reading. (paralelne)",
+      "While I was peeling the potatoes, I cut my finger. (prerušený dej)",
+      "The sun was shining and birds were singing. (pozadie príbehu)"
+     ]
+    },
+    {
+     "h": "while vs. when",
+     "t": "while = dlhý dej (-ing). when = krátky dej (-ed), ktorý ten dlhý preruší.",
+     "ex": [
+      "I was having a shower when the phone rang."
+     ]
+    },
+    {
+     "h": "Tri vety, tri významy",
+     "t": "Malá zmena času úplne zmení príbeh.",
+     "ex": [
+      "When I arrived, she cooked dinner. (prišiel som, potom začala variť)",
+      "When I arrived, she was cooking dinner. (práve varila)",
+      "When I arrived, she had cooked dinner. (už bolo navarené)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Kedy ho použiješ",
+     "t": "Spája minulosť s prítomnosťou. Dôležitý je VÝSLEDOK teraz alebo skúsenosť, nie kedy sa to stalo. Skratka SURE.",
+     "ex": [
+      "Look! Somebody has broken the window. (výsledok)",
+      "I have never been to America. (skúsenosť)",
+      "I have studied at this school for 3 years. (platí doteraz)",
+      "It hasn't rained this week. (obdobie ešte trvá)"
+     ]
+    },
+    {
+     "h": "Signálne slová",
+     "t": "just, already (pred 3. tvarom), yet (na konci, v otázke a zápore), ever, never, for, since, so far, recently. Skratka JAY + EN + FS.",
+     "ex": [
+      "They have just arrived.",
+      "Have you had breakfast yet?",
+      "since 2023 (od kedy) · for 3 years (ako dlho)"
+     ]
+    },
+    {
+     "h": "Rozdiel oproti past simple",
+     "t": "Ak dej alebo stav ešte trvá alebo osoba žije, present perfect. Ak je ukončený, past simple.",
+     "ex": [
+      "Molly has lived in Dublin all her life. (stále tam žije)",
+      "Mr Clark worked in a bank for 15 years. (už nepracuje)",
+      "Where has she gone? (je preč) · When exactly did he go out? (pýtam sa na čas)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Kedy ho použiješ",
+     "t": "Dej začal v minulosti a stále trvá, alebo práve skončil a vidno stopy. Dôraz je na tom, ako dlho. Skratka HOLD.",
+     "ex": [
+      "It has been raining for two hours.",
+      "John looks sunburnt. Have you been sitting in the sun? (vidno stopy)"
+     ]
+    },
+    {
+     "h": "Simple vs. continuous: KOĽKO vs. AKO DLHO",
+     "t": "Simple = koľko je hotové (výsledok). Continuous = ako dlho to trvá (činnosť).",
+     "ex": [
+      "He has read 53 pages so far. (koľko)",
+      "He has been reading for two hours. (ako dlho)",
+      "I have read the book. (dočítaná) · I have been reading the book. (ešte nie)"
+     ]
+    },
+    {
+     "h": "Stavové slovesá len v simple",
+     "t": "",
+     "ex": [
+      "How long have you known her? ✓ · ✗ have you been knowing"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Kedy ho použiješ",
+     "t": "Dva deje v minulosti. Zoraď ich 1. a 2. Ten, ktorý bol PRVÝ, dostane had + 3. tvar. Past perfect = pretáčanie dozadu.",
+     "ex": [
+      "Before I wrote the exam (2.), I had gone over my notes (1.).",
+      "When I came home, my husband had cleaned the house. (upratal skôr)"
+     ]
+    },
+    {
+     "h": "Tvoja chyba z testu",
+     "t": "Had patrí k skoršiemu deju, nie k tomu, ktorý je vo vete s before.",
+     "ex": [
+      "✗ Before I had written the exam, I went over my notes.",
+      "Before I wrote the exam, I had gone over my notes. ✓"
+     ]
+    },
+    {
+     "h": "Zmena významu",
+     "t": "",
+     "ex": [
+      "She gave me a book but I had read it. (čítal som ju už predtým)",
+      "She gave me a book and I read it. (prečítal som ju potom)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Kedy ho použiješ",
+     "t": "Keď sa rozhodneš práve teraz, keď niečo ponúkaš alebo sľubuješ, pri predpovedi (I think, probably) a pri budúcnosti „raz“. Skratka SOFT.",
+     "ex": [
+      "Oh, I will do it. (rozhodol som sa teraz)",
+      "I think they will win. (predpoveď)",
+      "One day I'll be rich. (raz)",
+      "Will you excuse me for a moment? (prosba)"
+     ]
+    },
+    {
+     "h": "Zápor pri think",
+     "t": "Zápor patrí do think, nie do will.",
+     "ex": [
+      "I don't think you will pass. ✓ · ✗ I think you won't pass."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Kedy ho použiješ",
+     "t": "Plán, o ktorom si rozhodol už predtým, alebo dôkaz, že sa niečo stane (vidíš to). Skratka PLAN & PROOF.",
+     "ex": [
+      "I am going to study this weekend. (plán)",
+      "Look! That child is going to fall. (dôkaz)"
+     ]
+    },
+    {
+     "h": "will vs. going to: kedy si sa rozhodol?",
+     "t": "Teraz → will. Predtým → going to. Dohodnuté s niekým → present continuous.",
+     "ex": [
+      "The phone is ringing. – I'll get it. (teraz)",
+      "I'm going to buy a new phone. (už som sa rozhodol)"
+     ],
+     "m": true
+    }
+   ],
+   [
+    {
+     "h": "Present continuous = DIARY",
+     "t": "Dohodnutá vec, ktorú si vieš zapísať do diára (čas, miesto, s kým).",
+     "ex": [
+      "I am flying to Paris on Monday.",
+      "Next week we are writing three tests."
+     ]
+    },
+    {
+     "h": "Present simple = TIMETABLE",
+     "t": "Cestovný poriadok, rozvrh, program kina. Neriadi to tvoje rozhodnutie, ale rozvrh.",
+     "ex": [
+      "The train leaves at 5."
+     ]
+    },
+    {
+     "h": "Časové vety bez will",
+     "t": "Po when, while, after, if, till/until, before, unless, as soon as ide prítomný čas aj o budúcnosti. Skratka WAIT BUS.",
+     "ex": [
+      "I'll wait till the film ends. ✓ · ✗ till the film will end."
+     ]
+    }
+   ]
+  ]
+ },
+ "pasce": [
+  {
+   "pravidlo": "Stavové slovesá nemajú -ing",
+   "priklad": "✓ I know. ✓ How long have you known her? ✗ I am knowing.",
+   "skratka": "HEAD, HEART, POCKET, SENSES",
+   "ref": "2.4"
+  },
+  {
+   "pravidlo": "Po when, if, as soon as, until, before, after nie je will",
+   "priklad": "✓ When I get home, I'll call. ✗ When I will get home…",
+   "skratka": "WAIT BUS",
+   "ref": "2.10"
+  },
+  {
+   "pravidlo": "Konkrétny čas vylučuje present perfect",
+   "priklad": "✓ I bought a car last week. ✗ I have bought a car last week.",
+   "skratka": "WHEN KILLS PERFECT",
+   "ref": "2.7"
+  },
+  {
+   "pravidlo": "Zápor patrí k think, nie k will",
+   "priklad": "✓ I don't think you will pass. ✗ I think you won't pass.",
+   "skratka": null,
+   "ref": "2.10"
+  },
+  {
+   "pravidlo": "Born je vždy past simple",
+   "priklad": "✓ Where were you born? ✗ Where have you been born?",
+   "skratka": null,
+   "ref": "2.5, 16"
+  },
+  {
+   "pravidlo": "Koľko hotového vs. ako dlho",
+   "priklad": "He has read 53 pages. / He has been reading for two hours.",
+   "skratka": "HOW MANY vs HOW LONG",
+   "ref": "2.8"
+  },
+  {
+   "pravidlo": "used to / be used to / get used to",
+   "priklad": "I used to swim (už nie). I am used to drinking coffee. I got used to driving on the left.",
+   "skratka": "UŽ NIE",
+   "ref": "2.11"
+  }
+ ],
+ "obrazky": [
+  "Simple = FOTKA (platí stále), continuous = VIDEO (práve beží, skončí).",
+  "Past simple = BOD, past continuous = ČIARA, past perfect = PRETÁČANIE DOZADU.",
+  "WHILE je dlhšie slovo → dlhý dej (-ing). WHEN je kratšie → krátky dej (-ed)."
+ ],
+ "uroven1": [
+  {
+   "id": "c1-46",
+   "q": "Do you want to know more about the city you ___?",
+   "opts": [
+    "’d explored",
+    "’d been exploring",
+    "’re exploring",
+    "’ll have explored"
+   ],
+   "a": 2,
+   "why": "the city you’re exploring = mesto, ktoré práve (počas pobytu) objavuješ → present continuous, dočasný dej teraz.",
+   "ref": "2.3",
+   "zdroj": "NÚCEM 2026, úloha 39"
+  },
+  {
+   "id": "c1-45",
+   "q": "Set on the Left Bank in Saint-Germain-des-Prés, Le Bon Marché ___ an example of style and sophistication since it opened its doors in 1852.",
+   "opts": [
+    "was",
+    "had been",
+    "has been",
+    "would be"
+   ],
+   "a": 2,
+   "why": "since 1852 = od jedného bodu v minulosti až doteraz → present perfect: has been. was = iba minulosť, had been = pred iným minulým dejom.",
+   "ref": "2.7",
+   "zdroj": "NÚCEM 2026, úloha 31"
+  },
+  {
+   "id": "c1-31",
+   "q": "It ___ the Palme d’Or at the 2006 Cannes Film Festival.",
+   "opts": [
+    "has won",
+    "had won",
+    "won",
+    "would win"
+   ],
+   "a": 2,
+   "why": "at the 2006 Cannes Film Festival = konkrétny čas → past simple. WHEN KILLS PERFECT.",
+   "ref": "2.5, 2.12",
+   "zdroj": "NÚCEM 2024, úloha 39"
+  },
+  {
+   "id": "c1-32",
+   "q": "It was in November last year that a package which had been dispatched by Amazon, where she ___ a regular customer for more than a decade, turned up unexpectedly at her door.",
+   "opts": [
+    "was",
+    "has been",
+    "is",
+    "would be"
+   ],
+   "a": 1,
+   "why": "for more than a decade a zákazníčkou je stále → present perfect. be je stavové sloveso, preto nie continuous. SURE: Since/for.",
+   "ref": "2.7, 2.4",
+   "zdroj": "NÚCEM 2022, úloha 23"
+  },
+  {
+   "id": "c1-33",
+   "q": "But it’s the statue of Walsh and Sitting Bull near the visitors’ centre that impresses visitors: two men on horseback, talking as if they ___ in the woods.",
+   "opts": [
+    "had just met",
+    "just had met",
+    "has just met",
+    "just has met"
+   ],
+   "a": 0,
+   "why": "Stretnutie bolo skôr než rozhovor → had + 3. tvar. just stojí pred 3. tvarom: had just met.",
+   "ref": "2.9, 2.7",
+   "zdroj": "NÚCEM 2019, úloha 40"
+  },
+  {
+   "id": "c1-34",
+   "q": "Just to the north, on the Canadian side, the Milk River ___ a small valley into sandstone cliffs.",
+   "opts": [
+    "digs",
+    "dug",
+    "has dug",
+    "is dug"
+   ],
+   "a": 2,
+   "why": "Údolie tu je, výsledok vidno teraz, nevieme kedy vzniklo → present perfect. SURE: Result now.",
+   "ref": "2.7",
+   "zdroj": "NÚCEM 2019, úloha 25"
+  },
+  {
+   "id": "c1-35",
+   "q": "Soon they ___ a couple of hundred orders a month.",
+   "opts": [
+    "had received",
+    "have received",
+    "were receiving",
+    "have been receiving"
+   ],
+   "a": 2,
+   "why": "Príbeh v minulosti, objednávky prichádzali stále (priebeh) → past continuous.",
+   "ref": "2.6",
+   "zdroj": "NÚCEM 2017, úloha 34"
+  },
+  {
+   "id": "c1-36",
+   "q": "Donna ___ back to work full time, so Kay offered to do the cooking.",
+   "opts": [
+    "has gone",
+    "had gone",
+    "would have gone",
+    "would go"
+   ],
+   "a": 1,
+   "why": "Najprv sa Donna vrátila do práce, potom Kay ponúkla varenie. Prvý dej dostane had. FIRST GETS HAD.",
+   "ref": "2.9",
+   "zdroj": "NÚCEM 2017, úloha 24"
+  },
+  {
+   "id": "c1-37",
+   "q": "The world of knitting has changed dramatically since the association ___.",
+   "opts": [
+    "has begun",
+    "began",
+    "had begun",
+    "was beginning"
+   ],
+   "a": 1,
+   "why": "Za since je začiatok, jeden bod v minulosti (združenie vzniklo) → past simple. Hlavná veta has changed je present perfect. SINCE = Start point.",
+   "ref": "2.7, 2.12",
+   "zdroj": "NÚCEM 2014, úloha 32"
+  },
+  {
+   "id": "c1-38",
+   "q": "In today’s globalised society, it is incredibly difficult to be sure you are getting a genuine article, rather than one made with wool without the characteristics that ___ Icelandic wool so special for hundreds of years.",
+   "opts": [
+    "made",
+    "are making",
+    "have made",
+    "were making"
+   ],
+   "a": 2,
+   "why": "for hundreds of years a platí to stále → present perfect. SURE: Since/for (still true).",
+   "ref": "2.7",
+   "zdroj": "NÚCEM 2014, úloha 28"
+  },
+  {
+   "id": "c1-39",
+   "q": "Combined, they ___ warm clothing for farmers, seamen, adults, children and babies for centuries.",
+   "opts": [
+    "provide",
+    "have provided",
+    "provided",
+    "had provided"
+   ],
+   "a": 1,
+   "why": "for centuries a robia to doteraz → present perfect. SURE: Since/for.",
+   "ref": "2.7",
+   "zdroj": "NÚCEM 2014, úloha 24"
+  },
+  {
+   "id": "c1-40",
+   "q": "With her shock of blue hair and independent attitude, Coraline is the latest member of an exclusive club of young fantasy heroines who not only explore alternate universes populated by bizarre beings but also ___ the leap from printed page to silver screen.",
+   "opts": [
+    "will make",
+    "made",
+    "had made",
+    "have made"
+   ],
+   "a": 3,
+   "why": "Výsledok platí teraz (z knihy sa stal film), čas nie je uvedený → present perfect. Aj explore je v prítomnom čase.",
+   "ref": "2.7",
+   "zdroj": "NÚCEM 2012, úloha 23"
+  },
+  {
+   "id": "c1-41",
+   "q": "Some people think we are crazy but we ___ a great start to the year.’",
+   "opts": [
+    "already have made",
+    "have already made",
+    "had already made",
+    "had made already"
+   ],
+   "a": 1,
+   "why": "Výsledok teraz → present perfect. already stojí pred 3. tvarom: have already made. JAY: Just, Already.",
+   "ref": "2.7",
+   "zdroj": "NÚCEM 2011, úloha 32"
+  },
+  {
+   "q": "How long ___ her?",
+   "opts": [
+    "do you know",
+    "are you knowing",
+    "have you known",
+    "have you been knowing"
+   ],
+   "a": 2,
+   "why": "know je stavové sloveso → len simple, aj pri How long. HEAD.",
+   "ref": "2.4, 2.8",
+   "id": "c1-42"
+  },
+  {
+   "q": "I ___ the manager tomorrow at 10. It's in my diary.",
+   "opts": [
+    "see",
+    "am seeing",
+    "have seen",
+    "was seeing"
+   ],
+   "a": 1,
+   "why": "Dohodnuté stretnutie → present continuous. DIARY. see = stretnúť sa, preto môže mať -ing.",
+   "ref": "2.4, 2.10",
+   "id": "c1-43"
+  },
+  {
+   "q": "Look at those black clouds! It ___ rain.",
+   "opts": [
+    "will",
+    "is going to",
+    "rains",
+    "is raining"
+   ],
+   "a": 1,
+   "why": "Vidím dôkaz, že sa to stane → going to. PLAN & PROOF.",
+   "ref": "2.10",
+   "id": "c1-44"
+  }
+ ],
+ "uroven2": [
+  {
+   "id": "c2-31",
+   "q": "When some Germans were discussing why they even needed a federal president, one journalist answered spontaneously: ‘Because we ___ have a queen.’",
+   "a": [
+    "don't"
+   ],
+   "why": "Fakt o krajine teraz → present simple. Zápor: don't + holé sloveso. have = vlastniť (stavové).",
+   "ref": "2.2, 2.4",
+   "zdroj": "NÚCEM 2025, úloha 51"
+  },
+  {
+   "id": "c2-32",
+   "q": "What calm she showed, in large part because of her experience, which promised stability in unstable times, but she knew that she had ___ always done everything right during her long reign.",
+   "a": [
+    "not"
+   ],
+   "why": "Skorší dej pred knew → past perfect. Zápor: had not + 3. tvar.",
+   "ref": "2.9",
+   "zdroj": "NÚCEM 2025, úloha 55"
+  },
+  {
+   "id": "c2-33",
+   "q": "‘I was 27 and I wanted it so badly but I’d have been a deluded fool to think it ___ working out.",
+   "a": [
+    "was"
+   ],
+   "why": "working je -ing tvar, potrebuje be. Dej v priebehu v minulosti → was + -ing.",
+   "ref": "2.6",
+   "zdroj": "NÚCEM 2022, úloha 51"
+  },
+  {
+   "id": "c2-34",
+   "q": "It had ___ derelict for decades and Joe and Alana Mazza had always thought it would make a wonderful hotel.",
+   "a": [
+    "been",
+    "lain"
+   ],
+   "why": "had + 3. tvar: be → been. Dom bol prázdny dávno pred kúpou → past perfect.",
+   "ref": "2.9",
+   "zdroj": "NÚCEM 2019, úloha 51"
+  },
+  {
+   "id": "c2-35",
+   "q": "Financially, they ___ going against all their instincts.",
+   "a": [
+    "were"
+   ],
+   "why": "going je -ing tvar. Príbeh v minulosti → were + -ing (past continuous).",
+   "ref": "2.6",
+   "zdroj": "NÚCEM 2019, úloha 58"
+  },
+  {
+   "id": "c2-36",
+   "q": "In a similar way, Ian ___ heard clients ask why they aren’t losing weight when all the meals they eat are wholesome, home-cooked and healthy, when in fact it is because they are simply eating too much.",
+   "a": [
+    "has"
+   ],
+   "why": "heard je 3. tvar → have/has + 3. tvar. Skúsenosť bez času → present perfect, Ian = he → has.",
+   "ref": "2.7",
+   "zdroj": "NÚCEM 2018, úloha 52"
+  },
+  {
+   "id": "c2-37",
+   "q": "Currently, the BMW Museum in Munich ___ holding an exhibition about the little square car that began life in the workshops of the British Motor Corporation in 1959.",
+   "a": [
+    "is"
+   ],
+   "why": "Currently = teraz, dočasne → present continuous: is + -ing. TANGO.",
+   "ref": "2.3",
+   "zdroj": "NÚCEM 2017, úloha 53"
+  },
+  {
+   "id": "c2-38",
+   "q": "Designed originally as an economy car – the Suez Crisis of 1956 ___ caused a fuel shortage – the Mini soon became popular with the young and trendy in Britain.",
+   "a": [
+    "had"
+   ],
+   "why": "Kríza spôsobila nedostatok skôr, než sa Mini stalo populárnym → had + 3. tvar. FIRST GETS HAD.",
+   "ref": "2.9",
+   "zdroj": "NÚCEM 2017, úloha 56"
+  },
+  {
+   "id": "c2-39",
+   "q": "I noticed that her eyes ___ been dancing as she looked out at the scenery.",
+   "a": [
+    "had"
+   ],
+   "why": "been + -ing pred iným minulým dejom (noticed) → had been + -ing (past perfect continuous).",
+   "ref": "2.9",
+   "zdroj": "NÚCEM 2016, úloha 51"
+  },
+  {
+   "id": "c2-40",
+   "q": "Emily was our daughter-in-law’s child from her first marriage, and I’d fallen in love with the little girl the moment I set eyes on her. ___ that day, she had always called us Jim and Alice.",
+   "a": [
+    "since",
+    "from",
+    "after"
+   ],
+   "why": "Od toho dňa (začiatok, bod) → since. SINCE = Start point.",
+   "ref": "2.7, 2.12",
+   "zdroj": "NÚCEM 2016, úloha 58"
+  },
+  {
+   "id": "c2-41",
+   "q": "With a rough and rebellious appearance, but a heart of gold, Berlin ___ become home to cultural workers from all over the world.",
+   "a": [
+    "has"
+   ],
+   "why": "become je tu 3. tvar (come – came – come, become – became – become) → has + 3. tvar, výsledok teraz.",
+   "ref": "2.7, 2.12",
+   "zdroj": "NÚCEM 2014, úloha 51"
+  },
+  {
+   "id": "c2-42",
+   "q": "With its museums and galleries, architecture, cool bars and hot restaurants, Copenhagen ___ been slowly working its way up the hit parade of city breaks.",
+   "a": [
+    "has"
+   ],
+   "why": "been + -ing a dej trvá doteraz → has been + -ing. HOLD.",
+   "ref": "2.8",
+   "zdroj": "NÚCEM 2013, úloha 51"
+  },
+  {
+   "q": "Have you had breakfast ___?",
+   "a": [
+    "yet"
+   ],
+   "why": "yet v otázke a zápore, na konci vety.",
+   "ref": "2.7",
+   "id": "c2-43"
+  },
+  {
+   "q": "I bought this car three years ___.",
+   "a": [
+    "ago"
+   ],
+   "why": "Časový údaj pre past simple: three years ago.",
+   "ref": "2.5",
+   "id": "c2-44"
+  },
+  {
+   "q": "I'll wait ___ the film ends.",
+   "a": [
+    "till",
+    "until"
+   ],
+   "why": "Časová veta: till/until + prítomný čas, nie will. WAIT BUS.",
+   "ref": "2.10",
+   "id": "c2-45"
+  }
+ ],
+ "uroven3": [
+  {
+   "id": "c3-a",
+   "typ": "abcd",
+   "nazov": "Text A · výber zo 4 možností",
+   "pokyn": "Úryvky z maturitných testov. Pre každú medzeru (1–11) vyber jednu správnu možnosť A, B, C alebo D.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2013",
+     "nazov": "NÚCEM 2013 · Moving is a Process of Loss and Gain",
+     "text": "Now they live in a lovely detached house in a clean, beautiful city with a lot of wonderful festivals going on around them. However, Sasha {1} it very difficult to settle there. There are times she feels lost without her family and friends. Greg’s family live a 14-hour drive away, so it’s not like they are just around the corner to help. Simply having someone to babysit would make a huge difference. After arriving in Australia, Sasha encountered many other problems. For one thing, the job skills she {2} up at an investment bank didn’t apply in Australia. From the start childcare {3} another issue. When Toby went to daycare in England there was one teacher for every five pupils, but over there the ratio is one to 15. Sasha felt Toby wasn’t being looked after properly, so she had to take him out. In addition, Australian children start school later than Brits, so, as a result Poppy has to repeat her first year. They {4} some great weekends, on the beach or at theme parks, but Sasha finds herself missing little things, like quality sausages and bacon. Once, she spent hours searching for cranberry jam."
+    },
+    {
+     "zdroj": "NÚCEM 2015",
+     "nazov": "NÚCEM 2015 · Stonehenge’s Origins",
+     "text": "Now researchers {5} that in fact the Stonehenge bluestone actually came from Carn Goedog – almost a mile away. Using geochemical techniques, experts from National Museum of Wales have compared samples of rock from Stonehenge with data from the Preseli site and have concluded the bluestones in fact came from Carn Goedog. Richard Bevins, one of those involved in the study, pointed out that they were not going to be terribly popular with some fellow experts. “We don’t expect to get recognition from the archaeologists who {6} at the wrong place over all these years. If the research was conducted earlier, nobody would waste their time. We hope that our recent scientific findings {7} influence the continually debated question of Stonehenge’s origin,” he said."
+    },
+    {
+     "zdroj": "NÚCEM 2025",
+     "nazov": "NÚCEM 2025 · My Job Was Dangerous but I Loved It",
+     "text": "The following day, she knew she {8} a life that day. A good negotiator can quieten their internal dialogue and judgements about a person. You can’t prepare for every outcome, so you have to be flexible. There {9} times she’s felt in danger, but her job has also shown the best of humankind – she’s seen bystanders talk strangers down from bridges, hold drips for ambulance crews and even help arrest a man."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "My grandad {10} in Trenčín all his life. When I was little, he {11} me stories every evening, but now his eyes are bad and he only listens to the radio."
+    }
+   ],
+   "text": "Now they live in a lovely detached house in a clean, beautiful city with a lot of wonderful festivals going on around them. However, Sasha {1} it very difficult to settle there. There are times she feels lost without her family and friends. Greg’s family live a 14-hour drive away, so it’s not like they are just around the corner to help. Simply having someone to babysit would make a huge difference. After arriving in Australia, Sasha encountered many other problems. For one thing, the job skills she {2} up at an investment bank didn’t apply in Australia. From the start childcare {3} another issue. When Toby went to daycare in England there was one teacher for every five pupils, but over there the ratio is one to 15. Sasha felt Toby wasn’t being looked after properly, so she had to take him out. In addition, Australian children start school later than Brits, so, as a result Poppy has to repeat her first year. They {4} some great weekends, on the beach or at theme parks, but Sasha finds herself missing little things, like quality sausages and bacon. Once, she spent hours searching for cranberry jam. Now researchers {5} that in fact the Stonehenge bluestone actually came from Carn Goedog – almost a mile away. Using geochemical techniques, experts from National Museum of Wales have compared samples of rock from Stonehenge with data from the Preseli site and have concluded the bluestones in fact came from Carn Goedog. Richard Bevins, one of those involved in the study, pointed out that they were not going to be terribly popular with some fellow experts. “We don’t expect to get recognition from the archaeologists who {6} at the wrong place over all these years. If the research was conducted earlier, nobody would waste their time. We hope that our recent scientific findings {7} influence the continually debated question of Stonehenge’s origin,” he said. The following day, she knew she {8} a life that day. A good negotiator can quieten their internal dialogue and judgements about a person. You can’t prepare for every outcome, so you have to be flexible. There {9} times she’s felt in danger, but her job has also shown the best of humankind – she’s seen bystanders talk strangers down from bridges, hold drips for ambulance crews and even help arrest a man. My grandad {10} in Trenčín all his life. When I was little, he {11} me stories every evening, but now his eyes are bad and he only listens to the radio.",
+   "items": [
+    {
+     "n": 1,
+     "opts": [
+      "is still finding",
+      "was still finding",
+      "had still found",
+      "will still find"
+     ],
+     "a": 0,
+     "why": "Príbeh je v prítomnosti (Now they live…), ťažkosti trvajú, ale sú dočasné → present continuous. TANGO: Temporary.",
+     "ref": "2.3",
+     "zdroj": "NÚCEM 2013, úloha 25"
+    },
+    {
+     "n": 2,
+     "opts": [
+      "has built",
+      "built",
+      "was built",
+      "had built"
+     ],
+     "a": 3,
+     "why": "Zručnosti získala skôr (v banke v Anglicku), než zistila, že v Austrálii neplatia → had + 3. tvar. FIRST GETS HAD.",
+     "ref": "2.9",
+     "zdroj": "NÚCEM 2013, úloha 30"
+    },
+    {
+     "n": 3,
+     "opts": [
+      "has been",
+      "will be",
+      "would be",
+      "can be"
+     ],
+     "a": 0,
+     "why": "From the start = od začiatku a stále to platí → present perfect. SURE: Since/for.",
+     "ref": "2.7",
+     "zdroj": "NÚCEM 2013, úloha 31"
+    },
+    {
+     "n": 4,
+     "opts": [
+      "have",
+      "had",
+      "had had",
+      "have had"
+     ],
+     "a": 3,
+     "why": "Zážitky od presťahovania doteraz, bez konkrétneho času → present perfect. Text je v prítomnosti (finds), preto nie had had.",
+     "ref": "2.7",
+     "zdroj": "NÚCEM 2013, úloha 36"
+    },
+    {
+     "n": 5,
+     "opts": [
+      "claimed",
+      "should claim",
+      "will claim",
+      "are claiming"
+     ],
+     "a": 3,
+     "why": "Now = teraz, nové tvrdenie → present continuous. TANGO: Now.",
+     "ref": "2.3",
+     "zdroj": "NÚCEM 2015, úloha 30"
+    },
+    {
+     "n": 6,
+     "opts": [
+      "had excavated",
+      "excavated",
+      "were excavating",
+      "have been excavating"
+     ],
+     "a": 3,
+     "why": "over all these years = celé roky až doteraz, činnosť → present perfect continuous. HOLD: How long?, Ongoing.",
+     "ref": "2.8",
+     "zdroj": "NÚCEM 2015, úloha 34"
+    },
+    {
+     "n": 7,
+     "opts": [
+      "would",
+      "should",
+      "will",
+      "is going to"
+     ],
+     "a": 2,
+     "why": "Po hope ide budúcnosť → will + holé sloveso. is going to nesedí, findings je množné číslo (are going to).",
+     "ref": "2.10",
+     "zdroj": "NÚCEM 2015, úloha 36"
+    },
+    {
+     "n": 8,
+     "opts": [
+      "has saved",
+      "had saved",
+      "was saving",
+      "would save"
+     ],
+     "a": 1,
+     "why": "Život zachránila skôr, než to na druhý deň vedela (knew) → had + 3. tvar. FIRST GETS HAD.",
+     "ref": "2.9",
+     "zdroj": "NÚCEM 2025, úloha 34"
+    },
+    {
+     "n": 9,
+     "opts": [
+      "were",
+      "have been",
+      "had been",
+      "would be"
+     ],
+     "a": 1,
+     "why": "Za celú kariéru až doteraz, bez času; vedľa je she's felt a has shown → present perfect.",
+     "ref": "2.7",
+     "zdroj": "NÚCEM 2025, úloha 36"
+    },
+    {
+     "opts": [
+      "lives",
+      "lived",
+      "has lived",
+      "is living"
+     ],
+     "a": 2,
+     "why": "all his life a stále tam žije → present perfect (Molly has lived in Dublin all her life).",
+     "ref": "2.7",
+     "n": 10
+    },
+    {
+     "opts": [
+      "has told",
+      "used to tell",
+      "is used to telling",
+      "tells"
+     ],
+     "a": 1,
+     "why": "Kedysi áno, dnes už nie → used to + holé sloveso. UŽ NIE.",
+     "ref": "2.11",
+     "n": 11
+    }
+   ]
+  },
+  {
+   "id": "c3-b",
+   "typ": "slovo",
+   "nazov": "Text B · správny tvar slovesa",
+   "pokyn": "Úryvky z maturitných testov 2009–2011. Do každej medzery (1–11) napíš správny tvar slovesa v zátvorke. Pravopisná chyba sa ráta ako chyba.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2010",
+     "nazov": "NÚCEM 2010 · Fined for Not Speaking English",
+     "text": "But when the trainee officer fined her 204 dollars for being a non-English speaking driver – a penalty later approved by the officer’s field-training instructor and sergeant – Mondragon {1} (fight) back. She formally opposed the charge and it was thrown out by the court. Since then it has been revealed that at least 39 drivers in the last three years have been fined for not speaking English. Police officials in the Texas city of 1.3 million people believe the error originates in a menu on the computers used in patrol cars. Federal law requires that certain commercial lorry drivers speak English, but no such requirement {2} (apply) to private motorists. The Dallas police chief apologized at a press conference last week. ‘This is something I wish had not happened. It is an embarrassment.’ He promised to investigate the incidents, cancel pending charges and refund those who {3} (pay, already) the fine. The United States has no official language, but since these problems arose a movement {4} (begin) among conservatives to confirm English in US law as the official tongue."
+    },
+    {
+     "zdroj": "NÚCEM 2011",
+     "nazov": "NÚCEM 2011 · St. Patrick’s Day",
+     "text": "More than one-half of the soldiers who {5} (fight) in the Revolutionary War had Irish ancestors. Today, it is said, Irish descendants in the United States put on a noisier and bigger St. Patrick’s Day celebration than the people in Ireland. Every year on March 17th or the preceding Saturday, cities with a large population of Irish Americans have parades organised in an attractive way. Green is one of the national colours of Ireland and also one of the signs of spring. Green stripes are painted on the streets where the parade will travel. People {6} (wear) green shirts, ties, hair ribbons and hats since the first ceremony was organised. Many American bars {7} (serve, even) green beer on that day!"
+    },
+    {
+     "zdroj": "NÚCEM 2009",
+     "nazov": "NÚCEM 2009 · A Celebrity Chef",
+     "text": "‘Spending your life in a kitchen limits your life. All your energy {8} (go) into your food and you live in that small room with four walls covered in white tiles and a stove in the middle. When I stepped out of the kitchen at 38, I wasn’t really 38, inside I still {9} (feel) 16."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "Last summer my sister {10} (visit) Sicily for the first time. She {11} (never, fly) before, so she was very nervous at the airport."
+    }
+   ],
+   "text": "But when the trainee officer fined her 204 dollars for being a non-English speaking driver – a penalty later approved by the officer’s field-training instructor and sergeant – Mondragon {1} (fight) back. She formally opposed the charge and it was thrown out by the court. Since then it has been revealed that at least 39 drivers in the last three years have been fined for not speaking English. Police officials in the Texas city of 1.3 million people believe the error originates in a menu on the computers used in patrol cars. Federal law requires that certain commercial lorry drivers speak English, but no such requirement {2} (apply) to private motorists. The Dallas police chief apologized at a press conference last week. ‘This is something I wish had not happened. It is an embarrassment.’ He promised to investigate the incidents, cancel pending charges and refund those who {3} (pay, already) the fine. The United States has no official language, but since these problems arose a movement {4} (begin) among conservatives to confirm English in US law as the official tongue. More than one-half of the soldiers who {5} (fight) in the Revolutionary War had Irish ancestors. Today, it is said, Irish descendants in the United States put on a noisier and bigger St. Patrick’s Day celebration than the people in Ireland. Every year on March 17th or the preceding Saturday, cities with a large population of Irish Americans have parades organised in an attractive way. Green is one of the national colours of Ireland and also one of the signs of spring. Green stripes are painted on the streets where the parade will travel. People {6} (wear) green shirts, ties, hair ribbons and hats since the first ceremony was organised. Many American bars {7} (serve, even) green beer on that day! ‘Spending your life in a kitchen limits your life. All your energy {8} (go) into your food and you live in that small room with four walls covered in white tiles and a stove in the middle. When I stepped out of the kitchen at 38, I wasn’t really 38, inside I still {9} (feel) 16. Last summer my sister {10} (visit) Sicily for the first time. She {11} (never, fly) before, so she was very nervous at the airport.",
+   "items": [
+    {
+     "n": 1,
+     "a": [
+      "fought"
+     ],
+     "why": "Príbeh v minulosti, dej za dejom → past simple: fight → fought.",
+     "ref": "2.5",
+     "zdroj": "NÚCEM 2010, úloha 53"
+    },
+    {
+     "n": 2,
+     "a": [
+      "applies",
+      "is applied"
+     ],
+     "why": "Pravidlo platí vždy (fakt), requirement = it → present simple: applies. FAST: Facts.",
+     "ref": "2.2",
+     "zdroj": "NÚCEM 2010, úloha 57"
+    },
+    {
+     "n": 3,
+     "a": [
+      "had already paid"
+     ],
+     "why": "Pokutu zaplatili skôr, než šéf polície sľúbil vrátenie → had + already + 3. tvar.",
+     "ref": "2.9, 2.7",
+     "zdroj": "NÚCEM 2010, úloha 59"
+    },
+    {
+     "n": 4,
+     "a": [
+      "has begun"
+     ],
+     "why": "since + bod v minulosti (arose) a hnutie trvá doteraz → present perfect: has begun (begin – began – begun).",
+     "ref": "2.7",
+     "zdroj": "NÚCEM 2010, úloha 60"
+    },
+    {
+     "n": 5,
+     "a": [
+      "fought"
+     ],
+     "why": "História, ukončené → past simple. STOP: Past history.",
+     "ref": "2.5",
+     "zdroj": "NÚCEM 2011, úloha 51"
+    },
+    {
+     "n": 6,
+     "a": [
+      "have worn",
+      "have been wearing"
+     ],
+     "why": "since + začiatok a trvá to doteraz → present perfect (aj continuous).",
+     "ref": "2.7, 2.8",
+     "zdroj": "NÚCEM 2011, úloha 55"
+    },
+    {
+     "n": 7,
+     "a": [
+      "even serve"
+     ],
+     "why": "Opakuje sa to každý rok → present simple. even stojí pred hlavným slovesom ako príslovky frekvencie.",
+     "ref": "2.2, 10.2",
+     "zdroj": "NÚCEM 2011, úloha 56"
+    },
+    {
+     "n": 8,
+     "a": [
+      "goes"
+     ],
+     "why": "Všeobecne, tak to v kuchyni vždy je → present simple, energy = it → goes.",
+     "ref": "2.2",
+     "zdroj": "NÚCEM 2009, úloha 57"
+    },
+    {
+     "n": 9,
+     "a": [
+      "felt"
+     ],
+     "why": "Minulosť (when I stepped out… at 38). feel tu znamená stav → past simple: felt.",
+     "ref": "2.5, 2.4",
+     "zdroj": "NÚCEM 2009, úloha 58"
+    },
+    {
+     "a": [
+      "visited"
+     ],
+     "why": "Last summer = konkrétny čas → past simple.",
+     "ref": "2.5",
+     "n": 10
+    },
+    {
+     "a": [
+      "had never flown"
+     ],
+     "why": "never … before v minulom príbehu → had + never + 3. tvar (fly – flew – flown).",
+     "ref": "2.9",
+     "n": 11
+    }
+   ]
+  }
+ ],
+ "karticky": [
+  {
+   "id": "k01",
+   "f": "FAST",
+   "b": "Present simple: Facts, Always (habits), Schedules, Tell about yourself.",
+   "ref": "2.12"
+  },
+  {
+   "id": "k02",
+   "f": "TANGO",
+   "b": "Present continuous: Temporary, Annoying (always + -ing), Now, Getting (change), Organised future.",
+   "ref": "2.12"
+  },
+  {
+   "id": "k03",
+   "f": "STOP",
+   "b": "Past simple: Sequence of actions, Time word, Over (finished), Past history.",
+   "ref": "2.12"
+  },
+  {
+   "id": "k04",
+   "f": "BIPS",
+   "b": "Past continuous: Background, Interrupted, Parallel, Specific time in progress.",
+   "ref": "2.12"
+  },
+  {
+   "id": "k05",
+   "f": "SURE",
+   "b": "Present perfect: Since/for (still true), Unfinished time (today, this week), Result now, Experience (ever/never).",
+   "ref": "2.12"
+  },
+  {
+   "id": "k06",
+   "f": "JAY + EN + FS",
+   "b": "Signály present perfect: Just, Already, Yet + Ever, Never + For, Since (+ so far, recently).",
+   "ref": "2.12"
+  },
+  {
+   "id": "k07",
+   "f": "HOLD",
+   "b": "Present perfect continuous: How long?, Ongoing, Looks like (vidno stopy), Doing (činnosť, nie stav).",
+   "ref": "2.12"
+  },
+  {
+   "id": "k08",
+   "f": "FIRST GETS HAD",
+   "b": "Z dvoch minulých dejov dostane prvý had + 3. tvar. Before I wrote the exam, I had gone over my notes.",
+   "ref": "2.12"
+  },
+  {
+   "id": "k09",
+   "f": "WHEN KILLS PERFECT",
+   "b": "when?, yesterday, ago, last, in 2020 → vždy past simple.",
+   "ref": "2.12"
+  },
+  {
+   "id": "k10",
+   "f": "FOR vs SINCE",
+   "b": "FOR = Full period (for two weeks). SINCE = Start point (since Monday).",
+   "ref": "2.12"
+  },
+  {
+   "id": "k11",
+   "f": "HOW MANY vs HOW LONG",
+   "b": "Koľko hotového → present perfect simple. Ako dlho → present perfect continuous.",
+   "ref": "2.12"
+  },
+  {
+   "id": "k12",
+   "f": "SOFT",
+   "b": "will: Sudden decision, Offers/promises/requests, Future facts (one day), Think (prediction).",
+   "ref": "2.12"
+  },
+  {
+   "id": "k13",
+   "f": "PLAN & PROOF",
+   "b": "going to: plán už rozhodnutý / dôkaz, že sa to stane (Look!).",
+   "ref": "2.12"
+  },
+  {
+   "id": "k14",
+   "f": "DIARY a TIMETABLE",
+   "b": "Present continuous = dohoda, dá sa zapísať do diára. Present simple = cestovný poriadok, rozvrh.",
+   "ref": "2.12"
+  },
+  {
+   "id": "k15",
+   "f": "WAIT BUS",
+   "b": "When/While, After, If, Till/until, Before, Unless, (as) Soon as + prítomný čas, nie will.",
+   "ref": "2.12"
+  },
+  {
+   "id": "k16",
+   "f": "HEAD, HEART, POCKET, SENSES",
+   "b": "Stavové slovesá bez -ing: know, believe / like, want / have, own, belong / see, taste, seem.",
+   "ref": "2.12"
+  },
+  {
+   "id": "k17",
+   "f": "Kedy si sa rozhodol?",
+   "b": "Teraz → will. Predtým → going to. Dohodnuté s niekým → present continuous.",
+   "ref": "2.12"
+  },
+  {
+   "id": "k18",
+   "f": "used to · be used to · get used to",
+   "b": "used to + holé = kedysi (už nie). be used to + -ing = som zvyknutý. get used to + -ing = zvyknúť si.",
+   "ref": "2.11"
+  },
+  {
+   "id": "k19",
+   "f": "When I arrived, she was cooking / had cooked dinner.",
+   "b": "was cooking = práve varila. had cooked = večera už bola hotová. cooked = najprv som prišiel, potom varila.",
+   "ref": "2.6"
+  },
+  {
+   "id": "k20",
+   "f": "Fotka alebo video?",
+   "b": "Simple = FOTKA, platí stále. Continuous = VIDEO, práve beží a skončí.",
+   "ref": "2.12"
+  }
+ ],
+ "stare_chyby": [
+  {
+   "id": "s01",
+   "zle": "Before I had written the exam, I went over my notes.",
+   "dobre": "Before I wrote the exam, I had gone over my notes.",
+   "why": "had patrí k skoršiemu deju.",
+   "ref": "16"
+  },
+  {
+   "id": "s02",
+   "zle": "The Chinese have invented printing.",
+   "dobre": "The Chinese invented printing.",
+   "why": "história = past simple.",
+   "ref": "16"
+  },
+  {
+   "id": "s03",
+   "zle": "Where have you been born?",
+   "dobre": "Where were you born?",
+   "why": "born je vždy past simple passive.",
+   "ref": "16"
+  },
+  {
+   "id": "s04",
+   "zle": "I have bought a car last week.",
+   "dobre": "I bought a car last week.",
+   "why": "konkrétny čas = past simple.",
+   "ref": "16"
+  },
+  {
+   "id": "s05",
+   "zle": "When I will get home, I'll call.",
+   "dobre": "When I get home, I'll call.",
+   "why": "časová veta bez will.",
+   "ref": "16"
+  },
+  {
+   "id": "s06",
+   "zle": "Are you believing in God?",
+   "dobre": "Do you believe in God?",
+   "why": "stavové sloveso bez -ing.",
+   "ref": "16"
+  },
+  {
+   "id": "s07",
+   "zle": "I'm used to drink coffee.",
+   "dobre": "I'm used to drinking coffee.",
+   "why": "be used to + -ing.",
+   "ref": "16"
+  }
+ ],
+ "podkapitoly": {
+  "1.2": "Časy – kľúč k výberu (Debilníček)",
+  "2.2": "Present simple",
+  "2.3": "Present continuous",
+  "2.4": "Stavové slovesá",
+  "2.5": "Past simple",
+  "2.6": "Past continuous",
+  "2.7": "Present perfect",
+  "2.8": "Present perfect continuous",
+  "2.9": "Past perfect",
+  "2.10": "Budúcnosť",
+  "2.11": "used to / be used to / get used to",
+  "2.12": "Pomôcky na zapamätanie",
+  "16": "Časté chyby"
+ },
+ "pomocky_nove": [],
+ "prefix": "c",
+ "realne": {
+  "urovne": {
+   "u1": [
+    13,
+    16
+   ],
+   "u2": [
+    12,
+    15
+   ],
+   "u3a": [
+    9,
+    11
+   ],
+   "u3b": [
+    9,
+    11
+   ]
+  },
+  "spolu": [
+   43,
+   53
+  ]
+ }
+}

@@ -1,0 +1,776 @@
+{
+ "id": "nepriama",
+ "prefix": "r",
+ "nazov": "Nepriama reč (Reported speech)",
+ "kap": 7,
+ "zdroj": "Poznámky, kap. 7",
+ "podkapitoly": {
+  "7": "Nepriama reč",
+  "3.5": "Nepriame otázky",
+  "1.5": "tell / say (Debilníček)"
+ },
+ "teoria": {
+  "nadpis": "Nepriama reč na jednu obrazovku",
+  "uvod": "Keď je uvádzacie sloveso v minulosti (said, told, asked), čas sa posúva o jeden dozadu. Klikni na riadok a zobrazí sa vysvetlenie s príkladmi.",
+  "stlpce": [
+   "Priama reč",
+   "Nepriama reč",
+   "Príklad",
+   "Kde"
+  ],
+  "akcent": 1,
+  "riadky": [
+   [
+    "present simple „I am ill.“",
+    "past simple",
+    "He said (that) he was ill.",
+    "kap. 7"
+   ],
+   [
+    "present continuous „I'm working.“",
+    "past continuous",
+    "He said he was working.",
+    "kap. 7"
+   ],
+   [
+    "past simple / present perfect „I wrote / have written it.“",
+    "past perfect",
+    "He said he had written it.",
+    "kap. 7"
+   ],
+   [
+    "will „I will get home early.“",
+    "would",
+    "I promised that I would get home early.",
+    "kap. 7"
+   ],
+   [
+    "can / may",
+    "could / might",
+    "She said she could swim.",
+    "kap. 7"
+   ],
+   [
+    "tell / say",
+    "tell somebody · say (something)",
+    "Tom told Anne that he was ill. Tom said that he was ill.",
+    "kap. 7, 1.5"
+   ],
+   [
+    "otázky",
+    "if / opytovacie slovo, bez do, oznamovací slovosled",
+    "He asked me if we had written the test. She asked me where I lived.",
+    "kap. 7, 3.5"
+   ],
+   [
+    "uvádzacie sloveso v prítomnom čase",
+    "čas sa neposúva",
+    "Peter has asked me when the next train leaves.",
+    "kap. 7"
+   ]
+  ],
+  "detaily": [
+   [
+    {
+     "h": "Posun o jeden čas dozadu",
+     "t": "Keď je uvádzacie sloveso v minulosti (said, told, asked), čas v nepriamej reči sa posunie o jeden dozadu. Present simple → past simple.",
+     "ex": [
+      "„I am ill.“ → He said (that) he was ill.",
+      "„I live in Trenčín.“ → She said she lived in Trenčín."
+     ]
+    },
+    {
+     "h": "Zmena zámen",
+     "t": "I/my sa mení podľa toho, kto rozpráva.",
+     "ex": [
+      "Tom: „I am ill.“ → Tom said that he was ill."
+     ],
+     "m": true
+    }
+   ],
+   [
+    {
+     "h": "Present continuous → past continuous",
+     "t": "am/is/are + -ing → was/were + -ing.",
+     "ex": [
+      "„I'm working.“ → He said he was working."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "→ past perfect",
+     "t": "Minulý čas aj present perfect sa posunú na had + 3. tvar, lebo sa stali ešte pred tým, ako to povedal.",
+     "ex": [
+      "„I wrote it.“ → He said he had written it.",
+      "„I have written it.“ → He said he had written it."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "will → would",
+     "t": "",
+     "ex": [
+      "„I will get home early.“ → I promised that I would get home early."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "can → could, may → might",
+     "t": "Modálne slovesá sa tiež posúvajú.",
+     "ex": [
+      "„I can swim.“ → She said she could swim.",
+      "„I may come.“ → He said he might come."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "tell niekomu, say niečo",
+     "t": "Po tell musí byť osoba (komu). Po say osoba nie je, prípadne say to somebody.",
+     "ex": [
+      "Tom told Anne that he was ill. ✓",
+      "Tom said that he was ill. ✓",
+      "✗ Tom said Anne that he was ill."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Oznamovací slovosled, bez do",
+     "t": "V nepriamej otázke sa slovosled neprevracia a do/does/did zmizne. Áno/nie otázka dostane if.",
+     "ex": [
+      "„Where do you live?“ → She asked me where I lived.",
+      "„Have you written the test?“ → He asked me if we had written the test.",
+      "✗ She asked me where did I live."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Čas sa neposúva",
+     "t": "Posun nastáva len vtedy, keď je uvádzacie sloveso v minulosti. Ak je v prítomnom čase alebo present perfect, čas ostáva.",
+     "ex": [
+      "Peter has asked me when the next train leaves.",
+      "She says she is ill."
+     ]
+    }
+   ]
+  ]
+ },
+ "pomocky_nove": [
+  {
+   "skratka": "ONE STEP BACK",
+   "vyznam": "Po said/told/asked urob s časom jeden krok dozadu: am → was, will → would, have done → had done, can → could."
+  },
+  {
+   "skratka": "TELL SOMEBODY, SAY SOMETHING",
+   "vyznam": "Za tell je vždy osoba (told me, told Anne), za say nie (said that…)."
+  }
+ ],
+ "pasce": [
+  {
+   "pravidlo": "tell somebody / say",
+   "priklad": "✓ Tom told Anne that he was ill. ✓ Tom said that he was ill. ✗ Tom said Anne…",
+   "skratka": "TELL SOMEBODY, SAY SOMETHING",
+   "ref": "7, 1.5"
+  },
+  {
+   "pravidlo": "Nepriama otázka bez do",
+   "priklad": "✓ She asked me where I lived. ✗ where did I live",
+   "skratka": "POLITE = NO FLIP",
+   "ref": "7, 3.5"
+  },
+  {
+   "pravidlo": "will → would",
+   "priklad": "„I will get home early.“ → I promised that I would get home early.",
+   "skratka": null,
+   "ref": "7"
+  },
+  {
+   "pravidlo": "Prítomné uvádzacie sloveso = bez posunu",
+   "priklad": "Peter has asked me when the next train leaves.",
+   "skratka": null,
+   "ref": "7"
+  }
+ ],
+ "obrazky": [],
+ "karticky": [
+  {
+   "id": "rk01",
+   "f": "„I am ill.“ → He said…",
+   "b": "He said (that) he was ill.",
+   "ref": "7"
+  },
+  {
+   "id": "rk02",
+   "f": "„I'm working.“ → He said…",
+   "b": "He said he was working.",
+   "ref": "7"
+  },
+  {
+   "id": "rk03",
+   "f": "„I wrote / have written it.“ → He said…",
+   "b": "He said he had written it.",
+   "ref": "7"
+  },
+  {
+   "id": "rk04",
+   "f": "„I will get home early.“ → I promised…",
+   "b": "I promised that I would get home early.",
+   "ref": "7"
+  },
+  {
+   "id": "rk05",
+   "f": "can / may →",
+   "b": "could / might",
+   "ref": "7"
+  },
+  {
+   "id": "rk06",
+   "f": "tell vs say",
+   "b": "tell somebody (Tom told Anne that…) · say (Tom said that…)",
+   "ref": "7, 1.5"
+  },
+  {
+   "id": "rk07",
+   "f": "„Have you written the test?“ → He asked me…",
+   "b": "He asked me if we had written the test.",
+   "ref": "7"
+  },
+  {
+   "id": "rk08",
+   "f": "„Where do you live?“ → She asked me…",
+   "b": "She asked me where I lived. (bez do)",
+   "ref": "7"
+  },
+  {
+   "id": "rk09",
+   "f": "Kedy sa čas neposúva?",
+   "b": "Keď je uvádzacie sloveso v prítomnom čase: Peter has asked me when the next train leaves.",
+   "ref": "7"
+  }
+ ],
+ "stare_chyby": [],
+ "uroven1": [
+  {
+   "id": "r1-31",
+   "q": "Greg is Australian and he always said they ___ move back to Australia when the time felt right.",
+   "opts": [
+    "will",
+    "would",
+    "have to",
+    "are to"
+   ],
+   "a": 1,
+   "why": "Uvádzacie sloveso je v minulosti (said) → will sa posúva na would: they would move back.",
+   "ref": "7",
+   "zdroj": "NÚCEM 2013, úloha 22"
+  },
+  {
+   "id": "r1-32",
+   "q": "“Oooh, sorry love, I thought you ___ Jean Muckridge’s boy!",
+   "opts": [
+    "are",
+    "would be",
+    "were",
+    "should be"
+   ],
+   "a": 2,
+   "why": "Uvádzacie sloveso je v minulosti (thought) → čas sa posúva: you are → you were.",
+   "ref": "7",
+   "zdroj": "NÚCEM 2016, úloha 36"
+  },
+  {
+   "id": "r1-33",
+   "q": "If someone had told her five years ago that in her 50s she ___ running a successful business with a £500,000 turnover and attending banquets at the House of Lords, she would have probably laughed!",
+   "opts": [
+    "would be",
+    "has been",
+    "was",
+    "should be"
+   ],
+   "a": 0,
+   "why": "Keby jej to bol niekto povedal (had told her) → will sa posúva na would: she would be running.",
+   "ref": "7",
+   "zdroj": "NÚCEM 2017, úloha 39"
+  },
+  {
+   "q": "\"I am ill.\" → He said that he ___ ill.",
+   "opts": [
+    "is",
+    "was",
+    "has been",
+    "will be"
+   ],
+   "a": 1,
+   "why": "present simple → past simple.",
+   "ref": "7",
+   "id": "r1-34"
+  },
+  {
+   "q": "\"I'm working.\" → She said she ___.",
+   "opts": [
+    "works",
+    "is working",
+    "was working",
+    "had work"
+   ],
+   "a": 2,
+   "why": "present continuous → past continuous.",
+   "ref": "7",
+   "id": "r1-35"
+  },
+  {
+   "q": "\"I have written it.\" → He said he ___ it.",
+   "opts": [
+    "has written",
+    "had written",
+    "wrote",
+    "writes"
+   ],
+   "a": 1,
+   "why": "present perfect → past perfect.",
+   "ref": "7",
+   "id": "r1-36"
+  },
+  {
+   "q": "\"I will get home early.\" → I promised that I ___ home early.",
+   "opts": [
+    "would get",
+    "will get",
+    "get",
+    "got"
+   ],
+   "a": 0,
+   "why": "will → would.",
+   "ref": "7",
+   "id": "r1-37"
+  },
+  {
+   "q": "\"I can swim.\" → She said she ___ swim.",
+   "opts": [
+    "can",
+    "may",
+    "could",
+    "might"
+   ],
+   "a": 2,
+   "why": "can → could.",
+   "ref": "7",
+   "id": "r1-38"
+  },
+  {
+   "q": "Tom ___ Anne that he was ill.",
+   "opts": [
+    "said",
+    "told",
+    "said to",
+    "spoke"
+   ],
+   "a": 1,
+   "why": "tell somebody: told Anne.",
+   "ref": "7",
+   "id": "r1-39"
+  },
+  {
+   "q": "Tom ___ that he was ill.",
+   "opts": [
+    "said",
+    "told",
+    "told to",
+    "talked"
+   ],
+   "a": 0,
+   "why": "Bez osoby → say: Tom said that…",
+   "ref": "7",
+   "id": "r1-40"
+  },
+  {
+   "q": "He asked me if we ___ the test.",
+   "opts": [
+    "had written",
+    "have written",
+    "write",
+    "writing"
+   ],
+   "a": 0,
+   "why": "Otázka v nepriamej reči: posun do past perfect, oznamovací slovosled.",
+   "ref": "7",
+   "id": "r1-41"
+  },
+  {
+   "q": "She asked me where I ___.",
+   "opts": [
+    "do live",
+    "did I live",
+    "lived",
+    "live I"
+   ],
+   "a": 2,
+   "why": "Nepriama otázka bez do, posun času: where I lived.",
+   "ref": "7, 3.5",
+   "id": "r1-42"
+  },
+  {
+   "q": "Peter has asked me when the next train ___.",
+   "opts": [
+    "left",
+    "leaves",
+    "had left",
+    "would leave"
+   ],
+   "a": 1,
+   "why": "Uvádzacie sloveso v prítomnom čase → čas sa neposúva.",
+   "ref": "7",
+   "id": "r1-43"
+  },
+  {
+   "q": "\"I may come.\" → He said he ___ come.",
+   "opts": [
+    "will",
+    "can",
+    "may",
+    "might"
+   ],
+   "a": 3,
+   "why": "may → might.",
+   "ref": "7",
+   "id": "r1-44"
+  }
+ ],
+ "uroven2": [
+  {
+   "id": "r2-31",
+   "q": "He was a religious boy, and he prayed that he ___ (return) to his homeland some day.",
+   "a": [
+    "would return"
+   ],
+   "why": "Prosil (prayed) → will sa posúva na would: he would return.",
+   "ref": "7",
+   "zdroj": "NÚCEM 2011, úloha 60"
+  },
+  {
+   "id": "r2-32",
+   "q": "He looked at the state of policing in the city and decided that it ___ important that there should be a centralized, standardized police force, all members of which would be officially paid by the government and answerable to the public.",
+   "a": [
+    "was"
+   ],
+   "why": "Uvádzacie sloveso je v minulosti (decided) → present simple sa posúva na past simple: it was important.",
+   "ref": "7",
+   "zdroj": "NÚCEM 2023, úloha 53"
+  },
+  {
+   "q": "\"I am tired.\" → She said (that) she ___ tired.",
+   "a": [
+    "was"
+   ],
+   "why": "present simple → past simple.",
+   "ref": "7",
+   "id": "r2-33"
+  },
+  {
+   "q": "He ___ me that he was ill.",
+   "a": [
+    "told"
+   ],
+   "why": "tell somebody: told me.",
+   "ref": "7",
+   "id": "r2-34"
+  },
+  {
+   "q": "He ___ that he was ill.",
+   "a": [
+    "said"
+   ],
+   "why": "Bez osoby → said.",
+   "ref": "7",
+   "id": "r2-35"
+  },
+  {
+   "q": "He asked me ___ I liked pizza.",
+   "a": [
+    "if",
+    "whether"
+   ],
+   "why": "Nepriama áno/nie otázka → if.",
+   "ref": "7, 3.5",
+   "id": "r2-36"
+  },
+  {
+   "q": "\"I will call you.\" → He promised he ___ call me.",
+   "a": [
+    "would"
+   ],
+   "why": "will → would.",
+   "ref": "7",
+   "id": "r2-37"
+  },
+  {
+   "q": "\"We are leaving.\" → They said they ___ leaving.",
+   "a": [
+    "were"
+   ],
+   "why": "present continuous → past continuous.",
+   "ref": "7",
+   "id": "r2-38"
+  },
+  {
+   "q": "\"I have finished.\" → She said she ___ finished.",
+   "a": [
+    "had"
+   ],
+   "why": "present perfect → past perfect.",
+   "ref": "7",
+   "id": "r2-39"
+  },
+  {
+   "q": "\"Where do you live?\" → She asked me where I ___.",
+   "a": [
+    "lived"
+   ],
+   "why": "Bez do, posun času: lived.",
+   "ref": "7",
+   "id": "r2-40"
+  },
+  {
+   "q": "\"I can help.\" → He said he ___ help.",
+   "a": [
+    "could"
+   ],
+   "why": "can → could.",
+   "ref": "7",
+   "id": "r2-41"
+  },
+  {
+   "q": "Peter has asked me when the next train ___. (leave)",
+   "a": [
+    "leaves"
+   ],
+   "why": "Uvádzacie sloveso v prítomnom čase → bez posunu.",
+   "ref": "7",
+   "id": "r2-42"
+  }
+ ],
+ "uroven3": [
+  {
+   "id": "r3-a",
+   "typ": "abcd",
+   "nazov": "Text A · výber zo 4 možností",
+   "pokyn": "Pre každú medzeru (1–8) vyber jednu správnu možnosť A, B, C alebo D.",
+   "odseky": [
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "Yesterday I met my old teacher. She said that she {1} retired last year and that she {2} in a small village now. She told {3} that she {4} write a book about our school. She asked me what I {5} and if I {6} to go to university. I said that I {7} a lot for my maturita. She said she {8} keep her fingers crossed for me."
+    }
+   ],
+   "text": "Yesterday I met my old teacher. She said that she {1} retired last year and that she {2} in a small village now. She told {3} that she {4} write a book about our school. She asked me what I {5} and if I {6} to go to university. I said that I {7} a lot for my maturita. She said she {8} keep her fingers crossed for me.",
+   "items": [
+    {
+     "opts": [
+      "has",
+      "had",
+      "have",
+      "was"
+     ],
+     "a": 1,
+     "why": "„I retired / have retired“ → past perfect: she had retired.",
+     "ref": "7",
+     "n": 1
+    },
+    {
+     "opts": [
+      "lives",
+      "has lived",
+      "lived",
+      "is living"
+     ],
+     "a": 2,
+     "why": "„I live“ → she lived.",
+     "ref": "7",
+     "n": 2
+    },
+    {
+     "opts": [
+      "me",
+      "to me",
+      "for me",
+      "at me"
+     ],
+     "a": 0,
+     "why": "tell somebody: told me.",
+     "ref": "7",
+     "n": 3
+    },
+    {
+     "opts": [
+      "will",
+      "is",
+      "would",
+      "has"
+     ],
+     "a": 2,
+     "why": "will → would.",
+     "ref": "7",
+     "n": 4
+    },
+    {
+     "opts": [
+      "am doing",
+      "was doing",
+      "did I do",
+      "do"
+     ],
+     "a": 1,
+     "why": "„What are you doing?“ → what I was doing (bez prevrátenia).",
+     "ref": "7, 3.5",
+     "n": 5
+    },
+    {
+     "opts": [
+      "am going",
+      "go",
+      "was going",
+      "will go"
+     ],
+     "a": 2,
+     "why": "„Are you going…?“ → if I was going.",
+     "ref": "7",
+     "n": 6
+    },
+    {
+     "opts": [
+      "was studying",
+      "am studying",
+      "study",
+      "have studied"
+     ],
+     "a": 0,
+     "why": "„I am studying“ → I was studying.",
+     "ref": "7",
+     "n": 7
+    },
+    {
+     "opts": [
+      "will",
+      "would",
+      "shall",
+      "can"
+     ],
+     "a": 1,
+     "why": "will → would.",
+     "ref": "7",
+     "n": 8
+    }
+   ]
+  },
+  {
+   "id": "r3-b",
+   "typ": "slovo",
+   "nazov": "Text B · doplň jedno slovo",
+   "pokyn": "Do každej medzery (1–8) napíš jedno slovo. Pravopisná chyba sa ráta ako chyba.",
+   "odseky": [
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "My friend Lucy {1} me a funny story. She {2} that her brother had lost his phone. He asked her {3} she had seen it. She said she {4} no idea. He said he {5} buy a new one the next day. Then their mum asked him what he {6} doing in the garden. He told her he {7} looking for the phone. In the end he found it in the fridge! He said he {8} never put it there again."
+    }
+   ],
+   "text": "My friend Lucy {1} me a funny story. She {2} that her brother had lost his phone. He asked her {3} she had seen it. She said she {4} no idea. He said he {5} buy a new one the next day. Then their mum asked him what he {6} doing in the garden. He told her he {7} looking for the phone. In the end he found it in the fridge! He said he {8} never put it there again.",
+   "items": [
+    {
+     "a": [
+      "told"
+     ],
+     "why": "tell somebody: told me.",
+     "ref": "7",
+     "n": 1
+    },
+    {
+     "a": [
+      "said"
+     ],
+     "why": "Bez osoby → said.",
+     "ref": "7",
+     "n": 2
+    },
+    {
+     "a": [
+      "if",
+      "whether"
+     ],
+     "why": "Nepriama áno/nie otázka → if.",
+     "ref": "7",
+     "n": 3
+    },
+    {
+     "a": [
+      "had"
+     ],
+     "why": "„I have no idea“ → she had no idea.",
+     "ref": "7",
+     "n": 4
+    },
+    {
+     "a": [
+      "would"
+     ],
+     "why": "will → would.",
+     "ref": "7",
+     "n": 5
+    },
+    {
+     "a": [
+      "was"
+     ],
+     "why": "„What are you doing?“ → what he was doing.",
+     "ref": "7",
+     "n": 6
+    },
+    {
+     "a": [
+      "was"
+     ],
+     "why": "„I am looking“ → he was looking.",
+     "ref": "7",
+     "n": 7
+    },
+    {
+     "a": [
+      "would"
+     ],
+     "why": "will → would.",
+     "ref": "7",
+     "n": 8
+    }
+   ]
+  }
+ ],
+ "realne": {
+  "urovne": {
+   "u1": [
+    3,
+    14
+   ],
+   "u2": [
+    2,
+    12
+   ],
+   "u3a": [
+    0,
+    8
+   ],
+   "u3b": [
+    0,
+    8
+   ]
+  },
+  "spolu": [
+   5,
+   42
+  ]
+ }
+}

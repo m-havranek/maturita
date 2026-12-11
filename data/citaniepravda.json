@@ -1,0 +1,1307 @@
+{
+ "id": "citaniepravda",
+ "prefix": "rp",
+ "nazov": "Čítanie 2 – pravda / nepravda a odsek",
+ "cast": 2,
+ "cislo": 15,
+ "zdroj": "Mimo poznámok – vysvetlenia pripravila appka, texty a úlohy z maturitných testov 2009–2026 (odpovede podľa oficiálnych kľúčov) a 4 vymyslené texty",
+ "mimo_poznamok": true,
+ "citanie": "pravda",
+ "rozsah": "68–73",
+ "urovne_nazvy": {
+  "1": "Celý text"
+ },
+ "podkapitoly": {
+  "M15.1": "Parafráza a synonymá",
+  "M15.2": "Hľadanie odseku",
+  "M15.3": "Postup a pasce"
+ },
+ "teoria": {
+  "nadpis": "Pravda / nepravda + odsek (úlohy 68–73) na jednu obrazovku",
+  "uvod": "Text má 5 odsekov (a)–(e) a 6 tvrdení. Pri každom tvrdení vyberieš (A) true alebo (B) false a odsek, v ktorom je dôkaz. Bod je len vtedy, keď máš správne obe časti. Spolu 6 bodov. Klikni na riadok a zobrazí sa vysvetlenie s príkladmi.",
+  "stlpce": [
+   "Krok",
+   "Čo robiť",
+   "Príklad z testu",
+   "Kde"
+  ],
+  "akcent": 0,
+  "riadky": [
+   [
+    "1. Prečítaj tvrdenie ako prvé",
+    "Podčiarkni si kľúčové slová: kto, čo, kedy, koľko, a slová ako all, always, never, only.",
+    "2011/68: All online degrees are recognised equally throughout the states.",
+    "M15.3"
+   ],
+   [
+    "2. Nájdi odsek",
+    "Hľadaj tému, nie rovnaké slová. Dôkaz býva vyjadrený inými slovami (parafráza).",
+    "2011/68 → odsek (d): The legality of online degrees varies from one state… to another.",
+    "M15.2"
+   ],
+   [
+    "3. Porovnaj význam",
+    "True = text hovorí to isté inými slovami. False = text hovorí opak alebo niečo iné.",
+    "2011/70: Applying… is not always straightforward. × (c) The application process is very simple. → false.",
+    "M15.1"
+   ],
+   [
+    "4. Pozor na absolútne slová",
+    "all, every, always, never, only, the first sú v tvrdení často dôvodom, prečo je false.",
+    "2011/69: The time to enrol… is usually restricted. × (e) enrol at all times of the year → false.",
+    "M15.1"
+   ],
+   [
+    "5. Odsek musí obsahovať dôkaz",
+    "Aj pri false uvádzaš odsek, v ktorom je informácia, ktorá tvrdenie vyvracia.",
+    "2026/72: …not widely recognised outside the island → false, odsek (a): one of the well-known festivals worldwide.",
+    "M15.2"
+   ],
+   [
+    "6. Skontroluj obe časti",
+    "Bod dostaneš len za správne true/false aj správny odsek.",
+    "Zápis v kľúči: B–c = false, odsek c.",
+    "M15.3"
+   ]
+  ],
+  "detaily": [
+   [
+    {
+     "h": "Prečo to funguje",
+     "t": "Vieš, čo hľadáš, a text čítaš cielene.",
+     "ex": [
+      "Podčiarkni: kto, čo, kedy, koľko, all, never, only"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo to funguje",
+     "t": "Text nepoužíva tie isté slová ako tvrdenie. Hľadaj rovnaký význam, nie rovnaké slová.",
+     "ex": [
+      "recognised equally (tvrdenie) → legality varies (text)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo to funguje",
+     "t": "Rozhoduje, čo text naozaj hovorí. Nepridávaj vlastné vedomosti.",
+     "ex": [
+      "Text: very simple · Tvrdenie: not always straightforward → false"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo to funguje",
+     "t": "Stačí jedna výnimka v texte a tvrdenie s all, always, never alebo only je false.",
+     "ex": [
+      "usually restricted × at all times of the year → false"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo to funguje",
+     "t": "Aj pri false píšeš odsek, kde je informácia, ktorá tvrdenie vyvracia.",
+     "ex": [
+      "false + odsek a"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo to funguje",
+     "t": "Bod je len za správne true/false aj správny odsek naraz.",
+     "ex": [
+      "B–c = false, odsek c"
+     ]
+    }
+   ]
+  ]
+ },
+ "sekcie": [],
+ "pomocky_nove": [
+  {
+   "skratka": "TÉMA, NIE SLOVO",
+   "vyznam": "Odsek hľadaj podľa témy tvrdenia. Rovnaké slovo v inom odseku býva pasca."
+  },
+  {
+   "skratka": "ALL, ALWAYS, NEVER = POZOR",
+   "vyznam": "Absolútne slová v tvrdení si vždy over v texte, často robia z tvrdenia false."
+  },
+  {
+   "skratka": "DVE ČASTI = JEDEN BOD",
+   "vyznam": "True/false aj odsek musia byť správne, inak je za úlohu 0 bodov."
+  }
+ ],
+ "pasce": [
+  {
+   "pravidlo": "Parafráza – opak",
+   "priklad": "2011/70: not always straightforward × The application process is very simple (c) → false.",
+   "skratka": "TÉMA, NIE SLOVO",
+   "ref": "M15.1"
+  },
+  {
+   "pravidlo": "Absolútne slovo",
+   "priklad": "2011/68: All online degrees are recognised equally × The legality varies from one state… to another (d) → false.",
+   "skratka": "ALL, ALWAYS, NEVER = POZOR",
+   "ref": "M15.1"
+  },
+  {
+   "pravidlo": "Podobné, ale nie rovnaké",
+   "priklad": "2026/68: celebrated in a similar way to other well-known festivals × the Carnival in Malta has its own character (c) → false.",
+   "skratka": null,
+   "ref": "M15.2"
+  },
+  {
+   "pravidlo": "True vyjadrené inými slovami",
+   "priklad": "2026/71: The timing… follows the Christian dates × held according to the Roman Catholic Church calendar (b) → true.",
+   "skratka": null,
+   "ref": "M15.1"
+  }
+ ],
+ "obrazky": [],
+ "karticky": [
+  {
+   "id": "rpk01",
+   "f": "straightforward",
+   "b": "jednoduchý, bez komplikácií (= simple, easy)",
+   "ref": "M15.1"
+  },
+  {
+   "id": "rpk02",
+   "f": "restricted",
+   "b": "obmedzený (× at all times, any time)",
+   "ref": "M15.1"
+  },
+  {
+   "id": "rpk03",
+   "f": "widely recognised",
+   "b": "všeobecne známy (= well-known, famous)",
+   "ref": "M15.1"
+  },
+  {
+   "id": "rpk04",
+   "f": "to follow the dates of",
+   "b": "riadiť sa dátumami (= be held according to)",
+   "ref": "M15.1"
+  },
+  {
+   "id": "rpk05",
+   "f": "gave rise to",
+   "b": "dalo vznik, spôsobilo",
+   "ref": "M15.1"
+  },
+  {
+   "id": "rpk06",
+   "f": "despite",
+   "b": "napriek",
+   "ref": "M15.1"
+  },
+  {
+   "id": "rpk07",
+   "f": "equally",
+   "b": "rovnako (pozor: často false, keď text hovorí varies)",
+   "ref": "M15.1"
+  },
+  {
+   "id": "rpk08",
+   "f": "varies",
+   "b": "líši sa, mení sa",
+   "ref": "M15.1"
+  },
+  {
+   "id": "rpk09",
+   "f": "B–c v kľúči",
+   "b": "false, dôkaz v odseku c",
+   "ref": "M15.1"
+  },
+  {
+   "id": "rpk10",
+   "f": "A–e v kľúči",
+   "b": "true, dôkaz v odseku e",
+   "ref": "M15.1"
+  },
+  {
+   "id": "rpk11",
+   "f": "Koľko bodov je za úlohu 68–73?",
+   "b": "1 bod, len ak je správne true/false aj odsek",
+   "ref": "M15.1"
+  }
+ ],
+ "stare_chyby": [],
+ "uroven1": [
+  {
+   "id": "rp-2026",
+   "rok": 2026,
+   "nazov": "Carnivals in Malta",
+   "zdroj": "NIVaM 2026 · úlohy 68–73",
+   "pokyn": "Read the following text and decide whether the statements 68–73 are true (A) or false (B). For each statement also mark the letter (a) – (e) of the paragraph in which you found the evidence for your answer.",
+   "odseky": [
+    "Carnival in Malta, or Il-Karnival ta’ Malta as it is referred to locally, is one of the most exciting celebrations on the island’s calendar of events and one of the well-known festivals worldwide. Several villages have adopted the tradition of organising their own carnivals, some of which are quite interesting. The main carnival competition, which includes the children’s carnival, dance routine, and carnival floats (large vehicles decorated and used in festivals) of different sizes, is held in Valletta.",
+    "Carnival in Malta is celebrated annually for around a week right before the start of Lent (the 40 days before Easter, during which some people stop doing particular things they enjoy). Carnival has always been connected with religion, although nowadays, the only religious thing that has survived is that it is held according to the Roman Catholic Church calendar. Otherwise, the noise, the colours, and the entertainment connected with modern carnivals have nothing to do with religion.",
+    "Like famous carnivals around the world, such as the Rio Carnival in Brazil, the Day of the Dead in Mexico, and the Mardi Gras in New Orleans, the United States, the Carnival in Malta has its own character. Carnival is not only a celebration of colour but also of satire and the grotesque. This unique mix of elements creates an unforgettable experience for locals and visitors alike. This is the spirit of the event that gives it its ‘Maltese Carnivalesque’ feel.",
+    "In Valletta, there are several different activities to take part in. For example, there is a parade of mechanised floats that move through the historic streets. These floats are based on a variety of themes, including TV commercials, famous films, celebrities, and other contemporary themes. The main attraction of the carnival is the ‘King of the Carnival’ float, which is the last and largest float in the parade. Additionally, many street performances and live music events add to the festive atmosphere.",
+    "In Gozo, a main carnival is also held in Victoria, while in Nadur there is a different carnival, the People’s Carnival. Floats, similar to the Carnival ones are used especially at the end of the football season when the victorious team returns to its home town with the trophy and is paraded through the streets in decorated floats. Such celebrations were already being carried out in the sixteenth century when military victories by the Christian powers in Europe were celebrated in Malta as well."
+   ],
+   "items": [
+    {
+     "n": 68,
+     "q": "Carnival in Malta is celebrated in a similar way to other well-known festivals worldwide.",
+     "tf": 1,
+     "p": 2
+    },
+    {
+     "n": 69,
+     "q": "The organisers of the Maltese carnivals have historically-related decorations on the floats.",
+     "tf": 1,
+     "p": 3
+    },
+    {
+     "n": 70,
+     "q": "In Malta, celebrations of successful battles gave rise to the tradition of decorated floats.",
+     "tf": 0,
+     "p": 4
+    },
+    {
+     "n": 71,
+     "q": "The timing of the modern Maltese Carnival follows the Christian dates of celebration.",
+     "tf": 0,
+     "p": 1
+    },
+    {
+     "n": 72,
+     "q": "Despite being one of the island’s most exciting celebrations, Carnival in Malta is not widely recognised outside the island.",
+     "tf": 1,
+     "p": 0
+    },
+    {
+     "n": 73,
+     "q": "The amusements of the modern carnival are related to spiritual traditions.",
+     "tf": 1,
+     "p": 1
+    }
+   ],
+   "typ": "pravda"
+  },
+  {
+   "id": "rp-2025",
+   "rok": 2025,
+   "nazov": "Ways to Travel and Study at the Same Time",
+   "zdroj": "NIVaM 2025 · úlohy 68–73",
+   "pokyn": "Read the following text and decide whether the statements 68–73 are true (A) or false (B). For each statement also mark the letter (a) – (e) of the paragraph in which you found the evidence for your answer.",
+   "odseky": [
+    "You do not have to drop out of school to see the world. Travelling the world, experiencing diverse cultures, learning languages you do not know, and interacting with people with unique backgrounds is the best educational experience. Surrounding yourself with English speakers, for example, is the quickest track to fluency. Assimilation with people develops your understanding and empathy for other people and their ways of life.",
+    "First of all, you can travel to learn a new language. An opportunity to truly involve yourself in the culture and get to know the locals better is learning the language of the country you are in. Also, knowing its basics will increase the chances of interacting with the townspeople, for example, when you ask for directions, buy something or order food in a restaurant. To help with this, you can buy a self-instruction manual in souvenir shops or use a translator on your mobile phone to learn the language.",
+    "The next way is to study during the summer holiday. A foreign holiday is an excellent opportunity for interesting education, sports, creativity, travel, foreign language communication, or admission preparation. Students generally look equally at three main aspects: the ability to develop language skills, the ability to work profitably, and the opportunity to live and study among the locals. Students who go on a trip abroad will be able to feel independent and gain more self-confidence.",
+    "You can participate in a school exchange. Exchange programmes are divided into commercial and state. Commercial programmes are organised by private schools. The main goal of such programmes is teaching a foreign language for admission to a foreign university. After the trip, the student receives a document confirming an internship abroad. Government programmes are more focused on cultural experiences. Upon completion of the programme, they do not issue certificates or documents.",
+    "Finally, you can go on a summer camp abroad. International summer camps for students offer a wide range of programmes, from language and sports to tourism and culture. The range of activities and the costs of them vary from country to country. In some countries, the costs are met by the government, but in others, students must provide their funding. However, all students get the chance to broaden their horizons, meet representatives of different countries, improve their knowledge in various fields, and engage in their favourite hobbies. Campuses are located all over the world: UK, USA, Netherlands, UAE, Greece, and many other places that students can visit."
+   ],
+   "items": [
+    {
+     "n": 68,
+     "q": "Students look for the possibility to work profitably more often than for the ability to develop language skills.",
+     "tf": 1,
+     "p": 2
+    },
+    {
+     "n": 69,
+     "q": "Acquiring a self-instruction manual assists travellers in learning a local language.",
+     "tf": 0,
+     "p": 1
+    },
+    {
+     "n": 70,
+     "q": "All exchange programmes focus on cultural experience.",
+     "tf": 1,
+     "p": 3
+    },
+    {
+     "n": 71,
+     "q": "It is better to leave your studies while travelling the world.",
+     "tf": 1,
+     "p": 0
+    },
+    {
+     "n": 72,
+     "q": "Government programmes do not provide certificates upon completion of the programme.",
+     "tf": 0,
+     "p": 3
+    },
+    {
+     "n": 73,
+     "q": "In some countries, courses are state-funded.",
+     "tf": 0,
+     "p": 4
+    }
+   ],
+   "typ": "pravda"
+  },
+  {
+   "id": "rp-2024",
+   "rok": 2024,
+   "nazov": "Economy of Moldova",
+   "zdroj": "NIVaM 2024 · úlohy 68–73",
+   "pokyn": "Read the following text and decide whether the statements 68–73 are true (A) or false (B). For each statement also mark the letter (a) – (e) of the paragraph in which you found the evidence for your answer.",
+   "odseky": [
+    "During the communist era, a diversified industry was established in Moldova, agriculture was modernized, and transport and the building industry were reconditioned. Following independence, the government gradually transformed from a state-planned to a market economy, establishing a program to privatize many state firms, primarily by distributing ownership vouchers to the public. The change has been slow and uneven because of corruption, lack of foreign investment, and other economic pressures.",
+    "More than half of the country’s land is cultivable, and most of that land is used to grow temporary crops (sown and gathered in the same year). About one-tenth of the land is used to grow permanent crops. Agriculture has become highly mechanized, and machines perform almost all agricultural jobs. Virtually all landowners have access to electricity, and chemical pesticides and mineral fertilizers are widely used. Most Moldovan farmers dedicate large shares of land for export crops.",
+    "There was no large-scale private farming during the Soviet period, but collective farmers did have small plots for their own use. Private land ownership was initiated in 1990. The amount of privately-owned land grew slowly but increased after the advent of a government program of large-scale privatization in 1995. In contrast, collective farms (mainly cultivating grain) and state farms (usually specializing in the cultivation and processing of a particular crop) began to be less important. By the early 21st century, those who worked privately-owned farms outnumbered those who worked on collective and state farms 10 to 1.",
+    "Since 1940, the area used for vegetables, orchards, berries, and vineyards has undergone significant expansion. Grapes are Moldova’s most important industrial crop, with the largest vineyards in the southern and central regions. Most orchards are situated in northern and south-eastern Moldova. Sunflower seeds are grown throughout the republic, though the south-eastern areas have the most extensive plantations. Sugar beet, a relatively new crop in Moldova, is cultivated in the north. The chief grain crops are winter wheat and corn. Wheat is used for the republic’s needs, and corn is exported as a seed crop.",
+    "High rates of deforestation have greatly affected Moldova’s forestry sector. About two-thirds of the country’s forests are intended for wood supply, while the rest is protected in national nature reserves. Still, there is a shortage of forest resources, and Moldova has to import some wood from Russia. More than one-half of the trees cut down from the country’s forests are used for fuel. The rest of the wood supply is used for construction, the production of furniture and other consumer goods, and packaging."
+   ],
+   "items": [
+    {
+     "n": 68,
+     "q": "In agriculture, Moldovans try to reduce using chemical substances.",
+     "tf": 1,
+     "p": 1
+    },
+    {
+     "n": 69,
+     "q": "One of the crops is grown throughout Moldova.",
+     "tf": 0,
+     "p": 3
+    },
+    {
+     "n": 70,
+     "q": "When part of the Soviet system, all the land in Moldova was state property.",
+     "tf": 1,
+     "p": 2
+    },
+    {
+     "n": 71,
+     "q": "Only a smaller part of the country is used for growing crops.",
+     "tf": 1,
+     "p": 1
+    },
+    {
+     "n": 72,
+     "q": "In Moldova, wood is mainly used for producing energy.",
+     "tf": 0,
+     "p": 4
+    },
+    {
+     "n": 73,
+     "q": "Privatization in Moldova was straightforward thanks to financing from other countries.",
+     "tf": 1,
+     "p": 0
+    }
+   ],
+   "typ": "pravda"
+  },
+  {
+   "id": "rp-2023",
+   "rok": 2023,
+   "nazov": "Oresund Bridge: the Famous Link between Sweden and Denmark",
+   "zdroj": "NIVaM 2023 · úlohy 68–73",
+   "pokyn": "Read the following text and decide whether the statements 68–73 are true (A) or false (B). For each statement also mark the letter (a) – (e) of the paragraph in which you found the evidence for your answer.",
+   "odseky": [
+    "The idea of building the bridge was first discussed all the way back in 1936, when Denmark was first discussing the idea of a national motorway system and thought that it would make sense to extend the network into Sweden – in order to make driving between the two countries easier. However, the proposal was put to one side as World War II started and attention was turned elsewhere.",
+    "After the war, some groups felt that the link should run between Helsingor and Helsingborg, two fairly small cities, where the space between Denmark and Sweden is at its narrowest, while others argued it should run between Malmo and Copenhagen, two much bigger and more significant cities. There were other points of disagreement but in the end, an agreement was struck in 1973. However, an economic downturn meant the project was postponed in 1978.",
+    "Later, the project was revived. During construction they found 16 unexploded World War II bombs, had to build a tunnel section along with the bridge itself, and accidentally misdirected a part of that tunnel – yet they finished three months ahead of schedule. It cost around €4 billion, but the governments expect to recover this by 2037 from tolls paid by cars crossing the bridge.",
+    "In order to celebrate its cross-cultural value, its completion was marked by Denmark’s Prince Frederik and Sweden’s Princess Victoria meeting in the middle. Its official opening, on the 1st July 2000, was hosted by King Carl Gustaf of Sweden and Queen Margrethe II of Denmark. The team behind the bridge received the Outstanding Structure Award in 2002.",
+    "The journey over the bridge is stunning by car and impressive by rail. You get beautiful views of the water and of the amazing structure that you are travelling on. In terms of its cultural prestige, it played a starring role in The Bridge, the hit Scandinavian crime drama which begins with a body being discovered on the Oresund Bridge. It was also featured as part of Sweden’s symbol for the Eurovision song contest in 2013, which was held in Malmo."
+   ],
+   "items": [
+    {
+     "n": 68,
+     "q": "The team who had built the bridge was rewarded during the official opening.",
+     "tf": 1,
+     "p": 3
+    },
+    {
+     "n": 69,
+     "q": "The completed version of the construction was slightly different from the original project.",
+     "tf": 0,
+     "p": 2
+    },
+    {
+     "n": 70,
+     "q": "The places to be connected was the only issue between Denmark and Sweden on which they could not agree.",
+     "tf": 1,
+     "p": 1
+    },
+    {
+     "n": 71,
+     "q": "Denmark started discussing the building of a bridge after it had completed a national motorway system.",
+     "tf": 1,
+     "p": 0
+    },
+    {
+     "n": 72,
+     "q": "The Oresund Bridge was used in a documentary about a song contest.",
+     "tf": 1,
+     "p": 4
+    },
+    {
+     "n": 73,
+     "q": "The project agreed on in the first half of the 1970s was delayed due to the economic situation.",
+     "tf": 0,
+     "p": 1
+    }
+   ],
+   "typ": "pravda"
+  },
+  {
+   "id": "rp-2022",
+   "rok": 2022,
+   "nazov": "What Really Makes Jersey Unique",
+   "zdroj": "NÚCEM 2022 · úlohy 68–73",
+   "pokyn": "Read the following text and decide whether the statements 68–73 are true (A) or false (B). For each statement also mark the letter (a)–(e) of the paragraph in which you found the evidence for your answer.",
+   "odseky": [
+    "The people of the UK have similar goals as a common feature on issues concerning development. However, each area and town is unique in its own way. A good example is Jersey; its splendour and beauty are simply amazing. It’s a gem in the UK that both visitors and natives always appreciate. What really makes it exceptional are the geographical features, low population density, places of interest, and also administrative policies.",
+    "Jersey is a beautiful island that measures approximately 75 square miles and lies in the English Channel. In terms of its administrative system, it is divided into twelve parishes each named after ancient church founders. One outstanding fact about them is that each stands next to the sea. It is run by a unique legal system due to historical influences, and this makes it different from England and Scotland.",
+    "Jersey is one of the areas that have proved the existence of early man way back to the Stone Age. The discovery of Bronze Age artefacts and other relics makes it one of the best places to visit. You can know more about this when you create time and visit La Cotte de St. Brelade. Jersey war tunnels are another place that you cannot miss checking out. It is a clear testimony to the occupation of the area during the war.",
+    "Whether you are visiting the UK for business or leisure, make a point of visiting Mont Orgueil Castle in Jersey. This magnificent structure is simply breath-taking. It was used for defence against enemies for centuries, and its complexity still stands out. You will realize the designs are inspired as you explore the stairs and inner rooms. Durrell Conservation Trust is home of more than one hundred species of endangered wild life. It is the place to be to experience nature in its true essence.",
+    "The Samer Monor Gardens are splendid in all ways, whereas Noirmont Command Bunker, used by the Germans, talks about the war history explicitly. You are also able to visit several adventure parks without having to worry about accommodation. This is because you will always have access to the best places to lay your head at the end of the day. The accommodation in this area is not only affordable but also offers the best drinks."
+   ],
+   "items": [
+    {
+     "n": 68,
+     "q": "Besides beautiful parks, one can also obtain information about a former enemy.",
+     "tf": 0,
+     "p": 4
+    },
+    {
+     "n": 69,
+     "q": "Some administrative parts of Jersey are divided by sea.",
+     "tf": 1,
+     "p": 1
+    },
+    {
+     "n": 70,
+     "q": "Jersey remained free during the war.",
+     "tf": 1,
+     "p": 2
+    },
+    {
+     "n": 71,
+     "q": "The regional names are related to the establishment of early churches.",
+     "tf": 0,
+     "p": 1
+    },
+    {
+     "n": 72,
+     "q": "One of the few disadvantages of Jersey is the fact that it is densely populated.",
+     "tf": 1,
+     "p": 0
+    },
+    {
+     "n": 73,
+     "q": "In Jersey, you can also find an institution taking care of several animal breeds.",
+     "tf": 0,
+     "p": 3
+    }
+   ],
+   "typ": "pravda"
+  },
+  {
+   "id": "rp-2019",
+   "rok": 2019,
+   "nazov": "From the Biography of Matthew C. Perry",
+   "zdroj": "NÚCEM 2019 · úlohy 68–73",
+   "pokyn": "Read the text and decide whether the statements 68–73 are true (A) or false (B). For each statement also write the letter (a)–(e) of the paragraph in which you found the evidence for your answer.",
+   "odseky": [
+    "Matthew Calbraith Perry was born on April 10, 1794, in South Kingston, Rhode Island, the son of a U.S. Navy captain and younger brother of Commodore Oliver Hazard Perry. Matthew was educated at local schools and began his naval career at the age of 15. His first duty was on his older brother’s ship. He served during the War of 1812 at the Battle of Lake Erie. Blockaded in New London, Connecticut, by a British fleet, he journeyed to New York, where he courted and married Jane Sidell in 1814.",
+    "Between 1833 and 1844, Perry was stationed at the New York Navy Yard. There, he helped advance the U.S. Navy by advocating the conversion of U.S. sailing ships to steam power. He also established a Navy museum and assisted in developing the curriculum for the U.S. Naval Academy at West Point. During the Mexican War, he commanded naval forces and played an important role in supporting General Winfield Scott’s capture of Veracruz.",
+    "By the 1852, the U.S. had been trading in the Orient for several years. That year, President Millard Fillmore sent Matthew C. Perry to Japan to open diplomatic and trade relations. Perry thought Japan’s traditional isolation policy could be changed if he didn’t take “no” for an answer, and came with a superior naval force to press his demands. On July 2, 1853, Perry arrived in Tokyo Bay. After he threatened to deliver the president’s message by force, if necessary, the ruling Shogun government relented and asked for time to consider the president’s offer.",
+    "In 1854, Perry returned to Japan with seven ships and 1,600 men. After more than a month of negotiations, the Treaty of Kanagawa was concluded on March 31 of that year; the pact assured the good treatment of shipwrecked U.S. seamen, permitted U.S. ships to fuel and supply at two Japanese ports, and arranged for a U.S. diplomat to reside in Japan to further trade relations.",
+    "Perry returned to the United States a hero in 1855, was awarded a grant from Congress and promoted to rear admiral. He gained wide specialist knowledge about the Far East, and stressed the danger of an inadequate American presence in the western Pacific Ocean. Perry spent his last years writing his memoirs. He died of rheumatism of the heart on March 4, 1858, in New York City."
+   ],
+   "items": [
+    {
+     "n": 68,
+     "q": "The pact between the U.S. and Japan allowed U.S. ships to take supplies at any Japanese harbour.",
+     "tf": 1,
+     "p": 3
+    },
+    {
+     "n": 69,
+     "q": "General Scott supported Perry’s gaining control over Veracruz.",
+     "tf": 1,
+     "p": 1
+    },
+    {
+     "n": 70,
+     "q": "As far as the Far East was concerned, Perry was considered an expert.",
+     "tf": 0,
+     "p": 4
+    },
+    {
+     "n": 71,
+     "q": "Matthew first met his wife in New London.",
+     "tf": 1,
+     "p": 0
+    },
+    {
+     "n": 72,
+     "q": "After he first arrived in Japan, Perry started trading with the Japanese.",
+     "tf": 1,
+     "p": 2
+    },
+    {
+     "n": 73,
+     "q": "Perry encouraged the start of using steam power in U.S. ships.",
+     "tf": 0,
+     "p": 1
+    }
+   ],
+   "typ": "pravda"
+  },
+  {
+   "id": "rp-2018",
+   "rok": 2018,
+   "nazov": "Matthew Henson – an Explorer",
+   "zdroj": "NÚCEM 2018 · úlohy 68–73",
+   "pokyn": "Read the text about Matthew Henson, an African-American explorer best known as the co-discoverer of the North Pole with Robert Edwin Peary in 1909, and decide whether the statements 68 – 73 are true (A) or false (B). For each statement also write the letter (a) – (e) of the paragraph in which you found the evidence for your answer.",
+   "odseky": [
+    "Matthew Henson met Robert Edwin Peary in Washington D.C. in 1887. Peary had heard about Henson’s seafaring experience, and hired him to help with an upcoming expedition to Nicaragua. After returning from Nicaragua, Henson worked in Philadelphia for some time, but shortly thereafter Henson joined Peary again for an expedition to Greenland. While there, Henson learned the Inuit language and the natives’ Arctic survival skills.",
+    "Their next trip to Greenland came in 1893, this time with the goal of charting the entire ice cap. The two-year journey almost ended in tragedy, with Peary’s team on the brink of starvation; members of the team managed to survive by eating all but one of their sled dogs. Despite this perilous trip, the explorers returned to Greenland in 1896 and 1897 to collect three large meteorites they had found during their earlier quests.",
+    "The meteorites were sold to the American Museum of Natural History and the money was used to help fund their future expeditions. The Peary Arctic Club was also formed to raise more money. Over the next several years, Peary and Henson would make multiple attempts to reach the North Pole. Their 1902 attempt proved tragic, with six Inuit team members perishing due to a lack of food and supplies. They were blocked from progress north across the icepack by melting ice.",
+    "However, they made more progress during their 1905 trip. Backed by President Theodore Roosevelt and armed with a vessel that had the ability to cut through ice, the team was able to sail within 175 miles of the North Pole. Melted ice blocking the sea path hindered the mission’s completion, forcing them to turn back. Around this time, Henson fathered a son, Anauakaq, with an Inuit woman, but back at home in 1906 he married Lucy Ross.",
+    "The team’s final attempt to reach the North Pole began in 1908. Henson proved an invaluable team member, building sledges and training others in their handling. Of Henson, expedition member Donald Macmillan once noted, ”With years of experience equal to that of Peary himself, he was indispensable.”"
+   ],
+   "items": [
+    {
+     "n": 68,
+     "q": "Peary and Henson finally reached the North Pole while supported by a U.S. President.",
+     "tf": 1,
+     "p": 3
+    },
+    {
+     "n": 69,
+     "q": "Henson taught his teammates how to deal with sledges.",
+     "tf": 0,
+     "p": 4
+    },
+    {
+     "n": 70,
+     "q": "The only money for their expeditions to the North Pole came from one source.",
+     "tf": 1,
+     "p": 2
+    },
+    {
+     "n": 71,
+     "q": "On their second trip to Greenland they collected some meteorites.",
+     "tf": 1,
+     "p": 1
+    },
+    {
+     "n": 72,
+     "q": "On their first expedition, Henson was Peary’s companion.",
+     "tf": 0,
+     "p": 0
+    },
+    {
+     "n": 73,
+     "q": "Fortunately, none of Peary’s expeditions saw dead men.",
+     "tf": 1,
+     "p": 2
+    }
+   ],
+   "typ": "pravda"
+  },
+  {
+   "id": "rp-2017",
+   "rok": 2017,
+   "nazov": "From the Life of Mae Jemison",
+   "zdroj": "NÚCEM 2017 · úlohy 68–73",
+   "pokyn": "Mae Jemison, a doctor, was the first African American woman to be selected for the National Aeronautic and Space Administration’s (NASA’s) astronaut training program and was the first African American woman to travel in space. Read the text and decide whether the statements 68–73 are true (A) or false (B). For each statement also write the letter (a) – (e) of the paragraph in which you found the evidence for your answer.",
+   "odseky": [
+    "Mae Carol Jemison was born on October 17, 1956, in Decatur, Alabama, the youngest child of Charlie Jemison, a roofer and carpenter, and Dorothy (Green) Jemison, an elementary school teacher. Her parents were supportive and encouraged all of their children’s talents and abilities. The family moved to Chicago, Illinois, when Jemison was three, to take advantage of better educational opportunities there.",
+    "Throughout her early school years, Jemison spent many hours in her school library reading about all the subjects related to science, especially astronomy. From a young age she was interested in space travel. During her time at Morgan Park High School, however, she became interested in pursuing a career in engineering. When she graduated in 1973 as an honor student, she entered Stanford University on a National Achievement Scholarship.",
+    "Jemison pursued a double major in chemical engineering and Afro-American Studies at Stanford, and in 1977 she received a bachelor’s degree for these. Just as she had been in high school, Jemison was very involved in outside activities, including dance and theater productions, and she served as head of the Black Student Union. Upon graduation she entered Cornell University Medical College to work toward a medical degree.",
+    "During her years at Cornell, Jemison found time to expand her horizons by visiting and studying in Cuba and Kenya and working at a Cambodian refugee camp in Thailand. In 1981, she received her on-the-job training at Los Angeles County/University of Southern California Medical Center and later established a general practice. For the next two and a half years, she was the area Peace Corps medical officer for Sierra Leone and Liberia, where she also taught and did medical research.",
+    "After her return to the United States in 1985, Jemison made a career change and decided to follow a dream she had had for a long time. In October of that year she applied for admission to NASA’s astronaut training program. The selection process was delayed after the explosion of the space shuttle Challenger in January 1986, but when she reapplied a year later, Jemison was one of fifteen candidates chosen from a field of about two thousand. She became the first African American woman ever admitted into the astronaut training program."
+   ],
+   "items": [
+    {
+     "n": 68,
+     "q": "As one of 15 successful candidates, Jemison was admitted into an astronaut training program before Challenger exploded.",
+     "tf": 1,
+     "p": 4
+    },
+    {
+     "n": 69,
+     "q": "At Stanford University, she graduated in three subjects.",
+     "tf": 1,
+     "p": 2
+    },
+    {
+     "n": 70,
+     "q": "At high school, Jemison did extremely well.",
+     "tf": 0,
+     "p": 1
+    },
+    {
+     "n": 71,
+     "q": "Jemison first graduated in medical sciences.",
+     "tf": 1,
+     "p": 2
+    },
+    {
+     "n": 72,
+     "q": "Jemison’s father worked with wood.",
+     "tf": 0,
+     "p": 0
+    },
+    {
+     "n": 73,
+     "q": "In Thailand, Jemison did some medical research.",
+     "tf": 1,
+     "p": 3
+    }
+   ],
+   "typ": "pravda"
+  },
+  {
+   "id": "rp-2016",
+   "rok": 2016,
+   "nazov": "From the History of the Credit Card",
+   "zdroj": "NÚCEM 2016 · úlohy 68–73",
+   "pokyn": "Read the text and decide whether the statements 68–73 are true (A) or false (B). For each statement also write the letter (a) – (e) of the paragraph in which you found the evidence for your answer.",
+   "odseky": [
+    "The first credit card invented was dreamed up by a man named John Biggins and was called the “Charge-It” card. This card was created in 1946. Biggins was a banker living in Brooklyn, New York, and he came up with an easier, more direct system of credit. When a customer used the Charge-It card, a bill for that person’s purchase was also sent to his/her bank for review.",
+    "Instead of the customer paying the merchant directly, the bank would pay them. There were some restrictions even then back in the history of credit cards. For example, all purchases had to be made locally and anyone with the Charge-It card had to be an actual customer of Biggins’ bank. Regardless of these restrictions, the whole process was a success.",
+    "Another early credit card was the Diners Club Card, which was invented in 1949. The idea for this credit card came about when a businessman by the name of Frank McNamara went out to an important dinner. While he was out, he realized he had left his wallet at home. Somehow he managed to pay, but had the idea that there had to be other ways to pay for things other than cold, hard cash.",
+    "Soon he was working with his business partner and they developed the Diners Club Card, which was originally on a piece of cardboard. Just two years later, over 20,000 people had a Diners Club Card. It was used mostly for eating and entertainment and was known as a charge card, meaning that the balance had to be paid completely off each month.",
+    "American Express (AMEX) had been in existence since the 1850s, but it was not until 1958 that the company introduced their first credit card on a small piece of purple plastic. In all of the history of credit cards, AMEX was the first to use plastic in their material instead of paper or cardboard. Soon, American Express had taken off and became the most widely used credit card in the country, and could claim one million cardholders within the first five years of its origination."
+   ],
+   "items": [
+    {
+     "n": 68,
+     "q": "A customer using a charge card had to pay off everything monthly.",
+     "tf": 0,
+     "p": 3
+    },
+    {
+     "n": 69,
+     "q": "From the very beginning, charge cards were made of plastic.",
+     "tf": 1,
+     "p": 3
+    },
+    {
+     "n": 70,
+     "q": "The first plastic credit card quickly became popular.",
+     "tf": 0,
+     "p": 4
+    },
+    {
+     "n": 71,
+     "q": "There were no limitations to using the first credit cards.",
+     "tf": 1,
+     "p": 1
+    },
+    {
+     "n": 72,
+     "q": "One businessman did not pay for his dinner because he forgot his wallet.",
+     "tf": 1,
+     "p": 2
+    },
+    {
+     "n": 73,
+     "q": "A New York banker simplified the system of credit.",
+     "tf": 0,
+     "p": 0
+    }
+   ],
+   "typ": "pravda"
+  },
+  {
+   "id": "rp-2015",
+   "rok": 2015,
+   "nazov": "A Strongly Supportive School System",
+   "zdroj": "NÚCEM 2015 · úlohy 68–73",
+   "pokyn": "Read the text and decide whether the statements 68 – 73 are true (A) or false (B). For each statement also write the letter (a) – (e) of the paragraph in which you found the evidence for your answer.",
+   "odseky": [
+    "Finland has one of the world’s best performing education systems. Thanks to years of steady progress in education reform, its secondary school students regularly achieve high scores in PISA tests. The gap between the highest and lowest performers within schools is small, and there is little variation among schools or among pupils of differing family backgrounds.",
+    "One reason for Finland’s success is the high degree of personal responsibility conferred on both teachers and students. In the 1970s and 1980s, management of Finland’s school system was decentralized and traditional academic structures in upper secondary schools were replaced by flexible modular structures, giving pupils more choice in what they study. Teachers were given freedom to design their curriculum and choose textbooks.",
+    "Schools in Finland are focal centres for their communities. They provide a daily hot meal for every student, plus health and dental services, psychological counselling and a broad range of other services for students and their families. Responsibility for school funding is divided between the state and local authorities. Schools are mostly small in size, with minimal administrative overhead expenses, and are mainly funded by municipal budgets. The government transfer for municipal services is approximately a third of the real costs.",
+    "Teachers share a strong personal and professional commitment to helping students succeed. They assess their students on an ongoing basis, but also focus on helping them to take increasing responsibility for their own learning. Students are expected to work in teams on projects, preferably going beyond traditional subject or disciplinary lines.",
+    "Aparticular feature of the Finnish system is the “special teacher”. This is a specially trained teacher assigned to each school whose role is to work with class teachers to identify students needing extra help, and then work individually or in small groups with these students to provide the support they need to keep up with their classmates."
+   ],
+   "items": [
+    {
+     "n": 68,
+     "q": "Schools in Finland offer opportunities for students to take care of their teeth.",
+     "tf": 0,
+     "p": 2
+    },
+    {
+     "n": 69,
+     "q": "A special teacher works with several schools within an area.",
+     "tf": 1,
+     "p": 4
+    },
+    {
+     "n": 70,
+     "q": "The state allocates money directly to Finnish schools.",
+     "tf": 1,
+     "p": 2
+    },
+    {
+     "n": 71,
+     "q": "There are only small differences between the best and the worst students’ performances.",
+     "tf": 0,
+     "p": 0
+    },
+    {
+     "n": 72,
+     "q": "Aspects of different subjects are usually mixed in projects.",
+     "tf": 0,
+     "p": 3
+    },
+    {
+     "n": 73,
+     "q": "Teachers must choose textbooks according to the requirements of the given curriculum.",
+     "tf": 1,
+     "p": 1
+    }
+   ],
+   "typ": "pravda"
+  },
+  {
+   "id": "rp-2014",
+   "rok": 2014,
+   "nazov": "The History of Anti-Doping",
+   "zdroj": "NÚCEM 2014 · úlohy 68–73",
+   "pokyn": "Read the text and decide whether the statements 68 – 73 are true (A) or false (B). For each statement also write the letter (a) – (e) of the paragraph in which you found the evidence for your answer.",
+   "odseky": [
+    "Ancient Greek athletes are known to have used special diets and stimulants to strengthen themselves. Strychnine, caffeine, cocaine, and alcohol were often used by cyclists and other endurance athletes in the 19th century. Thomas Hicks ran to victory in the marathon at the 1904 Olympic Games, in St. Louis, with the help of raw egg, injections of strychnine and doses of brandy administered to him during the race.",
+    "In 1928 the IAAF (athletics) became the first International Sport Federation (IF) to ban doping, but no tests were performed. Meanwhile the problem was made worse by synthetic hormones, invented in the 1930s and in their growing use for doping purposes from the 1950s. The death of Danish cyclist Knud Enemark Jensen during competition at the Olympic Games in Rome 1960 (the autopsy revealed traces of amphetamine) increased the pressure on sports authorities to introduce drug testing with the purpose of stopping it.",
+    "In 1966 FIFA (football) was among the first IFs to introduce doping tests in its World Championships. In the next year the International Olympic Committee (IOC) instituted its Medical Commission and set up its first list of prohibited substances. Drug tests were later introduced at the Olympic Games in Grenoble and at the Olympic Games in Mexico in 1968. In the year before, the urgency of anti-doping work had been highlighted by another tragic death, that of cyclist Tom Simpson during the Tour de France.",
+    "Most IFs had introduced drug testing by the 1970s. However, the use of anabolic steroids was becoming widespread, especially in strength events, as there was no way of detecting them yet. A reliable testing method was finally introduced in 1974 and the IOC added anabolic steroids to its list of prohibited substances in 1976. This resulted in a marked increase in the number of doping-related disqualifications in the late 1970s, notably in strength-related sports such as throwing events and weightlifting.",
+    "Anti-doping work was made more complicated in the 1970s and 1980s by suspicions of state sponsored doping practices in some countries, which were proven in the case of the former German Democratic Republic. The most famous doping case of the 1980s concerned Ben Johnson, the 100-metre champion who tested positive for stanozolol (an anabolic steroid) at the 1988 Olympic Games in Seoul. Johnson’s case focused the world’s attention on the problem of doping to an unprecedented degree."
+   ],
+   "items": [
+    {
+     "n": 68,
+     "q": "The public’s attention to doping was greatly raised at the end of the 1980s.",
+     "tf": 0,
+     "p": 4
+    },
+    {
+     "n": 69,
+     "q": "Doping tests in a football World Championship started after the IOC created its list of forbidden substances.",
+     "tf": 1,
+     "p": 2
+    },
+    {
+     "n": 70,
+     "q": "The need to ban doping was emphasised after the invention of synthetic hormones.",
+     "tf": 0,
+     "p": 1
+    },
+    {
+     "n": 71,
+     "q": "The winner of the marathon at the beginning of the last century was doped before the run.",
+     "tf": 1,
+     "p": 0
+    },
+    {
+     "n": 72,
+     "q": "T ests for anabolic steroids were a later addition to the Olympic drug-testing programme.",
+     "tf": 0,
+     "p": 3
+    },
+    {
+     "n": 73,
+     "q": "Prohibited substances were first listed for a Tour de France competition.",
+     "tf": 1,
+     "p": 2
+    }
+   ],
+   "typ": "pravda"
+  },
+  {
+   "id": "rp-2013",
+   "rok": 2013,
+   "nazov": "Between Birth and the World Championship Match",
+   "zdroj": "NÚCEM 2013 · úlohy 68–73",
+   "pokyn": "Garry Kasparov is generally regarded as the greatest chess player ever. He was the 13 th world champion. Read the text and decide whether the statements 68–73 are true (A) or false (B). For each statement also write the letter (a) – (e) of the paragraph in which you found the evidence for your answer.",
+   "odseky": [
+    "Garry Kasparov was born Garik Kimovich Weinstein in 1963 in Baku to an Armenian mother and Russian Jewish father. He first began the serious study of chess after he came across a chess problem set up by his parents and proposed a solution. His father died of leukemia when he was seven years old. At the age of twelve, he adopted his mother’s Armenian surname.",
+    "From the age of 7, Kasparov attended the Young Pioneer Palace in Baku and, at 10, began training at Mikhail Botvinnik’s chess school. At the age of 13, Kasparov won the Soviet Junior Championship in Tbilisi in 1976, scoring 7 points out of 9. He repeated the triumph the following year, winning with a score of 8 ½ out of 9. He was being trained by Alexander Shakarov during this time.",
+    "In 1978, Kasparov participated in the Sokolsky Memorial tournament in Minsk. He had been invited as an exception but took first place and became a chess master. Kasparov has repeatedly said that this event was a turning point in his life – to play chess professionally. He has also said that after the victory, he thought he had a very good shot at the World Championship. After several other successes, he won the World Junior Chess Championship in Dortmund, West Germany in 1980.",
+    "After this, Kasparov wanted to challenge World Champion Anatoly Karpov, but first he had to qualify in the Candidates Tournament. He defeated the exceptionally tough Alexander Beliavsky in his first match of the tournament. His next match, against Viktor Korchnoi, due to be played in Pasadena, California, was threatened by politics. Korchnoi had fled the Soviet Union in the late 1970s, and at that time was the strongest non-Soviet player.",
+    "Various political manoeuvres prevented Kasparov from playing Korchnoi, and Kasparov gave up the match. However, Korchnoi allowed the match to be played in London, and Kasparov won. His final Candidates match was against Vassily Smyslov. Smyslov had been the 7th World Champion in 1957, but later years saw his willingness to fight for wins greatly diminished. Kasparov won the match 4 – 0. He had finally earned the right to challenge Karpov for the title."
+   ],
+   "items": [
+    {
+     "n": 68,
+     "q": "Kasparov was undefeated in the final Candidates match.",
+     "tf": 0,
+     "p": 4
+    },
+    {
+     "n": 69,
+     "q": "Garry’s surname was changed before his father’s death.",
+     "tf": 1,
+     "p": 0
+    },
+    {
+     "n": 70,
+     "q": "Kasparov considered the Minsk tournament as a milestone in his career.",
+     "tf": 0,
+     "p": 2
+    },
+    {
+     "n": 71,
+     "q": "The match in California was threatened because Korchnoi was a Soviet refugee.",
+     "tf": 0,
+     "p": 3
+    },
+    {
+     "n": 72,
+     "q": "While Shakarov was training him, Kasparov won only one junior championship.",
+     "tf": 1,
+     "p": 1
+    },
+    {
+     "n": 73,
+     "q": "Beliavsky was the first to be overcome on Kasparov’s way to challenge Karpov.",
+     "tf": 0,
+     "p": 3
+    }
+   ],
+   "typ": "pravda"
+  },
+  {
+   "id": "rp-2012",
+   "rok": 2012,
+   "nazov": "The Abdication Crisis – Edward VIII",
+   "zdroj": "NÚCEM 2012 · úlohy 68–73",
+   "pokyn": "Read how Edward VIII caused a constitutional crisis when he proposed to marry an American divorcee Wallis Simpson. Decide whether the statements 68–73 are true (A) or false (B). For each statement also write the letter (a) – (e) of the paragraph in which you found the evidence for your answer.",
+   "odseky": [
+    "Edward, son of King George V, became king in January 1936 after his father’s death. He caused frustration for his ministers and his staff because he failed to understand the importance of the monarchy’s continuity, and he did not undertake his new responsibilities dutifully. His father’s servants were also sacked with a minimum of thanks and compensation for lifetimes of service.",
+    "He believed he was able to marry an American Wallis Simpson, whom he had known since 1931, and make her his queen. However, Prime Minister Stanley Baldwin told the king it was unthinkable for the Sovereign Head of the Church of England to marry a woman who was twice-divorced. Edward explored other options so he could remain king and still marry Mrs Simpson but the Cabinet refused every alternative. Mrs Simpson offered to end the relationship thinking it would help Edward do his duty, but he rejected her offer.",
+    "The British public was not sympathetic, although numerous telegrams from Britain and Commonwealth countries urged Edward VIII not to abdicate. This was because giving up the throne was considered shameful. Edward maintained his celebrity status in some countries, including America, where his abdication was seen as the ultimate romantic gesture for the woman he loved. Mrs Simpson became TIME magazine’s Woman of the Year in 1936.",
+    "The King signed the Instrument of Abdication on 10 December 1936 and made his famous farewell broadcast the following day. He abdicated in favour of his brother, Albert, Duke of York, who reigned as George VI. He then left for Europe that night and married Mrs Simpson in a private ceremony in France six months later. Edward thus remains the only British monarch to have voluntarily given up the throne since the Anglo-Saxon period.",
+    "Edward was given the title Duke of Windsor. His relationship with his brother was uneasy due to Edward’s annoying phone calls about his financial settlement and the duchess’ lack of “Her Royal Highness” title. The newly-created Duke of Windsor was appointed Governor of the Bahamas during World War II, but he and his duchess spent most of their lives in exile where the French government provided a house in the Bois de Boulogne."
+   ],
+   "items": [
+    {
+     "n": 68,
+     "q": "Unlike others, the Prime Minister agreed with Edward’s marrying Simpson.",
+     "tf": 1,
+     "p": 1
+    },
+    {
+     "n": 69,
+     "q": "Edward married Simpson on the day they left for France.",
+     "tf": 1,
+     "p": 3
+    },
+    {
+     "n": 70,
+     "q": "Edward failed to appreciate the nature of his new duties as king.",
+     "tf": 0,
+     "p": 0
+    },
+    {
+     "n": 71,
+     "q": "After his abdication, Edward got on well with his brother.",
+     "tf": 1,
+     "p": 4
+    },
+    {
+     "n": 72,
+     "q": "After Edward came to the throne, previous servants stayed in service.",
+     "tf": 1,
+     "p": 0
+    },
+    {
+     "n": 73,
+     "q": "There were British people who wanted Edward to stay on the throne.",
+     "tf": 0,
+     "p": 2
+    }
+   ],
+   "typ": "pravda"
+  },
+  {
+   "id": "rp-2011",
+   "rok": 2011,
+   "nazov": "About an Online Degree",
+   "zdroj": "NÚCEM 2011 · úlohy 68–73",
+   "pokyn": "Read about online degrees. Decide whether the statements 68–73 are true (A) or false (B). For each statement also write the letter (a)–(e) of the paragraph in which you found the evidence for your answer.",
+   "odseky": [
+    "In the recent era the internet has simplified many problems in our lives. Online degrees are an example. There are many programmes which are offered as online degrees. These are taken up by students across the world due to the ease of access and their flexibility. For anyone who wants to pursue a career in the field of business, medical or other areas of education, online degrees provide the best way to achieve a degree without going to much trouble.",
+    "Online degrees are the best way to enhance education for people who are already working or somehow are facing a lack of time, due to which they cannot be at educational institutes. This is the reason online degree programmes are very popular among single mothers who can now pursue their studies without having to set foot outside their homes. However, people who wish to get online degrees in order to improve their chances of promotion or a better wage or salary at the workplace should always keep in mind their bosses’ business objectives.",
+    "The courses offered through the degrees are varied and range from business studies to a nursing diploma and much more. The training and the degrees will allow the students to enhance and improve their knowledge and skills related to their jobs or fields of interest. The application process is very simple. All one needs is the motivation to excel and a high school diploma.",
+    "Depending on the level of previous learning, one can choose the level of the online degree to be attained. The legality of online degrees varies from one state, country and province to another and depends on the rules of the institutes offering the degree as well. However, prior to getting admission to the institutes offering the online degrees, one should research the reputation of the institute and the level of experience and skills of the faculty.",
+    "Due to the highly flexible hours, one can choose to study at times that best suit their busy schedules. Most of the educational institutes which offer online degree programmes provide the facility for students to enrol at all times of the year. Most of the course lectures and other requirements are made available to students so that they can download them at any time and progress with their education."
+   ],
+   "items": [
+    {
+     "n": 68,
+     "q": "All online degrees are recognised equally throughout the states.",
+     "tf": 1,
+     "p": 3
+    },
+    {
+     "n": 69,
+     "q": "The time to enrol for an online degree is usually restricted.",
+     "tf": 1,
+     "p": 4
+    },
+    {
+     "n": 70,
+     "q": "Applying for an online course is not always straightforward.",
+     "tf": 1,
+     "p": 2
+    },
+    {
+     "n": 71,
+     "q": "Nursing courses are part of the wide range offered.",
+     "tf": 0,
+     "p": 2
+    },
+    {
+     "n": 72,
+     "q": "There are few difficulties if a student wants to achieve an online degree.",
+     "tf": 0,
+     "p": 0
+    },
+    {
+     "n": 73,
+     "q": "Enrolling for an online degree does not have to meet employers’ strategies.",
+     "tf": 1,
+     "p": 1
+    }
+   ],
+   "typ": "pravda"
+  },
+  {
+   "id": "rp-2010",
+   "rok": 2010,
+   "nazov": "A Week in the Life of a Professional Footballer",
+   "zdroj": "NÚCEM 2010 · úlohy 68–73",
+   "pokyn": "Read the diary of a professional footballer, describing his first week. Decide whether the statements 68–73 are true (A) or false (B). For each statement also write the letter (a)–(e) of the paragraph in which you found the evidence for your answer.",
+   "odseky": [
+    "Monday: Strange that today didn’t really feel all that different from other days. The mood at the club was little down after yesterday’s defeat, but everyone kept coming up to me and congratulating me all day. I feel quite nervous about the coming week, but I’m confident I’ve got all the back-up I need from friends and family. I know I’m going to need advice when it comes to deciding what to do with my salary.",
+    "Tuesday: Training as usual, and if I had any ideas that things would get less demanding from now on, I was sadly mistaken. We worked on pace and ball control skills very hard today. Before the session, I spoke to the manager. He told me what I needed to work on – my understanding of tactics and following a game plan – and we talked about the future. There’s a bit of media interest in my signing, but I’m trying to stay focused on my football.",
+    "Wednesday: The rumours have started about who’s going to be in Saturday’s team. After the last few matches, it’s obvious that we need a bit more speed in midfield, and that could be my chance. The only thing I’m worried about is keeping free from injury. Everyone agrees that my prospects are good.",
+    "Thursday: I did my first interview with the press today and I think it went quite well. The other lads have been great about everything and there doesn’t seem to be any ill will. The new strip arrived today and it’s a bit weird to be given a top with my name and number on it. I ran into some of my old schoolmates. Some of them aren’t sure how to react, but I reassured them that nothing had changed.",
+    "Friday: It’s obvious that there’s going to be no star treatment. I was late for training and had to do an extra fifty press-ups, followed by the usual routine. I think the key difference from being an amateur is that you’re expected to produce results and to be completely single-minded about what you do. I’m a bit more relaxed about it all now that the initial shock has worn off and I’m eager to show everyone what I can do. Can’t wait until the team sheet is put up!"
+   ],
+   "items": [
+    {
+     "n": 68,
+     "q": "The footballer’s team mates envied him the media interest.",
+     "tf": 1,
+     "p": 3
+    },
+    {
+     "n": 69,
+     "q": "The footballer received a lot of compliments at the club.",
+     "tf": 0,
+     "p": 0
+    },
+    {
+     "n": 70,
+     "q": "The footballer felt strange when he had been given a new shirt. A) true (B) false Which of the paragraphs (a)–(e) supports your answer?",
+     "tf": 0,
+     "p": 3
+    },
+    {
+     "n": 71,
+     "q": "The footballer felt that training was less demanding than he had expected.",
+     "tf": 1,
+     "p": 1
+    },
+    {
+     "n": 72,
+     "q": "The footballer knew he could not start in the Saturday’s match.",
+     "tf": 1,
+     "p": 2
+    },
+    {
+     "n": 73,
+     "q": "The footballer did extra exercise after the usual routine.",
+     "tf": 1,
+     "p": 4
+    }
+   ],
+   "typ": "pravda"
+  },
+  {
+   "id": "rp-2009",
+   "rok": 2009,
+   "nazov": "Sporting Memories",
+   "zdroj": "NÚCEM 2009 · úlohy 68–73",
+   "pokyn": "Read some recollections of what happened to some people on sports fields. Decide whether the statements 68–73 are true (A) or false (B). For each statement also write the letter (a) – (e) of the paragraph in which you found the evidence for your answer.",
+   "odseky": [
+    "When I was about ten, the football team from our year unexpectedly made it to the cup final of the local schools’ league. I say ‘unexpectedly’ because I only remember us losing nearly every match we played. Anyway, in the final I set up the winning goal, a brilliant cross to my mate David who headed the ball in just before the final whistle. I still have a photograph of the team holding the cup.",
+    "I remember having to lead a group of eight boys on a school expedition for the best part of two days when I was a teenager. Even though we got lost at one point, I managed to keep them all together and got them from one end of a large forest to the other and back by sheer force of will. I was chosen to be the leader, I think, because I was the only one who knew how to read a map! When we arrived back at the campsite we found out that all the other groups had cheated and hitched most of the way instead. I felt a bit foolish, but also rather proud of myself at the same time for having done it properly.",
+    "I learned to swim relatively late, I suppose, I was maybe nine years old, but my brother had a traumatic experience which nearly put him off for life. We lived in the USA for a while and had access to a university pool where the coaches had trained the American Olympic team. In those days, though, their idea of teaching kids how to swim was to tie a tin can to their ankles with a bit of string, throw them in the deep end and shout ‘Swim!’. I’m surprised my brother survived at all. He could only have been about six at the time.",
+    "One of my earliest physical achievements was probably going on a ten-mile walk for charity when I was about seven. I went with my older brother and my Dad, but they didn’t make much allowance for the fact that my legs were shorter - I had to go at the same pace as them! Even so, I made it and raised quite a lot of money from school friends and teachers who had agreed to pay me for every mile I walked.",
+    "We went on a tour of Germany one year from secondary school to play football against three different teams there. Everyone was violently sick on the ferry going across to Holland, and the whole thing was badly organised as the teacher who had arranged it didn’t speak German very well. We ended up playing teams who were three or four years older than us! Naturally we got beaten every time."
+   ],
+   "items": [
+    {
+     "n": 68,
+     "q": "The school team lost all of its matches because of the sickness of the players.",
+     "tf": 1,
+     "p": 4
+    },
+    {
+     "n": 69,
+     "q": "The method of teaching this sport almost discouraged a relative.",
+     "tf": 0,
+     "p": 2
+    },
+    {
+     "n": 70,
+     "q": "The team failed because they got lost.",
+     "tf": 1,
+     "p": 1
+    },
+    {
+     "n": 71,
+     "q": "The player helped create the final goal.",
+     "tf": 0,
+     "p": 0
+    },
+    {
+     "n": 72,
+     "q": "The person did this physical activity to collect some money.",
+     "tf": 0,
+     "p": 3
+    },
+    {
+     "n": 73,
+     "q": "The other teams didn’t follow the rules of the race.",
+     "tf": 0,
+     "p": 1
+    }
+   ],
+   "typ": "pravda"
+  },
+  {
+   "id": "rp-v1",
+   "typ": "pravda",
+   "vymyslena": true,
+   "nazov": "Riverside Community Garden",
+   "zdroj": "vymyslený text",
+   "pokyn": "Read the following text and decide whether the statements 68–73 are true (A) or false (B). For each statement also mark the letter (a) – (e) of the paragraph in which you found the evidence for your answer.",
+   "odseky": [
+    "Riverside Community Garden was created ten years ago on a piece of land that had been empty for decades. A group of local residents asked the town council for permission to use it, and after long discussions they were given a ten-year lease for a symbolic price of one euro a year.",
+    "Today the garden has around eighty members. Each family rents a small plot where they can grow whatever they like, from tomatoes to sunflowers. There is a waiting list of more than thirty families, so new members sometimes have to wait two years before they get a plot.",
+    "Apart from the individual plots, there is a large shared area with fruit trees, a greenhouse and a playground. Members are expected to spend at least four hours a month working in this area. Those who do not take part in the shared work may lose their plot.",
+    "The garden is not only about growing food. Every Saturday in summer, members organise workshops for the public on topics such as composting, saving water and keeping chickens in the city. The workshops are free, but visitors are asked to bring a plant or some seeds to exchange.",
+    "Next year the lease will come to an end. The council has not yet decided whether to renew it, as a developer has offered to buy the land for a new shopping centre. Members have collected over two thousand signatures in support of the garden."
+   ],
+   "items": [
+    {
+     "n": 68,
+     "q": "New members can usually get a plot immediately.",
+     "tf": 1,
+     "p": 1
+    },
+    {
+     "n": 69,
+     "q": "The residents pay only a very small amount for the land.",
+     "tf": 0,
+     "p": 0
+    },
+    {
+     "n": 70,
+     "q": "Members who do not help in the shared area can be asked to leave.",
+     "tf": 0,
+     "p": 2
+    },
+    {
+     "n": 71,
+     "q": "Visitors must pay to attend the Saturday workshops.",
+     "tf": 1,
+     "p": 3
+    },
+    {
+     "n": 72,
+     "q": "The future of the garden is uncertain.",
+     "tf": 0,
+     "p": 4
+    },
+    {
+     "n": 73,
+     "q": "Members can only grow vegetables on their plots.",
+     "tf": 1,
+     "p": 1
+    }
+   ]
+  },
+  {
+   "id": "rp-v2",
+   "typ": "pravda",
+   "vymyslena": true,
+   "nazov": "The Fernwood Climbing Club",
+   "zdroj": "vymyslený text",
+   "pokyn": "Read the following text and decide whether the statements 68–73 are true (A) or false (B). For each statement also mark the letter (a) – (e) of the paragraph in which you found the evidence for your answer.",
+   "odseky": [
+    "The Fernwood Climbing Club was founded by three university students who met on a mountain trip. At first they trained on the walls of an old sports hall, using equipment they had bought second-hand. Today the club has its own indoor climbing centre with more than two hundred routes.",
+    "Most of the club’s members are beginners. The centre offers introductory courses every month, and children can join from the age of six. According to the head instructor, children often learn faster than adults because they are less afraid of falling.",
+    "Safety is taken very seriously. Before anyone is allowed to climb without an instructor, they have to pass a test showing that they can use ropes and other equipment correctly. Even experienced climbers who come from other clubs must take the test.",
+    "In summer, the club organises trips to real rock faces in the mountains. These trips are popular, but places are limited, and priority is given to members who have attended at least ten training sessions during the year.",
+    "The club is run by volunteers, and the membership fees cover only part of the costs. The rest comes from a local bank, which has supported the club for several years in exchange for having its name on the centre’s entrance."
+   ],
+   "items": [
+    {
+     "n": 68,
+     "q": "At first, the founders used equipment that was not new.",
+     "tf": 0,
+     "p": 0
+    },
+    {
+     "n": 69,
+     "q": "Adults usually make progress more quickly than children.",
+     "tf": 1,
+     "p": 1
+    },
+    {
+     "n": 70,
+     "q": "Climbers from other clubs can climb alone without any test.",
+     "tf": 1,
+     "p": 2
+    },
+    {
+     "n": 71,
+     "q": "Everyone who wants to join a summer trip is guaranteed a place.",
+     "tf": 1,
+     "p": 3
+    },
+    {
+     "n": 72,
+     "q": "Membership fees pay for all of the club’s expenses.",
+     "tf": 1,
+     "p": 4
+    },
+    {
+     "n": 73,
+     "q": "The club receives money from a company.",
+     "tf": 0,
+     "p": 4
+    }
+   ]
+  },
+  {
+   "id": "rp-v3",
+   "typ": "pravda",
+   "vymyslena": true,
+   "nazov": "Studying at Harbour Point College",
+   "zdroj": "vymyslený text",
+   "pokyn": "Read the following text and decide whether the statements 68–73 are true (A) or false (B). For each statement also mark the letter (a) – (e) of the paragraph in which you found the evidence for your answer.",
+   "odseky": [
+    "Harbour Point College is a small college on the coast which specialises in marine biology and environmental studies. It has only six hundred students, which means that classes are small and teachers know every student by name.",
+    "The college is famous for its practical approach. Students spend at least one day a week outside the classroom, collecting samples on the beach or working on the college’s research boat. In their final year, every student must complete a three-month research project.",
+    "Accommodation is guaranteed for first-year students, who live in a modern building next to the campus. From the second year, most students rent rooms in the nearby town, where prices are lower than in the big cities.",
+    "Life at Harbour Point is quiet. There are no nightclubs and only a few cafés, so students who want a lively social life may be disappointed. On the other hand, the area is ideal for those who enjoy sailing, surfing or walking.",
+    "The college works closely with local fishing companies and environmental organisations. Many graduates find jobs with these partners, and some of them stay in the region after finishing their studies."
+   ],
+   "items": [
+    {
+     "n": 68,
+     "q": "Teachers at the college have a personal relationship with students.",
+     "tf": 0,
+     "p": 0
+    },
+    {
+     "n": 69,
+     "q": "Students spend all their time in the classroom.",
+     "tf": 1,
+     "p": 1
+    },
+    {
+     "n": 70,
+     "q": "Living in the town is more expensive than in large cities.",
+     "tf": 1,
+     "p": 2
+    },
+    {
+     "n": 71,
+     "q": "The college is a good choice for people who love outdoor sports.",
+     "tf": 0,
+     "p": 3
+    },
+    {
+     "n": 72,
+     "q": "All students must leave the region after their studies.",
+     "tf": 1,
+     "p": 4
+    },
+    {
+     "n": 73,
+     "q": "First-year students do not have to look for a room themselves.",
+     "tf": 0,
+     "p": 2
+    }
+   ]
+  },
+  {
+   "id": "rp-v4",
+   "typ": "pravda",
+   "vymyslena": true,
+   "nazov": "Life on the Kelvin Islands",
+   "zdroj": "vymyslený text",
+   "pokyn": "Read the following text and decide whether the statements 68–73 are true (A) or false (B). For each statement also mark the letter (a) – (e) of the paragraph in which you found the evidence for your answer.",
+   "odseky": [
+    "The Kelvin Islands are a group of fourteen small islands, of which only three are inhabited. Altogether, about four thousand people live there. The islands can be reached only by ferry, which sails twice a week in summer and once a week in winter.",
+    "Fishing used to be the main source of income, but the number of fishermen has fallen sharply over the last thirty years. Today, more islanders work in tourism, running guesthouses, boat trips and small restaurants.",
+    "Tourism, however, brings its own problems. In July and August the population almost doubles, and the islands’ only water supply is sometimes not enough for everyone. The local council has therefore limited the number of new guesthouses that can be built.",
+    "Young people often leave the islands to study on the mainland, and many of them never return. To change this, the council offers cheap housing to young families who decide to stay and start a business.",
+    "Despite the difficulties, most islanders say they would not want to live anywhere else. They value the peace, the clean air and the strong sense of community, where everyone knows and helps each other."
+   ],
+   "items": [
+    {
+     "n": 68,
+     "q": "People live on every island in the group.",
+     "tf": 1,
+     "p": 0
+    },
+    {
+     "n": 69,
+     "q": "More islanders are employed in tourism than in fishing today.",
+     "tf": 0,
+     "p": 1
+    },
+    {
+     "n": 70,
+     "q": "The council supports the building of as many guesthouses as possible.",
+     "tf": 1,
+     "p": 2
+    },
+    {
+     "n": 71,
+     "q": "There is sometimes a lack of water during the summer.",
+     "tf": 0,
+     "p": 2
+    },
+    {
+     "n": 72,
+     "q": "The council tries to persuade young people to remain on the islands.",
+     "tf": 0,
+     "p": 3
+    },
+    {
+     "n": 73,
+     "q": "Most islanders would prefer to move to the mainland.",
+     "tf": 1,
+     "p": 4
+    }
+   ]
+  }
+ ],
+ "realne": {
+  "spolu": [
+   96,
+   120
+  ],
+  "textov": [
+   16,
+   20
+  ]
+ }
+}

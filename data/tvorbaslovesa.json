@@ -1,0 +1,545 @@
+{
+ "id": "tvorbaslovesa",
+ "prefix": "wv",
+ "nazov": "Tvorba slov 4 – slovesá",
+ "cast": 2,
+ "cislo": 8,
+ "zdroj": "Mimo poznámok – vysvetlenia pripravila appka, úlohy z maturitných testov 2009–2026 (odpovede podľa oficiálnych kľúčov)",
+ "mimo_poznamok": true,
+ "urovne_nazvy": {
+  "1": "1 · Slovo v zátvorke",
+  "2": "2 · Slovo v zátvorke – ťažšie",
+  "3a": "3A · Text z testu",
+  "3b": "3B · Text z testu"
+ },
+ "podkapitoly": {
+  "M8.1": "Slovesá -en",
+  "M8.2": "Slovesá s predponou over- / under-",
+  "M8.3": "Sloveso z podstatného mena (prípona odpadne)"
+ },
+ "teoria": {
+  "nadpis": "Slovesá na jednu obrazovku",
+  "uvod": "Sloveso treba vtedy, keď pred medzerou je to, will, can, helps, they, skies… a za ňou predmet alebo nič. Potom skontroluj tvar slovesa (they strengthen, she has to compete). Klikni na riadok a zobrazí sa vysvetlenie s príkladmi.",
+  "stlpce": [
+   "Tvorba",
+   "Význam",
+   "Príklady z testov",
+   "Pozor",
+   "Kde"
+  ],
+  "akcent": 0,
+  "riadky": [
+   [
+    "prídavné / podstatné meno + -en",
+    "urobiť takým, stať sa takým",
+    "strong / strength → strengthen, tight → tighten, dark → darken",
+    "strength → strengthen (z podstatného mena aj prídavného) · ďalšie: widen, shorten, lengthen, sharpen",
+    "časť 2 · 8.1"
+   ],
+   [
+    "over- / under- + sloveso",
+    "nové sloveso s iným významom",
+    "come → overcome (prekonať), go → undergo (podstúpiť)",
+    "nepravidelné ako základ: overcome – overcame – overcome, undergo – underwent – undergone",
+    "časť 2 · 8.2"
+   ],
+   [
+    "podstatné meno → sloveso",
+    "prípona odpadne alebo sa zmení",
+    "competition → compete, reception → receive, emergence → emerge, captive → capture",
+    "reception → receive (pravopis -ceive) · captive (zajatec) → capture (dobyť)",
+    "časť 2 · 8.3"
+   ]
+  ],
+  "detaily": [
+   [
+    {
+     "h": "urobiť takým",
+     "t": "Z prídavného mena (alebo podstatného) vznikne sloveso so zmyslom „urobiť niečo takým“.",
+     "ex": [
+      "strong / strength → strengthen (posilniť)",
+      "tight → tighten, dark → darken",
+      "wide → widen, short → shorten"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Nové sloveso",
+     "t": "Predpona zmení význam. Tvary sú nepravidelné rovnako ako pri základnom slovese.",
+     "ex": [
+      "overcome – overcame – overcome (prekonať)",
+      "undergo – underwent – undergone (podstúpiť)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prípona odpadne alebo sa zmení",
+     "t": "Pozor na pravopis, najmä -ceive.",
+     "ex": [
+      "competition → compete",
+      "reception → receive",
+      "emergence → emerge"
+     ]
+    }
+   ]
+  ]
+ },
+ "pomocky_nove": [
+  {
+   "skratka": "TO / WILL / CAN + ___ = SLOVESO",
+   "vyznam": "Po to, modálnom slovese a helps ide holé sloveso: scheduled to compete, will undergo, helps strengthen."
+  },
+  {
+   "skratka": "-EN = UROBIŤ TAKÝM",
+   "vyznam": "dark → darken (stmavnúť), tight → tighten (pritiahnuť), strong → strengthen (posilniť), wide → widen, short → shorten."
+  },
+  {
+   "skratka": "I BEFORE E EXCEPT AFTER C",
+   "vyznam": "receive, ceiling · po c ide ei: reception → receive."
+  }
+ ],
+ "pasce": [
+  {
+   "pravidlo": "strong → strengthen, nie stronger",
+   "priklad": "they strengthen over time = posilňujú sa · strength (sila) → strengthen.",
+   "skratka": "-EN = UROBIŤ TAKÝM",
+   "ref": "M8.1"
+  },
+  {
+   "pravidlo": "Tvar slovesa podľa podmetu",
+   "priklad": "the evening skies darken (množné číslo, bez -s) · it darkens.",
+   "skratka": null,
+   "ref": "M8.1"
+  },
+  {
+   "pravidlo": "captive → capture",
+   "priklad": "otherwise hard to capture = ťažko dobyť · captive = zajatec, captivity = zajatie.",
+   "skratka": null,
+   "ref": "M8.3"
+  },
+  {
+   "pravidlo": "reception → receive",
+   "priklad": "I receive lots of emails · pravopis -ceive, nie -cieve.",
+   "skratka": "I BEFORE E EXCEPT AFTER C",
+   "ref": "M8.3"
+  },
+  {
+   "pravidlo": "come → overcome, go → undergo",
+   "priklad": "overcome the problems of ageing = prekonať · undergo a surgical operation = podstúpiť",
+   "skratka": null,
+   "ref": "M8.2"
+  }
+ ],
+ "obrazky": [],
+ "karticky": [
+  {
+   "id": "wvk01",
+   "f": "strong / strength",
+   "b": "strengthen = posilniť",
+   "ref": "M8.1"
+  },
+  {
+   "id": "wvk02",
+   "f": "tight / dark",
+   "b": "tighten / darken",
+   "ref": "M8.1"
+  },
+  {
+   "id": "wvk03",
+   "f": "wide / short / long",
+   "b": "widen / shorten / lengthen",
+   "ref": "M8.1"
+  },
+  {
+   "id": "wvk04",
+   "f": "come → over…",
+   "b": "overcome = prekonať",
+   "ref": "M8.2"
+  },
+  {
+   "id": "wvk05",
+   "f": "go → under…",
+   "b": "undergo = podstúpiť (operáciu)",
+   "ref": "M8.2"
+  },
+  {
+   "id": "wvk06",
+   "f": "competition",
+   "b": "compete",
+   "ref": "M8.3"
+  },
+  {
+   "id": "wvk07",
+   "f": "reception",
+   "b": "receive (-ceive)",
+   "ref": "M8.3"
+  },
+  {
+   "id": "wvk08",
+   "f": "emergence",
+   "b": "emerge = vynoriť sa",
+   "ref": "M8.3"
+  },
+  {
+   "id": "wvk09",
+   "f": "captive",
+   "b": "capture = zajať, dobyť",
+   "ref": "M8.3"
+  }
+ ],
+ "stare_chyby": [],
+ "uroven1": [
+  {
+   "id": "wv1-31",
+   "q": "The list of disorders that cabbage can save you from is seemingly endless: it regulates blood pressure, keeps bones sturdy, improves your skin, helps ___ (strength) your hair, and of course, reduces eye ailments.",
+   "a": [
+    "strengthen"
+   ],
+   "why": "helps ___ your hair → sloveso: strength → strengthen (posilniť).",
+   "ref": "M8.1",
+   "zdroj": "NÚCEM 2022, úloha 45"
+  },
+  {
+   "id": "wv1-32",
+   "q": "Our friendships don’t happen by chance and they ___ (strong) over time, at least when they become our “inner circle”.",
+   "a": [
+    "strengthen"
+   ],
+   "why": "they ___ over time → sloveso v prítomnom čase: strong → strengthen.",
+   "ref": "M8.1",
+   "zdroj": "NÚCEM 2017, úloha 42"
+  },
+  {
+   "id": "wv1-33",
+   "q": "The railway was built towards the end of the nineteenth century, in an attempt by the French government in Paris to further ___ (tight) its grip on the freedom-loving Corsicans.",
+   "a": [
+    "tighten"
+   ],
+   "why": "to further ___ its grip → sloveso po to: tight → tighten (pritiahnuť).",
+   "ref": "M8.1",
+   "zdroj": "NÚCEM 2014, úloha 46"
+  },
+  {
+   "id": "wv1-34",
+   "q": "Bats are easiest to observe when the evening skies ___ (dark).",
+   "a": [
+    "darken"
+   ],
+   "why": "when the evening skies ___ → sloveso, skies je množné číslo (bez -s): dark → darken.",
+   "ref": "M8.1",
+   "zdroj": "NÚCEM 2009, úloha 45"
+  },
+  {
+   "id": "wv1-35",
+   "q": "Cabbage is richer in vitamin C than even oranges, making it a powerful antioxidant, which helps repair wear-and-tear in your body and ___ (come) the problems of ageing.",
+   "a": [
+    "overcome"
+   ],
+   "why": "helps repair … and ___ the problems → sloveso: come → overcome (prekonať).",
+   "ref": "M8.2",
+   "zdroj": "NÚCEM 2022, úloha 43"
+  },
+  {
+   "id": "wv1-36",
+   "q": "Vonn will ___ (go) a surgical operation shortly so that she has sufficient time to focus on the World Cup season.",
+   "a": [
+    "undergo"
+   ],
+   "why": "will ___ a surgical operation → sloveso: go → undergo (podstúpiť).",
+   "ref": "M8.2",
+   "zdroj": "NÚCEM 2015, úloha 49"
+  },
+  {
+   "id": "wv1-1",
+   "q": "The town plans to ___ (wide) the road to the station.",
+   "a": [
+    "widen"
+   ],
+   "why": "plans to ___ → sloveso: wide → widen.",
+   "ref": "M8.1"
+  },
+  {
+   "id": "wv1-2",
+   "q": "Can you ___ (short) your essay to 220 words?",
+   "a": [
+    "shorten"
+   ],
+   "why": "Can you ___ → sloveso: short → shorten.",
+   "ref": "M8.1"
+  }
+ ],
+ "uroven2": [
+  {
+   "id": "wv2-31",
+   "q": "Ten days before Vonn was scheduled to ___ (competition) for the first time since her last injury, she crashed in training in November but was not admitted to hospital.",
+   "a": [
+    "compete"
+   ],
+   "why": "scheduled to ___ → sloveso po to: competition → compete.",
+   "ref": "M8.3",
+   "zdroj": "NÚCEM 2015, úloha 43"
+  },
+  {
+   "id": "wv2-32",
+   "q": "By linking the two strategically most important cities (situated on the northern and western coasts) they gained access to Corsica’s first sovereign capital, Corte – otherwise hard to ___ (captive), situated as it is in the heart of the interior.",
+   "a": [
+    "capture"
+   ],
+   "why": "hard to ___ → sloveso po to: captive → capture (dobyť).",
+   "ref": "M8.3",
+   "zdroj": "NÚCEM 2014, úloha 49"
+  },
+  {
+   "id": "wv2-33",
+   "q": "That means I ___ (reception) lots of emails and phone calls reprimanding me for setting a bad example.",
+   "a": [
+    "receive"
+   ],
+   "why": "I ___ lots of emails → sloveso: reception → receive (-ceive).",
+   "ref": "M8.3",
+   "zdroj": "NÚCEM 2010, úloha 43"
+  },
+  {
+   "id": "wv2-34",
+   "q": "Young badgers ___ (emergence) from their setts in the early evening.",
+   "a": [
+    "emerge"
+   ],
+   "why": "Young badgers ___ from their setts → sloveso, množné číslo: emergence → emerge (vynoriť sa).",
+   "ref": "M8.3",
+   "zdroj": "NÚCEM 2009, úloha 44"
+  },
+  {
+   "id": "wv2-1",
+   "q": "She works hard because she wants to ___ (success) in business.",
+   "a": [
+    "succeed"
+   ],
+   "why": "wants to ___ → sloveso: success → succeed.",
+   "ref": "M8.3"
+  },
+  {
+   "id": "wv2-2",
+   "q": "Could you ___ (explanation) this rule again, please?",
+   "a": [
+    "explain"
+   ],
+   "why": "Could you ___ → sloveso: explanation → explain.",
+   "ref": "M8.3"
+  },
+  {
+   "id": "wv2-3",
+   "q": "In your essay, ___ (description) your ideal school.",
+   "a": [
+    "describe"
+   ],
+   "why": "Rozkaz → holé sloveso: description → describe.",
+   "ref": "M8.3"
+  }
+ ],
+ "uroven3": [
+  {
+   "id": "wv3-a",
+   "typ": "slovo",
+   "nazov": "Text A · slovo v zátvorke",
+   "pokyn": "Úryvky z maturitných testov a jeden vymyslený odsek. Do každej medzery (1–6) napíš správny tvar slova v zátvorke. Pravopisná chyba sa ráta ako chyba.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2022",
+     "nazov": "NÚCEM 2022 · Is Cabbage Good for Your Eyes?",
+     "text": "Cabbage is richer in vitamin C than even oranges, making it a powerful antioxidant, which helps repair wear-and-tear in your body and {1} (come) the problems of ageing. The list of disorders that cabbage can save you from is seemingly endless: it regulates blood pressure, keeps bones sturdy, improves your skin, helps {2} (strength) your hair, and of course, reduces eye ailments."
+    },
+    {
+     "zdroj": "NÚCEM 2015",
+     "nazov": "NÚCEM 2015 · Participation in the Olympic Games Impossible",
+     "text": "Ten days before Vonn was scheduled to {3} (competition) for the first time since her last injury, she crashed in training in November but was not admitted to hospital. … Vonn will {4} (go) a surgical operation shortly so that she has sufficient time to focus on the World Cup season."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "Last month the town council {5} (decision) to {6} (long) the cycle path along the river."
+    }
+   ],
+   "text": "Cabbage is richer in vitamin C than even oranges, making it a powerful antioxidant, which helps repair wear-and-tear in your body and {1} (come) the problems of ageing. The list of disorders that cabbage can save you from is seemingly endless: it regulates blood pressure, keeps bones sturdy, improves your skin, helps {2} (strength) your hair, and of course, reduces eye ailments. Ten days before Vonn was scheduled to {3} (competition) for the first time since her last injury, she crashed in training in November but was not admitted to hospital. … Vonn will {4} (go) a surgical operation shortly so that she has sufficient time to focus on the World Cup season. Last month the town council {5} (decision) to {6} (long) the cycle path along the river.",
+   "items": [
+    {
+     "n": 1,
+     "a": [
+      "overcome"
+     ],
+     "why": "helps repair … and ___ the problems → sloveso: come → overcome (prekonať).",
+     "ref": "M8.2",
+     "zdroj": "NÚCEM 2022, úloha 43"
+    },
+    {
+     "n": 2,
+     "a": [
+      "strengthen"
+     ],
+     "why": "helps ___ your hair → sloveso: strength → strengthen (posilniť).",
+     "ref": "M8.1",
+     "zdroj": "NÚCEM 2022, úloha 45"
+    },
+    {
+     "n": 3,
+     "a": [
+      "compete"
+     ],
+     "why": "scheduled to ___ → sloveso po to: competition → compete.",
+     "ref": "M8.3",
+     "zdroj": "NÚCEM 2015, úloha 43"
+    },
+    {
+     "n": 4,
+     "a": [
+      "undergo"
+     ],
+     "why": "will ___ a surgical operation → sloveso: go → undergo (podstúpiť).",
+     "ref": "M8.2",
+     "zdroj": "NÚCEM 2015, úloha 49"
+    },
+    {
+     "n": 5,
+     "a": [
+      "decided"
+     ],
+     "why": "the council ___ → sloveso v minulom čase (last month): decision → decide → decided.",
+     "ref": "M8.3"
+    },
+    {
+     "n": 6,
+     "a": [
+      "lengthen"
+     ],
+     "why": "to ___ → sloveso: long → length → lengthen (predĺžiť).",
+     "ref": "M8.1"
+    }
+   ]
+  },
+  {
+   "id": "wv3-b",
+   "typ": "slovo",
+   "nazov": "Text B · slovo v zátvorke",
+   "pokyn": "Úryvky z maturitných testov a jeden vymyslený odsek. Do každej medzery (1–7) napíš správny tvar slova v zátvorke. Pravopisná chyba sa ráta ako chyba.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2014",
+     "nazov": "NÚCEM 2014 · The Monotonous Song of the Tracks",
+     "text": "The railway was built towards the end of the nineteenth century, in an attempt by the French government in Paris to further {1} (tight) its grip on the freedom-loving Corsicans. By linking the two strategically most important cities (situated on the northern and western coasts) they gained access to Corsica’s first sovereign capital, Corte – otherwise hard to {2} (captive), situated as it is in the heart of the interior."
+    },
+    {
+     "zdroj": "NÚCEM 2009",
+     "nazov": "NÚCEM 2009 · Wildlife Watch",
+     "text": "Young badgers {3} (emergence) from their setts in the early evening. On a fine summer evening, an hour or so before dusk, whether you’re at local park, a woodland edge or a lake, look out for bats. Bats are easiest to observe when the evening skies {4} (dark)."
+    },
+    {
+     "zdroj": "NÚCEM 2017",
+     "nazov": "NÚCEM 2017 · Friendships",
+     "text": "Our friendships don’t happen by chance and they {5} (strong) over time, at least when they become our “inner circle”."
+    },
+    {
+     "zdroj": "NÚCEM 2010",
+     "nazov": "NÚCEM 2010 · Getting It Right",
+     "text": "That means I {6} (reception) lots of emails and phone calls reprimanding me for setting a bad example."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "Regular practice will {7} (sharp) your writing skills."
+    }
+   ],
+   "text": "The railway was built towards the end of the nineteenth century, in an attempt by the French government in Paris to further {1} (tight) its grip on the freedom-loving Corsicans. By linking the two strategically most important cities (situated on the northern and western coasts) they gained access to Corsica’s first sovereign capital, Corte – otherwise hard to {2} (captive), situated as it is in the heart of the interior. Young badgers {3} (emergence) from their setts in the early evening. On a fine summer evening, an hour or so before dusk, whether you’re at local park, a woodland edge or a lake, look out for bats. Bats are easiest to observe when the evening skies {4} (dark). Our friendships don’t happen by chance and they {5} (strong) over time, at least when they become our “inner circle”. That means I {6} (reception) lots of emails and phone calls reprimanding me for setting a bad example. Regular practice will {7} (sharp) your writing skills.",
+   "items": [
+    {
+     "n": 1,
+     "a": [
+      "tighten"
+     ],
+     "why": "to further ___ its grip → sloveso po to: tight → tighten (pritiahnuť).",
+     "ref": "M8.1",
+     "zdroj": "NÚCEM 2014, úloha 46"
+    },
+    {
+     "n": 2,
+     "a": [
+      "capture"
+     ],
+     "why": "hard to ___ → sloveso po to: captive → capture (dobyť).",
+     "ref": "M8.3",
+     "zdroj": "NÚCEM 2014, úloha 49"
+    },
+    {
+     "n": 3,
+     "a": [
+      "emerge"
+     ],
+     "why": "Young badgers ___ from their setts → sloveso, množné číslo: emergence → emerge (vynoriť sa).",
+     "ref": "M8.3",
+     "zdroj": "NÚCEM 2009, úloha 44"
+    },
+    {
+     "n": 4,
+     "a": [
+      "darken"
+     ],
+     "why": "when the evening skies ___ → sloveso, skies je množné číslo (bez -s): dark → darken.",
+     "ref": "M8.1",
+     "zdroj": "NÚCEM 2009, úloha 45"
+    },
+    {
+     "n": 5,
+     "a": [
+      "strengthen"
+     ],
+     "why": "they ___ over time → sloveso v prítomnom čase: strong → strengthen.",
+     "ref": "M8.1",
+     "zdroj": "NÚCEM 2017, úloha 42"
+    },
+    {
+     "n": 6,
+     "a": [
+      "receive"
+     ],
+     "why": "I ___ lots of emails → sloveso: reception → receive (-ceive).",
+     "ref": "M8.3",
+     "zdroj": "NÚCEM 2010, úloha 43"
+    },
+    {
+     "n": 7,
+     "a": [
+      "sharpen"
+     ],
+     "why": "will ___ → sloveso: sharp → sharpen (zostriť, zlepšiť).",
+     "ref": "M8.1"
+    }
+   ]
+  }
+ ],
+ "realne": {
+  "urovne": {
+   "u1": [
+    6,
+    8
+   ],
+   "u2": [
+    4,
+    7
+   ],
+   "u3a": [
+    4,
+    6
+   ],
+   "u3b": [
+    6,
+    7
+   ]
+  },
+  "spolu": [
+   20,
+   28
+  ],
+  "unikatne_realne": 10
+ }
+}

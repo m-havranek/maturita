@@ -1,0 +1,809 @@
+{
+ "id": "tvorbapredpony",
+ "prefix": "wp",
+ "nazov": "Tvorba slov 3 – predpony",
+ "cast": 2,
+ "cislo": 7,
+ "zdroj": "Mimo poznámok – vysvetlenia pripravila appka, úlohy z maturitných testov 2009–2026 (odpovede podľa oficiálnych kľúčov)",
+ "mimo_poznamok": true,
+ "urovne_nazvy": {
+  "1": "1 · Slovo v zátvorke",
+  "2": "2 · Slovo v zátvorke – ťažšie",
+  "3a": "3A · Text z testu",
+  "3b": "3B · Text z testu"
+ },
+ "podkapitoly": {
+  "M7.1": "Záporné predpony un- / in- / im- / dis-",
+  "M7.2": "Iné predpony (extra-, bi-, multi-)"
+ },
+ "teoria": {
+  "nadpis": "Predpony na jednu obrazovku",
+  "uvod": "Ak slovo v zátvorke už má správny slovný druh, ale nesedí význam, treba predponu. Čítaj celú vetu: ak opisuje niečo zlé alebo opak (awkward, without, shakes the passengers), slovo bude záporné. Klikni na riadok a zobrazí sa vysvetlenie s príkladmi.",
+  "stlpce": [
+   "Predpona",
+   "Kedy",
+   "Príklady z testov",
+   "Pozor",
+   "Kde"
+  ],
+  "akcent": 0,
+  "riadky": [
+   [
+    "un-",
+    "najčastejšia záporná predpona",
+    "welcome → unwelcome, like → unlike, comfort → uncomfortable, usual → unusual, doubt → undoubtedly, supportable → unsupportable, discipline → undisciplined",
+    "často spolu s príponou: un + comfort + able · un + doubt + ed + ly",
+    "časť 2 · 7.1"
+   ],
+   [
+    "in-",
+    "záporná predpona (najmä slová z latinčiny)",
+    "credible → incredible, divisible → indivisible, convenience → inconvenient",
+    "invaluable = neoceniteľný (veľmi cenný), nie bezcenný",
+    "časť 2 · 7.1"
+   ],
+   [
+    "im- / il- / ir-",
+    "in- pred p, m, b → im-, pred l → il-, pred r → ir-",
+    "possible → impossible · (legal → illegal, regular → irregular)",
+    "impossible, impatient, immature · illegal · irregular",
+    "časť 2 · 7.1"
+   ],
+   [
+    "dis-",
+    "opak, zápor",
+    "able → disabled (the disabled = zdravotne postihnutí)",
+    "agree → disagree, like → dislike",
+    "časť 2 · 7.1"
+   ],
+   [
+    "extra-",
+    "mimo, nad rámec",
+    "ordinary → extraordinary (výnimočný)",
+    "nie je záporná – zosilňuje",
+    "časť 2 · 7.2"
+   ],
+   [
+    "bi- / multi-",
+    "dva / veľa",
+    "lingual → bilingual (dvojjazyčný), kľúč berie aj multilingual",
+    "Kanada má dva úradné jazyky → bilingual",
+    "časť 2 · 7.2"
+   ]
+  ],
+  "detaily": [
+   [
+    {
+     "h": "Najčastejší zápor",
+     "t": "V teste často spolu s príponou. Najprv urči slovný druh, potom pridaj zápor.",
+     "ex": [
+      "comfort → uncomfortable (un + comfort + able)",
+      "doubt → undoubtedly (un + doubt + ed + ly)",
+      "usual → unusual"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Zápor pri slovách z latinčiny",
+     "t": "",
+     "ex": [
+      "credible → incredible",
+      "convenient → inconvenient"
+     ]
+    },
+    {
+     "h": "Pasca: invaluable",
+     "t": "invaluable neznamená bezcenný, ale neoceniteľný, veľmi cenný. Bezcenný = worthless.",
+     "ex": [
+      "Your help was invaluable."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "in- sa prispôsobí",
+     "t": "Pred p, m, b → im-. Pred l → il-. Pred r → ir-.",
+     "ex": [
+      "possible → impossible, mature → immature",
+      "legal → illegal",
+      "regular → irregular"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Opak",
+     "t": "",
+     "ex": [
+      "agree → disagree",
+      "like → dislike",
+      "able → disabled (the disabled = zdravotne postihnutí)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Nie je zápor",
+     "t": "extra- znamená nad rámec, viac ako obvykle.",
+     "ex": [
+      "ordinary (obyčajný) → extraordinary (výnimočný)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Počet",
+     "t": "bi- = dva, multi- = veľa.",
+     "ex": [
+      "bilingual = dvojjazyčný",
+      "multilingual = viacjazyčný"
+     ]
+    }
+   ]
+  ]
+ },
+ "pomocky_nove": [
+  {
+   "skratka": "SEDÍ DRUH, NESEDÍ ZMYSEL → PREDPONA",
+   "vyznam": "Ak by slovo bez zmeny bolo gramaticky dobre, ale veta by dávala opačný zmysel, chýba predpona: an awkward, ___ (comfort) compromise → uncomfortable."
+  },
+  {
+   "skratka": "PMB → IM",
+   "vyznam": "Pred p, m, b sa in- mení na im-: impossible, immature, imbalance. Pred l il-, pred r ir-."
+  },
+  {
+   "skratka": "PREDPONA + PRÍPONA",
+   "vyznam": "V teste je často oboje: un + doubt + ed + ly = undoubtedly · un + comfort + able = uncomfortable · in + convenience → inconvenient."
+  }
+ ],
+ "pasce": [
+  {
+   "pravidlo": "invaluable ≠ bezcenný",
+   "priklad": "an invaluable source of beta-carotene = neoceniteľný (veľmi cenný). Bezcenný = worthless.",
+   "skratka": null,
+   "ref": "M7.1"
+  },
+  {
+   "pravidlo": "like → unlike",
+   "priklad": "an organization unlike any other = na rozdiel od, nepodobná žiadnej inej. dislike = nemať rád (sloveso).",
+   "skratka": null,
+   "ref": "M7.1"
+  },
+  {
+   "pravidlo": "doubt → undoubtedly",
+   "priklad": "it will undoubtedly remain in your memory = nepochybne. Kľúč berie aj doubtless.",
+   "skratka": "PREDPONA + PRÍPONA",
+   "ref": "M7.1"
+  },
+  {
+   "pravidlo": "the disabled",
+   "priklad": "the rights of the disabled = práva zdravotne postihnutých · the + prídavné meno = skupina ľudí",
+   "skratka": null,
+   "ref": "M7.1"
+  },
+  {
+   "pravidlo": "credible → incredible, nie uncredible",
+   "priklad": "an incredible soldier, an incredible cross-section · credible používa in-.",
+   "skratka": null,
+   "ref": "M7.1"
+  },
+  {
+   "pravidlo": "extraordinary nie je záporné",
+   "priklad": "their vegetable’s extraordinary powers = výnimočné · extra- = nad rámec.",
+   "skratka": null,
+   "ref": "M7.2"
+  }
+ ],
+ "obrazky": [],
+ "karticky": [
+  {
+   "id": "wpk01",
+   "f": "welcome / usual / like",
+   "b": "unwelcome / unusual / unlike",
+   "ref": "M7.1"
+  },
+  {
+   "id": "wpk02",
+   "f": "comfort (záporné príd. meno)",
+   "b": "uncomfortable",
+   "ref": "M7.1"
+  },
+  {
+   "id": "wpk03",
+   "f": "doubt (príslovka)",
+   "b": "undoubtedly = nepochybne",
+   "ref": "M7.1"
+  },
+  {
+   "id": "wpk04",
+   "f": "discipline / supportable",
+   "b": "undisciplined / unsupportable",
+   "ref": "M7.1"
+  },
+  {
+   "id": "wpk05",
+   "f": "credible / divisible",
+   "b": "incredible / indivisible",
+   "ref": "M7.1"
+  },
+  {
+   "id": "wpk06",
+   "f": "convenience (záporné príd. meno)",
+   "b": "inconvenient",
+   "ref": "M7.1"
+  },
+  {
+   "id": "wpk07",
+   "f": "valuable → invaluable",
+   "b": "neoceniteľný (veľmi cenný)",
+   "ref": "M7.1"
+  },
+  {
+   "id": "wpk08",
+   "f": "possible / patient / mature",
+   "b": "impossible / impatient / immature (p, m → im-)",
+   "ref": "M7.1"
+  },
+  {
+   "id": "wpk09",
+   "f": "legal / regular",
+   "b": "illegal / irregular",
+   "ref": "M7.1"
+  },
+  {
+   "id": "wpk10",
+   "f": "able → the disabled",
+   "b": "zdravotne postihnutí",
+   "ref": "M7.1"
+  },
+  {
+   "id": "wpk11",
+   "f": "ordinary",
+   "b": "extraordinary = výnimočný",
+   "ref": "M7.2"
+  },
+  {
+   "id": "wpk12",
+   "f": "lingual",
+   "b": "bilingual (2 jazyky) / multilingual",
+   "ref": "M7.2"
+  }
+ ],
+ "stare_chyby": [],
+ "uroven1": [
+  {
+   "id": "wp1-31",
+   "q": "That is ___ (correct).",
+   "a": [
+    "incorrect"
+   ],
+   "why": "That is incorrect = to nie je pravda: correct → incorrect.",
+   "ref": "M7.1",
+   "zdroj": "NÚCEM 2026, úloha 45"
+  },
+  {
+   "id": "wp1-32",
+   "q": "Picnics and barbeques can turn into nightmares as you try to drive these ___ (welcome) guests away without getting stung.",
+   "a": [
+    "unwelcome"
+   ],
+   "why": "Osy kazia piknik → nevítaní hostia: welcome → unwelcome.",
+   "ref": "M7.1",
+   "zdroj": "NÚCEM 2025, úloha 42"
+  },
+  {
+   "id": "wp1-33",
+   "q": "It’s an organization ___ (like) any other that’s ever existed and it may be reaching the end of the line.",
+   "a": [
+    "unlike"
+   ],
+   "why": "an organization ___ any other = nepodobná žiadnej inej: like → unlike.",
+   "ref": "M7.1",
+   "zdroj": "NÚCEM 2024, úloha 46"
+  },
+  {
+   "id": "wp1-34",
+   "q": "For those interested in wild flowers, early summer is also the best time to spot ___ (usual) orchids amongst other enjoyable flowers, particularly in meadows or hedgerows.",
+   "a": [
+    "unusual"
+   ],
+   "why": "the best time to spot ___ orchids = nezvyčajné: usual → unusual.",
+   "ref": "M7.1",
+   "zdroj": "NÚCEM 2009, úloha 47"
+  },
+  {
+   "id": "wp1-35",
+   "q": "Vonn, who had staged a comeback in December with an impressive fifth place finish in the opening Audi FIS Alpine World Cup super G in Lake Louise, felt that a subsequent racing injury in France from December made it ___ (possible) to stabilize her knee and be ready to safely ski again next month.",
+   "a": [
+    "impossible"
+   ],
+   "why": "made it ___ to stabilize = znemožnilo: possible → impossible (pred p → im-).",
+   "ref": "M7.1",
+   "zdroj": "NÚCEM 2015, úloha 48"
+  },
+  {
+   "id": "wp1-36",
+   "q": "Harry had the support of most of his friends as he was considered an ___ (credible) soldier, loved by his men and he’s got so much he learnt in the military to give back.",
+   "a": [
+    "incredible"
+   ],
+   "why": "an ___ soldier = neuveriteľný (vynikajúci): credible → incredible (in-, nie un-).",
+   "ref": "M7.1",
+   "zdroj": "NÚCEM 2018, úloha 47"
+  },
+  {
+   "id": "wp1-37",
+   "q": "The amazing thing about the lunch is that it brings together such an ___ (credible) cross-section of women, recognising the exceptional in all forms – whether it’s high-achievers succeeding in a very male world, or those who might call themselves ordinary women, who by their commitment to their community make a huge difference to the lives of the others.",
+   "a": [
+    "incredible"
+   ],
+   "why": "such an ___ cross-section = neuveriteľne pestrá skupina: credible → incredible.",
+   "ref": "M7.1",
+   "zdroj": "NÚCEM 2013, úloha 46"
+  },
+  {
+   "id": "wp1-38",
+   "q": "The Maori people have fought to find an approximation in law so that all others can understand that, from their perspective, treating the river as an ___ (divisible) and living whole, instead of the traditional model for the last 100 years of treating it from a perspective of ownership and management.",
+   "a": [
+    "indivisible"
+   ],
+   "why": "an ___ and living whole = nedeliteľný celok: divisible → indivisible.",
+   "ref": "M7.1",
+   "zdroj": "NÚCEM 2019, úloha 45"
+  },
+  {
+   "id": "wp1-39",
+   "q": "U Trinighellu means The Shaker, and that’s what this ___ (convenience), narrow railway train does: it shakes the passengers during the whole, slow trip of 85 miles between Corsica’s largest cities, Bastia and Ajaccio.",
+   "a": [
+    "inconvenient"
+   ],
+   "why": "Vlak trasie cestujúcich → nepohodlný: convenience → convenient → inconvenient.",
+   "ref": "M7.1",
+   "zdroj": "NÚCEM 2014, úloha 42"
+  },
+  {
+   "id": "wp1-40",
+   "q": "While I readily admit that ‘offen’ is the most common pronunciation, any claims that it’s more correct or more sophisticated are ___ (supportable).",
+   "a": [
+    "unsupportable"
+   ],
+   "why": "claims … are ___ = neobhájiteľné: supportable → unsupportable.",
+   "ref": "M7.1",
+   "zdroj": "NÚCEM 2010, úloha 49"
+  },
+  {
+   "id": "wp1-1",
+   "q": "It is ___ (legal) to drive a car without a licence.",
+   "a": [
+    "illegal"
+   ],
+   "why": "Zákaz → záporné: pred l je il-: legal → illegal.",
+   "ref": "M7.1"
+  },
+  {
+   "id": "wp1-2",
+   "q": "Your answer is ___ (correct), try it again.",
+   "a": [
+    "incorrect"
+   ],
+   "why": "try it again → odpoveď je zlá: correct → incorrect.",
+   "ref": "M7.1"
+  },
+  {
+   "id": "wp1-3",
+   "q": "Go – went – gone is an ___ (regular) verb.",
+   "a": [
+    "irregular"
+   ],
+   "why": "Nepravidelné sloveso; pred r je ir-: regular → irregular.",
+   "ref": "M7.1"
+  }
+ ],
+ "uroven2": [
+  {
+   "id": "wp2-31",
+   "q": "The monarchy is brought to account every year, when MPs vote on whether to maintain or cancel the royal budget, – and ___ (invariable) vote democratically to keep paying for the monarchy.",
+   "a": [
+    "invariably"
+   ],
+   "why": "MPs invariably vote = poslanci vždy (bez výnimky) hlasujú: in + vary + able + ly = invariably (príslovka pri slovese vote).",
+   "ref": "M7.1",
+   "zdroj": "NÚCEM 2026, úloha 46"
+  },
+  {
+   "id": "wp2-32",
+   "q": "The BBC began life in the early 1920s as an awkward, ___ (comfort) compromise, managed by a government that didn’t really understand the new wireless world and the state postal system, known back then as the GPO (General Post Office), which was very good at delivering letters but had no experience in broadcasting.",
+   "a": [
+    "uncomfortable",
+    "discomforting"
+   ],
+   "why": "an awkward, ___ compromise → záporné prídavné meno: un + comfort + able = uncomfortable. Kľúč berie aj discomforting.",
+   "ref": "M7.1",
+   "zdroj": "NÚCEM 2024, úloha 47"
+  },
+  {
+   "id": "wp2-33",
+   "q": "Cabbage is an ___ (valuable) source of beta-carotene, which apparently promotes good eye-health, prevents degeneration, and is a barrier to cataracts forming as you get older.",
+   "a": [
+    "invaluable"
+   ],
+   "why": "Kapusta je zdravá → neoceniteľný zdroj: valuable → invaluable (veľmi cenný, nie bezcenný).",
+   "ref": "M7.1",
+   "zdroj": "NÚCEM 2022, úloha 41"
+  },
+  {
+   "id": "wp2-34",
+   "q": "He says, “___ (doubt) most good things come to an end and I am at a point when a choice must be made, this time in my military career”.",
+   "a": [
+    "undoubtedly",
+    "doubtless",
+    "doubtlessly"
+   ],
+   "why": "Na začiatku vety → príslovka: un + doubt + ed + ly = undoubtedly. Kľúč berie aj doubtless, doubtlessly.",
+   "ref": "M7.1",
+   "zdroj": "NÚCEM 2018, úloha 45"
+  },
+  {
+   "id": "wp2-35",
+   "q": "It’s not as loud as the dawn chorus, but it will ___ (doubt) remain in your memory.",
+   "a": [
+    "undoubtedly",
+    "doubtless"
+   ],
+   "why": "will ___ remain = nepochybne zostane → príslovka: doubt → undoubtedly. Kľúč berie aj doubtless.",
+   "ref": "M7.1",
+   "zdroj": "NÚCEM 2009, úloha 46"
+  },
+  {
+   "id": "wp2-36",
+   "q": "The feminising of education has divided boys into two groups — the soft, gentle types and the ___ (discipline) bullies and school dropouts.",
+   "a": [
+    "undisciplined",
+    "indisciplined"
+   ],
+   "why": "the ___ bullies = nedisciplinovaní: un + discipline + d = undisciplined. Kľúč berie aj indisciplined.",
+   "ref": "M7.1",
+   "zdroj": "NÚCEM 2011, úloha 50"
+  },
+  {
+   "id": "wp2-37",
+   "q": "Some have made extraordinary contributions to the movement for the rights of the ___ (able); some have fostered more children than you can count.",
+   "a": [
+    "disabled"
+   ],
+   "why": "the rights of the ___ = práva postihnutých → the + prídavné meno: able → disabled.",
+   "ref": "M7.1",
+   "zdroj": "NÚCEM 2013, úloha 49"
+  },
+  {
+   "id": "wp2-38",
+   "q": "It reduces the likelihood of arthritis, headaches, rheumatism, heart disease, etc. Truly, these remedies are not the result of cabbage marketers having a madcap day, inventing ways to promote their vegetable’s ___ (ordinary) powers.",
+   "a": [
+    "extraordinary"
+   ],
+   "why": "their vegetable’s ___ powers = výnimočné: ordinary → extraordinary (extra- = nad rámec).",
+   "ref": "M7.2",
+   "zdroj": "NÚCEM 2022, úloha 49"
+  },
+  {
+   "id": "wp2-39",
+   "q": "Canada is officially a ___ (lingual) country, but you don’t really notice it until you get to Montreal, the world’s second largest French-speaking city after Paris. Linguists will notice marked differences in accent and vocabulary from Parisian French!",
+   "a": [
+    "bilingual",
+    "multilingual"
+   ],
+   "why": "Kanada má dva úradné jazyky: lingual → bilingual. Kľúč berie aj multilingual.",
+   "ref": "M7.2",
+   "zdroj": "NÚCEM 2016, úloha 44"
+  },
+  {
+   "id": "wp2-1",
+   "q": "I ___ (agree) with you – I don’t think the plan will work.",
+   "a": [
+    "disagree"
+   ],
+   "why": "I don’t think the plan will work → nesúhlasím: agree → disagree.",
+   "ref": "M7.1"
+  },
+  {
+   "id": "wp2-2",
+   "q": "He was very ___ (patience) and kept looking at his watch.",
+   "a": [
+    "impatient"
+   ],
+   "why": "Pozeral na hodinky → netrpezlivý: patience → patient → impatient (pred p → im-).",
+   "ref": "M7.1"
+  }
+ ],
+ "uroven3": [
+  {
+   "id": "wp3-a",
+   "typ": "slovo",
+   "nazov": "Text A · slovo v zátvorke",
+   "pokyn": "Úryvky z maturitných testov a jeden vymyslený odsek. Do každej medzery (1–11) napíš správny tvar slova v zátvorke. Pravopisná chyba sa ráta ako chyba.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2026",
+     "nazov": "NÚCEM 2026 · It’s Good to Talk",
+     "text": "That is {1} (correct). The monarchy is brought to account every year, when MPs vote on whether to maintain or cancel the royal budget, – and {2} (invariable) vote democratically to keep paying for the monarchy."
+    },
+    {
+     "zdroj": "NÚCEM 2025",
+     "nazov": "NÚCEM 2025 · The Bat That Buzzes",
+     "text": "Picnics and barbeques can turn into nightmares as you try to drive these {3} (welcome) guests away without getting stung."
+    },
+    {
+     "zdroj": "NÚCEM 2024",
+     "nazov": "NÚCEM 2024 · Is the BBC Broken?",
+     "text": "It’s an organization {4} (like) any other that’s ever existed and it may be reaching the end of the line. The BBC began life in the early 1920s as an awkward, {5} (comfort) compromise, managed by a government that didn’t really understand the new wireless world and the state postal system, known back then as the GPO (General Post Office), which was very good at delivering letters but had no experience in broadcasting."
+    },
+    {
+     "zdroj": "NÚCEM 2022",
+     "nazov": "NÚCEM 2022 · Is Cabbage Good for Your Eyes?",
+     "text": "Cabbage is an {6} (valuable) source of beta-carotene, which apparently promotes good eye-health, prevents degeneration, and is a barrier to cataracts forming as you get older. … It reduces the likelihood of arthritis, headaches, rheumatism, heart disease, etc. Truly, these remedies are not the result of cabbage marketers having a madcap day, inventing ways to promote their vegetable’s {7} (ordinary) powers."
+    },
+    {
+     "zdroj": "NÚCEM 2015",
+     "nazov": "NÚCEM 2015 · Participation in the Olympic Games Impossible",
+     "text": "Vonn, who had staged a comeback in December with an impressive fifth place finish in the opening Audi FIS Alpine World Cup super G in Lake Louise, felt that a subsequent racing injury in France from December made it {8} (possible) to stabilize her knee and be ready to safely ski again next month."
+    },
+    {
+     "zdroj": "NÚCEM 2014",
+     "nazov": "NÚCEM 2014 · The Monotonous Song of the Tracks",
+     "text": "U Trinighellu means The Shaker, and that’s what this {9} (convenience), narrow railway train does: it shakes the passengers during the whole, slow trip of 85 miles between Corsica’s largest cities, Bastia and Ajaccio."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "Our hotel was cheap, but the room was small and {10} (tidy). The staff were {11} (polite) and never said hello."
+    }
+   ],
+   "text": "That is {1} (correct). The monarchy is brought to account every year, when MPs vote on whether to maintain or cancel the royal budget, – and {2} (invariable) vote democratically to keep paying for the monarchy. Picnics and barbeques can turn into nightmares as you try to drive these {3} (welcome) guests away without getting stung. It’s an organization {4} (like) any other that’s ever existed and it may be reaching the end of the line. The BBC began life in the early 1920s as an awkward, {5} (comfort) compromise, managed by a government that didn’t really understand the new wireless world and the state postal system, known back then as the GPO (General Post Office), which was very good at delivering letters but had no experience in broadcasting. Cabbage is an {6} (valuable) source of beta-carotene, which apparently promotes good eye-health, prevents degeneration, and is a barrier to cataracts forming as you get older. … It reduces the likelihood of arthritis, headaches, rheumatism, heart disease, etc. Truly, these remedies are not the result of cabbage marketers having a madcap day, inventing ways to promote their vegetable’s {7} (ordinary) powers. Vonn, who had staged a comeback in December with an impressive fifth place finish in the opening Audi FIS Alpine World Cup super G in Lake Louise, felt that a subsequent racing injury in France from December made it {8} (possible) to stabilize her knee and be ready to safely ski again next month. U Trinighellu means The Shaker, and that’s what this {9} (convenience), narrow railway train does: it shakes the passengers during the whole, slow trip of 85 miles between Corsica’s largest cities, Bastia and Ajaccio. Our hotel was cheap, but the room was small and {10} (tidy). The staff were {11} (polite) and never said hello.",
+   "items": [
+    {
+     "n": 1,
+     "a": [
+      "incorrect"
+     ],
+     "why": "That is incorrect = to nie je pravda: correct → incorrect.",
+     "ref": "M7.1",
+     "zdroj": "NÚCEM 2026, úloha 45"
+    },
+    {
+     "n": 2,
+     "a": [
+      "invariably"
+     ],
+     "why": "MPs invariably vote = poslanci vždy (bez výnimky) hlasujú: in + vary + able + ly = invariably (príslovka pri slovese vote).",
+     "ref": "M7.1",
+     "zdroj": "NÚCEM 2026, úloha 46"
+    },
+    {
+     "n": 3,
+     "a": [
+      "unwelcome"
+     ],
+     "why": "Osy kazia piknik → nevítaní hostia: welcome → unwelcome.",
+     "ref": "M7.1",
+     "zdroj": "NÚCEM 2025, úloha 42"
+    },
+    {
+     "n": 4,
+     "a": [
+      "unlike"
+     ],
+     "why": "an organization ___ any other = nepodobná žiadnej inej: like → unlike.",
+     "ref": "M7.1",
+     "zdroj": "NÚCEM 2024, úloha 46"
+    },
+    {
+     "n": 5,
+     "a": [
+      "uncomfortable",
+      "discomforting"
+     ],
+     "why": "an awkward, ___ compromise → záporné prídavné meno: un + comfort + able = uncomfortable. Kľúč berie aj discomforting.",
+     "ref": "M7.1",
+     "zdroj": "NÚCEM 2024, úloha 47"
+    },
+    {
+     "n": 6,
+     "a": [
+      "invaluable"
+     ],
+     "why": "Kapusta je zdravá → neoceniteľný zdroj: valuable → invaluable (veľmi cenný, nie bezcenný).",
+     "ref": "M7.1",
+     "zdroj": "NÚCEM 2022, úloha 41"
+    },
+    {
+     "n": 7,
+     "a": [
+      "extraordinary"
+     ],
+     "why": "their vegetable’s ___ powers = výnimočné: ordinary → extraordinary (extra- = nad rámec).",
+     "ref": "M7.2",
+     "zdroj": "NÚCEM 2022, úloha 49"
+    },
+    {
+     "n": 8,
+     "a": [
+      "impossible"
+     ],
+     "why": "made it ___ to stabilize = znemožnilo: possible → impossible (pred p → im-).",
+     "ref": "M7.1",
+     "zdroj": "NÚCEM 2015, úloha 48"
+    },
+    {
+     "n": 9,
+     "a": [
+      "inconvenient"
+     ],
+     "why": "Vlak trasie cestujúcich → nepohodlný: convenience → convenient → inconvenient.",
+     "ref": "M7.1",
+     "zdroj": "NÚCEM 2014, úloha 42"
+    },
+    {
+     "n": 10,
+     "a": [
+      "untidy"
+     ],
+     "why": "small and ___ → niečo zlé: tidy → untidy.",
+     "ref": "M7.1"
+    },
+    {
+     "n": 11,
+     "a": [
+      "impolite"
+     ],
+     "why": "never said hello → nezdvorilí: pred p → im-: polite → impolite.",
+     "ref": "M7.1"
+    }
+   ]
+  },
+  {
+   "id": "wp3-b",
+   "typ": "slovo",
+   "nazov": "Text B · slovo v zátvorke",
+   "pokyn": "Úryvky z maturitných testov a jeden vymyslený odsek. Do každej medzery (1–9) napíš správny tvar slova v zátvorke. Pravopisná chyba sa ráta ako chyba.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2018",
+     "nazov": "NÚCEM 2018 · Prince Harry Quits the Army",
+     "text": "He says, “{1} (doubt) most good things come to an end and I am at a point when a choice must be made, this time in my military career”. Harry had the support of most of his friends as he was considered an {2} (credible) soldier, loved by his men and he’s got so much he learnt in the military to give back."
+    },
+    {
+     "zdroj": "NÚCEM 2016",
+     "nazov": "NÚCEM 2016 · A Tale of Four Cities",
+     "text": "Canada is officially a {3} (lingual) country, but you don’t really notice it until you get to Montreal, the world’s second largest French-speaking city after Paris. Linguists will notice marked differences in accent and vocabulary from Parisian French!"
+    },
+    {
+     "zdroj": "NÚCEM 2013",
+     "nazov": "NÚCEM 2013 · The Women of the Year",
+     "text": "The amazing thing about the lunch is that it brings together such an {4} (credible) cross-section of women, recognising the exceptional in all forms – whether it’s high-achievers succeeding in a very male world, or those who might call themselves ordinary women, who by their commitment to their community make a huge difference to the lives of the others. Some of the guests are glamorous and on the television every night, and some work quietly to hold their communities together by starting a soup kitchen. Some have made extraordinary contributions to the movement for the rights of the {5} (able); some have fostered more children than you can count."
+    },
+    {
+     "zdroj": "NÚCEM 2009",
+     "nazov": "NÚCEM 2009 · Wildlife Watch",
+     "text": "It’s not as loud as the dawn chorus, but it will {6} (doubt) remain in your memory. For those interested in wild flowers, early summer is also the best time to spot {7} (usual) orchids amongst other enjoyable flowers, particularly in meadows or hedgerows."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "Many students were {8} (able) to come to the lesson on Friday, so the teacher was {9} (happy)."
+    }
+   ],
+   "text": "He says, “{1} (doubt) most good things come to an end and I am at a point when a choice must be made, this time in my military career”. Harry had the support of most of his friends as he was considered an {2} (credible) soldier, loved by his men and he’s got so much he learnt in the military to give back. Canada is officially a {3} (lingual) country, but you don’t really notice it until you get to Montreal, the world’s second largest French-speaking city after Paris. Linguists will notice marked differences in accent and vocabulary from Parisian French! The amazing thing about the lunch is that it brings together such an {4} (credible) cross-section of women, recognising the exceptional in all forms – whether it’s high-achievers succeeding in a very male world, or those who might call themselves ordinary women, who by their commitment to their community make a huge difference to the lives of the others. Some of the guests are glamorous and on the television every night, and some work quietly to hold their communities together by starting a soup kitchen. Some have made extraordinary contributions to the movement for the rights of the {5} (able); some have fostered more children than you can count. It’s not as loud as the dawn chorus, but it will {6} (doubt) remain in your memory. For those interested in wild flowers, early summer is also the best time to spot {7} (usual) orchids amongst other enjoyable flowers, particularly in meadows or hedgerows. Many students were {8} (able) to come to the lesson on Friday, so the teacher was {9} (happy).",
+   "items": [
+    {
+     "n": 1,
+     "a": [
+      "undoubtedly",
+      "doubtless",
+      "doubtlessly"
+     ],
+     "why": "Na začiatku vety → príslovka: un + doubt + ed + ly = undoubtedly. Kľúč berie aj doubtless, doubtlessly.",
+     "ref": "M7.1",
+     "zdroj": "NÚCEM 2018, úloha 45"
+    },
+    {
+     "n": 2,
+     "a": [
+      "incredible"
+     ],
+     "why": "an ___ soldier = neuveriteľný (vynikajúci): credible → incredible (in-, nie un-).",
+     "ref": "M7.1",
+     "zdroj": "NÚCEM 2018, úloha 47"
+    },
+    {
+     "n": 3,
+     "a": [
+      "bilingual",
+      "multilingual"
+     ],
+     "why": "Kanada má dva úradné jazyky: lingual → bilingual. Kľúč berie aj multilingual.",
+     "ref": "M7.2",
+     "zdroj": "NÚCEM 2016, úloha 44"
+    },
+    {
+     "n": 4,
+     "a": [
+      "incredible"
+     ],
+     "why": "such an ___ cross-section = neuveriteľne pestrá skupina: credible → incredible.",
+     "ref": "M7.1",
+     "zdroj": "NÚCEM 2013, úloha 46"
+    },
+    {
+     "n": 5,
+     "a": [
+      "disabled"
+     ],
+     "why": "the rights of the ___ = práva postihnutých → the + prídavné meno: able → disabled.",
+     "ref": "M7.1",
+     "zdroj": "NÚCEM 2013, úloha 49"
+    },
+    {
+     "n": 6,
+     "a": [
+      "undoubtedly",
+      "doubtless"
+     ],
+     "why": "will ___ remain = nepochybne zostane → príslovka: doubt → undoubtedly. Kľúč berie aj doubtless.",
+     "ref": "M7.1",
+     "zdroj": "NÚCEM 2009, úloha 46"
+    },
+    {
+     "n": 7,
+     "a": [
+      "unusual"
+     ],
+     "why": "the best time to spot ___ orchids = nezvyčajné: usual → unusual.",
+     "ref": "M7.1",
+     "zdroj": "NÚCEM 2009, úloha 47"
+    },
+    {
+     "n": 8,
+     "a": [
+      "unable"
+     ],
+     "why": "Študenti neprišli → were ___ to come: able → unable.",
+     "ref": "M7.1"
+    },
+    {
+     "n": 9,
+     "a": [
+      "unhappy"
+     ],
+     "why": "Učiteľ nebol spokojný: happy → unhappy.",
+     "ref": "M7.1"
+    }
+   ]
+  }
+ ],
+ "realne": {
+  "urovne": {
+   "u1": [
+    10,
+    13
+   ],
+   "u2": [
+    9,
+    11
+   ],
+   "u3a": [
+    9,
+    11
+   ],
+   "u3b": [
+    7,
+    9
+   ]
+  },
+  "spolu": [
+   35,
+   44
+  ],
+  "unikatne_realne": 19
+ }
+}

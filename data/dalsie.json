@@ -1,0 +1,888 @@
+{
+ "id": "dalsie",
+ "prefix": "x",
+ "nazov": "Ďalšie dôležité veci (like, make/do, as, slová)",
+ "kap": 14,
+ "zdroj": "Poznámky, kap. 14, 1.3, 1.5, 1.7",
+ "podkapitoly": {
+  "14.1": "LIKE – tri významy",
+  "14.2": "MAKE vs DO",
+  "14.3": "as",
+  "14.4": "Slová, ktoré sa ľahko pomýlia",
+  "1.3": "lend / borrow (Debilníček)",
+  "1.5": "tell / say (Debilníček)",
+  "1.7": "check / control, experience (Debilníček)"
+ },
+ "teoria": {
+  "nadpis": "like, make/do, as a pomýlené slová",
+  "uvod": "Krátke slová s viacerými významami a dvojice, ktoré sa ľahko zamenia. Klikni na riadok a zobrazí sa vysvetlenie s príkladmi.",
+  "stlpce": [
+   "Čo",
+   "Význam / pravidlo",
+   "Príklad",
+   "Kde"
+  ],
+  "akcent": 0,
+  "riadky": [
+   [
+    "like (sloveso)",
+    "mať rád",
+    "What does he like? I like swimming.",
+    "kap. 14.1"
+   ],
+   [
+    "be like",
+    "aký je (povaha, opis)",
+    "What is Peter like? What is the weather like today?",
+    "kap. 14.1"
+   ],
+   [
+    "look like",
+    "ako vyzerá / na koho sa podobá",
+    "What does she look like? She looks like her father.",
+    "kap. 14.1"
+   ],
+   [
+    "make",
+    "vytvoriť: a decision, a mistake, an excuse, an attempt, a reservation, a phone call, money, friends, a bed, a cake, a dress, an impression, notes, sure, a fuss",
+    "I made a mistake.",
+    "kap. 14.2"
+   ],
+   [
+    "do",
+    "vykonávať činnosť: homework, exercises, a course, research, the shopping, the kitchen/room, someone's hair, harm, a favour, something for a living, badly/well",
+    "Have you done your homework?",
+    "kap. 14.2"
+   ],
+   [
+    "as",
+    "As you know… As I said… As for me… · as … as · work as (pracovať ako)",
+    "She works as an accountant.",
+    "kap. 14.3"
+   ],
+   [
+    "sensitive / sensible / sympathetic",
+    "citlivý / rozumný / súcitný",
+    "",
+    "kap. 14.4"
+   ],
+   [
+    "lend / borrow",
+    "požičať niekomu / požičať si od niekoho",
+    "Can you lend me…? Can I borrow…?",
+    "kap. 14.4, 1.3"
+   ],
+   [
+    "check / control",
+    "skontrolovať / ovládať, riadiť",
+    "",
+    "kap. 14.4, 1.7"
+   ],
+   [
+    "experience / experiences",
+    "skúsenosti (nepočítateľné) / zážitky",
+    "",
+    "kap. 14.4, 1.7"
+   ],
+   [
+    "say / tell",
+    "say something (say hello, say that…) · tell somebody (tell me)",
+    "",
+    "kap. 14.4, 1.5"
+   ]
+  ],
+  "detaily": [
+   [
+    {
+     "h": "mať rád",
+     "t": "Pýtaš sa na záľuby. Po like ide -ing.",
+     "ex": [
+      "What does he like? – He likes swimming."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "aký je",
+     "t": "Pýtaš sa na povahu alebo opis. Like je tu predložka, nie sloveso.",
+     "ex": [
+      "What is Peter like? – He is friendly and funny.",
+      "What is the weather like today? – It's sunny."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "ako vyzerá",
+     "t": "Pýtaš sa na vzhľad alebo podobnosť.",
+     "ex": [
+      "What does she look like? – She is tall with dark hair.",
+      "She looks like her father."
+     ]
+    },
+    {
+     "h": "Tri otázky vedľa seba",
+     "t": "",
+     "ex": [
+      "What does Peter like? → čo má rád",
+      "What is Peter like? → aký je (povaha)",
+      "What does Peter look like? → ako vyzerá"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "make = vytvoriť, vyrobiť",
+     "t": "Na konci je nový výsledok alebo niečo, čo predtým nebolo. Väčšinu spojení sa treba naučiť.",
+     "ex": [
+      "make a mistake, make a decision",
+      "make a cake, make money, make friends",
+      "make a phone call, make sure"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "do = vykonávať činnosť",
+     "t": "Prácu, úlohu, povinnosť. Často pri slovách ako homework, exercises, the shopping.",
+     "ex": [
+      "Have you done your homework?",
+      "do the shopping, do a course, do research",
+      "do someone a favour"
+     ]
+    },
+    {
+     "h": "Pasca",
+     "t": "",
+     "ex": [
+      "make a mistake ✓ · ✗ do a mistake",
+      "do homework ✓ · ✗ make homework"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Tri použitia",
+     "t": "Úvodné frázy, porovnanie as … as a pracovať ako niekto.",
+     "ex": [
+      "As you know… As I said… As for me… (pokiaľ ide o mňa)",
+      "as tall as (taký vysoký ako)",
+      "She works as an accountant. (pracuje ako účtovníčka)"
+     ]
+    },
+    {
+     "h": "as vs. like pri porovnaní",
+     "t": "as = naozaj ako (v úlohe). like = podobne ako.",
+     "ex": [
+      "She works as a teacher. (je učiteľka)",
+      "She talks like a teacher. (hovorí ako učiteľka, ale nie je)"
+     ],
+     "m": true
+    }
+   ],
+   [
+    {
+     "h": "Ľahko sa pomýlia",
+     "t": "Podobajú sa slovenským slovám, ale znamenajú niečo iné.",
+     "ex": [
+      "sensitive = citlivý",
+      "sensible = rozumný (nie senzibilný)",
+      "sympathetic = súcitný, chápavý (nie sympatický, to je nice)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Kto dáva?",
+     "t": "lend = požičať niekomu (dávam). borrow = požičať si (beriem). Pomôcka: BORrow = BeRiem si.",
+     "ex": [
+      "Can you lend me your pen? (on dáva)",
+      "Can I borrow your pen? (ja beriem)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Rozdiel",
+     "t": "check = skontrolovať, overiť. control = ovládať, riadiť (nie kontrolovať).",
+     "ex": [
+      "Check your answers. (skontroluj)",
+      "He couldn't control the car. (nevedel ovládať)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Počítateľné mení význam",
+     "t": "Nepočítateľné experience = skúsenosti (v práci). Počítateľné experiences = zážitky.",
+     "ex": [
+      "I have no work experience. (skúsenosti)",
+      "We had many interesting experiences in Sicily. (zážitky)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "say niečo, tell niekomu",
+     "t": "Po tell ide osoba. Po say rovno to, čo hovoríš.",
+     "ex": [
+      "She told me the truth. · Tell me!",
+      "She said hello. · She said that she was tired.",
+      "✗ She said me…"
+     ]
+    }
+   ]
+  ]
+ },
+ "pomocky_nove": [
+  {
+   "skratka": "MAKE = CREATE, DO = ACTIVITY",
+   "vyznam": "Ak niečo vznikne (koláč, chyba, rozhodnutie), je to make. Ak vykonávaš činnosť (úlohy, nákup), je to do."
+  },
+  {
+   "skratka": "LEND = LET GO, BORROW = BRING IN",
+   "vyznam": "lend: vec odchádza odo mňa. borrow: vec prichádza ku mne."
+  }
+ ],
+ "pasce": [
+  {
+   "pravidlo": "What is X like? vs What does X look like?",
+   "priklad": "What is Peter like? (aký je) · What does Peter look like? (ako vyzerá)",
+   "skratka": null,
+   "ref": "14.1"
+  },
+  {
+   "pravidlo": "make a mistake, do homework",
+   "priklad": "✓ make a mistake, make a decision ✓ do homework, do the shopping",
+   "skratka": "MAKE = CREATE, DO = ACTIVITY",
+   "ref": "14.2"
+  },
+  {
+   "pravidlo": "lend vs borrow",
+   "priklad": "Can you lend me your pen? · Can I borrow your pen?",
+   "skratka": "LEND = LET GO, BORROW = BRING IN",
+   "ref": "14.4, 1.3"
+  },
+  {
+   "pravidlo": "sensitive ≠ sensible",
+   "priklad": "sensitive = citlivý · sensible = rozumný",
+   "skratka": null,
+   "ref": "14.4"
+  },
+  {
+   "pravidlo": "tell somebody, say something",
+   "priklad": "Tell me. Say hello.",
+   "skratka": null,
+   "ref": "14.4, 1.5"
+  }
+ ],
+ "obrazky": [],
+ "karticky": [
+  {
+   "id": "xk01",
+   "f": "What is Peter like?",
+   "b": "Pýta sa na povahu / opis (aký je).",
+   "ref": "14.1"
+  },
+  {
+   "id": "xk02",
+   "f": "What does she look like?",
+   "b": "Pýta sa na vzhľad. She looks like her father.",
+   "ref": "14.1"
+  },
+  {
+   "id": "xk03",
+   "f": "make (vytvoriť)",
+   "b": "a decision, a mistake, an excuse, an attempt, a reservation, a phone call, money, friends, a bed, a cake, an impression, notes, sure, a fuss",
+   "ref": "14.2"
+  },
+  {
+   "id": "xk04",
+   "f": "do (činnosť)",
+   "b": "homework, exercises, a course, research, the shopping, the kitchen, someone's hair, harm, a favour, something for a living",
+   "ref": "14.2"
+  },
+  {
+   "id": "xk05",
+   "f": "as – tri použitia",
+   "b": "As you know… · as … as · work as an accountant",
+   "ref": "14.3"
+  },
+  {
+   "id": "xk06",
+   "f": "As for me…",
+   "b": "pokiaľ ide o mňa",
+   "ref": "14.3"
+  },
+  {
+   "id": "xk07",
+   "f": "sensitive / sensible / sympathetic",
+   "b": "citlivý / rozumný / súcitný",
+   "ref": "14.4"
+  },
+  {
+   "id": "xk08",
+   "f": "lend / borrow",
+   "b": "lend = požičať niekomu · borrow = požičať si",
+   "ref": "14.4"
+  },
+  {
+   "id": "xk09",
+   "f": "check / control",
+   "b": "check = skontrolovať · control = ovládať, riadiť",
+   "ref": "14.4"
+  },
+  {
+   "id": "xk10",
+   "f": "experience / experiences",
+   "b": "experience = skúsenosti (U) · experiences = zážitky",
+   "ref": "14.4"
+  },
+  {
+   "id": "xk11",
+   "f": "say / tell",
+   "b": "say something · tell somebody",
+   "ref": "14.4"
+  }
+ ],
+ "stare_chyby": [],
+ "uroven1": [
+  {
+   "id": "x1-31",
+   "q": "‘My dream was to be ___ them,’ she says.",
+   "opts": [
+    "as",
+    "such",
+    "than",
+    "like"
+   ],
+   "a": 3,
+   "why": "be like = byť ako (podobať sa): to be like them.",
+   "ref": "14.1",
+   "zdroj": "NÚCEM 2009, úloha 26"
+  },
+  {
+   "id": "x1-32",
+   "q": "This busy, built-up, traffic-choked area looked very little ___ a bloody battlefield now, but I was delighted to spot a huge Civil War monument on the opposite side of the road.",
+   "opts": [
+    "than",
+    "as",
+    "such as",
+    "like"
+   ],
+   "a": 3,
+   "why": "look like = vyzerať ako: looked very little like a battlefield.",
+   "ref": "14.1",
+   "zdroj": "NÚCEM 2016, úloha 29"
+  },
+  {
+   "id": "x1-33",
+   "q": "But her looks continue to earn her more fame and fortune than her performances on court, costing her credibility ___ a serious contender.",
+   "opts": [
+    "as",
+    "such as",
+    "like",
+    "what"
+   ],
+   "a": 0,
+   "why": "as = ako, v úlohe niečoho (work as an accountant): credibility as a serious contender.",
+   "ref": "14.3",
+   "zdroj": "NÚCEM 2011, úloha 39"
+  },
+  {
+   "q": "What ___ Peter like? – He's very friendly.",
+   "opts": [
+    "does",
+    "is",
+    "looks",
+    "likes"
+   ],
+   "a": 1,
+   "why": "Opis povahy: What is Peter like?",
+   "ref": "14.1",
+   "id": "x1-34"
+  },
+  {
+   "q": "What does she ___ like? – She's tall with dark hair.",
+   "opts": [
+    "look",
+    "be",
+    "is",
+    "likes"
+   ],
+   "a": 0,
+   "why": "Vzhľad: What does she look like?",
+   "ref": "14.1",
+   "id": "x1-35"
+  },
+  {
+   "q": "She ___ like her father.",
+   "opts": [
+    "is looking",
+    "looks",
+    "look",
+    "likes"
+   ],
+   "a": 1,
+   "why": "look like = podobá sa (vzhľadom): She looks like her father.",
+   "ref": "14.1",
+   "id": "x1-36"
+  },
+  {
+   "q": "Don't worry, everybody ___ mistakes.",
+   "opts": [
+    "makes",
+    "does",
+    "has",
+    "takes"
+   ],
+   "a": 0,
+   "why": "make a mistake.",
+   "ref": "14.2",
+   "id": "x1-37"
+  },
+  {
+   "q": "Have you ___ your homework?",
+   "opts": [
+    "made",
+    "done",
+    "did",
+    "make"
+   ],
+   "a": 1,
+   "why": "do homework.",
+   "ref": "14.2",
+   "id": "x1-38"
+  },
+  {
+   "q": "I need to ___ a phone call.",
+   "opts": [
+    "do",
+    "give",
+    "make",
+    "have"
+   ],
+   "a": 2,
+   "why": "make a phone call.",
+   "ref": "14.2",
+   "id": "x1-39"
+  },
+  {
+   "q": "She works ___ an accountant.",
+   "opts": [
+    "as",
+    "like",
+    "how",
+    "such"
+   ],
+   "a": 0,
+   "why": "work as = pracovať ako.",
+   "ref": "14.3",
+   "id": "x1-40"
+  },
+  {
+   "q": "Can you ___ me your pen?",
+   "opts": [
+    "borrow",
+    "lend",
+    "rent",
+    "give back"
+   ],
+   "a": 1,
+   "why": "lend = požičať niekomu.",
+   "ref": "14.4, 1.3",
+   "id": "x1-41"
+  },
+  {
+   "q": "Can I ___ your pen?",
+   "opts": [
+    "lend",
+    "rent to",
+    "take off",
+    "borrow"
+   ],
+   "a": 3,
+   "why": "borrow = požičať si od niekoho.",
+   "ref": "14.4, 1.3",
+   "id": "x1-42"
+  },
+  {
+   "q": "She cries at every sad film. She is very ___.",
+   "opts": [
+    "sympathetic",
+    "sense",
+    "sensitive",
+    "sensible"
+   ],
+   "a": 2,
+   "why": "sensitive = citlivý (sensible = rozumný).",
+   "ref": "14.4",
+   "id": "x1-43"
+  },
+  {
+   "q": "I have five years of work ___.",
+   "opts": [
+    "experiences",
+    "experience",
+    "an experience",
+    "experienced"
+   ],
+   "a": 1,
+   "why": "experience = skúsenosti (nepočítateľné), experiences = zážitky.",
+   "ref": "14.4, 1.7",
+   "id": "x1-44"
+  }
+ ],
+ "uroven2": [
+  {
+   "id": "x2-31",
+   "q": "Food fans, for example, will want to visit ʻNomaʼ, ranked for three years running ___ the best restaurant in the world – but you’ll need to book weeks ahead and warn your bank manager. Fortunately, there are more affordable alternatives.",
+   "a": [
+    "as"
+   ],
+   "why": "as = ako (v úlohe, za čo): ranked as the best restaurant.",
+   "ref": "14.3",
+   "zdroj": "NÚCEM 2013, úloha 55"
+  },
+  {
+   "id": "x2-32",
+   "q": "Designed originally ___ an economy car – the Suez Crisis of 1956 had caused a fuel shortage – the Mini soon became popular with the young and trendy in Britain.",
+   "a": [
+    "as"
+   ],
+   "why": "as = ako (v úlohe): designed originally as an economy car.",
+   "ref": "14.3",
+   "zdroj": "NÚCEM 2017, úloha 55"
+  },
+  {
+   "id": "x2-33",
+   "q": "She wrote her first novel, The Miniaturist, in secret, while working ___ a PA (personal assistant) at private-equity company.",
+   "a": [
+    "as"
+   ],
+   "why": "work as = pracovať ako: working as a PA.",
+   "ref": "14.3",
+   "zdroj": "NÚCEM 2022, úloha 53"
+  },
+  {
+   "id": "x2-34",
+   "q": "There’s no grading of websites to give preference to those offering ___ (sense), unbiased advice, with the shocking pages most likely to grab our attention.",
+   "a": [
+    "sensible"
+   ],
+   "why": "sensible = rozumný (sensitive = citlivý): sensible, unbiased advice.",
+   "ref": "14.4",
+   "zdroj": "NÚCEM 2012, úloha 48"
+  },
+  {
+   "id": "x2-35",
+   "q": "You may have read advice about having so many grams of this and not more than a certain amount of that, but what ___ that look like and how do we assess this when time is short?",
+   "a": [
+    "does"
+   ],
+   "why": "look like = ako vyzerá: What does that look like?",
+   "ref": "14.1, 3.1",
+   "zdroj": "NÚCEM 2018, úloha 56"
+  },
+  {
+   "q": "What is the weather ___ today?",
+   "a": [
+    "like"
+   ],
+   "why": "be like = aký je: What is the weather like?",
+   "ref": "14.1",
+   "id": "x2-36"
+  },
+  {
+   "q": "Could you do me a ___? (láskavosť)",
+   "a": [
+    "favour",
+    "favor"
+   ],
+   "why": "do a favour.",
+   "ref": "14.2",
+   "id": "x2-37"
+  },
+  {
+   "q": "I have to ___ a decision.",
+   "a": [
+    "make"
+   ],
+   "why": "make a decision.",
+   "ref": "14.2",
+   "id": "x2-38"
+  },
+  {
+   "q": "___ you know, the test is on Monday.",
+   "a": [
+    "as"
+   ],
+   "why": "As you know… = ako vieš.",
+   "ref": "14.3",
+   "id": "x2-39"
+  },
+  {
+   "q": "___ for me, I prefer tea.",
+   "a": [
+    "as"
+   ],
+   "why": "As for me = pokiaľ ide o mňa.",
+   "ref": "14.3",
+   "id": "x2-40"
+  },
+  {
+   "q": "He ___ me that he was tired.",
+   "a": [
+    "told"
+   ],
+   "why": "tell somebody.",
+   "ref": "14.4, 1.5",
+   "id": "x2-41"
+  },
+  {
+   "q": "Please, ___ hello to your mum.",
+   "a": [
+    "say"
+   ],
+   "why": "say hello.",
+   "ref": "14.4, 1.5",
+   "id": "x2-42"
+  },
+  {
+   "q": "We ___ our homework every evening.",
+   "a": [
+    "do"
+   ],
+   "why": "do homework.",
+   "ref": "14.2",
+   "id": "x2-43"
+  },
+  {
+   "q": "She made a good ___ at the interview. (dojem)",
+   "a": [
+    "impression"
+   ],
+   "why": "make an impression.",
+   "ref": "14.2",
+   "id": "x2-44"
+  }
+ ],
+ "uroven3": [
+  {
+   "id": "x3-a",
+   "typ": "abcd",
+   "nazov": "Text A · výber zo 4 možností",
+   "pokyn": "Pre každú medzeru (1–8) vyber jednu správnu možnosť A, B, C alebo D.",
+   "odseky": [
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "My cousin Eva works {1} a nurse. What is she {2}? She is kind and very {3} – she never does anything stupid. She {4} like her mum, with long dark hair. Last week she {5} a mistake at work, but she said sorry and {6} her best to fix it. When I need money, she always {7} me some. {8} for me, I want to be a nurse too."
+    }
+   ],
+   "text": "My cousin Eva works {1} a nurse. What is she {2}? She is kind and very {3} – she never does anything stupid. She {4} like her mum, with long dark hair. Last week she {5} a mistake at work, but she said sorry and {6} her best to fix it. When I need money, she always {7} me some. {8} for me, I want to be a nurse too.",
+   "items": [
+    {
+     "opts": [
+      "like",
+      "as",
+      "such",
+      "how"
+     ],
+     "a": 1,
+     "why": "work as = pracovať ako.",
+     "ref": "14.3",
+     "n": 1
+    },
+    {
+     "opts": [
+      "like",
+      "as",
+      "look",
+      "likes"
+     ],
+     "a": 0,
+     "why": "What is she like? = aká je.",
+     "ref": "14.1",
+     "n": 2
+    },
+    {
+     "opts": [
+      "sensitive",
+      "sensible",
+      "sympathetic",
+      "sense"
+     ],
+     "a": 1,
+     "why": "Nerobí nič hlúpe → sensible (rozumná).",
+     "ref": "14.4",
+     "n": 3
+    },
+    {
+     "opts": [
+      "looks",
+      "is like",
+      "likes",
+      "look"
+     ],
+     "a": 0,
+     "why": "Vzhľad (long dark hair) → looks like.",
+     "ref": "14.1",
+     "n": 4
+    },
+    {
+     "opts": [
+      "did",
+      "made",
+      "had",
+      "took"
+     ],
+     "a": 1,
+     "why": "make a mistake.",
+     "ref": "14.2",
+     "n": 5
+    },
+    {
+     "opts": [
+      "made",
+      "took",
+      "did",
+      "gave"
+     ],
+     "a": 2,
+     "why": "do one's best – činnosť → do.",
+     "ref": "14.2",
+     "n": 6
+    },
+    {
+     "opts": [
+      "borrows",
+      "lends",
+      "rents",
+      "controls"
+     ],
+     "a": 1,
+     "why": "lend = požičať niekomu.",
+     "ref": "14.4",
+     "n": 7
+    },
+    {
+     "opts": [
+      "Like",
+      "How",
+      "As",
+      "Such"
+     ],
+     "a": 2,
+     "why": "As for me = pokiaľ ide o mňa.",
+     "ref": "14.3",
+     "n": 8
+    }
+   ]
+  },
+  {
+   "id": "x3-b",
+   "typ": "slovo",
+   "nazov": "Text B · doplň jedno slovo",
+   "pokyn": "Do každej medzery (1–8) napíš jedno slovo. Pravopisná chyba sa ráta ako chyba.",
+   "odseky": [
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "Yesterday I {1} my homework first, then I {2} a cake for Mum's birthday. What does the cake look {3}? Like a castle! {4} you know, Mum loves castles. My sister {5} me her phone so that I could take a photo. Mum {6} \"Thank you!\" and {7} us that it was the best day of the year. As for {8}, I was just tired."
+    }
+   ],
+   "text": "Yesterday I {1} my homework first, then I {2} a cake for Mum's birthday. What does the cake look {3}? Like a castle! {4} you know, Mum loves castles. My sister {5} me her phone so that I could take a photo. Mum {6} \"Thank you!\" and {7} us that it was the best day of the year. As for {8}, I was just tired.",
+   "items": [
+    {
+     "a": [
+      "did"
+     ],
+     "why": "do homework (minulosť: did).",
+     "ref": "14.2",
+     "n": 1
+    },
+    {
+     "a": [
+      "made"
+     ],
+     "why": "make a cake (vytvoriť).",
+     "ref": "14.2",
+     "n": 2
+    },
+    {
+     "a": [
+      "like"
+     ],
+     "why": "What does it look like?",
+     "ref": "14.1",
+     "n": 3
+    },
+    {
+     "a": [
+      "as"
+     ],
+     "why": "As you know… = ako vieš.",
+     "ref": "14.3",
+     "n": 4
+    },
+    {
+     "a": [
+      "lent"
+     ],
+     "why": "lend = požičať niekomu, minulosť lent.",
+     "ref": "14.4",
+     "n": 5
+    },
+    {
+     "a": [
+      "said"
+     ],
+     "why": "say something: said \"Thank you\".",
+     "ref": "14.4, 1.5",
+     "n": 6
+    },
+    {
+     "a": [
+      "told"
+     ],
+     "why": "tell somebody: told us.",
+     "ref": "14.4, 1.5",
+     "n": 7
+    },
+    {
+     "a": [
+      "me"
+     ],
+     "why": "As for me = pokiaľ ide o mňa.",
+     "ref": "14.3",
+     "n": 8
+    }
+   ]
+  }
+ ],
+ "realne": {
+  "urovne": {
+   "u1": [
+    3,
+    14
+   ],
+   "u2": [
+    5,
+    14
+   ],
+   "u3a": [
+    0,
+    8
+   ],
+   "u3b": [
+    0,
+    8
+   ]
+  },
+  "spolu": [
+   8,
+   44
+  ]
+ }
+}

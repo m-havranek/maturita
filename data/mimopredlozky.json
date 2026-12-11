@@ -1,0 +1,909 @@
+{
+ "id": "mimopredlozky",
+ "prefix": "gp",
+ "nazov": "Predložky mimo kap. 13",
+ "cast": 2,
+ "cislo": 9,
+ "zdroj": "Mimo poznámok – vysvetlenia pripravila appka, úlohy z maturitných testov 2009–2026 (odpovede podľa oficiálnych kľúčov)",
+ "mimo_poznamok": true,
+ "pokyn_slovo": "Do medzery napíš jednu predložku (alebo jedno slovo).",
+ "urovne_nazvy": {
+  "1": "1 · Výber z možností",
+  "2": "2 · Jedno slovo",
+  "3a": "3A · Text z testu A–D",
+  "3b": "3B · Text, jedno slovo"
+ },
+ "podkapitoly": {
+  "M9.1": "Predložka po slovese",
+  "M9.2": "Predložka po prídavnom alebo podstatnom mene",
+  "M9.3": "Spojenia s predložkou ako časticou (take in, try out…)",
+  "M9.4": "Samostatné predložky (despite, until, over, along…)"
+ },
+ "teoria": {
+  "nadpis": "Predložky mimo kap. 13 na jednu obrazovku",
+  "uvod": "Kap. 13 v poznámkach má predložky času a miesta. Tu sú predložky, ktoré patria k slovu pred nimi. Uč sa ich ako celok: slovo + predložka. Klikni na riadok a zobrazí sa vysvetlenie s príkladmi.",
+  "stlpce": [
+   "Skupina",
+   "Spojenia z testov",
+   "Pozor",
+   "Kde"
+  ],
+  "akcent": 0,
+  "riadky": [
+   [
+    "sloveso + predložka",
+    "lead to · remind someone of · distinguish A from B · bring to life · appeal to · apply to / for · struggle with · (re)market to",
+    "lead to + -ing: leads to individuals eating more",
+    "časť 2 · 9.1"
+   ],
+   [
+    "prídavné meno + predložka",
+    "familiar with · synonymous with · popular with / among · filled with",
+    "",
+    "časť 2 · 9.2"
+   ],
+   [
+    "podstatné meno + predložka",
+    "the background to · in memory of",
+    "",
+    "časť 2 · 9.2"
+   ],
+   [
+    "spojenia s časticou",
+    "take in the sights (pozrieť si) · be run down (byť zrazený) · take someone out (vziať von) · try out ideas (vyskúšať) · on the move (v pohybe)",
+    "",
+    "časť 2 · 9.3"
+   ],
+   [
+    "samostatné predložky",
+    "despite + podstatné meno · over a cup of tea (pri čaji) · alongside / with (spolu s) · until (kým) · at high speed · along the equator (pozdĺž) · during which (počas ktorých)",
+    "despite bez of · in spite of s of",
+    "časť 2 · 9.4"
+   ],
+   [
+    "to ako súčasť väzby",
+    "is said to represent (vraj predstavuje)",
+    "to tu nie je predložka, ale časť infinitívu",
+    "časť 2 · 9.4"
+   ]
+  ],
+  "detaily": [
+   [
+    {
+     "h": "Predložka patrí k slovesu",
+     "t": "Ak je za predložkou sloveso, má -ing (aj po to v lead to).",
+     "ex": [
+      "lead to individuals eating more (vedie k tomu, že…)",
+      "remind someone of (pripomínať niekoho/niečo)",
+      "distinguish A from B (rozlíšiť A od B)",
+      "apply for a job (uchádzať sa) · apply to (týkať sa, platiť pre)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Pevné predložky",
+     "t": "",
+     "ex": [
+      "familiar with (oboznámený s)",
+      "synonymous with (rovnaký ako, synonymum)",
+      "popular with / among (obľúbený medzi)",
+      "filled with (naplnený)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Pevné predložky",
+     "t": "",
+     "ex": [
+      "the background to (pozadie čoho)",
+      "in memory of (na pamiatku)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Frázové slovesá z testov",
+     "t": "",
+     "ex": [
+      "take in the sights (pozrieť si pamiatky)",
+      "be run down (byť zrazený autom)",
+      "try out ideas (vyskúšať)",
+      "on the move (v pohybe)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "despite vs. in spite of",
+     "t": "Znamenajú to isté (napriek). despite je bez of, in spite of je s of. Za oboma ide podstatné meno alebo -ing, nie celá veta.",
+     "ex": [
+      "despite the rain ✓ · ✗ despite of the rain",
+      "in spite of the rain",
+      "despite having returned it"
+     ]
+    },
+    {
+     "h": "Ďalšie",
+     "t": "",
+     "ex": [
+      "over a cup of tea (pri čaji)",
+      "along the equator (pozdĺž)",
+      "during which (počas ktorých)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "to nie je predložka",
+     "t": "Po be said to, be supposed to, seem to ide holé sloveso, lebo to je súčasť infinitívu.",
+     "ex": [
+      "It is said to represent… (vraj predstavuje)",
+      "Porovnaj: look forward to seeing (tu je to predložka → -ing)"
+     ]
+    }
+   ]
+  ]
+ },
+ "pomocky_nove": [
+  {
+   "skratka": "UČ SA SLOVO + PREDLOŽKU",
+   "vyznam": "Nie familiar, ale familiar with. Nie remind, ale remind of. Na kartičky si píš vždy celé spojenie."
+  },
+  {
+   "skratka": "DESPITE BEZ OF",
+   "vyznam": "despite all the complications · in spite of all the complications."
+  },
+  {
+   "skratka": "LEAD TO + -ING",
+   "vyznam": "to je tu predložka, preto za ňou -ing: leads to individuals eating more."
+  }
+ ],
+ "pasce": [
+  {
+   "pravidlo": "remind of × remember",
+   "priklad": "a food that reminds us of this truth (pripomína nám) · remember = pamätať si (bez of)",
+   "skratka": null,
+   "ref": "M9.1"
+  },
+  {
+   "pravidlo": "distinguish from",
+   "priklad": "To distinguish the police from the military = odlíšiť od",
+   "skratka": null,
+   "ref": "M9.1"
+  },
+  {
+   "pravidlo": "despite × in spite of",
+   "priklad": "despite all the complications ✓ · despite of ✗ · in spite of ✓",
+   "skratka": "DESPITE BEZ OF",
+   "ref": "M9.4"
+  },
+  {
+   "pravidlo": "popular with",
+   "priklad": "popular with the young and trendy = obľúbený u (nie popular for)",
+   "skratka": null,
+   "ref": "M9.2"
+  },
+  {
+   "pravidlo": "familiar with na konci vety",
+   "priklad": "food pyramids that many of us are familiar with = ktoré poznáme. Predložka zostáva na konci.",
+   "skratka": null,
+   "ref": "M9.2"
+  }
+ ],
+ "obrazky": [],
+ "karticky": [
+  {
+   "id": "gpk01",
+   "f": "lead ___ / appeal ___",
+   "b": "lead to / appeal to",
+   "ref": "M9.1"
+  },
+  {
+   "id": "gpk02",
+   "f": "remind someone ___",
+   "b": "remind of",
+   "ref": "M9.1"
+  },
+  {
+   "id": "gpk03",
+   "f": "distinguish A ___ B",
+   "b": "distinguish from",
+   "ref": "M9.1"
+  },
+  {
+   "id": "gpk04",
+   "f": "bring ___ life",
+   "b": "bring to life (zrealizovať)",
+   "ref": "M9.1"
+  },
+  {
+   "id": "gpk05",
+   "f": "struggle ___ / apply ___",
+   "b": "struggle with / apply to (for)",
+   "ref": "M9.1"
+  },
+  {
+   "id": "gpk06",
+   "f": "familiar ___ / synonymous ___",
+   "b": "familiar with / synonymous with",
+   "ref": "M9.2"
+  },
+  {
+   "id": "gpk07",
+   "f": "popular ___ the young",
+   "b": "popular with (among)",
+   "ref": "M9.2"
+  },
+  {
+   "id": "gpk08",
+   "f": "filled ___ water",
+   "b": "filled with",
+   "ref": "M9.2"
+  },
+  {
+   "id": "gpk09",
+   "f": "take ___ the sights / try ___ ideas",
+   "b": "take in / try out",
+   "ref": "M9.3"
+  },
+  {
+   "id": "gpk10",
+   "f": "always ___ the move",
+   "b": "on the move (v pohybe)",
+   "ref": "M9.3"
+  },
+  {
+   "id": "gpk11",
+   "f": "___ all the complications",
+   "b": "despite (bez of)",
+   "ref": "M9.4"
+  },
+  {
+   "id": "gpk12",
+   "f": "chat ___ a cup of tea",
+   "b": "over (pri čaji)",
+   "ref": "M9.4"
+  },
+  {
+   "id": "gpk13",
+   "f": "___ high speed",
+   "b": "at high speed",
+   "ref": "M9.4"
+  }
+ ],
+ "stare_chyby": [],
+ "uroven1": [
+  {
+   "id": "gp1-31",
+   "q": "Many first-time visitors ___ Paris head for the famous Jardin du Luxembourg, but the capital has several other less crowded green spaces to explore.",
+   "opts": [
+    "at",
+    "in",
+    "on",
+    "to"
+   ],
+   "a": 3,
+   "why": "Many first-time visitors to Paris = návštevníci Paríža (visitor to + miesto). at, in, on sa s visitors takto nespájajú.",
+   "ref": "M9.2",
+   "zdroj": "NÚCEM 2026, úloha 22"
+  },
+  {
+   "id": "gp1-32",
+   "q": "The city can be seen from a different perspective by touring it in an electric boat hired from Marin D’Eau Douce, picking up the rental at the Bassin de la Villette, and float around in the sunshine for an hour, a half day or even take a six-hour cruise ___ 40 km of city waterways.",
+   "opts": [
+    "along",
+    "across",
+    "among",
+    "about"
+   ],
+   "a": 0,
+   "why": "a cruise along 40 km of waterways = plavba pozdĺž 40 km kanálov. across = naprieč, among = medzi (viacerými), about = o, okolo.",
+   "ref": "M9.4",
+   "zdroj": "NÚCEM 2026, úloha 38"
+  },
+  {
+   "id": "gp1-33",
+   "q": "Pack a pair or two of sandals, but make sure you also have something that can stand up to long hours browsing the galleries, shopping Santa Monica Place, or taking ___ the sights and sounds at the Santa Monica Pier.",
+   "opts": [
+    "up",
+    "on",
+    "in",
+    "out"
+   ],
+   "a": 2,
+   "why": "taking in the sights and sounds = vychutnávať si pamätihodnosti a atmosféru (take in). take up = začať, take on = prijať, take out = vybrať.",
+   "ref": "M9.3",
+   "zdroj": "NÚCEM 2018, úloha 38"
+  },
+  {
+   "id": "gp1-34",
+   "q": "I was run ___ in possibly the lowest-speed road accident of all time.",
+   "opts": [
+    "onto",
+    "across",
+    "down",
+    "through"
+   ],
+   "a": 2,
+   "why": "I was run down = zrazilo ma auto (run down). run onto / across / through tu nedávajú zmysel.",
+   "ref": "M9.3",
+   "zdroj": "NÚCEM 2016, úloha 23"
+  },
+  {
+   "id": "gp1-35",
+   "q": "Coraline’s home life just happens to reflect the economic crisis that many families are struggling ___.",
+   "opts": [
+    "of",
+    "by",
+    "for",
+    "with"
+   ],
+   "a": 3,
+   "why": "the crisis that many families are struggling with = s ktorou bojuje veľa rodín (struggle with, predložka na konci).",
+   "ref": "M9.1",
+   "zdroj": "NÚCEM 2012, úloha 33"
+  },
+  {
+   "id": "gp1-36",
+   "q": "Some are formed by winds ___ the equator which are brought about by hot air rising from the tropics.",
+   "opts": [
+    "across",
+    "behind",
+    "along",
+    "beyond"
+   ],
+   "a": 2,
+   "why": "winds along the equator = vetry pozdĺž rovníka. across = naprieč, behind = za, beyond = ďaleko za.",
+   "ref": "M9.4",
+   "zdroj": "NÚCEM 2010, úloha 22"
+  },
+  {
+   "id": "gp1-37",
+   "q": "Malaysia, in contrast, gets between 200 cm and 400 cm of rain per year and has lots of rivers and ponds filled ___ freshwater too.",
+   "opts": [
+    "of",
+    "with",
+    "by",
+    "in"
+   ],
+   "a": 1,
+   "why": "ponds filled with freshwater = jazierka naplnené sladkou vodou (filled with).",
+   "ref": "M9.2",
+   "zdroj": "NÚCEM 2010, úloha 38"
+  },
+  {
+   "id": "gp1-38",
+   "q": "A short period of time working in her mother’s hairdressing business was followed by years ___ which she cleaned homes.",
+   "opts": [
+    "of",
+    "on",
+    "at",
+    "during"
+   ],
+   "a": 3,
+   "why": "years during which she cleaned homes = roky, počas ktorých upratovala domy (during which).",
+   "ref": "M9.4",
+   "zdroj": "NÚCEM 2009, úloha 31"
+  },
+  {
+   "id": "gp1-1",
+   "q": "Whether we go or not depends ___ the weather.",
+   "opts": [
+    "of",
+    "on",
+    "from",
+    "at"
+   ],
+   "a": 1,
+   "why": "depend on = závisieť od.",
+   "ref": "M9.1"
+  },
+  {
+   "id": "gp1-2",
+   "q": "She apologised ___ being late.",
+   "opts": [
+    "for",
+    "of",
+    "about",
+    "to"
+   ],
+   "a": 0,
+   "why": "apologise for = ospravedlniť sa za (+ -ing).",
+   "ref": "M9.1"
+  }
+ ],
+ "uroven2": [
+  {
+   "id": "gp2-31",
+   "q": "In many ways, the bread resembles the earth – little wonder for a grain that is said ___ represent the essence of life.",
+   "a": [
+    "to"
+   ],
+   "why": "a grain that is said to represent = ktoré vraj predstavuje (be said to + sloveso).",
+   "ref": "M9.4",
+   "zdroj": "NÚCEM 2024, úloha 58"
+  },
+  {
+   "id": "gp2-32",
+   "q": "Piki bread is a food that reminds us ___ this universal truth.",
+   "a": [
+    "of"
+   ],
+   "why": "reminds us of this truth = pripomína nám túto pravdu (remind someone of something).",
+   "ref": "M9.1",
+   "zdroj": "NÚCEM 2024, úloha 60"
+  },
+  {
+   "id": "gp2-33",
+   "q": "Research published in 2006 suggests that labelling food as “low fat” leads ___ individuals eating up to 25 percent more, as they feel it is safe to do so.",
+   "a": [
+    "to"
+   ],
+   "why": "leads to individuals eating up to 25 percent more = vedie k tomu, že ľudia jedia viac (lead to + -ing).",
+   "ref": "M9.1",
+   "zdroj": "NÚCEM 2018, úloha 51"
+  },
+  {
+   "id": "gp2-34",
+   "q": "The assortment of food pyramids that many of us are familiar ___ from childhood aren’t that helpful in Ian’s opinion, as they tend to cover a whole day’s intake, not an individual meal.",
+   "a": [
+    "with"
+   ],
+   "why": "food pyramids that many of us are familiar with = ktoré poznáme (be familiar with, predložka na konci).",
+   "ref": "M9.2",
+   "zdroj": "NÚCEM 2018, úloha 54"
+  },
+  {
+   "id": "gp2-35",
+   "q": "It is also one of the few cult objects to have been successfully reinvented and remarketed ___ the modern consumer.",
+   "a": [
+    "to",
+    "for"
+   ],
+   "why": "remarketed to the modern consumer = znova uvedený na trh pre dnešného zákazníka. Kľúč berie to aj for.",
+   "ref": "M9.1",
+   "zdroj": "NÚCEM 2017, úloha 52"
+  },
+  {
+   "id": "gp2-36",
+   "q": "Designed originally as an economy car – the Suez Crisis of 1956 had caused a fuel shortage – the Mini soon became popular ___ the young and trendy in Britain.",
+   "a": [
+    "with",
+    "among",
+    "amongst"
+   ],
+   "why": "became popular with the young = obľúbený u mladých. Kľúč berie with, among aj amongst.",
+   "ref": "M9.2",
+   "zdroj": "NÚCEM 2017, úloha 57"
+  },
+  {
+   "id": "gp2-37",
+   "q": "A political and social history provides the background ___ the displays.",
+   "a": [
+    "to",
+    "for",
+    "of"
+   ],
+   "why": "provides the background to the displays = pozadie k expozícii. Kľúč berie to, for aj of.",
+   "ref": "M9.2",
+   "zdroj": "NÚCEM 2017, úloha 59"
+  },
+  {
+   "id": "gp2-38",
+   "q": "It was to be her first overnight stay with us since we’d met her two years before, although Jim and I had taken her ___ for day visits many times.",
+   "a": [
+    "out"
+   ],
+   "why": "had taken her out for day visits = brávali ju von na celodenné výlety (take someone out).",
+   "ref": "M9.3",
+   "zdroj": "NÚCEM 2016, úloha 54"
+  },
+  {
+   "id": "gp2-39",
+   "q": "One of the most common causes of accidents is cars turning into side streets ___ high speed and pushing away cyclists in the lanes to their right.",
+   "a": [
+    "at"
+   ],
+   "why": "turning into side streets at high speed = vysokou rýchlosťou (at a speed).",
+   "ref": "M9.4",
+   "zdroj": "NÚCEM 2015, úloha 55"
+  },
+  {
+   "id": "gp2-40",
+   "q": "Copenhagen is also a city that will certainly appeal ___ a broad spectrum of interests.",
+   "a": [
+    "to"
+   ],
+   "why": "a city that will appeal to a broad spectrum of interests = osloví rôzne záujmy (appeal to).",
+   "ref": "M9.1",
+   "zdroj": "NÚCEM 2013, úloha 54"
+  },
+  {
+   "id": "gp2-41",
+   "q": "Denmark, of course, is synonymous ___ design, best seen in the Kunstindustrimuseet and the smaller Danish Design Centre.",
+   "a": [
+    "with"
+   ],
+   "why": "Denmark is synonymous with design = Dánsko je synonymom dizajnu (synonymous with).",
+   "ref": "M9.2",
+   "zdroj": "NÚCEM 2013, úloha 58"
+  },
+  {
+   "id": "gp2-1",
+   "q": "In summer, the old town is full ___ tourists.",
+   "a": [
+    "of"
+   ],
+   "why": "full of = plný (čoho).",
+   "ref": "M9.2"
+  },
+  {
+   "id": "gp2-2",
+   "q": "This novel was written ___ a famous Slovak author.",
+   "a": [
+    "by"
+   ],
+   "why": "Trpný rod: written by = napísaný (kým).",
+   "ref": "M9.4"
+  },
+  {
+   "id": "gp2-3",
+   "q": "I’m worried ___ my maths exam tomorrow.",
+   "a": [
+    "about"
+   ],
+   "why": "worried about = robiť si starosti s.",
+   "ref": "M9.2"
+  }
+ ],
+ "uroven3": [
+  {
+   "id": "gp3-a",
+   "typ": "abcd",
+   "nazov": "Text A · výber zo 4 možností",
+   "pokyn": "Úryvky z maturitných testov a jeden vymyslený odsek. Pre každú medzeru (1–8) vyber jednu správnu možnosť A, B, C alebo D.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2018",
+     "nazov": "NÚCEM 2018 · Santa Monica",
+     "text": "Pack a pair or two of sandals, but make sure you also have something that can stand up to long hours browsing the galleries, shopping Santa Monica Place, or taking {1} the sights and sounds at the Santa Monica Pier."
+    },
+    {
+     "zdroj": "NÚCEM 2016",
+     "nazov": "NÚCEM 2016 · Hit and Walk!",
+     "text": "I was run {2} in possibly the lowest-speed road accident of all time."
+    },
+    {
+     "zdroj": "NÚCEM 2012",
+     "nazov": "NÚCEM 2012 · A Perfect Heroine for Hard Times",
+     "text": "Coraline’s home life just happens to reflect the economic crisis that many families are struggling {3}."
+    },
+    {
+     "zdroj": "NÚCEM 2010",
+     "nazov": "NÚCEM 2010 · Discovering Drylands",
+     "text": "Some are formed by winds {4} the equator which are brought about by hot air rising from the tropics. … Malaysia, in contrast, gets between 200 cm and 400 cm of rain per year and has lots of rivers and ponds filled {5} freshwater too."
+    },
+    {
+     "zdroj": "NÚCEM 2009",
+     "nazov": "NÚCEM 2009 · Fashion Designers",
+     "text": "A short period of time working in her mother’s hairdressing business was followed by years {6} which she cleaned homes."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "Our class went to the High Tatras {7} bus. We stayed in a small hotel {8} the foot of the mountains."
+    }
+   ],
+   "text": "Pack a pair or two of sandals, but make sure you also have something that can stand up to long hours browsing the galleries, shopping Santa Monica Place, or taking {1} the sights and sounds at the Santa Monica Pier. I was run {2} in possibly the lowest-speed road accident of all time. Coraline’s home life just happens to reflect the economic crisis that many families are struggling {3}. Some are formed by winds {4} the equator which are brought about by hot air rising from the tropics. … Malaysia, in contrast, gets between 200 cm and 400 cm of rain per year and has lots of rivers and ponds filled {5} freshwater too. A short period of time working in her mother’s hairdressing business was followed by years {6} which she cleaned homes. Our class went to the High Tatras {7} bus. We stayed in a small hotel {8} the foot of the mountains.",
+   "items": [
+    {
+     "n": 1,
+     "opts": [
+      "up",
+      "on",
+      "in",
+      "out"
+     ],
+     "a": 2,
+     "why": "taking in the sights and sounds = vychutnávať si pamätihodnosti a atmosféru (take in). take up = začať, take on = prijať, take out = vybrať.",
+     "ref": "M9.3",
+     "zdroj": "NÚCEM 2018, úloha 38"
+    },
+    {
+     "n": 2,
+     "opts": [
+      "onto",
+      "across",
+      "down",
+      "through"
+     ],
+     "a": 2,
+     "why": "I was run down = zrazilo ma auto (run down). run onto / across / through tu nedávajú zmysel.",
+     "ref": "M9.3",
+     "zdroj": "NÚCEM 2016, úloha 23"
+    },
+    {
+     "n": 3,
+     "opts": [
+      "of",
+      "by",
+      "for",
+      "with"
+     ],
+     "a": 3,
+     "why": "the crisis that many families are struggling with = s ktorou bojuje veľa rodín (struggle with, predložka na konci).",
+     "ref": "M9.1",
+     "zdroj": "NÚCEM 2012, úloha 33"
+    },
+    {
+     "n": 4,
+     "opts": [
+      "across",
+      "behind",
+      "along",
+      "beyond"
+     ],
+     "a": 2,
+     "why": "winds along the equator = vetry pozdĺž rovníka. across = naprieč, behind = za, beyond = ďaleko za.",
+     "ref": "M9.4",
+     "zdroj": "NÚCEM 2010, úloha 22"
+    },
+    {
+     "n": 5,
+     "opts": [
+      "of",
+      "with",
+      "by",
+      "in"
+     ],
+     "a": 1,
+     "why": "ponds filled with freshwater = jazierka naplnené sladkou vodou (filled with).",
+     "ref": "M9.2",
+     "zdroj": "NÚCEM 2010, úloha 38"
+    },
+    {
+     "n": 6,
+     "opts": [
+      "of",
+      "on",
+      "at",
+      "during"
+     ],
+     "a": 3,
+     "why": "years during which she cleaned homes = roky, počas ktorých upratovala domy (during which).",
+     "ref": "M9.4",
+     "zdroj": "NÚCEM 2009, úloha 31"
+    },
+    {
+     "n": 7,
+     "opts": [
+      "by",
+      "on",
+      "with",
+      "in"
+     ],
+     "a": 0,
+     "why": "by bus = autobusom (bez členu).",
+     "ref": "M9.4"
+    },
+    {
+     "n": 8,
+     "opts": [
+      "on",
+      "at",
+      "in",
+      "under"
+     ],
+     "a": 1,
+     "why": "at the foot of the mountains = na úpätí hôr.",
+     "ref": "M9.4"
+    }
+   ]
+  },
+  {
+   "id": "gp3-b",
+   "typ": "slovo",
+   "nazov": "Text B · jedno slovo",
+   "pokyn": "Úryvky z maturitných testov a jeden vymyslený odsek. Do každej medzery (1–15) napíš jedno slovo.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2026",
+     "nazov": "NÚCEM 2026 · AI and Language Learning",
+     "text": "This enables computers to produce language and information based {1} ‘large language models’. … The computer can then use the analysis of these examples to respond {2} human users in a way that seems {3} human communication. … You can also reply to it {4} using your voice or by typing your response."
+    },
+    {
+     "zdroj": "NÚCEM 2025",
+     "nazov": "NÚCEM 2025 · This Queen Was Cool",
+     "text": "When some Germans were discussing why they even needed a federal president, one journalist answered spontaneously: ‘Because we don't have a queen.’ In Germany, the monarchy abdicated more than a century ago, and people are not monarchists; but {5} all the complications, they envy the Commonwealth for its Royal Family, and how they mourned when their Queen died! … Later, she performed with James Bond at the opening of the London Olympics, and in 2022, for her Platinum Jubilee, chatted with Paddington Bear {6} a cup of tea, ate a marmalade sandwich with him and joined him in tapping a teaspoon to the beat of the music that was being played for her outside."
+    },
+    {
+     "zdroj": "NÚCEM 2023",
+     "nazov": "NÚCEM 2023 · Meet the Met – the Origins of London’s Police",
+     "text": "He presented his ideas to parliament, and saw them brought {7} life by the Metropolitan Police Act 1829. … To distinguish the new Metropolitan Police {8} the military, Robert Peel chose a blue uniform for the police ( as opposed to the red which was worn by the military at the time!)."
+    },
+    {
+     "zdroj": "NÚCEM 2019",
+     "nazov": "NÚCEM 2019 · How They Found La Dolce Vita",
+     "text": "For the first year of the renovations Joe lived in Italy, working {9} their architect Rossi and overseeing the project, while Alana stayed in Yorkshire {10} their daughter Sarina finished her A-levels."
+    },
+    {
+     "zdroj": "NÚCEM 2014",
+     "nazov": "NÚCEM 2014 · Wild at the Art",
+     "text": "Artists, authors, designers, architects, and journalists come here to try {11} their ideas. … In Berlin, clubs, galleries, and bars are always {12} the move. … A slightly different set of rules apply {13} those who want to explore the night-life here, compared to other large cities."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "My grandmother says I remind her {14} my grandfather. She always says she believes {15} me."
+    }
+   ],
+   "text": "This enables computers to produce language and information based {1} ‘large language models’. … The computer can then use the analysis of these examples to respond {2} human users in a way that seems {3} human communication. … You can also reply to it {4} using your voice or by typing your response. When some Germans were discussing why they even needed a federal president, one journalist answered spontaneously: ‘Because we don't have a queen.’ In Germany, the monarchy abdicated more than a century ago, and people are not monarchists; but {5} all the complications, they envy the Commonwealth for its Royal Family, and how they mourned when their Queen died! … Later, she performed with James Bond at the opening of the London Olympics, and in 2022, for her Platinum Jubilee, chatted with Paddington Bear {6} a cup of tea, ate a marmalade sandwich with him and joined him in tapping a teaspoon to the beat of the music that was being played for her outside. He presented his ideas to parliament, and saw them brought {7} life by the Metropolitan Police Act 1829. … To distinguish the new Metropolitan Police {8} the military, Robert Peel chose a blue uniform for the police ( as opposed to the red which was worn by the military at the time!). For the first year of the renovations Joe lived in Italy, working {9} their architect Rossi and overseeing the project, while Alana stayed in Yorkshire {10} their daughter Sarina finished her A-levels. Artists, authors, designers, architects, and journalists come here to try {11} their ideas. … In Berlin, clubs, galleries, and bars are always {12} the move. … A slightly different set of rules apply {13} those who want to explore the night-life here, compared to other large cities. My grandmother says I remind her {14} my grandfather. She always says she believes {15} me.",
+   "items": [
+    {
+     "n": 1,
+     "a": [
+      "on",
+      "upon"
+     ],
+     "why": "based on large language models = založený na (based on). Kľúč berie aj upon.",
+     "ref": "M9.2",
+     "zdroj": "NÚCEM 2026, úloha 52"
+    },
+    {
+     "n": 2,
+     "a": [
+      "to"
+     ],
+     "why": "respond to human users = reagovať na používateľov (respond to).",
+     "ref": "M9.1",
+     "zdroj": "NÚCEM 2026, úloha 54"
+    },
+    {
+     "n": 3,
+     "a": [
+      "like"
+     ],
+     "why": "seems like human communication = zdá sa ako ľudská komunikácia (like + podstatné meno).",
+     "ref": "M9.4",
+     "zdroj": "NÚCEM 2026, úloha 55"
+    },
+    {
+     "n": 4,
+     "a": [
+      "by"
+     ],
+     "why": "reply by using your voice or by typing = tak, že použiješ hlas alebo písanie (by + -ing = spôsob).",
+     "ref": "M9.4",
+     "zdroj": "NÚCEM 2026, úloha 59"
+    },
+    {
+     "n": 5,
+     "a": [
+      "despite"
+     ],
+     "why": "but despite all the complications = ale napriek všetkým komplikáciám (despite + podstatné meno, bez of).",
+     "ref": "M9.4",
+     "zdroj": "NÚCEM 2025, úloha 52"
+    },
+    {
+     "n": 6,
+     "a": [
+      "over"
+     ],
+     "why": "chatted with Paddington over a cup of tea = rozprávala sa pri šálke čaju (over = počas jedla, pitia).",
+     "ref": "M9.4",
+     "zdroj": "NÚCEM 2025, úloha 58"
+    },
+    {
+     "n": 7,
+     "a": [
+      "to"
+     ],
+     "why": "saw them brought to life = videl ich uskutočnené (bring something to life).",
+     "ref": "M9.1",
+     "zdroj": "NÚCEM 2023, úloha 55"
+    },
+    {
+     "n": 8,
+     "a": [
+      "from"
+     ],
+     "why": "To distinguish the police from the military = odlíšiť políciu od armády (distinguish A from B).",
+     "ref": "M9.1",
+     "zdroj": "NÚCEM 2023, úloha 56"
+    },
+    {
+     "n": 9,
+     "a": [
+      "alongside",
+      "with"
+     ],
+     "why": "working alongside their architect = spolu s architektom. Kľúč berie alongside aj with.",
+     "ref": "M9.4",
+     "zdroj": "NÚCEM 2019, úloha 53"
+    },
+    {
+     "n": 10,
+     "a": [
+      "until",
+      "till"
+     ],
+     "why": "stayed in Yorkshire until her daughter finished = zostala, kým dcéra neskončila (until + veta). Kľúč berie aj till.",
+     "ref": "M9.4",
+     "zdroj": "NÚCEM 2019, úloha 54"
+    },
+    {
+     "n": 11,
+     "a": [
+      "out"
+     ],
+     "why": "come here to try out their ideas = vyskúšať svoje nápady (try out).",
+     "ref": "M9.3",
+     "zdroj": "NÚCEM 2014, úloha 52"
+    },
+    {
+     "n": 12,
+     "a": [
+      "on"
+     ],
+     "why": "bars are always on the move = stále sa menia, sťahujú (on the move).",
+     "ref": "M9.3",
+     "zdroj": "NÚCEM 2014, úloha 54"
+    },
+    {
+     "n": 13,
+     "a": [
+      "for",
+      "to"
+     ],
+     "why": "rules apply to those who = pravidlá platia pre tých, ktorí (apply to). Kľúč berie aj for.",
+     "ref": "M9.1",
+     "zdroj": "NÚCEM 2014, úloha 55"
+    },
+    {
+     "n": 14,
+     "a": [
+      "of"
+     ],
+     "why": "remind someone of someone = pripomínať niekoho.",
+     "ref": "M9.1"
+    },
+    {
+     "n": 15,
+     "a": [
+      "in"
+     ],
+     "why": "believe in someone = veriť niekomu (v jeho schopnosti).",
+     "ref": "M9.1"
+    }
+   ]
+  }
+ ],
+ "realne": {
+  "urovne": {
+   "u1": [
+    8,
+    10
+   ],
+   "u2": [
+    11,
+    14
+   ],
+   "u3a": [
+    6,
+    8
+   ],
+   "u3b": [
+    13,
+    15
+   ]
+  },
+  "spolu": [
+   38,
+   47
+  ],
+  "unikatne_realne": 32
+ }
+}

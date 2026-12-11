@@ -1,0 +1,1005 @@
+{
+ "id": "modalne",
+ "prefix": "m",
+ "nazov": "Modálne slovesá (Modal verbs)",
+ "kap": 4,
+ "zdroj": "Poznámky, kap. 4, 1.3 a 16",
+ "podkapitoly": {
+  "4": "Modálne slovesá – základ",
+  "4.1": "can / could / be able to / be allowed to",
+  "4.2": "must / have to / mustn't / don't have to",
+  "4.3": "should / ought to / shall",
+  "4.4": "Pravdepodobnosť",
+  "4.5": "Modálne sloveso + have + 3. tvar",
+  "1.3": "Modálne slovesá (Debilníček)"
+ },
+ "teoria": {
+  "nadpis": "Modálne slovesá na jednu obrazovku",
+  "uvod": "Po modálnom slovese ide holé sloveso bez to a bez -s: I must go. He can. ✗ I must to go. ✗ He cans. Klikni na riadok a zobrazí sa vysvetlenie s príkladmi.",
+  "stlpce": [
+   "Sloveso",
+   "Význam",
+   "Príklad",
+   "Kde"
+  ],
+  "akcent": 0,
+  "riadky": [
+   [
+    "can",
+    "vedieť (schopnosť), môcť, smieť",
+    "I can swim. You can't park here.",
+    "kap. 4.1"
+   ],
+   [
+    "could",
+    "minulosť od can; zdvorilá prosba",
+    "When I was a child, I couldn't swim. Could you…?",
+    "kap. 4.1"
+   ],
+   [
+    "be able to",
+    "can v ostatných časoch",
+    "I wasn't able to finish the test. I will be able to…",
+    "kap. 4.1"
+   ],
+   [
+    "be allowed to",
+    "smieť",
+    "You are not allowed to swim here.",
+    "kap. 4.1"
+   ],
+   [
+    "must",
+    "osobná povinnosť, silná rada",
+    "I must lose weight. You must study more.",
+    "kap. 4.2"
+   ],
+   [
+    "have to / had to",
+    "pravidlo, zákon; minulosť od must",
+    "You have to turn right. Yesterday I had to…",
+    "kap. 4.2"
+   ],
+   [
+    "mustn't / can't",
+    "zákaz (nesmieš)",
+    "You mustn't smoke here.",
+    "kap. 4.2"
+   ],
+   [
+    "don't have to / needn't",
+    "nemusíš, nie je to nutné",
+    "He doesn't have to do anything. You needn't go.",
+    "kap. 4.2, 1.3"
+   ],
+   [
+    "should / ought to",
+    "rada (ought to formálnejšie)",
+    "You should listen. You ought to take more exercise.",
+    "kap. 4.3"
+   ],
+   [
+    "Shall I / we?",
+    "ponuka, návrh (len I, we v otázke)",
+    "Shall I help you? What shall we do?",
+    "kap. 4.3, 1.3"
+   ],
+   [
+    "must / may / might / could / can't",
+    "pravdepodobnosť: 100 % / ~60 % / ~40 % / ~30 % / určite nie",
+    "It must be true. It might rain tomorrow. It can't be true.",
+    "kap. 4.4"
+   ],
+   [
+    "should have + 3. tvar",
+    "výčitka (mal som)",
+    "You should have told me.",
+    "kap. 4.5"
+   ],
+   [
+    "could have + 3. tvar",
+    "mohol som",
+    "I could have taken the day off.",
+    "kap. 4.5"
+   ],
+   [
+    "must have + 3. tvar",
+    "určite (dedukcia o minulosti)",
+    "He must have forgotten.",
+    "kap. 4.5"
+   ]
+  ],
+  "detaily": [
+   [
+    {
+     "h": "Tri významy",
+     "t": "vedieť (schopnosť), môcť (možnosť), smieť (povolenie). Po can ide holé sloveso, bez to a bez -s.",
+     "ex": [
+      "I can swim. (viem)",
+      "I can go swimming. (môžem)",
+      "You can't park here. (nesmieš)",
+      "✗ He cans swim. · ✗ I can to swim."
+     ]
+    },
+    {
+     "h": "Prosby podľa zdvorilosti",
+     "t": "Can I…? je bežné, Could I…? zdvorilejšie, May I…? najzdvorilejšie.",
+     "ex": [
+      "Can I…? · Could I…? · May I…?",
+      "Can you…? · Could you…? · Will you…?"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Minulosť od can",
+     "t": "could = vedel som, mohol som (v minulosti). Je to aj zdvorilá prosba v prítomnosti.",
+     "ex": [
+      "When I was a child, I couldn't swim.",
+      "Could you help me, please? (zdvorilá prosba)"
+     ]
+    },
+    {
+     "h": "could pri pravdepodobnosti",
+     "t": "It could be true. = Možno je to pravda (asi 30 %). Pozor, can sa na pravdepodobnosť nepoužíva.",
+     "ex": [
+      "It could be true. ✓ · ✗ It can be true. (v zmysle možno)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "can v ostatných časoch",
+     "t": "can nemá budúci čas ani present perfect. Vtedy použiješ be able to.",
+     "ex": [
+      "I wasn't able to finish the test.",
+      "I will be able to drive next year. ✓ · ✗ I will can drive."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "smieť (povolenie)",
+     "t": "Hovorí o pravidle alebo povolení od niekoho. Často v zápore ako zákaz.",
+     "ex": [
+      "You are not allowed to swim here.",
+      "You are not allowed to smoke."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Osobná povinnosť",
+     "t": "must = musím, lebo to tak cítim ja sám, alebo silná rada. Nemá minulý čas, namiesto neho had to.",
+     "ex": [
+      "I must lose weight.",
+      "You must study more.",
+      "Yesterday I had to… ✓ · ✗ Yesterday I must…"
+     ]
+    },
+    {
+     "h": "must vs. have to",
+     "t": "must = povinnosť zvnútra (ja). have to = povinnosť zvonku (pravidlo, zákon).",
+     "ex": [
+      "I must call my grandma. (cítim to ja)",
+      "You have to turn right. (prikazuje to značka)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Pravidlo, zákon, povinnosť zvonku",
+     "t": "have to = musieť, lebo to káže pravidlo. had to = musel som (aj ako minulosť od must).",
+     "ex": [
+      "You have to turn right.",
+      "Parents have to take care of their children.",
+      "I didn't have to go to school."
+     ]
+    },
+    {
+     "h": "Otázka a krátka odpoveď",
+     "t": "have to sa správa ako obyčajné sloveso: otázka s do.",
+     "ex": [
+      "Do you have to wear a uniform? – Yes, I do. / No, I don't."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Zákaz = nesmieš",
+     "t": "mustn't a can't hovoria, že niečo je zakázané.",
+     "ex": [
+      "You mustn't smoke here.",
+      "There was an accident, you mustn't stand here."
+     ]
+    },
+    {
+     "h": "Najväčšia pasca: mustn't vs. don't have to",
+     "t": "V kladnej vete must aj have to = musieť. V zápore majú opačný význam.",
+     "ex": [
+      "You mustn't go. = Nesmieš ísť.",
+      "You don't have to go. = Nemusíš ísť (ale môžeš)."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Nemusíš, nie je to potrebné",
+     "t": "Nie je to zakázané, len to netreba. needn't + holé sloveso bez to.",
+     "ex": [
+      "He doesn't have to do anything.",
+      "You needn't go. = You don't need to go.",
+      "There is no need to go."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Rada: mal by si",
+     "t": "should = rada alebo odporúčanie. ought to znamená to isté, je formálnejšie.",
+     "ex": [
+      "You should listen and not talk back.",
+      "He shouldn't eat junk food.",
+      "You ought to take more exercise."
+     ]
+    },
+    {
+     "h": "should vs. must",
+     "t": "should je mierna rada, must silná povinnosť.",
+     "ex": [
+      "You should see a doctor. (odporúčam)",
+      "You must see a doctor. (je to nutné)"
+     ],
+     "m": true
+    }
+   ],
+   [
+    {
+     "h": "Ponuka alebo návrh",
+     "t": "shall len s I a we v otázke. Ponúkaš pomoc alebo navrhuješ, čo spolu urobiť.",
+     "ex": [
+      "Shall I help you? (Mám ti pomôcť?)",
+      "What shall we do? (Čo budeme robiť?)",
+      "Let's go out, shall we?"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Stupnica istoty",
+     "t": "Ako veľmi si si istý, že niečo platí.",
+     "ex": [
+      "It must be true. (100 %, som si istý)",
+      "It may be true. (asi 60 %)",
+      "It might rain tomorrow. (asi 40 %)",
+      "It could be true. (asi 30 %)",
+      "It can't be true. (určite nie)"
+     ]
+    },
+    {
+     "h": "Pasca",
+     "t": "can sa na „možno“ nepoužíva. Opak must (určite áno) je can't (určite nie), nie mustn't.",
+     "ex": [
+      "✗ It can be true. → It may/might/could be true. ✓",
+      "✗ It mustn't be true. → It can't be true. ✓"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Výčitka: mal som",
+     "t": "Hovoríš o minulosti. Niečo sa malo stať, ale nestalo sa.",
+     "ex": [
+      "You should have told me. (Mal si mi to povedať.)",
+      "I should have gone there.",
+      "Tom should have been offered the job. (trpný rod)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Mohol som (ale neurobil som)",
+     "t": "Možnosť v minulosti, ktorá sa nevyužila.",
+     "ex": [
+      "I could have taken the day off. (Mohol som si vziať voľno.)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Určite sa to stalo (dedukcia)",
+     "t": "Z toho, čo vidíš, si istý, čo sa stalo v minulosti.",
+     "ex": [
+      "He must have forgotten. (Určite zabudol.)"
+     ]
+    },
+    {
+     "h": "Rozdiel troch tvarov",
+     "t": "",
+     "ex": [
+      "should have = mal som (výčitka)",
+      "could have = mohol som",
+      "must have = určite som / určite sa stalo"
+     ]
+    }
+   ]
+  ]
+ },
+ "pomocky_nove": [
+  {
+   "skratka": "MUST = ME, HAVE TO = RULES",
+   "vyznam": "must cítim ja sám, have to prikazuje pravidlo alebo zákon."
+  },
+  {
+   "skratka": "MUSTN'T = DON'T! · DON'T HAVE TO = NO NEED",
+   "vyznam": "mustn't je zákaz, don't have to znamená, že to nie je nutné."
+  },
+  {
+   "skratka": "MUST > MAY > MIGHT > COULD · CAN'T = NO WAY",
+   "vyznam": "Rebrík istoty od 100 % nadol. can't = určite nie."
+  }
+ ],
+ "pasce": [
+  {
+   "pravidlo": "Holé sloveso, bez to a bez -s",
+   "priklad": "✓ I must go. ✓ He can. ✗ I must to go. ✗ He cans.",
+   "skratka": null,
+   "ref": "4, 16"
+  },
+  {
+   "pravidlo": "Na pravdepodobnosť nie can",
+   "priklad": "✓ It may / might / could be true. ✗ It can be true.",
+   "skratka": null,
+   "ref": "4.4, 16"
+  },
+  {
+   "pravidlo": "mustn't ≠ don't have to",
+   "priklad": "You mustn't smoke here (nesmieš). He doesn't have to do anything (nemusí).",
+   "skratka": null,
+   "ref": "4.2"
+  },
+  {
+   "pravidlo": "must nemá minulý čas",
+   "priklad": "Yesterday I had to stay at home. I didn't have to go to school.",
+   "skratka": null,
+   "ref": "4.2"
+  },
+  {
+   "pravidlo": "needn't + holé sloveso",
+   "priklad": "need to go / don't need to go / needn't go",
+   "skratka": null,
+   "ref": "1.3"
+  },
+  {
+   "pravidlo": "lend vs borrow",
+   "priklad": "Can you lend me…? (požičať niekomu) Can I borrow…? (požičať si)",
+   "skratka": null,
+   "ref": "1.3"
+  }
+ ],
+ "obrazky": [
+  "Rebrík istoty: must (som si istý) → may → might → could → can't (určite nie)."
+ ],
+ "uroven1": [
+  {
+   "id": "m1-31",
+   "q": "In addition, Australian children start school later than Brits, so, as a result Poppy ___ her first year.",
+   "opts": [
+    "could repeat",
+    "has to repeat",
+    "should repeat",
+    "can repeat"
+   ],
+   "a": 1,
+   "why": "Pravidlo školského systému, povinnosť zvonku → have to: Poppy has to repeat her first year.",
+   "ref": "4.2",
+   "zdroj": "NÚCEM 2013, úloha 35"
+  },
+  {
+   "id": "m1-32",
+   "q": "There have been times when Sasha has felt so miserable that she ___ back home.",
+   "opts": [
+    "could easily have moved",
+    "easily could be moving",
+    "should easily move",
+    "should have easily moved"
+   ],
+   "a": 0,
+   "why": "Mohla sa vrátiť domov, ale neurobila to → could have + 3. tvar. easily stojí pred have: could easily have moved.",
+   "ref": "4.5",
+   "zdroj": "NÚCEM 2013, úloha 39"
+  },
+  {
+   "id": "m1-33",
+   "q": "New research about to be published suggests that over the decades the archaelogists may ___ away at the wrong rocks.",
+   "opts": [
+    "have been chipping",
+    "be chipping",
+    "have been chipped",
+    "be chipped"
+   ],
+   "a": 0,
+   "why": "Možno (nie je to isté) celé roky kopali na zlom mieste → may + have + 3. tvar o minulosti; kopali oni sami, preto have been chipping (činnosť).",
+   "ref": "4.4, 4.5",
+   "zdroj": "NÚCEM 2015, úloha 28"
+  },
+  {
+   "id": "m1-34",
+   "q": "Stonehenge stones probably came from different sources – some ___ have come from Goedog but he is sure some also came from Menyn.",
+   "opts": [
+    "may",
+    "can’t",
+    "should",
+    "needn’t"
+   ],
+   "a": 0,
+   "why": "Možno, nie je si istý (probably) → may. can't by znamenalo, že to určite nie je pravda.",
+   "ref": "4.4",
+   "zdroj": "NÚCEM 2015, úloha 40"
+  },
+  {
+   "id": "m1-01",
+   "q": "Yesterday I ___ stay at home because I was ill.",
+   "opts": [
+    "must",
+    "had to",
+    "have to",
+    "musted"
+   ],
+   "a": 1,
+   "why": "must nemá minulý čas → had to.",
+   "ref": "4.2"
+  },
+  {
+   "id": "m1-02",
+   "q": "You ___ smoke here. It's forbidden.",
+   "opts": [
+    "mustn't",
+    "don't have to",
+    "needn't",
+    "couldn't"
+   ],
+   "a": 0,
+   "why": "Zákaz → mustn't.",
+   "ref": "4.2"
+  },
+  {
+   "id": "m1-03",
+   "q": "It's Saturday, so I ___ get up early. I can sleep longer.",
+   "opts": [
+    "mustn't",
+    "don't have to",
+    "can't",
+    "haven't to"
+   ],
+   "a": 1,
+   "why": "Nie je to nutné → don't have to.",
+   "ref": "4.2"
+  },
+  {
+   "id": "m1-04",
+   "q": "When I was a child, I ___ swim.",
+   "opts": [
+    "can't",
+    "couldn't",
+    "mustn't",
+    "don't"
+   ],
+   "a": 1,
+   "why": "Schopnosť v minulosti → couldn't.",
+   "ref": "4.1"
+  },
+  {
+   "id": "m1-05",
+   "q": "I'm sorry, I ___ to finish the test yesterday.",
+   "opts": [
+    "couldn't",
+    "wasn't able",
+    "can't",
+    "mustn't"
+   ],
+   "a": 1,
+   "why": "Za medzerou je to → wasn't able to.",
+   "ref": "4.1"
+  },
+  {
+   "id": "m1-06",
+   "q": "Look at those footprints! It ___ be a tiger.",
+   "opts": [
+    "must",
+    "can",
+    "ought",
+    "needs"
+   ],
+   "a": 0,
+   "why": "Som si istý → must. can sa na pravdepodobnosť nepoužíva.",
+   "ref": "4.4"
+  },
+  {
+   "id": "m1-07",
+   "q": "That ___ be true! Anna is in London, not here.",
+   "opts": [
+    "can't",
+    "mustn't",
+    "doesn't have to",
+    "needn't"
+   ],
+   "a": 0,
+   "why": "Určite to nie je pravda → can't.",
+   "ref": "4.4"
+  },
+  {
+   "id": "m1-09",
+   "q": "I have lost the key. I ___ put it in my pocket.",
+   "opts": [
+    "should have",
+    "should",
+    "must",
+    "can"
+   ],
+   "a": 0,
+   "why": "Výčitka o minulosti → should have + 3. tvar.",
+   "ref": "4.5, 1.3"
+  },
+  {
+   "id": "m1-10",
+   "q": "He isn't here. He ___ forgotten about the meeting.",
+   "opts": [
+    "must have",
+    "must",
+    "should",
+    "can have"
+   ],
+   "a": 0,
+   "why": "Som si istý o minulosti → must have + 3. tvar.",
+   "ref": "4.5"
+  },
+  {
+   "id": "m1-13",
+   "q": "You look tired. You ___ go to bed earlier.",
+   "opts": [
+    "should",
+    "must to",
+    "ought",
+    "have"
+   ],
+   "a": 0,
+   "why": "Rada → should. ought potrebuje to.",
+   "ref": "4.3"
+  }
+ ],
+ "uroven2": [
+  {
+   "id": "m2-31",
+   "q": "But it is like a drug and you ___ to wait to be vaccinated.",
+   "a": [
+    "have",
+    "need"
+   ],
+   "why": "have to = musieť, nedá sa inak (povinnosť zvonku). Kľúč uznáva aj need to.",
+   "ref": "4.2, 1.3",
+   "zdroj": "NÚCEM 2022, úloha 52"
+  },
+  {
+   "id": "m2-32",
+   "q": "They’d say: “I ___ see this book going ahead, this book will get lost.”",
+   "a": [
+    "don't",
+    "can't",
+    "cannot"
+   ],
+   "why": "Nevie si to predstaviť → can't (aj cannot alebo don't). Po modálnom slovese holé sloveso: can't see.",
+   "ref": "4.1, 4",
+   "zdroj": "NÚCEM 2022, úloha 54"
+  },
+  {
+   "id": "m2-33",
+   "q": "People recall how, after Diana’s death, she took quite a while to realize that she had ___ change her royal self-image – which she subsequently did.",
+   "a": [
+    "to"
+   ],
+   "why": "had to = musela (must nemá minulý čas): she had to change.",
+   "ref": "4.2",
+   "zdroj": "NÚCEM 2025, úloha 56"
+  },
+  {
+   "id": "m2-01",
+   "q": "You ought ___ take more exercise.",
+   "a": [
+    "to"
+   ],
+   "why": "ought to + holé sloveso.",
+   "ref": "4.3"
+  },
+  {
+   "id": "m2-02",
+   "q": "I wasn't ___ to finish the test.",
+   "a": [
+    "able"
+   ],
+   "why": "be able to = can v ostatných časoch.",
+   "ref": "4.1"
+  },
+  {
+   "id": "m2-03",
+   "q": "You are not ___ to swim here.",
+   "a": [
+    "allowed"
+   ],
+   "why": "be allowed to = smieť.",
+   "ref": "4.1"
+  },
+  {
+   "id": "m2-04",
+   "q": "Yesterday I ___ to work until 8 p.m.",
+   "a": [
+    "had"
+   ],
+   "why": "must v minulosti → had to.",
+   "ref": "4.2"
+  },
+  {
+   "id": "m2-05",
+   "q": "___ you have to wear a uniform at school? – Yes, I do.",
+   "a": [
+    "do"
+   ],
+   "why": "Otázka s have to: Do you have to…?",
+   "ref": "4.2"
+  },
+  {
+   "id": "m2-06",
+   "q": "You should ___ told me! Now it's too late.",
+   "a": [
+    "have"
+   ],
+   "why": "should have + 3. tvar = výčitka.",
+   "ref": "4.5"
+  },
+  {
+   "id": "m2-07",
+   "q": "I'll be ___ to help you tomorrow.",
+   "a": [
+    "able"
+   ],
+   "why": "can v budúcnosti → will be able to.",
+   "ref": "4.1"
+  },
+  {
+   "id": "m2-08",
+   "q": "It may ___ true, but I'm not sure.",
+   "a": [
+    "be"
+   ],
+   "why": "Po modálnom slovese holé sloveso: may be.",
+   "ref": "4.4"
+  },
+  {
+   "id": "m2-09",
+   "q": "He doesn't ___ to do anything today.",
+   "a": [
+    "have",
+    "need"
+   ],
+   "why": "doesn't have to / doesn't need to = nemusí.",
+   "ref": "4.2, 1.3"
+  },
+  {
+   "id": "m2-10",
+   "q": "Tom should have ___ offered the job.",
+   "a": [
+    "been"
+   ],
+   "why": "Trpný rod: should have been + 3. tvar.",
+   "ref": "4.5"
+  },
+  {
+   "id": "m2-11",
+   "q": "It ___ be true. I saw it with my own eyes.",
+   "a": [
+    "must"
+   ],
+   "why": "100 % istota → must.",
+   "ref": "4.4"
+  }
+ ],
+ "uroven3": [
+  {
+   "id": "m3-a",
+   "typ": "abcd",
+   "nazov": "Text A · výber zo 4 možností",
+   "pokyn": "Prečítaj list. Pre každú medzeru (1–8) vyber jednu správnu možnosť A, B, C alebo D.",
+   "text": "Dear Kate, thanks for your letter. You asked about my new job at the hotel. I {1} wear a uniform. It's a rule for everybody. I {2} work at weekends, so I can see my friends on Saturdays. Last week I {3} stay at work until midnight because a big group arrived late. My boss is nice, but he says I {4} speak better German, so I'm taking a course. When I started, I {5} understand the guests from Austria at all. Now I {6} talk to them a little. Next month I hope I {7} to work at reception. Oh, and you asked about Tom. I haven't seen him for weeks. He {8} be very busy with his exams.",
+   "items": [
+    {
+     "n": 1,
+     "opts": [
+      "have to",
+      "mustn't",
+      "don't have to",
+      "can"
+     ],
+     "a": 0,
+     "why": "Pravidlo pre všetkých → have to.",
+     "ref": "4.2"
+    },
+    {
+     "n": 2,
+     "opts": [
+      "needn't to",
+      "don't have to",
+      "haven't to",
+      "don't must"
+     ],
+     "a": 1,
+     "why": "Nie je to nutné → don't have to. needn't je bez to.",
+     "ref": "4.2, 1.3"
+    },
+    {
+     "n": 3,
+     "opts": [
+      "must",
+      "musted",
+      "have to",
+      "had to"
+     ],
+     "a": 3,
+     "why": "Last week → had to.",
+     "ref": "4.2"
+    },
+    {
+     "n": 4,
+     "opts": [
+      "must to",
+      "have",
+      "should",
+      "ought"
+     ],
+     "a": 2,
+     "why": "Rada → should. ought aj must by potrebovali inú väzbu.",
+     "ref": "4.3"
+    },
+    {
+     "n": 5,
+     "opts": [
+      "couldn't",
+      "shouldn't",
+      "can't",
+      "mustn't"
+     ],
+     "a": 0,
+     "why": "Schopnosť v minulosti → couldn't.",
+     "ref": "4.1"
+    },
+    {
+     "n": 6,
+     "opts": [
+      "must",
+      "could",
+      "am able",
+      "can"
+     ],
+     "a": 3,
+     "why": "Schopnosť teraz → can. am able by potrebovalo to.",
+     "ref": "4.1"
+    },
+    {
+     "n": 7,
+     "opts": [
+      "can",
+      "will be able",
+      "could",
+      "must"
+     ],
+     "a": 1,
+     "why": "Za medzerou je to a ide o budúcnosť → will be able to.",
+     "ref": "4.1"
+    },
+    {
+     "n": 8,
+     "opts": [
+      "can",
+      "has",
+      "should to",
+      "must"
+     ],
+     "a": 3,
+     "why": "Dedukcia, som si istý → must. Nie can.",
+     "ref": "4.4"
+    }
+   ]
+  },
+  {
+   "id": "m3-b",
+   "typ": "slovo",
+   "nazov": "Text B · doplň jedno slovo",
+   "pokyn": "Do každej medzery (1–8) napíš jedno slovo. Pravopisná chyba sa ráta ako chyba.",
+   "text": "Last summer I wanted to work in a café. I {1} to fill in a form and go for an interview. The manager said I ought {2} smile at every customer. Then she told me the rules: \"You {3} use your phone at work. That's forbidden. But you don't {4} to wear a uniform. Your own black T-shirt is fine.\" I wasn't {5} to start immediately because of school, so I started in July. I only got a little money. Now I think I should {6} asked for more. My friend thinks it {7} be easy to get a better job next year, but she isn't sure. Next year I will {8} able to work full-time.",
+   "items": [
+    {
+     "n": 1,
+     "a": [
+      "had",
+      "needed"
+     ],
+     "why": "Povinnosť v minulosti → had to.",
+     "ref": "4.2"
+    },
+    {
+     "n": 2,
+     "a": [
+      "to"
+     ],
+     "why": "ought to + holé sloveso.",
+     "ref": "4.3"
+    },
+    {
+     "n": 3,
+     "a": [
+      "mustn't",
+      "can't"
+     ],
+     "why": "Zákaz → mustn't / can't.",
+     "ref": "4.2"
+    },
+    {
+     "n": 4,
+     "a": [
+      "have",
+      "need"
+     ],
+     "why": "don't have to = nemusíš.",
+     "ref": "4.2"
+    },
+    {
+     "n": 5,
+     "a": [
+      "able"
+     ],
+     "why": "wasn't able to = nemohol som.",
+     "ref": "4.1"
+    },
+    {
+     "n": 6,
+     "a": [
+      "have"
+     ],
+     "why": "should have + 3. tvar = výčitka.",
+     "ref": "4.5"
+    },
+    {
+     "n": 7,
+     "a": [
+      "may",
+      "might",
+      "could"
+     ],
+     "why": "Nie je si istá → may / might / could. Nie can.",
+     "ref": "4.4"
+    },
+    {
+     "n": 8,
+     "a": [
+      "be"
+     ],
+     "why": "will be able to.",
+     "ref": "4.1"
+    }
+   ]
+  }
+ ],
+ "karticky": [
+  {
+   "id": "mk01",
+   "f": "must vs have to",
+   "b": "must = osobná povinnosť (ja to cítim). have to = pravidlo, zákon, povinnosť zvonku.",
+   "ref": "4.2"
+  },
+  {
+   "id": "mk02",
+   "f": "mustn't vs don't have to",
+   "b": "mustn't = nesmieš. don't have to / needn't = nemusíš.",
+   "ref": "4.2"
+  },
+  {
+   "id": "mk03",
+   "f": "must v minulosti",
+   "b": "had to (must nemá minulý čas). I didn't have to go to school.",
+   "ref": "4.2"
+  },
+  {
+   "id": "mk04",
+   "f": "Pravdepodobnosť od najistejšej",
+   "b": "must (100 %) – may (~60 %) – might (~40 %) – could (~30 %) – can't (určite nie).",
+   "ref": "4.4"
+  },
+  {
+   "id": "mk05",
+   "f": "can v iných časoch",
+   "b": "be able to: I wasn't able to finish the test. I will be able to…",
+   "ref": "4.1"
+  },
+  {
+   "id": "mk06",
+   "f": "smieť",
+   "b": "can = be allowed to: You are not allowed to swim here.",
+   "ref": "4.1"
+  },
+  {
+   "id": "mk07",
+   "f": "Shall",
+   "b": "Len I a we v otázke = ponuka, návrh: Shall I help you? What shall we do?",
+   "ref": "4.3, 1.3"
+  },
+  {
+   "id": "mk08",
+   "f": "should have + 3. tvar",
+   "b": "Výčitka (mal som): You should have told me.",
+   "ref": "4.5"
+  },
+  {
+   "id": "mk09",
+   "f": "must have + 3. tvar",
+   "b": "Určite (dedukcia): He must have forgotten.",
+   "ref": "4.5"
+  },
+  {
+   "id": "mk10",
+   "f": "lend vs borrow",
+   "b": "lend = požičať niekomu (Can you lend me…?). borrow = požičať si (Can I borrow…?).",
+   "ref": "1.3"
+  },
+  {
+   "id": "mk11",
+   "f": "Čo ide po modálnom slovese?",
+   "b": "Holé sloveso bez to a bez -s: I must go. He can.",
+   "ref": "4"
+  },
+  {
+   "id": "mk12",
+   "f": "ought to",
+   "b": "= should, formálnejšie: You ought to take more exercise.",
+   "ref": "4.3"
+  }
+ ],
+ "stare_chyby": [
+  {
+   "id": "ms1",
+   "zle": "I must to go. / He cans.",
+   "dobre": "I must go. / He can.",
+   "why": "modály bez to, bez -s.",
+   "ref": "16"
+  },
+  {
+   "id": "ms2",
+   "zle": "It can be true (= možno).",
+   "dobre": "It may / might / could be true.",
+   "why": "pravdepodobnosť nie can.",
+   "ref": "16"
+  }
+ ],
+ "realne": {
+  "urovne": {
+   "u1": [
+    4,
+    14
+   ],
+   "u2": [
+    3,
+    14
+   ],
+   "u3a": [
+    0,
+    8
+   ],
+   "u3b": [
+    0,
+    8
+   ]
+  },
+  "spolu": [
+   7,
+   44
+  ]
+ }
+}

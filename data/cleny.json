@@ -1,0 +1,1038 @@
+{
+ "id": "cleny",
+ "prefix": "n",
+ "nazov": "Podstatné mená, členy a zámená",
+ "kap": 11,
+ "zdroj": "Poznámky, kap. 11, 12, 1.7 a 16",
+ "podkapitoly": {
+  "1.7": "Podstatné mená a členy (Debilníček)",
+  "11.1": "Množné číslo",
+  "11.2": "Počítateľné vs nepočítateľné",
+  "11.3": "Člen a/an",
+  "11.4": "Člen the",
+  "11.5": "Bez člena",
+  "12": "Zámená",
+  "16": "Časté chyby"
+ },
+ "teoria": {
+  "nadpis": "Členy a zámená na jednu obrazovku",
+  "uvod": "a/an = jeden z mnohých, prvýkrát. the = konkrétne, už spomínané, jedinečné. Bez člena = všeobecne. Pri zámenách si všímaj, či za nimi ide podstatné meno. Klikni na riadok a zobrazí sa vysvetlenie s príkladmi.",
+  "stlpce": [
+   "Čo",
+   "Pravidlo",
+   "Príklad",
+   "Kde"
+  ],
+  "akcent": 0,
+  "riadky": [
+   [
+    "a / an",
+    "prvá zmienka, jeden z mnohých, povolanie, národnosť osoby, frekvencia, výkriky",
+    "I've got an idea. She is a teacher. twice a day. What a surprise!",
+    "kap. 11.3"
+   ],
+   [
+    "a alebo an?",
+    "rozhoduje výslovnosť, nie písmeno",
+    "an apple, an hour · a university, a European, a uniform",
+    "kap. 11.3, 1.7"
+   ],
+   [
+    "the",
+    "už spomínané a konkrétne, jedinečné, 3. stupeň a poradie, hudobné nástroje, skupiny ľudí a národy, the UK / the USA, rieky, moria, oceány, pohoria, rodiny, časti sveta, of-konštrukcie, miesta v meste",
+    "The cake was delicious. play the piano. the Thames, the Alps. the north of Spain",
+    "kap. 11.4"
+   ],
+   [
+    "bez člena",
+    "všeobecne v mn. č. a nepočítateľné, most people, jedlá, inštitúcie, by car, mestá, krajiny, kontinenty, ulice, parky, jednotlivé hory a jazerá, firmy, budovy s menom, Platform 5, on TV, last week, next year",
+    "Milk is good for children. at school, in hospital. Mount Everest",
+    "kap. 11.5"
+   ],
+   [
+    "počítateľné / nepočítateľné",
+    "počítateľné: a/an, -s, many, few, a few · nepočítateľné: bez a/an a -s, much, little, a little · obe: a lot of, lots of",
+    "information, advice, news, money, weather, furniture, luggage, homework",
+    "kap. 11.2"
+   ],
+   [
+    "few / a few · kúsok",
+    "few = málo (negatívne), a few = niekoľko (pozitívne); little / a little rovnako · nepočítateľné po kúskoch",
+    "a piece of advice, a glass of water, a loaf of bread",
+    "kap. 11.2"
+   ],
+   [
+    "some / any · much / many",
+    "some v kladných vetách a ponukách, any v otázkach a záporoch · much, many v otázkach a záporoch, a lot of v kladných vetách",
+    "Would you like some tea?",
+    "kap. 1.7"
+   ],
+   [
+    "množné číslo",
+    "-s, -ies, -ves · child – children, man – men, woman – women, mouse – mice, person – people, foot – feet, tooth – teeth",
+    "hobby → hobbies, knife → knives",
+    "kap. 11.1"
+   ],
+   [
+    "privlastňovacie zámená",
+    "my, your, his, her, its, our, their + podst. meno · samostatne mine, yours, his, hers, ours, theirs",
+    "It's my book. = It's mine.",
+    "kap. 12"
+   ],
+   [
+    "another / other / the others",
+    "another = ešte jeden, iný (j. č.) · other + podst. meno · the others = tí ostatní",
+    "another coffee, other people",
+    "kap. 12"
+   ],
+   [
+    "this / these · that / those · its / it's",
+    "blízko / ďaleko · its = jeho (vec), it's = it is",
+    "",
+    "kap. 12"
+   ]
+  ],
+  "detaily": [
+   [
+    {
+     "h": "Kedy a/an",
+     "t": "Prvá zmienka alebo jedna vec z mnohých, povolanie, národnosť osoby, frekvencia a výkriky s počítateľným podstatným menom.",
+     "ex": [
+      "I've got an idea.",
+      "She is a teacher. ✓ · ✗ She is teacher.",
+      "twice a day, 50 km an hour",
+      "What a surprise!"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Rozhoduje výslovnosť",
+     "t": "Pozri sa na prvú hlásku, ktorú počuješ, nie na písmeno.",
+     "ex": [
+      "an apple, an hour (h sa nevyslovuje)",
+      "a university, a European, a uniform (počuješ [j])",
+      "✗ an university"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Konkrétne a jedinečné",
+     "t": "the = viem, o ktorú vec ide. Buď už bola spomenutá, alebo je jediná.",
+     "ex": [
+      "I bought a cake. The cake was delicious. (už spomenutá)",
+      "the sun, the moon, the Internet (jediné)",
+      "the longest river, the first person (3. stupeň, poradie)"
+     ]
+    },
+    {
+     "h": "Zemepisné názvy s the",
+     "t": "Rieky, moria, oceány, pohoria, súostrovia a krajiny so slovom Republic, Kingdom, States.",
+     "ex": [
+      "the Thames, the Váh, the Atlantic",
+      "the Alps, the Tatras",
+      "the UK, the USA, the Czech Republic"
+     ]
+    },
+    {
+     "h": "Ďalšie",
+     "t": "",
+     "ex": [
+      "play the piano (nástroje)",
+      "the rich, the French (skupiny ľudí, národy)",
+      "the Johnsons (rodina)",
+      "the north of Spain, the capital of Spain"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Všeobecne",
+     "t": "Keď hovoríš o veciach všeobecne (všetko mlieko, všetky deti), člen nedávaš.",
+     "ex": [
+      "Milk is good for children. ✓ · ✗ The milk is good for the children.",
+      "Most people think… ✓ · ✗ The most people"
+     ]
+    },
+    {
+     "h": "Inštitúcie a doprava",
+     "t": "Keď ideš do inštitúcie na jej účel (učiť sa, liečiť sa), člen nie je. Doprava s by tiež bez člena.",
+     "ex": [
+      "at school, at work, in hospital, in bed",
+      "by car, by train ✓ · ✗ by a car (ale on the train)"
+     ]
+    },
+    {
+     "h": "Mestá, krajiny, ulice",
+     "t": "",
+     "ex": [
+      "Trenčín, Italy, Africa ✓ · ✗ the Italy",
+      "Hyde Park, Mount Everest, Lake Superior",
+      "Platform 5, Room 126"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Čo sa dá spočítať",
+     "t": "Počítateľné majú a/an a množné číslo. Nepočítateľné nemajú ani a/an, ani -s.",
+     "ex": [
+      "a chair → two chairs · many chairs",
+      "furniture → ✗ a furniture, ✗ furnitures · much furniture"
+     ]
+    },
+    {
+     "h": "Pasca: slovenčina ich počíta",
+     "t": "information, advice, news, money, weather, furniture, luggage, homework sú v angličtine nepočítateľné.",
+     "ex": [
+      "What nice weather! ✓ · ✗ What a nice weather!",
+      "some advice ✓ · ✗ an advice",
+      "The news is good. (news je jednotné číslo)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "few vs. a few",
+     "t": "few = málo, skoro žiadne (negatívne). a few = niekoľko, zopár (pozitívne). Rovnako little a a little pri nepočítateľných.",
+     "ex": [
+      "I have few friends. (mám málo, je to smutné)",
+      "I have a few friends. (mám zopár, stačí)",
+      "There is little time. · There is a little time."
+     ]
+    },
+    {
+     "h": "Ako spočítať nepočítateľné",
+     "t": "Pridáš slovo pre kúsok alebo nádobu.",
+     "ex": [
+      "a piece of advice",
+      "a glass of water",
+      "a loaf of bread",
+      "a pair of trousers"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "some vs. any",
+     "t": "some v kladných vetách a v ponukách. any v otázkach a záporoch.",
+     "ex": [
+      "I've got some money.",
+      "Would you like some tea? (ponuka → some)",
+      "Have you got any money? · I haven't got any money."
+     ]
+    },
+    {
+     "h": "much, many vs. a lot of",
+     "t": "much a many hlavne v otázkach a záporoch. V kladných vetách a lot of.",
+     "ex": [
+      "I haven't got much time.",
+      "I've got a lot of time."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Pravidlá a výnimky",
+     "t": "Väčšinou -s. Spoluhláska + y → -ies. Niektoré na -f/-fe → -ves. Nepravidelné sa treba naučiť.",
+     "ex": [
+      "boy → boys, hobby → hobbies",
+      "knife → knives, wife → wives",
+      "child – children, person – people, foot – feet, tooth – teeth, mouse – mice"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "my vs. mine",
+     "t": "my, your, his… idú pred podstatné meno. mine, yours, his… stoja samostatne bez podstatného mena.",
+     "ex": [
+      "It's my book. = It's mine.",
+      "✗ It's mine book.",
+      "Is this pen yours? – No, it's hers."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Rozdiel",
+     "t": "another = ešte jeden alebo iný (jednotné číslo, píše sa spolu). other + podstatné meno v množnom čísle. the others = tí ostatní (konkrétni).",
+     "ex": [
+      "Can I have another coffee? (ešte jednu)",
+      "other people (iní ľudia)",
+      "Tom stayed, the others went home. (ostatní)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Blízko vs. ďaleko",
+     "t": "this/these = blízko (j. č. / mn. č.). that/those = ďaleko.",
+     "ex": [
+      "this book, these books (tu)",
+      "that house, those houses (tam)"
+     ]
+    },
+    {
+     "h": "its vs. it's",
+     "t": "its = jeho (patrí veci alebo zvieraťu), bez apostrofu. it's = it is alebo it has.",
+     "ex": [
+      "The dog wagged its tail.",
+      "It's raining. (= It is raining.)"
+     ]
+    }
+   ]
+  ]
+ },
+ "pomocky_nove": [
+  {
+   "skratka": "A = ANY ONE, THE = THAT ONE",
+   "vyznam": "a = hocijaký jeden z mnohých, the = práve ten, o ktorom obaja vieme."
+  },
+  {
+   "skratka": "EARS, NOT EYES",
+   "vyznam": "a/an vyberáš ušami: an hour (h nepočuť), a university (počuť „j“)."
+  },
+  {
+   "skratka": "OTHER + NOUN, OTHERS ALONE",
+   "vyznam": "other people, other problems · others bez podstatného mena · another iba v jednotnom čísle."
+  }
+ ],
+ "pasce": [
+  {
+   "pravidlo": "weather je nepočítateľné",
+   "priklad": "✓ What nice weather! ✗ What a nice weather! (ale What a nice day!)",
+   "skratka": null,
+   "ref": "1.7, 16"
+  },
+  {
+   "pravidlo": "most = väčšina, bez the",
+   "priklad": "✓ Most people think… ✗ The most people think…",
+   "skratka": null,
+   "ref": "11.5, 16"
+  },
+  {
+   "pravidlo": "Všeobecne bez člena",
+   "priklad": "✓ Milk is good for children. ✗ The milk is good for the children.",
+   "skratka": null,
+   "ref": "11.5, 16"
+  },
+  {
+   "pravidlo": "Krajina a by + doprava bez člena",
+   "priklad": "✓ We travelled to Italy by car. ✗ to the Italy by a car",
+   "skratka": null,
+   "ref": "11.5, 16"
+  },
+  {
+   "pravidlo": "a university, nie an",
+   "priklad": "✓ a university [ju:] ✓ an hour",
+   "skratka": "EARS, NOT EYES",
+   "ref": "11.3, 16"
+  },
+  {
+   "pravidlo": "hundred, thousand, million po čísle bez -s",
+   "priklad": "✓ two hundred houses, two million ✗ two millions · ale hundreds of people",
+   "skratka": null,
+   "ref": "1.7, 16"
+  },
+  {
+   "pravidlo": "How much + nepočítateľné, bez of",
+   "priklad": "✓ How much milk is left? ✗ How much of milk",
+   "skratka": "MUCH = MILK, MANY = MOBILES",
+   "ref": "3.4, 2.12, 16"
+  },
+  {
+   "pravidlo": "police je množné číslo, army jednotné",
+   "priklad": "The police are coming. The army is…",
+   "skratka": null,
+   "ref": "1.7"
+  }
+ ],
+ "obrazky": [],
+ "karticky": [
+  {
+   "id": "nk01",
+   "f": "a alebo an?",
+   "b": "Podľa výslovnosti: an apple, an hour · a university, a European, a uniform.",
+   "ref": "11.3"
+  },
+  {
+   "id": "nk02",
+   "f": "the – jedinečné veci",
+   "b": "the sun, the earth, the moon, the sky, the world, the sea, the Internet, the radio.",
+   "ref": "11.4"
+  },
+  {
+   "id": "nk03",
+   "f": "the – geografia",
+   "b": "rieky, moria, oceány, pohoria, súostrovia: the Thames, the Atlantic, the Alps, the Tatras · krajiny s Republic/Kingdom/States: the UK, the USA, the Czech Republic.",
+   "ref": "11.4"
+  },
+  {
+   "id": "nk04",
+   "f": "bez člena – miesta",
+   "b": "mestá, väčšina krajín, kontinenty, ulice, parky, jednotlivé hory a jazerá: Trenčín, Italy, Africa, Fifth Avenue, Hyde Park, Mount Everest.",
+   "ref": "11.5"
+  },
+  {
+   "id": "nk05",
+   "f": "at school, in hospital",
+   "b": "Inštitúcie v základnom účele bez člena: at school, at work, in bed, at home, go to university, in hospital.",
+   "ref": "11.5"
+  },
+  {
+   "id": "nk06",
+   "f": "by car",
+   "b": "Doprava s by bez člena: by car, by train, by bus ✗ by a car (ale on the train).",
+   "ref": "11.5"
+  },
+  {
+   "id": "nk07",
+   "f": "Nepočítateľné podstatné mená",
+   "b": "information, advice, news, money, weather, water, coffee, love, furniture, luggage, homework, work.",
+   "ref": "11.2"
+  },
+  {
+   "id": "nk08",
+   "f": "few vs a few",
+   "b": "few = málo (negatívne), a few = niekoľko (pozitívne). little / a little rovnako.",
+   "ref": "11.2"
+  },
+  {
+   "id": "nk09",
+   "f": "MUCH = MILK, MANY = MOBILES",
+   "b": "much + nepočítateľné, many + počítateľné. V kladných vetách a lot of / lots of.",
+   "ref": "2.12, 1.7"
+  },
+  {
+   "id": "nk10",
+   "f": "some vs any",
+   "b": "some v kladných vetách a ponukách (Would you like some tea?), any v otázkach a záporoch.",
+   "ref": "1.7"
+  },
+  {
+   "id": "nk11",
+   "f": "It's my book. = ?",
+   "b": "It's mine. ✗ It's mine book. (mine, yours, his, hers, ours, theirs)",
+   "ref": "12"
+  },
+  {
+   "id": "nk12",
+   "f": "another / other / the others",
+   "b": "another coffee (ešte jedna) · other people (+ podst. meno) · the others (tí ostatní).",
+   "ref": "12"
+  },
+  {
+   "id": "nk13",
+   "f": "its vs it's",
+   "b": "its = jeho (vec): The dog wags its tail. · it's = it is.",
+   "ref": "12"
+  },
+  {
+   "id": "nk14",
+   "f": "police / army",
+   "b": "The police are coming. (mn. č.) · The army is… (j. č.)",
+   "ref": "1.7"
+  }
+ ],
+ "stare_chyby": [
+  {
+   "id": "ns1",
+   "zle": "What a nice weather!",
+   "dobre": "What nice weather!",
+   "why": "weather je nepočítateľné.",
+   "ref": "16"
+  },
+  {
+   "id": "ns2",
+   "zle": "The most people think…",
+   "dobre": "Most people think…",
+   "why": "most = väčšina, bez the.",
+   "ref": "16"
+  },
+  {
+   "id": "ns3",
+   "zle": "The milk is good for the children.",
+   "dobre": "Milk is good for children.",
+   "why": "všeobecne bez člena.",
+   "ref": "16"
+  },
+  {
+   "id": "ns4",
+   "zle": "We travelled to the Italy by a car.",
+   "dobre": "We travelled to Italy by car.",
+   "why": "krajina a by + doprava bez člena.",
+   "ref": "16"
+  },
+  {
+   "id": "ns5",
+   "zle": "an university",
+   "dobre": "a university",
+   "why": "výslovnosť [ju:].",
+   "ref": "16"
+  },
+  {
+   "id": "ns6",
+   "zle": "two millions",
+   "dobre": "two million",
+   "why": "bez -s po čísle.",
+   "ref": "16"
+  },
+  {
+   "id": "ns7",
+   "zle": "How much of milk is left?",
+   "dobre": "How much milk is left?",
+   "why": "bez of.",
+   "ref": "16"
+  }
+ ],
+ "uroven1": [
+  {
+   "id": "n1-31",
+   "q": "The daughter of ___ university professor and a toxicologist from Bratislava, Hantuchova began her tennis education aged six.",
+   "opts": [
+    "a",
+    "an",
+    "the",
+    "-"
+   ],
+   "a": 0,
+   "why": "university sa vyslovuje [ju:] → a, nie an. Povolanie, jeden z mnohých profesorov.",
+   "ref": "11.3, 1.7",
+   "zdroj": "NÚCEM 2011, úloha 33"
+  },
+  {
+   "id": "n1-32",
+   "q": "For Jane, it meant becoming a teenage mum to her son and Michelle did ___ BA in fashion and textiles, but confesses she lost her way and her dream of being a designer.",
+   "opts": [
+    "a",
+    "the",
+    "an",
+    "—"
+   ],
+   "a": 0,
+   "why": "a/an podľa výslovnosti: BA sa číta [bi: ei], začína spoluhláskou → a. Jeden z mnohých titulov.",
+   "ref": "11.3",
+   "zdroj": "NÚCEM 2009, úloha 30"
+  },
+  {
+   "id": "n1-33",
+   "q": "Now they live in a lovely detached house in a clean, beautiful city with ___ of wonderful festivals going on around them.",
+   "opts": [
+    "many",
+    "number",
+    "great deal",
+    "a lot"
+   ],
+   "a": 3,
+   "why": "Za medzerou je of → a lot of (v kladných vetách, s počítateľnými aj nepočítateľnými). many ide priamo s podst. menom: many festivals.",
+   "ref": "11.2, 1.7",
+   "zdroj": "NÚCEM 2013, úloha 24"
+  },
+  {
+   "id": "n1-34",
+   "q": "Although it is home to ___ people and animals, it’s a very tough place to live.",
+   "opts": [
+    "a quite few",
+    "few quite",
+    "quite few",
+    "quite a few"
+   ],
+   "a": 3,
+   "why": "a few = niekoľko (pozitívne). Člen a patrí tesne pred few, quite stojí pred ním: quite a few (dosť veľa).",
+   "ref": "11.2",
+   "zdroj": "NÚCEM 2010, úloha 35"
+  },
+  {
+   "id": "n1-35",
+   "q": "During these two years, Cillian got an agent and was soon offered parts in ___ theatre productions.",
+   "opts": [
+    "another",
+    "other",
+    "the other",
+    "others"
+   ],
+   "a": 1,
+   "why": "other + podst. meno v mn. č. (productions). another je iba j. č., others stojí bez podst. mena.",
+   "ref": "12",
+   "zdroj": "NÚCEM 2024, úloha 32"
+  },
+  {
+   "id": "n1-36",
+   "q": "After arriving in Australia, Sasha encountered many ___ problems.",
+   "opts": [
+    "another",
+    "these",
+    "other",
+    "of"
+   ],
+   "a": 2,
+   "why": "other + podst. meno v mn. č.: many other problems. another je iba j. č.",
+   "ref": "12",
+   "zdroj": "NÚCEM 2013, úloha 29"
+  },
+  {
+   "id": "n1-37",
+   "q": "It has given her confidence and a strong connection to ___ in her life.",
+   "opts": [
+    "other",
+    "others",
+    "ones",
+    "another"
+   ],
+   "a": 1,
+   "why": "Bez podst. mena a v mn. č. (iní ľudia) → others. other ide s podst. menom (other people), another je j. č.",
+   "ref": "12",
+   "zdroj": "NÚCEM 2012, úloha 40"
+  },
+  {
+   "id": "n1-38",
+   "q": "They still live there, herding their goats, sheep and cattle from one waterhole to ___.",
+   "opts": [
+    "another",
+    "others",
+    "other",
+    "the other"
+   ],
+   "a": 0,
+   "why": "another = ešte jeden, iný (j. č.): from one waterhole to another.",
+   "ref": "12",
+   "zdroj": "NÚCEM 2010, úloha 39"
+  },
+  {
+   "q": "What ___ weather!",
+   "opts": [
+    "a nice",
+    "the nice",
+    "nice",
+    "so nice"
+   ],
+   "a": 2,
+   "why": "weather je nepočítateľné → bez a: What nice weather! (ale What a nice day!)",
+   "ref": "1.7, 16",
+   "id": "n1-39"
+  },
+  {
+   "q": "___ people think that English is easy.",
+   "opts": [
+    "Most",
+    "The most",
+    "Most of",
+    "A most"
+   ],
+   "a": 0,
+   "why": "most = väčšina, bez the a bez of: Most people.",
+   "ref": "11.5, 16",
+   "id": "n1-40"
+  },
+  {
+   "q": "We travelled to Italy ___.",
+   "opts": [
+    "by a car",
+    "by the car",
+    "with car",
+    "by car"
+   ],
+   "a": 3,
+   "why": "Doprava s by bez člena: by car.",
+   "ref": "11.5",
+   "id": "n1-41"
+  },
+  {
+   "q": "Can I give you ___ advice?",
+   "opts": [
+    "an",
+    "many",
+    "a piece of",
+    "a few"
+   ],
+   "a": 2,
+   "why": "advice je nepočítateľné → a piece of advice.",
+   "ref": "11.2",
+   "id": "n1-42"
+  },
+  {
+   "q": "My brother plays ___ guitar in a band.",
+   "opts": [
+    "a",
+    "the",
+    "—",
+    "an"
+   ],
+   "a": 1,
+   "why": "Hudobné nástroje majú the: play the guitar.",
+   "ref": "11.4",
+   "id": "n1-43"
+  },
+  {
+   "q": "Is this your pen? – No, it isn't ___.",
+   "opts": [
+    "my",
+    "me",
+    "mine",
+    "mine's"
+   ],
+   "a": 2,
+   "why": "Bez podst. mena → samostatné zámeno mine.",
+   "ref": "12",
+   "id": "n1-44"
+  }
+ ],
+ "uroven2": [
+  {
+   "id": "n2-31",
+   "q": "We’ve yet to come home without ___ medal.",
+   "a": [
+    "a"
+   ],
+   "why": "Jedna z mnohých medailí, počítateľné j. č. → a.",
+   "ref": "11.3",
+   "zdroj": "NÚCEM 2012, úloha 51"
+  },
+  {
+   "id": "n2-32",
+   "q": "Some people suggest combining ___ visit to the enchanting Tivoli, part-funfair, part-garden, part-fairytale, with traditional Danish dishes at The Brothers Price, housed in a huge conservatory.",
+   "a": [
+    "a",
+    "your"
+   ],
+   "why": "Prvá zmienka, jedna návšteva (počítateľné j. č.) → a. Kľúč uznáva aj your.",
+   "ref": "11.3",
+   "zdroj": "NÚCEM 2013, úloha 57"
+  },
+  {
+   "id": "n2-33",
+   "q": "It’s also spectacularly located in gardens overlooking ___ sea with Sweden on the horizon.",
+   "a": [
+    "the"
+   ],
+   "why": "Moria majú the: the sea.",
+   "ref": "11.4",
+   "zdroj": "NÚCEM 2013, úloha 60"
+  },
+  {
+   "id": "n2-34",
+   "q": "One reason for this is self-policing: try cycling down a path on the wrong side of the road, even in ___ alternative district such as Kreuzberg, and you will soon be shouted at by other cyclists or by pedestrians.",
+   "a": [
+    "an"
+   ],
+   "why": "alternative začína samohláskou → an.",
+   "ref": "11.3",
+   "zdroj": "NÚCEM 2015, úloha 59"
+  },
+  {
+   "id": "n2-35",
+   "q": "She’d particularly loved the animal sanctuary and the lambs at the farm, and I’d lost count of ___ times she’d come for dinner. How I loved her tucking into my shepherd’s pie as if she’d not eaten for a week!",
+   "a": [
+    "the",
+    "those"
+   ],
+   "why": "Konkrétne – tie časy, keď prišla na večeru → the. Kľúč uznáva aj those.",
+   "ref": "11.4",
+   "zdroj": "NÚCEM 2016, úloha 55"
+  },
+  {
+   "id": "n2-36",
+   "q": "In a similar way, Ian has heard clients ask why they aren’t losing weight when all the meals ___ eat are wholesome, home-cooked and healthy, when in fact it is because they are simply eating too much.",
+   "a": [
+    "they"
+   ],
+   "why": "Podmet vedľajšej vety sú klienti → osobné zámeno they.",
+   "ref": "12",
+   "zdroj": "NÚCEM 2018, úloha 53"
+  },
+  {
+   "id": "n2-37",
+   "q": "Now open up your hands and imagine the palm densely covered with vegetables, choosing those that are easily grown above the ground (in ___ words, green not starchy vegetables).",
+   "a": [
+    "other"
+   ],
+   "why": "other + podst. meno v mn. č.: in other words (inými slovami).",
+   "ref": "12",
+   "zdroj": "NÚCEM 2018, úloha 59"
+  },
+  {
+   "id": "n2-38",
+   "q": "It had been derelict for decades and Joe and Alana Mazza had always thought ___ would make a wonderful hotel.",
+   "a": [
+    "it"
+   ],
+   "why": "Reč je o dome (vec) → it.",
+   "ref": "12",
+   "zdroj": "NÚCEM 2019, úloha 52"
+  },
+  {
+   "q": "Is there ___ bank near here?",
+   "a": [
+    "a"
+   ],
+   "why": "Prvá zmienka, jedna z mnohých → a.",
+   "ref": "11.3",
+   "id": "n2-39"
+  },
+  {
+   "q": "Have you got ___ brothers or sisters?",
+   "a": [
+    "any"
+   ],
+   "why": "any v otázkach a záporoch.",
+   "ref": "1.7",
+   "id": "n2-40"
+  },
+  {
+   "q": "I've got ___ few friends in London, so I'm not lonely.",
+   "a": [
+    "a"
+   ],
+   "why": "a few = niekoľko (pozitívne). few by znamenalo málo.",
+   "ref": "11.2",
+   "id": "n2-41"
+  },
+  {
+   "q": "Is this book yours or ___? I think it's Anna's.",
+   "a": [
+    "hers"
+   ],
+   "why": "Bez podst. mena → samostatné zámeno hers.",
+   "ref": "12",
+   "id": "n2-42"
+  },
+  {
+   "q": "The dog is wagging ___ tail.",
+   "a": [
+    "its"
+   ],
+   "why": "its = jeho (vec, zviera). it's = it is.",
+   "ref": "12",
+   "id": "n2-43"
+  },
+  {
+   "q": "Two ___ are playing in the garden. (child)",
+   "a": [
+    "children"
+   ],
+   "why": "Nepravidelné množné číslo: child – children.",
+   "ref": "11.1",
+   "id": "n2-44"
+  }
+ ],
+ "uroven3": [
+  {
+   "id": "n3-a",
+   "typ": "abcd",
+   "nazov": "Text A · výber zo 4 možností",
+   "pokyn": "Pre každú medzeru (1–8) vyber jednu správnu možnosť A, B, C alebo D.",
+   "odseky": [
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "Last summer my friend and I visited {1} UK. We stayed in {2} small hotel near {3} Thames. On the first day {4} weather was terrible, but we didn't care. We walked through {5} Hyde Park and then had {6} lunch in a café. I bought {7} souvenirs for my family, and my friend bought {8} for her parents too."
+    }
+   ],
+   "text": "Last summer my friend and I visited {1} UK. We stayed in {2} small hotel near {3} Thames. On the first day {4} weather was terrible, but we didn't care. We walked through {5} Hyde Park and then had {6} lunch in a café. I bought {7} souvenirs for my family, and my friend bought {8} for her parents too.",
+   "items": [
+    {
+     "opts": [
+      "a",
+      "the",
+      "—",
+      "an"
+     ],
+     "a": 1,
+     "why": "Krajiny s Kingdom/Republic/States majú the: the UK.",
+     "ref": "11.4",
+     "n": 1
+    },
+    {
+     "opts": [
+      "the",
+      "an",
+      "a",
+      "—"
+     ],
+     "a": 2,
+     "why": "Prvá zmienka, jeden z mnohých hotelov → a.",
+     "ref": "11.3",
+     "n": 2
+    },
+    {
+     "opts": [
+      "the",
+      "—",
+      "a",
+      "an"
+     ],
+     "a": 0,
+     "why": "Rieky majú the: the Thames.",
+     "ref": "11.4",
+     "n": 3
+    },
+    {
+     "opts": [
+      "—",
+      "a",
+      "the",
+      "an"
+     ],
+     "a": 2,
+     "why": "Konkrétne počasie v ten deň → the. weather je nepočítateľné, preto nikdy a.",
+     "ref": "11.4, 1.7",
+     "n": 4
+    },
+    {
+     "opts": [
+      "the",
+      "a",
+      "—",
+      "an"
+     ],
+     "a": 2,
+     "why": "Parky bez člena: Hyde Park.",
+     "ref": "11.5",
+     "n": 5
+    },
+    {
+     "opts": [
+      "a",
+      "the",
+      "an",
+      "—"
+     ],
+     "a": 3,
+     "why": "Jedlá bez člena: have lunch.",
+     "ref": "11.5, 1.7",
+     "n": 6
+    },
+    {
+     "opts": [
+      "a few",
+      "few",
+      "little",
+      "a little"
+     ],
+     "a": 0,
+     "why": "souvenirs je počítateľné v mn. č., kúpil niekoľko → a few.",
+     "ref": "11.2",
+     "n": 7
+    },
+    {
+     "opts": [
+      "any",
+      "much",
+      "many",
+      "some"
+     ],
+     "a": 3,
+     "why": "Kladná veta → some.",
+     "ref": "1.7",
+     "n": 8
+    }
+   ]
+  },
+  {
+   "id": "n3-b",
+   "typ": "slovo",
+   "nazov": "Text B · doplň jedno slovo",
+   "pokyn": "Do každej medzery (1–8) napíš jedno slovo. Pravopisná chyba sa ráta ako chyba.",
+   "odseky": [
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "My sister is {1} engineer and her husband is {2} teacher. They live in {3} north of Slovakia. Their flat is small, but {4} is very cosy. They haven't got {5} children yet, but they have {6} dog. The dog loves {7} new toys, and my sister always says: \"This blanket isn't the dog's, it's {8}!\""
+    }
+   ],
+   "text": "My sister is {1} engineer and her husband is {2} teacher. They live in {3} north of Slovakia. Their flat is small, but {4} is very cosy. They haven't got {5} children yet, but they have {6} dog. The dog loves {7} new toys, and my sister always says: \"This blanket isn't the dog's, it's {8}!\"",
+   "items": [
+    {
+     "a": [
+      "an"
+     ],
+     "why": "Povolanie s a/an, engineer začína samohláskou → an.",
+     "ref": "11.3",
+     "n": 1
+    },
+    {
+     "a": [
+      "a"
+     ],
+     "why": "Povolanie → a teacher.",
+     "ref": "11.3",
+     "n": 2
+    },
+    {
+     "a": [
+      "the"
+     ],
+     "why": "Časti sveta a krajiny: the north of …",
+     "ref": "11.4",
+     "n": 3
+    },
+    {
+     "a": [
+      "it"
+     ],
+     "why": "Byt je vec → it.",
+     "ref": "12",
+     "n": 4
+    },
+    {
+     "a": [
+      "any"
+     ],
+     "why": "Zápor → any.",
+     "ref": "1.7",
+     "n": 5
+    },
+    {
+     "a": [
+      "a"
+     ],
+     "why": "Prvá zmienka, jeden pes → a.",
+     "ref": "11.3",
+     "n": 6
+    },
+    {
+     "a": [
+      "its"
+     ],
+     "why": "its = jeho (zviera, vec). it's = it is.",
+     "ref": "12",
+     "n": 7
+    },
+    {
+     "a": [
+      "mine"
+     ],
+     "why": "Bez podst. mena → samostatné zámeno mine.",
+     "ref": "12",
+     "n": 8
+    }
+   ]
+  }
+ ],
+ "realne": {
+  "urovne": {
+   "u1": [
+    8,
+    14
+   ],
+   "u2": [
+    8,
+    14
+   ],
+   "u3a": [
+    0,
+    8
+   ],
+   "u3b": [
+    0,
+    8
+   ]
+  },
+  "spolu": [
+   16,
+   44
+  ]
+ }
+}

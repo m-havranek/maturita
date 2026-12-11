@@ -1,0 +1,384 @@
+{
+ "kapitoly": [
+  {
+   "kap": 1,
+   "nazov": "Debilníček – najdôležitejšie veci",
+   "uloh": null,
+   "hotove": true,
+   "testov": null,
+   "id": "debilnicek",
+   "pozn_pocet": "opakovacia kapitola"
+  },
+  {
+   "kap": 2,
+   "nazov": "Časy",
+   "uloh": 50,
+   "hotove": true,
+   "id": "casy",
+   "testov": 16
+  },
+  {
+   "kap": 3,
+   "nazov": "Otázky",
+   "uloh": 6,
+   "hotove": true,
+   "testov": 4,
+   "id": "otazky"
+  },
+  {
+   "kap": 4,
+   "nazov": "Modálne slovesá",
+   "uloh": 24,
+   "hotove": true,
+   "testov": 10,
+   "id": "modalne"
+  },
+  {
+   "kap": 5,
+   "nazov": "Podmienkové vety",
+   "uloh": 3,
+   "hotove": true,
+   "testov": 3,
+   "id": "podmienky"
+  },
+  {
+   "kap": 6,
+   "nazov": "Trpný rod",
+   "uloh": 42,
+   "hotove": true,
+   "testov": 15,
+   "id": "trpny"
+  },
+  {
+   "kap": 7,
+   "nazov": "Nepriama reč",
+   "uloh": 5,
+   "hotove": true,
+   "testov": 5,
+   "id": "nepriama"
+  },
+  {
+   "kap": 8,
+   "nazov": "Slovesné väzby",
+   "uloh": 19,
+   "hotove": true,
+   "testov": 12,
+   "id": "vazby"
+  },
+  {
+   "kap": 9,
+   "nazov": "Frázové slovesá",
+   "uloh": 14,
+   "hotove": true,
+   "testov": 9,
+   "id": "frazove"
+  },
+  {
+   "kap": 10,
+   "nazov": "Prídavné mená a príslovky",
+   "uloh": 9,
+   "hotove": true,
+   "testov": 8,
+   "id": "pridavne"
+  },
+  {
+   "kap": 11,
+   "nazov": "Podstatné mená a členy",
+   "uloh": 28,
+   "spolu_s": 12,
+   "hotove": true,
+   "testov": 13,
+   "id": "cleny"
+  },
+  {
+   "kap": 12,
+   "nazov": "Zámená",
+   "uloh": 28,
+   "spolu_s": 11,
+   "hotove": true,
+   "testov": 13,
+   "id": "cleny"
+  },
+  {
+   "kap": 13,
+   "nazov": "Predložky",
+   "uloh": 40,
+   "hotove": true,
+   "testov": 15,
+   "id": "predlozky"
+  },
+  {
+   "kap": 14,
+   "nazov": "Ďalšie dôležité veci",
+   "uloh": 7,
+   "hotove": true,
+   "testov": 7,
+   "id": "dalsie"
+  },
+  {
+   "kap": 15,
+   "nazov": "Čísla",
+   "uloh": null,
+   "hotove": true,
+   "testov": null,
+   "id": "cisla",
+   "pozn_pocet": "len vymyslené úlohy"
+  },
+  {
+   "kap": 16,
+   "nazov": "Časté chyby z tvojich testov",
+   "uloh": null,
+   "hotove": true,
+   "testov": null,
+   "id": "chyby",
+   "pozn_pocet": "opakovacia kapitola"
+  },
+  {
+   "kap": 17,
+   "nazov": "Rýchly ťahák",
+   "uloh": null,
+   "hotove": true,
+   "testov": null,
+   "id": "tahak",
+   "pozn_pocet": "opakovacia kapitola"
+  },
+  {
+   "cast": 2,
+   "cislo": 1,
+   "kap": null,
+   "nazov": "Kolokácie – slovesá",
+   "id": "kolslovesa",
+   "hotove": true,
+   "uloh": 77,
+   "testov": 16,
+   "testov_z": 16,
+   "skupina": "vyber",
+   "rozsah": "21–40"
+  },
+  {
+   "cast": 2,
+   "cislo": 2,
+   "kap": null,
+   "nazov": "Kolokácie – podstatné mená",
+   "id": "kolmena",
+   "hotove": true,
+   "uloh": 69,
+   "testov": 16,
+   "testov_z": 16,
+   "skupina": "vyber",
+   "rozsah": "21–40"
+  },
+  {
+   "cast": 2,
+   "cislo": 3,
+   "kap": null,
+   "nazov": "Kolokácie – prídavné mená a príslovky",
+   "id": "kolpridavne",
+   "hotove": true,
+   "uloh": 36,
+   "testov": 14,
+   "testov_z": 16,
+   "skupina": "vyber",
+   "rozsah": "21–40"
+  },
+  {
+   "cast": 2,
+   "cislo": 4,
+   "kap": null,
+   "nazov": "Kolokácie – ustálené spojenia",
+   "id": "kolspojenia",
+   "hotove": true,
+   "uloh": 11,
+   "testov": 7,
+   "testov_z": 16,
+   "skupina": "vyber",
+   "rozsah": "21–40"
+  },
+  {
+   "cast": 2,
+   "cislo": 5,
+   "kap": null,
+   "nazov": "Tvorba slov – podstatné mená",
+   "id": "tvorbamena",
+   "hotove": true,
+   "uloh": 64,
+   "testov": 16,
+   "testov_z": 16,
+   "skupina": "tvorba",
+   "rozsah": "41–50"
+  },
+  {
+   "cast": 2,
+   "cislo": 6,
+   "kap": null,
+   "nazov": "Tvorba slov – prídavné mená a príslovky",
+   "id": "tvorbapridavne",
+   "hotove": true,
+   "uloh": 67,
+   "testov": 16,
+   "testov_z": 16,
+   "skupina": "tvorba",
+   "rozsah": "41–50"
+  },
+  {
+   "cast": 2,
+   "cislo": 7,
+   "kap": null,
+   "nazov": "Tvorba slov – predpony",
+   "id": "tvorbapredpony",
+   "hotove": true,
+   "uloh": 19,
+   "testov": 13,
+   "testov_z": 16,
+   "skupina": "tvorba",
+   "rozsah": "41–50"
+  },
+  {
+   "cast": 2,
+   "cislo": 8,
+   "kap": null,
+   "nazov": "Tvorba slov – slovesá",
+   "id": "tvorbaslovesa",
+   "hotove": true,
+   "uloh": 10,
+   "testov": 6,
+   "testov_z": 16,
+   "skupina": "tvorba",
+   "rozsah": "41–50"
+  },
+  {
+   "cast": 2,
+   "cislo": 9,
+   "kap": null,
+   "nazov": "Predložky mimo kap. 13",
+   "id": "mimopredlozky",
+   "hotove": true,
+   "uloh": 32,
+   "testov": 14,
+   "testov_z": 16,
+   "skupina": "gramatika",
+   "rozsah": "21–60"
+  },
+  {
+   "cast": 2,
+   "cislo": 10,
+   "kap": null,
+   "nazov": "Spojovacie výrazy",
+   "id": "spojovacie",
+   "hotove": true,
+   "uloh": 24,
+   "testov": 12,
+   "testov_z": 16,
+   "skupina": "gramatika",
+   "rozsah": "21–60"
+  },
+  {
+   "cast": 2,
+   "cislo": 11,
+   "kap": null,
+   "nazov": "Vzťažné vety",
+   "id": "vztazne",
+   "hotove": true,
+   "uloh": 13,
+   "testov": 9,
+   "testov_z": 16,
+   "skupina": "gramatika",
+   "rozsah": "21–60"
+  },
+  {
+   "cast": 2,
+   "cislo": 12,
+   "kap": null,
+   "nazov": "Slovesné tvary mimo poznámok",
+   "id": "slovesnetvary",
+   "hotove": true,
+   "uloh": 26,
+   "testov": 14,
+   "testov_z": 16,
+   "skupina": "gramatika",
+   "rozsah": "21–60"
+  },
+  {
+   "cast": 2,
+   "cislo": 13,
+   "kap": null,
+   "nazov": "Gramatické slová mimo poznámok",
+   "id": "gramslova",
+   "hotove": true,
+   "uloh": 29,
+   "testov": 14,
+   "testov_z": 16,
+   "skupina": "gramatika",
+   "rozsah": "21–60"
+  },
+  {
+   "id": "citanievety",
+   "kap": null,
+   "nazov": "Čítanie 1 – vkladanie viet do textu",
+   "cast": 2,
+   "cislo": 14,
+   "skupina": "citanie",
+   "rozsah": "61–67",
+   "testov": 16,
+   "testov_z": 16,
+   "uloh": 112,
+   "hotove": true
+  },
+  {
+   "id": "citaniepravda",
+   "kap": null,
+   "nazov": "Čítanie 2 – pravda / nepravda a odsek",
+   "cast": 2,
+   "cislo": 15,
+   "skupina": "citanie",
+   "rozsah": "68–73",
+   "testov": 16,
+   "testov_z": 16,
+   "uloh": 96,
+   "hotove": true
+  },
+  {
+   "id": "citaniedoplnanie",
+   "kap": null,
+   "nazov": "Čítanie 3 – doplnenie slov z textu",
+   "cast": 2,
+   "cislo": 16,
+   "skupina": "citanie",
+   "rozsah": "74–80",
+   "testov": 16,
+   "testov_z": 16,
+   "uloh": 111,
+   "hotove": true
+  }
+ ],
+ "testov_spolu": 16,
+ "poznamka_cast2": "Úlohy z testov, na ktoré poznámky nestačia. Idú v takom poradí ako v teste, od úlohy 21 po 80. Vysvetlenia pripravila appka, odpovede sú podľa oficiálnych kľúčov.",
+ "skupiny_cast2": [
+  {
+   "id": "vyber",
+   "rozsah": "21–40",
+   "nazov": "Výber správneho slova (A–D)",
+   "popis": "Krúžkuješ jednu zo štyroch možností. Rozhoduje význam slova a to, s čím sa spája (kolokácie)."
+  },
+  {
+   "id": "tvorba",
+   "rozsah": "41–50",
+   "nazov": "Tvorba slov",
+   "popis": "Zo slova v zátvorke utvoríš iný tvar alebo slovný druh: decide → decision, power → powerful."
+  },
+  {
+   "id": "gramatika",
+   "rozsah": "21–60",
+   "nazov": "Gramatika, ktorá v poznámkach nie je",
+   "popis": "Predložky, spojovacie výrazy, vzťažné vety a malé gramatické slová. Výber A–D aj doplnenie jedného slova bez nápovedy (úlohy 51–60)."
+  },
+  {
+   "id": "citanie",
+   "rozsah": "61–80",
+   "nazov": "Čítanie s porozumením",
+   "popis": "Tri typy úloh z časti Reading: vkladanie viet do textu, pravda/nepravda s odsekom a doplnenie 1–2 slov. Vždy celý text z testu."
+  }
+ ],
+ "uvod": "Príprava na písomný test bez počúvania: Language in Use (úlohy 21–60) a čítanie s porozumením (úlohy 61–80). Všetky cvičenia sú postavené na reálnych úlohách z maturitných testov 2009–2026.",
+ "popis_cast1": "Gramatika v 17 kapitolách: časy, otázky, trpný rod, podmienky a ďalšie. Teória je z poznámok, úlohy z maturitných testov. Pás ukazuje, v koľkých zo 16 testov sa téma objavila."
+}

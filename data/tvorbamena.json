@@ -1,0 +1,1206 @@
+{
+ "id": "tvorbamena",
+ "prefix": "wn",
+ "nazov": "Tvorba slov 1 – podstatné mená",
+ "cast": 2,
+ "cislo": 5,
+ "zdroj": "Mimo poznámok – vysvetlenia pripravila appka, úlohy z maturitných testov 2009–2026 (odpovede podľa oficiálnych kľúčov)",
+ "mimo_poznamok": true,
+ "urovne_nazvy": {
+  "1": "1 · Slovo v zátvorke",
+  "2": "2 · Slovo v zátvorke – ťažšie",
+  "3a": "3A · Text z testu",
+  "3b": "3B · Text z testu"
+ },
+ "podkapitoly": {
+  "M5.1": "Podstatné mená -tion / -sion",
+  "M5.2": "Podstatné mená -ity / -ty / -cy",
+  "M5.3": "Podstatné mená -ment / -ance / -ence",
+  "M5.4": "Osoby -er / -or / -ist / -ent / -eer",
+  "M5.5": "Podstatné mená -ness / -th / -ship / -ism",
+  "M5.6": "Nepravidelné podstatné mená",
+  "M5.7": "Zložené podstatné mená"
+ },
+ "teoria": {
+  "nadpis": "Podstatné mená na jednu obrazovku",
+  "uvod": "Postup: 1. pozri, čo je pred medzerou a za ňou (a / the / his / this + ___ = podstatné meno). 2. jednotné alebo množné číslo? 3. pravopis. Klikni na riadok a zobrazí sa vysvetlenie s príkladmi.",
+  "stlpce": [
+   "Prípona",
+   "Z čoho",
+   "Príklady z testov",
+   "Pravopis",
+   "Kde"
+  ],
+  "akcent": 0,
+  "riadky": [
+   [
+    "-tion / -sion / -ation",
+    "zo slovesa, dej alebo výsledok",
+    "decide → decision, recognise → recognition, incline → inclination, solve → solution, elect → election, describe → description, justify → justification",
+    "-d/-de → -sion: decide → decision, explode → explosion, extend → extension · -e odpadne: promote → promotion",
+    "časť 2 · 5.1"
+   ],
+   [
+    "-ity / -ty / -cy",
+    "z prídavného mena, vlastnosť",
+    "diverse → diversity, able → ability, rely → reliability, certain → certainty, frequent → frequency, vary → variety, royal → royalty",
+    "-ble → -bility · -ent → -ency · minor → minority, množné minorities (y → ies)",
+    "časť 2 · 5.2"
+   ],
+   [
+    "-ment",
+    "zo slovesa",
+    "achieve → achievement, commit → commitment, appoint → appointment, treat → treatment",
+    "sloveso zostane celé + -ment",
+    "časť 2 · 5.3"
+   ],
+   [
+    "-ance / -ence",
+    "z prídavného mena -ant / -ent alebo zo slovesa",
+    "distant → distance, violent → violence, prefer → preference, silent → silence, arrogant → arrogance",
+    "-ant → -ance, -ent → -ence",
+    "časť 2 · 5.3"
+   ],
+   [
+    "osoba: -er / -or / -ist / -ent / -eer",
+    "kto to robí",
+    "win → winner, listen → listener, explore → explorer, market → marketer, comment → commentator, correspond → correspondent, linguistics → linguist, voluntary → volunteer",
+    "win → winner (zdvojí n) · pozor na množné číslo: some listeners",
+    "časť 2 · 5.4"
+   ],
+   [
+    "-ness / -th / -ship / -ism",
+    "stav, vlastnosť, vzťah, postoj",
+    "lazy → laziness, assertive → assertiveness, warm → warmth, owner → ownership, critic → criticism",
+    "-y → -iness: lazy → laziness",
+    "časť 2 · 5.5"
+   ],
+   [
+    "nepravidelné",
+    "treba sa naučiť naspamäť",
+    "choose → choice, succeed → success, respond → response, lose → loss, complain → complaint, behave → behaviour, just → justice, create → creature, recover → recovery, surgeon → surgery, accessible → access, courteous → courtesy, character → characteristic",
+    "britsky behaviour, americky behavior (kľúč berie obe)",
+    "časť 2 · 5.6"
+   ],
+   [
+    "zložené slová",
+    "dve slová v jednom",
+    "night → nightmare, head → headache, come → comeback, bring up → upbringing, one → anyone",
+    "píše sa spolu, množné nightmares, headaches",
+    "časť 2 · 5.7"
+   ]
+  ],
+  "detaily": [
+   [
+    {
+     "h": "Zo slovesa: dej alebo výsledok",
+     "t": "Najčastejšia prípona podstatných mien. Ak sloveso končí na -d alebo -de, väčšinou -sion. Koncové -e odpadne.",
+     "ex": [
+      "decide → decision, explode → explosion, extend → extension",
+      "promote → promotion, describe → description",
+      "justify → justification (-y → -ication)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Z prídavného mena: vlastnosť",
+     "t": "-ble sa mení na -bility. -ent sa mení na -ency.",
+     "ex": [
+      "able → ability, reliable → reliability",
+      "diverse → diversity, certain → certainty",
+      "frequent → frequency"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Sloveso ostane celé",
+     "t": "Najjednoduchšia prípona, len pridáš -ment.",
+     "ex": [
+      "achieve → achievement",
+      "treat → treatment",
+      "commit → commitment"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Podľa prídavného mena",
+     "t": "Ak prídavné meno končí na -ant, podstatné meno má -ance. Ak na -ent, má -ence.",
+     "ex": [
+      "distant → distance, arrogant → arrogance",
+      "violent → violence, silent → silence"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Kto to robí",
+     "t": "Najčastejšie -er. Krátke slovo so spoluhláskou na konci ju zdvojí. Pozor, v teste býva treba aj množné číslo.",
+     "ex": [
+      "win → winner, explore → explorer",
+      "comment → commentator, correspond → correspondent",
+      "linguistics → linguist, voluntary → volunteer",
+      "Pozri na vetu: some ___ → listeners (množné)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Stav, vlastnosť, vzťah",
+     "t": "-ness z prídavného mena (y → i). -th pri pár slovách. -ship = vzťah, postavenie. -ism = postoj, názor.",
+     "ex": [
+      "lazy → laziness",
+      "warm → warmth, strong → strength",
+      "owner → ownership, friend → friendship",
+      "critic → criticism"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Treba sa ich naučiť",
+     "t": "Tieto sa netvoria pravidelnou príponou. Často sa objavujú v testoch.",
+     "ex": [
+      "choose → choice, succeed → success",
+      "lose → loss, respond → response",
+      "complain → complaint, behave → behaviour"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Dve slová v jednom",
+     "t": "Píšu sa spolu, množné číslo dostane koniec slova.",
+     "ex": [
+      "night → nightmare(s)",
+      "head → headache(s)",
+      "bring up → upbringing"
+     ]
+    }
+   ]
+  ]
+ },
+ "pomocky_nove": [
+  {
+   "skratka": "ČLEN + ___ = PODSTATNÉ MENO",
+   "vyznam": "Za a / an / the / his / their / this / such a (+ prídavné meno) ide podstatné meno: his decision, a variety of, the winner."
+  },
+  {
+   "skratka": "DE → SION",
+   "vyznam": "Sloveso na -d / -de dostane -sion: decide → decision, explode → explosion, extend → extension."
+  },
+  {
+   "skratka": "BLE → BILITY",
+   "vyznam": "able → ability, reliable → reliability. Písmená -le sa zmenia na -il-."
+  },
+  {
+   "skratka": "ČLOVEK ALEBO VEC?",
+   "vyznam": "Ak vetu robí človek (One ___ wrote, as a ___ at a project), treba osobu: commentator, volunteer, winner."
+  },
+  {
+   "skratka": "S NA KONCI?",
+   "vyznam": "Some / many / these / my + ___ alebo sloveso v množnom čísle → podstatné meno s -s: some listeners, ethnic minorities, their achievements."
+  }
+ ],
+ "pasce": [
+  {
+   "pravidlo": "choose → choice",
+   "priklad": "✓ a choice must be made ✗ a choose / a chosen. Podstatné meno je choice.",
+   "skratka": null,
+   "ref": "M5.6"
+  },
+  {
+   "pravidlo": "create → creature, nie creation",
+   "priklad": "this fascinating creature (tvor, zviera) · creation = výtvor, stvorenie",
+   "skratka": null,
+   "ref": "M5.6"
+  },
+  {
+   "pravidlo": "character → characteristic",
+   "priklad": "an evolutionary characteristic = vlastnosť, znak (podstatné meno). character = postava, povaha.",
+   "skratka": null,
+   "ref": "M5.6"
+  },
+  {
+   "pravidlo": "succeed → success",
+   "priklad": "its continued success (úspech). successor = nástupca, succession = postupnosť.",
+   "skratka": null,
+   "ref": "M5.6"
+  },
+  {
+   "pravidlo": "lose → loss",
+   "priklad": "in the face of tragedy or loss (strata) ✗ lost (to je sloveso / prídavné meno).",
+   "skratka": null,
+   "ref": "M5.6"
+  },
+  {
+   "pravidlo": "voluntary → volunteer",
+   "priklad": "as a volunteer (dobrovoľník). voluntary je prídavné meno (dobrovoľný).",
+   "skratka": "ČLOVEK ALEBO VEC?",
+   "ref": "M5.4"
+  },
+  {
+   "pravidlo": "-ance / -ence: pravopis",
+   "priklad": "distant → distance, violent → violence, prefer → preference. Podľa prídavného mena: -ant → -ance, -ent → -ence.",
+   "skratka": null,
+   "ref": "M5.3"
+  },
+  {
+   "pravidlo": "Jednotné alebo množné číslo",
+   "priklad": "Some listeners expect … · ethnic minorities who act … · each one of my correspondents. Pozri, či pred medzerou nie je some / many / my a sloveso za ňou.",
+   "skratka": "S NA KONCI?",
+   "ref": "M5.4, M5.2"
+  }
+ ],
+ "obrazky": [],
+ "karticky": [
+  {
+   "id": "wnk01",
+   "f": "decide",
+   "b": "decision · -de → -sion",
+   "ref": "M5.1"
+  },
+  {
+   "id": "wnk02",
+   "f": "explode / extend",
+   "b": "explosion / extension",
+   "ref": "M5.1"
+  },
+  {
+   "id": "wnk03",
+   "f": "recognise / incline",
+   "b": "recognition / inclination",
+   "ref": "M5.1"
+  },
+  {
+   "id": "wnk04",
+   "f": "solve",
+   "b": "solution",
+   "ref": "M5.1"
+  },
+  {
+   "id": "wnk05",
+   "f": "able / reliable",
+   "b": "ability / reliability · -ble → -bility",
+   "ref": "M5.2"
+  },
+  {
+   "id": "wnk06",
+   "f": "frequent / certain",
+   "b": "frequency / certainty",
+   "ref": "M5.2"
+  },
+  {
+   "id": "wnk07",
+   "f": "vary / various / diverse",
+   "b": "variety / diversity",
+   "ref": "M5.2"
+  },
+  {
+   "id": "wnk08",
+   "f": "minor / social",
+   "b": "minority (minorities) / society",
+   "ref": "M5.2"
+  },
+  {
+   "id": "wnk09",
+   "f": "achieve / commit / appoint",
+   "b": "achievement / commitment / appointment",
+   "ref": "M5.3"
+  },
+  {
+   "id": "wnk10",
+   "f": "distant / violent / prefer",
+   "b": "distance / violence / preference",
+   "ref": "M5.3"
+  },
+  {
+   "id": "wnk11",
+   "f": "win / comment / voluntary",
+   "b": "winner / commentator / volunteer",
+   "ref": "M5.4"
+  },
+  {
+   "id": "wnk12",
+   "f": "correspond / linguistics / market",
+   "b": "correspondent / linguist / marketer",
+   "ref": "M5.4"
+  },
+  {
+   "id": "wnk13",
+   "f": "lazy / warm / owner / critic",
+   "b": "laziness / warmth / ownership / criticism",
+   "ref": "M5.5"
+  },
+  {
+   "id": "wnk14",
+   "f": "choose / succeed / respond",
+   "b": "choice / success / response",
+   "ref": "M5.6"
+  },
+  {
+   "id": "wnk15",
+   "f": "lose / complain / behave",
+   "b": "loss / complaint / behaviour",
+   "ref": "M5.6"
+  },
+  {
+   "id": "wnk16",
+   "f": "create / character / just",
+   "b": "creature (tvor) / characteristic (vlastnosť) / justice",
+   "ref": "M5.6"
+  },
+  {
+   "id": "wnk17",
+   "f": "recover / surgeon / accessible",
+   "b": "recovery / surgery / access",
+   "ref": "M5.6"
+  },
+  {
+   "id": "wnk18",
+   "f": "night / head / come / bring up",
+   "b": "nightmare / headache / comeback / upbringing",
+   "ref": "M5.7"
+  }
+ ],
+ "stare_chyby": [],
+ "uroven1": [
+  {
+   "id": "wn1-31",
+   "q": "It has websites, local radio stations in quiet country towns and a global news service that over 40 per cent of Americans used more than once during their 2020 ___ (elect).",
+   "a": [
+    "election",
+    "elections"
+   ],
+   "why": "Za ich 2020 ___ (ich voľby v roku 2020) ide podstatné meno: elect → election. Kľúč berie aj elections.",
+   "ref": "M5.1",
+   "zdroj": "NÚCEM 2024, úloha 45"
+  },
+  {
+   "id": "wn1-32",
+   "q": "Even though travelling by car is the best way to visit Mediterranean island’s most beautiful spots and bays, an adventurous ride on The Shaker is a perfect ___ (introduce) to the mentality of pleasantly courageous Corsicans.",
+   "a": [
+    "introduction"
+   ],
+   "why": "Za a perfect ide podstatné meno: introduce → introduction (úvod, zoznámenie).",
+   "ref": "M5.1",
+   "zdroj": "NÚCEM 2014, úloha 44"
+  },
+  {
+   "id": "wn1-33",
+   "q": "Women of the Year is an ___ (extend) of that fight, keeping women and their achievements on the agenda, and showing what they can do if they put their minds to it.",
+   "a": [
+    "extension"
+   ],
+   "why": "Za an ide podstatné meno: extend → extension (pokračovanie) · -d → -sion.",
+   "ref": "M5.1",
+   "zdroj": "NÚCEM 2013, úloha 43"
+  },
+  {
+   "id": "wn1-34",
+   "q": "But beware: online diagnoses can seriously damage your health … Going online sounds like the perfect ___ (solve) for busy young women.",
+   "a": [
+    "solution"
+   ],
+   "why": "Za the perfect ide podstatné meno: solve → solution (v → u).",
+   "ref": "M5.1",
+   "zdroj": "NÚCEM 2012, úloha 42"
+  },
+  {
+   "id": "wn1-35",
+   "q": "Thanks to an ___ (explode) of online resources, it’s easier than ever to find information.",
+   "a": [
+    "explosion"
+   ],
+   "why": "Za an … of ide podstatné meno: explode → explosion (-de → -sion).",
+   "ref": "M5.1",
+   "zdroj": "NÚCEM 2012, úloha 46"
+  },
+  {
+   "id": "wn1-36",
+   "q": "Women of the Year is an extension of that fight, keeping women and their ___ (achieve) on the agenda, and showing what they can do if they put their minds to it.",
+   "a": [
+    "achievements"
+   ],
+   "why": "Za their ide podstatné meno v množnom čísle: achieve → achievements (úspechy).",
+   "ref": "M5.3",
+   "zdroj": "NÚCEM 2013, úloha 44"
+  },
+  {
+   "id": "wn1-37",
+   "q": "The amazing thing about the lunch is that it brings together such an incredible cross-section of women, recognising the exceptional in all forms – whether it’s high-achievers succeeding in a very male world, or those who might call themselves ordinary women, who by their ___ (commit) to their community make a huge difference to the lives of the others.",
+   "a": [
+    "commitment",
+    "commitments"
+   ],
+   "why": "Za their ide podstatné meno: commit → commitment (oddanosť, záväzok).",
+   "ref": "M5.3",
+   "zdroj": "NÚCEM 2013, úloha 47"
+  },
+  {
+   "id": "wn1-38",
+   "q": "No more taking time off work or waiting days for an ___ (appoint).",
+   "a": [
+    "appointment"
+   ],
+   "why": "waiting for an ___ = čakať na termín u lekára: appoint → appointment.",
+   "ref": "M5.3",
+   "zdroj": "NÚCEM 2012, úloha 43"
+  },
+  {
+   "id": "wn1-39",
+   "q": "Dr Google is ready to solve their medical mysteries and provide advice on ___ (treat).",
+   "a": [
+    "treatment",
+    "treatments"
+   ],
+   "why": "advice on ___ = rady o liečbe: treat → treatment. Kľúč berie aj treatments.",
+   "ref": "M5.3",
+   "zdroj": "NÚCEM 2012, úloha 45"
+  },
+  {
+   "id": "wn1-40",
+   "q": "There’s no grading of websites to give ___ (prefer) to those offering sensible, unbiased advice, with the shocking pages most likely to grab our attention.",
+   "a": [
+    "preference"
+   ],
+   "why": "give ___ to = dať prednosť: prefer → preference (-ence).",
+   "ref": "M5.3",
+   "zdroj": "NÚCEM 2012, úloha 47"
+  },
+  {
+   "id": "wn1-41",
+   "q": "Then it’s on to Quebec City, founded in 1608 by French cartographer and ___ (exploration) Samuel de Champlain.",
+   "a": [
+    "explorer"
+   ],
+   "why": "cartographer and ___ = osoba ako cartographer: exploration → explorer (objaviteľ).",
+   "ref": "M5.4",
+   "zdroj": "NÚCEM 2016, úloha 48"
+  },
+  {
+   "id": "wn1-42",
+   "q": "Some ___ (listen) expect that I will pronounce every word in the most traditional, most accurate, most conservative way.",
+   "a": [
+    "listeners"
+   ],
+   "why": "Some ___ expect = niektorí poslucháči → osoba v množnom čísle: listen → listeners.",
+   "ref": "M5.4",
+   "zdroj": "NÚCEM 2010, úloha 41"
+  },
+  {
+   "id": "wn1-43",
+   "q": "I know this with ___ (certain) because we all do.",
+   "a": [
+    "certainty"
+   ],
+   "why": "with ___ = s istotou: certain → certainty.",
+   "ref": "M5.2",
+   "zdroj": "NÚCEM 2010, úloha 46"
+  },
+  {
+   "id": "wn1-44",
+   "q": "Role models for girls are plentiful with most women still role-modelling ___ (warm), communication and upbringing to the younger female generation.",
+   "a": [
+    "warmth",
+    "warmness"
+   ],
+   "why": "role-modelling ___, communication → podstatné meno: warm → warmth (vrúcnosť). Kľúč berie aj warmness.",
+   "ref": "M5.5",
+   "zdroj": "NÚCEM 2011, úloha 41"
+  },
+  {
+   "id": "wn1-45",
+   "q": "Since her surgery in February 2013, Vonn’s ___ (recover) has been quicker than predicted, but re-injuring the same knee caused her to miss some competitions.",
+   "a": [
+    "recovery"
+   ],
+   "why": "Vonn’s ___ = jej zotavenie: recover → recovery.",
+   "ref": "M5.6",
+   "zdroj": "NÚCEM 2015, úloha 45"
+  },
+  {
+   "id": "wn1-46",
+   "q": "It reduces the likelihood of arthritis, ___ (head), rheumatism, heart disease, etc. Truly, these remedies are not the result of cabbage marketers having a madcap day, inventing ways to promote their vegetable’s extraordinary powers.",
+   "a": [
+    "headaches",
+    "headache"
+   ],
+   "why": "V zozname chorôb (arthritis, ___, rheumatism) → head + ache = headaches. Kľúč berie aj headache.",
+   "ref": "M5.7",
+   "zdroj": "NÚCEM 2022, úloha 46"
+  },
+  {
+   "id": "wn1-1",
+   "q": "The ___ (govern) has announced new rules for young drivers.",
+   "a": [
+    "government"
+   ],
+   "why": "Za the ide podstatné meno: govern → government (vláda).",
+   "ref": "M5.3"
+  },
+  {
+   "id": "wn1-2",
+   "q": "Everybody was surprised by Peter’s ___ (kind) to his little brother.",
+   "a": [
+    "kindness"
+   ],
+   "why": "Za Peter’s ide podstatné meno: kind → kindness (láskavosť).",
+   "ref": "M5.5"
+  },
+  {
+   "id": "wn1-3",
+   "q": "Our class organised a ___ (collect) of old clothes for charity.",
+   "a": [
+    "collection"
+   ],
+   "why": "Za a … of ide podstatné meno: collect → collection (zbierka).",
+   "ref": "M5.1"
+  },
+  {
+   "id": "wn1-4",
+   "q": "Our English ___ (teach) gave us extra homework for Monday.",
+   "a": [
+    "teacher"
+   ],
+   "why": "Človek, ktorý dal úlohu → osoba: teach → teacher.",
+   "ref": "M5.4"
+  }
+ ],
+ "uroven2": [
+  {
+   "id": "wn2-31",
+   "q": "Even relatively new hedges and man-made environments, such as reservoirs and disused railway embankments, can still be awash with flowers and provide a suitable home for a ___ (various) of wildlife.",
+   "a": [
+    "variety"
+   ],
+   "why": "a ___ of wildlife = rôzne druhy zvierat: various → variety.",
+   "ref": "M5.2",
+   "zdroj": "NÚCEM 2009, úloha 50"
+  },
+  {
+   "id": "wn2-32",
+   "q": "The trail links Quebec City in the north with Montreal, Ottawa and Toronto, a ___ (distant) of around 500 miles.",
+   "a": [
+    "distance"
+   ],
+   "why": "Za a ___ of ide podstatné meno: distant → distance (-ant → -ance).",
+   "ref": "M5.3",
+   "zdroj": "NÚCEM 2016, úloha 41"
+  },
+  {
+   "id": "wn2-33",
+   "q": "These role-models have been replaced by Sylvester Stallone, Bruce Willis and Jean Claude Van Damme playing characters who use ___ (violent) to solve their problems and cause mindless destruction of other people’s property.",
+   "a": [
+    "violence"
+   ],
+   "why": "use ___ = používať násilie: violent → violence (-ent → -ence).",
+   "ref": "M5.3",
+   "zdroj": "NÚCEM 2011, úloha 46"
+  },
+  {
+   "id": "wn2-34",
+   "q": "It reduces the likelihood of arthritis, headaches, rheumatism, heart disease, etc. Truly, these remedies are not the result of cabbage ___ (market) having a madcap day, inventing ways to promote their vegetable’s extraordinary powers.",
+   "a": [
+    "marketers",
+    "marketeers"
+   ],
+   "why": "Ľudia, ktorí predávajú kapustu → osoba v množnom čísle: market → marketers. Kľúč berie aj marketeers.",
+   "ref": "M5.4",
+   "zdroj": "NÚCEM 2022, úloha 48"
+  },
+  {
+   "id": "wn2-35",
+   "q": "Canada is officially a bilingual country, but you don’t really notice it until you get to Montreal, the world’s second largest French-speaking city after Paris. ___ (linguistics) will notice marked differences in accent and vocabulary from Parisian French!",
+   "a": [
+    "linguists"
+   ],
+   "why": "___ will notice = ľudia, ktorí to postrehnú → osoba v množnom čísle: linguistics → linguists.",
+   "ref": "M5.4",
+   "zdroj": "NÚCEM 2016, úloha 45"
+  },
+  {
+   "id": "wn2-36",
+   "q": "It’s one of those situations in which I am quite certain that each one of my ___ (correspond) pronounces some part of the language in a way that is considered something other than highly traditional.",
+   "a": [
+    "correspondents"
+   ],
+   "why": "each one of my ___ = jeden z mnohých → množné číslo: correspond → correspondents (pisatelia listov).",
+   "ref": "M5.4",
+   "zdroj": "NÚCEM 2010, úloha 45"
+  },
+  {
+   "id": "wn2-37",
+   "q": "While female role models such as Hillary Clinton, the late Princess, Diana and Madonna all showed masculine attributes like self- ___ (assertive), they also role-modelled the typical female nurturing behaviour(s).",
+   "a": [
+    "assertiveness",
+    "assertion"
+   ],
+   "why": "self-___ → podstatné meno: assertive → assertiveness (sebaistota). Kľúč berie aj assertion.",
+   "ref": "M5.5",
+   "zdroj": "NÚCEM 2011, úloha 42"
+  },
+  {
+   "id": "wn2-38",
+   "q": "This ___ (critic) is, in my opinion, a big load of nonsense.",
+   "a": [
+    "criticism"
+   ],
+   "why": "This ___ is nonsense → podstatné meno: critic (kritik) → criticism (kritika).",
+   "ref": "M5.5",
+   "zdroj": "NÚCEM 2010, úloha 44"
+  },
+  {
+   "id": "wn2-39",
+   "q": "Since her ___ (surgeon) in February 2013, Vonn’s recovery has been quicker than predicted, but re-injuring the same knee caused her to miss some competitions.",
+   "a": [
+    "surgery"
+   ],
+   "why": "Since her ___ = od jej operácie: surgeon (chirurg) → surgery (operácia).",
+   "ref": "M5.6",
+   "zdroj": "NÚCEM 2015, úloha 44"
+  },
+  {
+   "id": "wn2-40",
+   "q": "By linking the two strategically most important cities (situated on the northern and western coasts) they gained ___ (accessible) to Corsica’s first sovereign capital, Corte – otherwise hard to capture, situated as it is in the heart of the interior.",
+   "a": [
+    "access"
+   ],
+   "why": "gained ___ to = získali prístup k: accessible → access.",
+   "ref": "M5.6",
+   "zdroj": "NÚCEM 2014, úloha 48"
+  },
+  {
+   "id": "wn2-41",
+   "q": "While female role models such as Hillary Clinton, the late Princess, Diana and Madonna all showed masculine attributes like self- assertiveness, they also role-modelled the typical female nurturing ___ (behave).",
+   "a": [
+    "behaviour",
+    "behaviours",
+    "behavior",
+    "behaviors"
+   ],
+   "why": "nurturing ___ = správanie: behave → behaviour (americky behavior).",
+   "ref": "M5.6",
+   "zdroj": "NÚCEM 2011, úloha 43"
+  },
+  {
+   "id": "wn2-42",
+   "q": "Even the Iron Lady, Margaret Thatcher, had no problem with showing her feminine side in the face of human tragedy or ___ (lose).",
+   "a": [
+    "loss"
+   ],
+   "why": "tragedy or ___ = strata: lose → loss (nie lost).",
+   "ref": "M5.6",
+   "zdroj": "NÚCEM 2011, úloha 44"
+  },
+  {
+   "id": "wn2-43",
+   "q": "The number one ___ (complain) about my pronunciation is the word ‘often’.",
+   "a": [
+    "complaint"
+   ],
+   "why": "The number one ___ = sťažnosť: complain → complaint.",
+   "ref": "M5.6",
+   "zdroj": "NÚCEM 2010, úloha 47"
+  },
+  {
+   "id": "wn2-44",
+   "q": "Past male role-models included Clark Gable and James Bond who all displayed classic male traits but they also role-modelled manners, ___ (courteous), respect for women and would defend their family or friends if necessary.",
+   "a": [
+    "courtesy",
+    "courteousness"
+   ],
+   "why": "manners, ___, respect → podstatné meno: courteous → courtesy (zdvorilosť). Kľúč berie aj courteousness.",
+   "ref": "M5.6",
+   "zdroj": "NÚCEM 2011, úloha 45"
+  },
+  {
+   "id": "wn2-45",
+   "q": "The job was simple – stop ___ (one) else going on air.",
+   "a": [
+    "anyone"
+   ],
+   "why": "stop ___ else = zabrániť komukoľvek inému → any + one = anyone.",
+   "ref": "M5.7",
+   "zdroj": "NÚCEM 2024, úloha 49"
+  },
+  {
+   "id": "wn2-46",
+   "q": "Vonn, who had staged a ___ (come) in December with an impressive fifth place finish in the opening Audi FIS Alpine World Cup super G in Lake Louise, felt that a subsequent racing injury in France from December made it impossible to stabilize her knee and be ready to safely ski again next month.",
+   "a": [
+    "comeback"
+   ],
+   "why": "staged a ___ = vrátila sa (k pretekom): come → comeback.",
+   "ref": "M5.7",
+   "zdroj": "NÚCEM 2015, úloha 46"
+  },
+  {
+   "id": "wn2-1",
+   "q": "There was a long ___ (silent) after the teacher asked the question.",
+   "a": [
+    "silence"
+   ],
+   "why": "Za a long ide podstatné meno: silent → silence (-ent → -ence).",
+   "ref": "M5.3"
+  },
+  {
+   "id": "wn2-2",
+   "q": "The ___ (equal) of men and women is protected by law.",
+   "a": [
+    "equality"
+   ],
+   "why": "Za the … of ide podstatné meno: equal → equality (-ity).",
+   "ref": "M5.2"
+  },
+  {
+   "id": "wn2-3",
+   "q": "His ___ (friend) with Tom started at primary school.",
+   "a": [
+    "friendship"
+   ],
+   "why": "Vzťah medzi ľuďmi → -ship: friend → friendship.",
+   "ref": "M5.5"
+  },
+  {
+   "id": "wn2-4",
+   "q": "Most ___ (science) agree that the climate is changing.",
+   "a": [
+    "scientists"
+   ],
+   "why": "Most ___ agree = ľudia v množnom čísle: science → scientists.",
+   "ref": "M5.4"
+  }
+ ],
+ "uroven3": [
+  {
+   "id": "wn3-a",
+   "typ": "slovo",
+   "nazov": "Text A · slovo v zátvorke",
+   "pokyn": "Úryvky z maturitných testov a jeden vymyslený odsek. Do každej medzery (1–21) napíš správny tvar slova v zátvorke. Pravopisná chyba sa ráta ako chyba.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2026",
+     "nazov": "NÚCEM 2026 · It’s Good to Talk",
+     "text": "Adopted by members of {1} (royal), high-ranking officers, aristocrats and fellow prime ministers Stanley Baldwin and Winston Churchill, its timeless wisdom, particularly in the face of the rise of the people’s stress, made it a policy of the powerful. … It’s not in the job {2} (describe).” … There are many rewards from this payment, but one of the costs is their {3} (silent).” And, ultimately, that is why the current approach is likely to continue. The policy of ‘never complain, never explain’ is not about {4} (arrogant) and complicity – it is more simply a method for closing things down. After all, when it comes to the {5} (justify) of opinions and for drawing conclusions, recollections may very well vary."
+    },
+    {
+     "zdroj": "NÚCEM 2025",
+     "nazov": "NÚCEM 2025 · The Bat That Buzzes",
+     "text": "Picnics and barbeques can turn into {6} (night) as you try to drive these unwelcome guests away without getting stung. … No bigger than a mouse, this fascinating {7} (create) is usually found in Europe, living in colonies in forests and woods. Mouse-eared bats are tiny in size compared to other bats, so they can be eaten by a {8} (vary) of birds, particularly owls. … Mimicry is an evolutionary {9} (character) that certain species have developed to avoid being noticed. … To test the idea, they analysed the sound’s {10} (frequent), wavelength and call duration. They then observed how the sound affected wild owls. The flight {11} (respond) in wild owls was more obvious than the one in other species."
+    },
+    {
+     "zdroj": "NÚCEM 2023",
+     "nazov": "NÚCEM 2023 · Crime Stories",
+     "text": "First of all, it showed the triumph of {12} (just) that through the action of a hero, innocence can be asserted in spite of the confusions of circumstances and official incompetence. Next, it demonstrated problem-solving, the triumph of observation and comprehensive logic over prejudice and {13} (lazy). … Of course, detective heroes now reflect the {14} (diverse) of contemporary culture. Indeed the flexibility in the {15} (choose) of hero and setting is one of the virtues of crime fiction – and a principal reason for its continued {16} (succeed). Crime writing reflects social change. This can, perhaps, best be seen in police fiction, where characters mirror the shifts in police personnel and in {17} (social). It is no surprise to find writers introducing women as well as religious, or ethnic {18} (minor) who act as heroes and reflect the realities of a diverse culture as well."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "Last year our class took part in an international {19} (compete) for young businesspeople. Our team presented a mobile app that helps students with their {20} (prepare) for exams. The jury liked its {21} (simple) and gave us second place."
+    }
+   ],
+   "text": "Adopted by members of {1} (royal), high-ranking officers, aristocrats and fellow prime ministers Stanley Baldwin and Winston Churchill, its timeless wisdom, particularly in the face of the rise of the people’s stress, made it a policy of the powerful. … It’s not in the job {2} (describe).” … There are many rewards from this payment, but one of the costs is their {3} (silent).” And, ultimately, that is why the current approach is likely to continue. The policy of ‘never complain, never explain’ is not about {4} (arrogant) and complicity – it is more simply a method for closing things down. After all, when it comes to the {5} (justify) of opinions and for drawing conclusions, recollections may very well vary. Picnics and barbeques can turn into {6} (night) as you try to drive these unwelcome guests away without getting stung. … No bigger than a mouse, this fascinating {7} (create) is usually found in Europe, living in colonies in forests and woods. Mouse-eared bats are tiny in size compared to other bats, so they can be eaten by a {8} (vary) of birds, particularly owls. … Mimicry is an evolutionary {9} (character) that certain species have developed to avoid being noticed. … To test the idea, they analysed the sound’s {10} (frequent), wavelength and call duration. They then observed how the sound affected wild owls. The flight {11} (respond) in wild owls was more obvious than the one in other species. First of all, it showed the triumph of {12} (just) that through the action of a hero, innocence can be asserted in spite of the confusions of circumstances and official incompetence. Next, it demonstrated problem-solving, the triumph of observation and comprehensive logic over prejudice and {13} (lazy). … Of course, detective heroes now reflect the {14} (diverse) of contemporary culture. Indeed the flexibility in the {15} (choose) of hero and setting is one of the virtues of crime fiction – and a principal reason for its continued {16} (succeed). Crime writing reflects social change. This can, perhaps, best be seen in police fiction, where characters mirror the shifts in police personnel and in {17} (social). It is no surprise to find writers introducing women as well as religious, or ethnic {18} (minor) who act as heroes and reflect the realities of a diverse culture as well. Last year our class took part in an international {19} (compete) for young businesspeople. Our team presented a mobile app that helps students with their {20} (prepare) for exams. The jury liked its {21} (simple) and gave us second place.",
+   "items": [
+    {
+     "n": 1,
+     "a": [
+      "royalty"
+     ],
+     "why": "members of royalty = členovia kráľovskej rodiny: royal → royalty (-ty).",
+     "ref": "M5.2",
+     "zdroj": "NÚCEM 2026, úloha 41"
+    },
+    {
+     "n": 2,
+     "a": [
+      "description"
+     ],
+     "why": "the job description = popis práce: describe → description (-be → -ption).",
+     "ref": "M5.1",
+     "zdroj": "NÚCEM 2026, úloha 44"
+    },
+    {
+     "n": 3,
+     "a": [
+      "silence"
+     ],
+     "why": "one of the costs is their silence = ich mlčanie: silent → silence (-ent → -ence).",
+     "ref": "M5.3",
+     "zdroj": "NÚCEM 2026, úloha 47"
+    },
+    {
+     "n": 4,
+     "a": [
+      "arrogance",
+      "arrogancy"
+     ],
+     "why": "not about arrogance = nie o arogancii: arrogant → arrogance (-ant → -ance). Kľúč berie aj arrogancy.",
+     "ref": "M5.3",
+     "zdroj": "NÚCEM 2026, úloha 49"
+    },
+    {
+     "n": 5,
+     "a": [
+      "justification"
+     ],
+     "why": "the justification of opinions = zdôvodňovanie názorov: justify → justification (-ify → -ification).",
+     "ref": "M5.1",
+     "zdroj": "NÚCEM 2026, úloha 50"
+    },
+    {
+     "n": 6,
+     "a": [
+      "nightmares"
+     ],
+     "why": "turn into ___ = zmeniť sa na nočnú moru → zložené slovo night + mare, množné nightmares.",
+     "ref": "M5.7",
+     "zdroj": "NÚCEM 2025, úloha 41"
+    },
+    {
+     "n": 7,
+     "a": [
+      "creature"
+     ],
+     "why": "this fascinating ___ … living in colonies = tvor: create → creature (nie creation = výtvor).",
+     "ref": "M5.6",
+     "zdroj": "NÚCEM 2025, úloha 43"
+    },
+    {
+     "n": 8,
+     "a": [
+      "variety"
+     ],
+     "why": "Za a ___ of ide podstatné meno: vary → variety (a variety of = rôzne).",
+     "ref": "M5.2",
+     "zdroj": "NÚCEM 2025, úloha 44"
+    },
+    {
+     "n": 9,
+     "a": [
+      "characteristic"
+     ],
+     "why": "an evolutionary ___ = vlastnosť, znak: character → characteristic (podstatné meno).",
+     "ref": "M5.6",
+     "zdroj": "NÚCEM 2025, úloha 46"
+    },
+    {
+     "n": 10,
+     "a": [
+      "frequency"
+     ],
+     "why": "Za the sound’s ide podstatné meno: frequent → frequency (-ent → -ency).",
+     "ref": "M5.2",
+     "zdroj": "NÚCEM 2025, úloha 48"
+    },
+    {
+     "n": 11,
+     "a": [
+      "response"
+     ],
+     "why": "The flight ___ = reakcia útekom: respond → response.",
+     "ref": "M5.6",
+     "zdroj": "NÚCEM 2025, úloha 49"
+    },
+    {
+     "n": 12,
+     "a": [
+      "justice"
+     ],
+     "why": "the triumph of ___ = víťazstvo spravodlivosti: just → justice.",
+     "ref": "M5.6",
+     "zdroj": "NÚCEM 2023, úloha 41"
+    },
+    {
+     "n": 13,
+     "a": [
+      "laziness"
+     ],
+     "why": "over prejudice and ___ → podstatné meno: lazy → laziness (y → i + -ness).",
+     "ref": "M5.5",
+     "zdroj": "NÚCEM 2023, úloha 44"
+    },
+    {
+     "n": 14,
+     "a": [
+      "diversity"
+     ],
+     "why": "Za the … of ide podstatné meno: diverse → diversity (rozmanitosť).",
+     "ref": "M5.2",
+     "zdroj": "NÚCEM 2023, úloha 46"
+    },
+    {
+     "n": 15,
+     "a": [
+      "choice"
+     ],
+     "why": "Za the … of ide podstatné meno: choose → choice (výber).",
+     "ref": "M5.6",
+     "zdroj": "NÚCEM 2023, úloha 47"
+    },
+    {
+     "n": 16,
+     "a": [
+      "success"
+     ],
+     "why": "its continued ___ = jej trvalý úspech: succeed → success.",
+     "ref": "M5.6",
+     "zdroj": "NÚCEM 2023, úloha 48"
+    },
+    {
+     "n": 17,
+     "a": [
+      "society"
+     ],
+     "why": "shifts in ___ = zmeny v spoločnosti: social → society.",
+     "ref": "M5.2",
+     "zdroj": "NÚCEM 2023, úloha 49"
+    },
+    {
+     "n": 18,
+     "a": [
+      "minorities"
+     ],
+     "why": "ethnic ___ who act = viac ľudí → množné číslo: minor → minority → minorities (y → ies).",
+     "ref": "M5.2",
+     "zdroj": "NÚCEM 2023, úloha 50"
+    },
+    {
+     "n": 19,
+     "a": [
+      "competition"
+     ],
+     "why": "Za an international ide podstatné meno: compete → competition.",
+     "ref": "M5.1"
+    },
+    {
+     "n": 20,
+     "a": [
+      "preparation"
+     ],
+     "why": "Za their ide podstatné meno: prepare → preparation (-e odpadne + -ation).",
+     "ref": "M5.1"
+    },
+    {
+     "n": 21,
+     "a": [
+      "simplicity"
+     ],
+     "why": "Za its ide podstatné meno: simple → simplicity (-le → -licity).",
+     "ref": "M5.2"
+    }
+   ]
+  },
+  {
+   "id": "wn3-b",
+   "typ": "slovo",
+   "nazov": "Text B · slovo v zátvorke",
+   "pokyn": "Úryvky z maturitných testov a jeden vymyslený odsek. Do každej medzery (1–17) napíš správny tvar slova v zátvorke. Pravopisná chyba sa ráta ako chyba.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2019",
+     "nazov": "NÚCEM 2019 · For the Love of a River",
+     "text": "The {1} (win) of this Herculean contest? … The river – of enormous spiritual meaning to the indigenous peoples – was, in fact, recently granted official {2} (recognise) as a legal entity by New Zealand’s parliament. The Maori people have fought to find an approximation in law so that all others can understand that, from their perspective, treating the river as an indivisible and living whole, instead of the traditional model for the last 100 years of treating it from a perspective of {3} (owner) and management. The river will be jointly represented by one member appointed by the Maori community, or Iwi, and one appointed by the government. “I know the initial {4} (incline) of some people will say it’s pretty strange to give a natural resource a legal personality."
+    },
+    {
+     "zdroj": "NÚCEM 2018",
+     "nazov": "NÚCEM 2018 · Prince Harry Quits the Army",
+     "text": "But in 2015, he announced his {5} (decide) to quit the army after 10 years of service, including two tours in Afghanistan. Harry spent 2015 summer as a {6} (voluntary) at a conservation project in Africa before returning to London to help ex-servicemen and women. … He says, “Undoubtedly most good things come to an end and I am at a point when a {7} (choose) must be made, this time in my military career”. … One {8} (comment) wrote, “The last thing Harry needs is another gap year… the time has come for him to confront his destiny. At his age, the time for youthful self-indulgence has gone. It’s time for a proper career and some serious work to justify the privileged {9} (bring up) he has enjoyed and the luxurious life he leads.”"
+    },
+    {
+     "zdroj": "NÚCEM 2017",
+     "nazov": "NÚCEM 2017 · Friendships",
+     "text": "Bank holiday weekends, job {10} (promote), the birth of a child... we experience all these with our close friends. … We make ourselves available to our mates and this reassures them about the {11} (sincere) of our affection for them. Our friendships are based on {12} (rely). Our talent for making friends rests with our {13} (able) to be ourselves with others, and that in turn allows them to be who they really are. On the other hand, flattered by the idea of being the other person’s friend, and disappointed that they don’t give us the {14} (attentive) we desire, we can become touchy and perceive even the biggest compliments as slights."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "During my work experience in an office I learnt a lot about the {15} (important) of accuracy. My {16} (supervise) explained that one small mistake can cause serious problems, so I checked every document with great {17} (patient)."
+    }
+   ],
+   "text": "The {1} (win) of this Herculean contest? … The river – of enormous spiritual meaning to the indigenous peoples – was, in fact, recently granted official {2} (recognise) as a legal entity by New Zealand’s parliament. The Maori people have fought to find an approximation in law so that all others can understand that, from their perspective, treating the river as an indivisible and living whole, instead of the traditional model for the last 100 years of treating it from a perspective of {3} (owner) and management. The river will be jointly represented by one member appointed by the Maori community, or Iwi, and one appointed by the government. “I know the initial {4} (incline) of some people will say it’s pretty strange to give a natural resource a legal personality. But in 2015, he announced his {5} (decide) to quit the army after 10 years of service, including two tours in Afghanistan. Harry spent 2015 summer as a {6} (voluntary) at a conservation project in Africa before returning to London to help ex-servicemen and women. … He says, “Undoubtedly most good things come to an end and I am at a point when a {7} (choose) must be made, this time in my military career”. … One {8} (comment) wrote, “The last thing Harry needs is another gap year… the time has come for him to confront his destiny. At his age, the time for youthful self-indulgence has gone. It’s time for a proper career and some serious work to justify the privileged {9} (bring up) he has enjoyed and the luxurious life he leads.” Bank holiday weekends, job {10} (promote), the birth of a child... we experience all these with our close friends. … We make ourselves available to our mates and this reassures them about the {11} (sincere) of our affection for them. Our friendships are based on {12} (rely). Our talent for making friends rests with our {13} (able) to be ourselves with others, and that in turn allows them to be who they really are. On the other hand, flattered by the idea of being the other person’s friend, and disappointed that they don’t give us the {14} (attentive) we desire, we can become touchy and perceive even the biggest compliments as slights. During my work experience in an office I learnt a lot about the {15} (important) of accuracy. My {16} (supervise) explained that one small mistake can cause serious problems, so I checked every document with great {17} (patient).",
+   "items": [
+    {
+     "n": 1,
+     "a": [
+      "winner"
+     ],
+     "why": "The ___ of the contest = víťaz → osoba: win → winner (zdvojí n).",
+     "ref": "M5.4",
+     "zdroj": "NÚCEM 2019, úloha 41"
+    },
+    {
+     "n": 2,
+     "a": [
+      "recognition"
+     ],
+     "why": "Za prídavným menom official ide podstatné meno: recognise → recognition (uznanie).",
+     "ref": "M5.1",
+     "zdroj": "NÚCEM 2019, úloha 44"
+    },
+    {
+     "n": 3,
+     "a": [
+      "ownership"
+     ],
+     "why": "a perspective of ___ and management → podstatné meno: owner → ownership (vlastníctvo).",
+     "ref": "M5.5",
+     "zdroj": "NÚCEM 2019, úloha 46"
+    },
+    {
+     "n": 4,
+     "a": [
+      "inclination"
+     ],
+     "why": "Za the initial ___ of ide podstatné meno: incline → inclination (sklon, prvá reakcia).",
+     "ref": "M5.1",
+     "zdroj": "NÚCEM 2019, úloha 48"
+    },
+    {
+     "n": 5,
+     "a": [
+      "decision"
+     ],
+     "why": "Za his ide podstatné meno: decide → decision (-de → -sion).",
+     "ref": "M5.1",
+     "zdroj": "NÚCEM 2018, úloha 41"
+    },
+    {
+     "n": 6,
+     "a": [
+      "volunteer"
+     ],
+     "why": "as a ___ at a project = ako dobrovoľník → osoba: voluntary → volunteer.",
+     "ref": "M5.4",
+     "zdroj": "NÚCEM 2018, úloha 42"
+    },
+    {
+     "n": 7,
+     "a": [
+      "choice"
+     ],
+     "why": "a ___ must be made = treba sa rozhodnúť: choose → choice.",
+     "ref": "M5.6",
+     "zdroj": "NÚCEM 2018, úloha 46"
+    },
+    {
+     "n": 8,
+     "a": [
+      "commentator"
+     ],
+     "why": "One ___ wrote = jeden komentátor → osoba: comment → commentator.",
+     "ref": "M5.4",
+     "zdroj": "NÚCEM 2018, úloha 48"
+    },
+    {
+     "n": 9,
+     "a": [
+      "upbringing"
+     ],
+     "why": "the privileged ___ = výchova: bring up → upbringing (predložka ide dopredu).",
+     "ref": "M5.7",
+     "zdroj": "NÚCEM 2018, úloha 50"
+    },
+    {
+     "n": 10,
+     "a": [
+      "promotions",
+      "promotion"
+     ],
+     "why": "job ___ = povýšenie v práci: promote → promotion (-e odpadne). Kľúč berie promotion aj promotions.",
+     "ref": "M5.1",
+     "zdroj": "NÚCEM 2017, úloha 41"
+    },
+    {
+     "n": 11,
+     "a": [
+      "sincerity",
+      "sincereness"
+     ],
+     "why": "Za the … of ide podstatné meno: sincere → sincerity (úprimnosť). Kľúč berie aj sincereness.",
+     "ref": "M5.2",
+     "zdroj": "NÚCEM 2017, úloha 46"
+    },
+    {
+     "n": 12,
+     "a": [
+      "reliability",
+      "reliance"
+     ],
+     "why": "based on ___ = založené na spoľahlivosti: rely → reliability (-ble → -bility). Kľúč berie aj reliance.",
+     "ref": "M5.2",
+     "zdroj": "NÚCEM 2017, úloha 47"
+    },
+    {
+     "n": 13,
+     "a": [
+      "ability"
+     ],
+     "why": "Za our ide podstatné meno: able → ability (schopnosť).",
+     "ref": "M5.2",
+     "zdroj": "NÚCEM 2017, úloha 48"
+    },
+    {
+     "n": 14,
+     "a": [
+      "attention",
+      "attentiveness"
+     ],
+     "why": "give us the ___ = dať nám pozornosť: attentive → attention. Kľúč berie aj attentiveness.",
+     "ref": "M5.1",
+     "zdroj": "NÚCEM 2017, úloha 49"
+    },
+    {
+     "n": 15,
+     "a": [
+      "importance"
+     ],
+     "why": "Za the … of ide podstatné meno: important → importance (-ant → -ance).",
+     "ref": "M5.3"
+    },
+    {
+     "n": 16,
+     "a": [
+      "supervisor"
+     ],
+     "why": "My ___ explained = človek → osoba: supervise → supervisor.",
+     "ref": "M5.4"
+    },
+    {
+     "n": 17,
+     "a": [
+      "patience"
+     ],
+     "why": "with great ___ → podstatné meno: patient → patience (-ent → -ence).",
+     "ref": "M5.3"
+    }
+   ]
+  }
+ ],
+ "realne": {
+  "urovne": {
+   "u1": [
+    16,
+    20
+   ],
+   "u2": [
+    16,
+    20
+   ],
+   "u3a": [
+    18,
+    21
+   ],
+   "u3b": [
+    14,
+    17
+   ]
+  },
+  "spolu": [
+   64,
+   78
+  ],
+  "unikatne_realne": 64
+ }
+}

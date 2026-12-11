@@ -1,0 +1,849 @@
+{
+ "id": "gramslova",
+ "prefix": "gg",
+ "nazov": "Gramatické slová mimo poznámok",
+ "cast": 2,
+ "cislo": 13,
+ "zdroj": "Mimo poznámok – vysvetlenia pripravila appka, úlohy z maturitných testov 2009–2026 (odpovede podľa oficiálnych kľúčov)",
+ "mimo_poznamok": true,
+ "pokyn_slovo": "Do medzery napíš jedno slovo.",
+ "urovne_nazvy": {
+  "1": "1 · Výber z možností",
+  "2": "2 · Jedno slovo",
+  "3a": "3A · Text z testu A–D",
+  "3b": "3B · Text, jedno slovo"
+ },
+ "podkapitoly": {
+  "M13.1": "Pomocné slovesá a not",
+  "M13.2": "Zámená (it, there, itself, them, both…)",
+  "M13.3": "Kvantifikátory a členy (no, no more than, in a sense…)",
+  "M13.4": "Iné (there was / were, in order to, fortunately, not)"
+ },
+ "teoria": {
+  "nadpis": "Gramatické slová mimo poznámok na jednu obrazovku",
+  "uvod": "V 3. časti testu (jedno slovo bez nápovedy) sa často pýtajú malé slová. Prečítaj celú vetu a hľadaj, čo v nej chýba gramaticky: pomocné sloveso, zámeno, zápor, člen. Klikni na riadok a zobrazí sa vysvetlenie s príkladmi.",
+  "stlpce": [
+   "Skupina",
+   "Kedy",
+   "Príklad z testu",
+   "Kde"
+  ],
+  "akcent": 0,
+  "riadky": [
+   [
+    "pomocné sloveso namiesto celého slovesa",
+    "aby sa neopakovalo sloveso",
+    "more than London does · before we did · which she subsequently did",
+    "časť 2 · 13.1"
+   ],
+   [
+    "be supposed to / was to be",
+    "mať (povinnosť, plán)",
+    "You are supposed to dress down · It was to be her first stay",
+    "časť 2 · 13.1"
+   ],
+   [
+    "not",
+    "zápor bez pomocného slovesa",
+    "not an individual meal · the confidence not to care · will simply not be let in",
+    "časť 2 · 13.1"
+   ],
+   [
+    "zámená",
+    "it / them / itself / nothing / both",
+    "it became clearer that … · allowing them a head start · a ritual in itself · nothing can beat · at both Wimbledon and …",
+    "časť 2 · 13.2"
+   ],
+   [
+    "there + be",
+    "niečo existuje, je tam",
+    "there was one teacher · There were many hurdles · That’s where the quarry is",
+    "časť 2 · 13.2, 13.4"
+   ],
+   [
+    "no / no more than / nothing more than",
+    "žiadny · nie viac ako",
+    "with no internet · no more than the size of your fist · nothing more than a truncheon",
+    "časť 2 · 13.3"
+   ],
+   [
+    "členy",
+    "in a sense · the + názov firmy",
+    "in a sense, that’s true · the British Motor Corporation",
+    "časť 2 · 13.3"
+   ],
+   [
+    "in order to / fortunately",
+    "aby · našťastie",
+    "in order to help identify · Fortunately, there are cheaper alternatives",
+    "časť 2 · 13.4"
+   ]
+  ],
+  "detaily": [
+   [
+    {
+     "h": "Aby sa sloveso neopakovalo",
+     "t": "Namiesto celého slovesa dáš do/does/did (alebo iné pomocné sloveso) v správnom čase.",
+     "ex": [
+      "more than London does (= than London attracts)",
+      "before we did",
+      "She said she would come, and she did."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "mať (povinnosť alebo plán)",
+     "t": "be supposed to = očakáva sa, mal by si. was to be = malo to byť (plán v minulosti).",
+     "ex": [
+      "You are supposed to dress down. (máš sa obliecť neformálne)",
+      "It was to be her first stay. (mal to byť jej prvý pobyt)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Zápor bez pomocného slovesa",
+     "t": "not môže stáť aj pred podstatným menom alebo infinitívom.",
+     "ex": [
+      "not an individual meal",
+      "the confidence not to care (to not → not to)",
+      "will simply not be let in"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Na čo zámeno odkazuje",
+     "t": "Pozri sa do textu, čo už bolo spomenuté (jednotné/množné číslo, osoba/vec).",
+     "ex": [
+      "it became clearer that… (it = to, že)",
+      "allowing them a head start (them = tým ľuďom)",
+      "a ritual in itself (sám osebe)",
+      "at both Wimbledon and… (oba)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Niečo existuje",
+     "t": "there is/are = je, sú (existuje). Sloveso sa riadi podstatným menom za ním.",
+     "ex": [
+      "There was one teacher.",
+      "There were many hurdles.",
+      "That's where the quarry is. (tam je)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "no + podstatné meno = žiadny",
+     "t": "",
+     "ex": [
+      "with no internet (bez internetu)",
+      "no more than the size of your fist (nie väčší ako päsť)",
+      "nothing more than a truncheon (nič viac ako obušok)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Pevné spojenia so členom",
+     "t": "",
+     "ex": [
+      "in a sense (v istom zmysle)",
+      "the British Motor Corporation (v teste bol názov firmy so členom the)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Ďalšie",
+     "t": "",
+     "ex": [
+      "in order to help (aby)",
+      "Fortunately, there are cheaper alternatives. (našťastie)"
+     ]
+    }
+   ]
+  ]
+ },
+ "pomocky_nove": [
+  {
+   "skratka": "OPAKUJE SA SLOVESO? DAJ POMOCNÉ",
+   "vyznam": "Berlin expects more than London does (expects). Ak by sa sloveso opakovalo, nahraď ho do / does / did."
+  },
+  {
+   "skratka": "THERE IS = EXISTUJE",
+   "vyznam": "There was one teacher · There were many hurdles. Nie It was one teacher."
+  },
+  {
+   "skratka": "NO + PODSTATNÉ MENO",
+   "vyznam": "with no internet = without internet · no more than = nie viac ako."
+  }
+ ],
+ "pasce": [
+  {
+   "pravidlo": "does × do × did",
+   "priklad": "more than London does (London = it) · before we did (minulý čas)",
+   "skratka": "OPAKUJE SA SLOVESO? DAJ POMOCNÉ",
+   "ref": "M13.1"
+  },
+  {
+   "pravidlo": "there × it",
+   "priklad": "there was one teacher (existuje) · it was raining (počasie, čas)",
+   "skratka": "THERE IS = EXISTUJE",
+   "ref": "M13.2"
+  },
+  {
+   "pravidlo": "not pred to",
+   "priklad": "the confidence not to care ✓ · to not care sa v teste nepoužíva",
+   "skratka": null,
+   "ref": "M13.1"
+  },
+  {
+   "pravidlo": "both × all × either",
+   "priklad": "at both Wimbledon and the Australian Open (dve veci) · all = viac ako dve · either = jeden z dvoch",
+   "skratka": null,
+   "ref": "M13.2"
+  },
+  {
+   "pravidlo": "in order to",
+   "priklad": "launched an online survey in order to help identify trouble spots = aby",
+   "skratka": null,
+   "ref": "M13.4"
+  }
+ ],
+ "obrazky": [],
+ "karticky": [
+  {
+   "id": "ggk01",
+   "f": "more than London ___",
+   "b": "does (zastupuje expects)",
+   "ref": "M13.1"
+  },
+  {
+   "id": "ggk02",
+   "f": "before we ___ (saw it coming)",
+   "b": "did",
+   "ref": "M13.1"
+  },
+  {
+   "id": "ggk03",
+   "f": "You ___ supposed to dress down.",
+   "b": "are",
+   "ref": "M13.1"
+  },
+  {
+   "id": "ggk04",
+   "f": "the confidence ___ to care",
+   "b": "not",
+   "ref": "M13.1"
+  },
+  {
+   "id": "ggk05",
+   "f": "a ritual in ___",
+   "b": "itself",
+   "ref": "M13.2"
+  },
+  {
+   "id": "ggk06",
+   "f": "___ can beat piki bread",
+   "b": "nothing",
+   "ref": "M13.2"
+  },
+  {
+   "id": "ggk07",
+   "f": "___ was one teacher for five pupils",
+   "b": "there",
+   "ref": "M13.2"
+  },
+  {
+   "id": "ggk08",
+   "f": "at ___ Wimbledon and the Australian Open",
+   "b": "both",
+   "ref": "M13.2"
+  },
+  {
+   "id": "ggk09",
+   "f": "with ___ internet",
+   "b": "no",
+   "ref": "M13.3"
+  },
+  {
+   "id": "ggk10",
+   "f": "___ more than the size of your fist",
+   "b": "no",
+   "ref": "M13.3"
+  },
+  {
+   "id": "ggk11",
+   "f": "in ___ sense",
+   "b": "a (one)",
+   "ref": "M13.3"
+  },
+  {
+   "id": "ggk12",
+   "f": "in ___ to help",
+   "b": "order",
+   "ref": "M13.4"
+  }
+ ],
+ "stare_chyby": [],
+ "uroven1": [
+  {
+   "id": "gg1-31",
+   "q": "When Toby went to daycare in England ___ was one teacher for every five pupils, but over there the ratio is one to 15.",
+   "opts": [
+    "it",
+    "that",
+    "there",
+    "this"
+   ],
+   "a": 2,
+   "why": "there was one teacher for every five pupils = bol tam jeden učiteľ (there + be = existencia). it, that, this nesedia.",
+   "ref": "M13.2",
+   "zdroj": "NÚCEM 2013, úloha 32"
+  },
+  {
+   "id": "gg1-32",
+   "q": "She won the mixed doubles at ___ Wimbledon last year and at the Australian Open in January.",
+   "opts": [
+    "both",
+    "either",
+    "whole",
+    "all"
+   ],
+   "a": 0,
+   "why": "at both Wimbledon and the Australian Open = na oboch turnajoch (both … and). either = jeden z dvoch, whole, all nesedia.",
+   "ref": "M13.2",
+   "zdroj": "NÚCEM 2011, úloha 27"
+  },
+  {
+   "id": "gg1-33",
+   "q": "Not a great fighter. ___ better than other kids.",
+   "opts": [
+    "No-one",
+    "Neither",
+    "None",
+    "Not"
+   ],
+   "a": 3,
+   "why": "Not a great fighter. Not better than other kids. = Nie (zápor bez slovesa, ako v predchádzajúcej vete). No-one = nikto, None = žiadny, Neither = ani jeden z dvoch.",
+   "ref": "M13.4",
+   "zdroj": "NÚCEM 2012, úloha 31"
+  },
+  {
+   "id": "gg1-34",
+   "q": "All the archaeology is on Carn Menyn. ___ where the Stonehenge’s quarry is.”",
+   "opts": [
+    "There are",
+    "That’s",
+    "They’re",
+    "These are"
+   ],
+   "a": 1,
+   "why": "That’s where the Stonehenge’s quarry is = tam je ten lom (that’s where = to je miesto, kde).",
+   "ref": "M13.2",
+   "zdroj": "NÚCEM 2015, úloha 39"
+  },
+  {
+   "id": "gg1-1",
+   "q": "___ are many tourists in Bratislava in summer.",
+   "opts": [
+    "It",
+    "There",
+    "They",
+    "These"
+   ],
+   "a": 1,
+   "why": "Existencia → There are.",
+   "ref": "M13.2"
+  },
+  {
+   "id": "gg1-2",
+   "q": "She likes neither tea ___ coffee.",
+   "opts": [
+    "or",
+    "nor",
+    "and",
+    "but"
+   ],
+   "a": 1,
+   "why": "neither … nor = ani …, ani.",
+   "ref": "M13.2"
+  }
+ ],
+ "uroven2": [
+  {
+   "id": "gg2-31",
+   "q": "You can listen to the text ___ produces and develop your listening skills.",
+   "a": [
+    "it"
+   ],
+   "why": "the text it produces = text, ktorý (AI) vytvorí: vo vzťažnej vete bez which chýba podmet → it.",
+   "ref": "M13.2",
+   "zdroj": "NÚCEM 2026, úloha 57"
+  },
+  {
+   "id": "gg2-32",
+   "q": "It was to ___ her first overnight stay with us since we’d met her two years before, although Jim and I had taken her out for day visits many times.",
+   "a": [
+    "be"
+   ],
+   "why": "It was to be her first overnight stay = malo to byť jej prvé prenocovanie (was to be = mal byť).",
+   "ref": "M13.1",
+   "zdroj": "NÚCEM 2016, úloha 52"
+  },
+  {
+   "id": "gg2-33",
+   "q": "You ___ supposed to dress down, so avoid bringing your flashiest outfits.",
+   "a": [
+    "are",
+    "'re"
+   ],
+   "why": "You are supposed to dress down = máš sa obliecť ležérne (be supposed to). Kľúč berie aj ’re.",
+   "ref": "M13.1",
+   "zdroj": "NÚCEM 2014, úloha 56"
+  },
+  {
+   "id": "gg2-34",
+   "q": "Otherwise you will simply ___ be let into the hottest night clubs.",
+   "a": [
+    "not",
+    "never"
+   ],
+   "why": "you will simply not be let into the clubs = jednoducho ťa nepustia. Kľúč berie aj never.",
+   "ref": "M13.1",
+   "zdroj": "NÚCEM 2014, úloha 57"
+  },
+  {
+   "id": "gg2-35",
+   "q": "The kids love having him around, and my friends all saw it coming before we ___.",
+   "a": [
+    "did",
+    "could"
+   ],
+   "why": "my friends saw it coming before we did = skôr ako my (did zastupuje saw). Kľúč berie aj could.",
+   "ref": "M13.1",
+   "zdroj": "NÚCEM 2012, úloha 54"
+  },
+  {
+   "id": "gg2-36",
+   "q": "But thanks to Bill, I have the confidence ___ to care.",
+   "a": [
+    "not"
+   ],
+   "why": "the confidence not to care = sebavedomie, aby mi to bolo jedno (not pred to).",
+   "ref": "M13.1",
+   "zdroj": "NÚCEM 2012, úloha 56"
+  },
+  {
+   "id": "gg2-37",
+   "q": "I’m not a woman who ___ keep her emotions to herself.",
+   "a": [
+    "would",
+    "will"
+   ],
+   "why": "I’m not a woman who would keep her emotions to herself = ktorá by si nechávala city pre seba. Kľúč berie aj will.",
+   "ref": "M13.1",
+   "zdroj": "NÚCEM 2012, úloha 58"
+  },
+  {
+   "id": "gg2-38",
+   "q": "In fact, she had four real grandparents, and she loved ___ in equal measure.",
+   "a": [
+    "each",
+    "them",
+    "all"
+   ],
+   "why": "she had four grandparents, and she loved them in equal measure = mala ich rada rovnako. Kľúč berie them, each aj all.",
+   "ref": "M13.2",
+   "zdroj": "NÚCEM 2016, úloha 59"
+  },
+  {
+   "id": "gg2-39",
+   "q": "‘ ___ was this hunger, this feeling that acting hadn’t worked but I know I’m a good writer.",
+   "a": [
+    "there",
+    "it"
+   ],
+   "why": "There was this hunger = bol tu ten hlad (there + be). Kľúč berie aj It.",
+   "ref": "M13.4",
+   "zdroj": "NÚCEM 2022, úloha 55"
+  },
+  {
+   "id": "gg2-40",
+   "q": "The project itself was a steep learning curve. ___ were many hurdles to jump.",
+   "a": [
+    "there"
+   ],
+   "why": "There were many hurdles to jump = bolo veľa prekážok (there were + množné číslo).",
+   "ref": "M13.4",
+   "zdroj": "NÚCEM 2019, úloha 57"
+  },
+  {
+   "id": "gg2-41",
+   "q": "Food fans, for example, will want to visit ʻNomaʼ, ranked for three years running as the best restaurant in the world – but you’ll need to book weeks ahead and warn your bank manager. ___, there are more affordable alternatives.",
+   "a": [
+    "fortunately",
+    "luckily"
+   ],
+   "why": "…warn your bank manager. Fortunately, there are more affordable alternatives = našťastie. Kľúč berie aj luckily.",
+   "ref": "M13.4",
+   "zdroj": "NÚCEM 2013, úloha 56"
+  },
+  {
+   "id": "gg2-42",
+   "q": "He also made the decision to arm the police with nothing ___ than a wooden truncheon and a rattle to signal for further help.",
+   "a": [
+    "more",
+    "other"
+   ],
+   "why": "arm the police with nothing more than a wooden truncheon = iba obuškom (nothing more than). Kľúč berie aj other.",
+   "ref": "M13.3",
+   "zdroj": "NÚCEM 2023, úloha 58"
+  },
+  {
+   "id": "gg2-43",
+   "q": "‘I write best between 8 am and 2 pm, with ___ internet, unlike today’s online generation.",
+   "a": [
+    "no"
+   ],
+   "why": "with no internet = bez internetu (no + podstatné meno).",
+   "ref": "M13.3",
+   "zdroj": "NÚCEM 2022, úloha 60"
+  },
+  {
+   "id": "gg2-44",
+   "q": "Currently, the BMW Museum in Munich is holding an exhibition about the little square car that began life in the workshops of ___ British Motor Corporation in 1959.",
+   "a": [
+    "the"
+   ],
+   "why": "the British Motor Corporation = názov firmy s Corporation má člen the.",
+   "ref": "M13.3",
+   "zdroj": "NÚCEM 2017, úloha 54"
+  },
+  {
+   "id": "gg2-1",
+   "q": "My sister loves pizza and so ___ I.",
+   "a": [
+    "do"
+   ],
+   "why": "so + pomocné sloveso + podmet: so do I (loves → do).",
+   "ref": "M13.1"
+  },
+  {
+   "id": "gg2-2",
+   "q": "I made this birthday cake all ___ myself.",
+   "a": [
+    "by"
+   ],
+   "why": "by myself = sám (bez pomoci).",
+   "ref": "M13.2"
+  },
+  {
+   "id": "gg2-3",
+   "q": "She left home early in ___ to catch the first bus.",
+   "a": [
+    "order"
+   ],
+   "why": "in order to = aby.",
+   "ref": "M13.4"
+  }
+ ],
+ "uroven3": [
+  {
+   "id": "gg3-a",
+   "typ": "abcd",
+   "nazov": "Text A · výber zo 4 možností",
+   "pokyn": "Úryvky z maturitných testov a jeden vymyslený odsek. Pre každú medzeru (1–6) vyber jednu správnu možnosť A, B, C alebo D.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2013",
+     "nazov": "NÚCEM 2013 · Moving is a Process of Loss and Gain",
+     "text": "When Toby went to daycare in England {1} was one teacher for every five pupils, but over there the ratio is one to 15."
+    },
+    {
+     "zdroj": "NÚCEM 2011",
+     "nazov": "NÚCEM 2011 · A Rising Tennis Star",
+     "text": "She won the mixed doubles at {2} Wimbledon last year and at the Australian Open in January."
+    },
+    {
+     "zdroj": "NÚCEM 2012",
+     "nazov": "NÚCEM 2012 · A Perfect Heroine for Hard Times",
+     "text": "Not a great fighter. {3} better than other kids."
+    },
+    {
+     "zdroj": "NÚCEM 2015",
+     "nazov": "NÚCEM 2015 · Stonehenge’s Origins",
+     "text": "All the archaeology is on Carn Menyn. {4} where the Stonehenge’s quarry is.”"
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "All five of us went to the cinema, but {5} of us liked the film. {6} was raining when we came out."
+    }
+   ],
+   "text": "When Toby went to daycare in England {1} was one teacher for every five pupils, but over there the ratio is one to 15. She won the mixed doubles at {2} Wimbledon last year and at the Australian Open in January. Not a great fighter. {3} better than other kids. All the archaeology is on Carn Menyn. {4} where the Stonehenge’s quarry is.” All five of us went to the cinema, but {5} of us liked the film. {6} was raining when we came out.",
+   "items": [
+    {
+     "n": 1,
+     "opts": [
+      "it",
+      "that",
+      "there",
+      "this"
+     ],
+     "a": 2,
+     "why": "there was one teacher for every five pupils = bol tam jeden učiteľ (there + be = existencia). it, that, this nesedia.",
+     "ref": "M13.2",
+     "zdroj": "NÚCEM 2013, úloha 32"
+    },
+    {
+     "n": 2,
+     "opts": [
+      "both",
+      "either",
+      "whole",
+      "all"
+     ],
+     "a": 0,
+     "why": "at both Wimbledon and the Australian Open = na oboch turnajoch (both … and). either = jeden z dvoch, whole, all nesedia.",
+     "ref": "M13.2",
+     "zdroj": "NÚCEM 2011, úloha 27"
+    },
+    {
+     "n": 3,
+     "opts": [
+      "No-one",
+      "Neither",
+      "None",
+      "Not"
+     ],
+     "a": 3,
+     "why": "Not a great fighter. Not better than other kids. = Nie (zápor bez slovesa, ako v predchádzajúcej vete). No-one = nikto, None = žiadny, Neither = ani jeden z dvoch.",
+     "ref": "M13.4",
+     "zdroj": "NÚCEM 2012, úloha 31"
+    },
+    {
+     "n": 4,
+     "opts": [
+      "There are",
+      "That’s",
+      "They’re",
+      "These are"
+     ],
+     "a": 1,
+     "why": "That’s where the Stonehenge’s quarry is = tam je ten lom (that’s where = to je miesto, kde).",
+     "ref": "M13.2",
+     "zdroj": "NÚCEM 2015, úloha 39"
+    },
+    {
+     "n": 5,
+     "opts": [
+      "none",
+      "no",
+      "neither",
+      "nothing"
+     ],
+     "a": 0,
+     "why": "Viac ako dvaja ľudia → none of us. neither = ani jeden z dvoch.",
+     "ref": "M13.2"
+    },
+    {
+     "n": 6,
+     "opts": [
+      "It",
+      "There",
+      "This",
+      "That"
+     ],
+     "a": 0,
+     "why": "Počasie → It was raining.",
+     "ref": "M13.2"
+    }
+   ]
+  },
+  {
+   "id": "gg3-b",
+   "typ": "slovo",
+   "nazov": "Text B · jedno slovo",
+   "pokyn": "Úryvky z maturitných testov a jeden vymyslený odsek. Do každej medzery (1–13) napíš jedno slovo.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2025",
+     "nazov": "NÚCEM 2025 · This Queen Was Cool",
+     "text": "People recall how, after Diana’s death, she took quite a while to realize that she had to change her royal self-image – which she subsequently {1}. … The day after her death, {2} became clearer to the British: King Charles III was now their king."
+    },
+    {
+     "zdroj": "NÚCEM 2024",
+     "nazov": "NÚCEM 2024 · Blue Corn",
+     "text": "Today, Hopi corn is used to make tortillas, muffins, pancakes, and porridge, but for an authentic Hopi dish, {3} can beat piki bread. Piki consists of rolled-up sheets of wafer-thin pastry, and the cooking of this blue bread is a ritual in {4}. … The Hopi say that people are corn and, in {5} sense, that’s true."
+    },
+    {
+     "zdroj": "NÚCEM 2018",
+     "nazov": "NÚCEM 2018 · Assessing Portion Sizes by Sight",
+     "text": "The assortment of food pyramids that many of us are familiar with from childhood aren’t that helpful in Ian’s opinion, as they tend to cover a whole day’s intake, {6} an individual meal. … For a main meal you should be looking at a piece of protein that is {7} more than the size of your tightly clenched fist. Now open up your hands and imagine the palm densely covered with vegetables, choosing those that are easily grown above the ground (in other words, green not starchy vegetables). The area represented by your fingers is where the carbs should easily fit but go easy on {8}."
+    },
+    {
+     "zdroj": "NÚCEM 2015",
+     "nazov": "NÚCEM 2015 · Life in the Bike Lane",
+     "text": "Some major junctions even have a special set of traffic lights for cyclists, allowing {9} a head start ahead of motorists. … The city authorities have launched an online survey in {10} to help identify trouble spots. Berlin also expects its cyclists to stick to the rules more than London {11}."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "My brother can’t cook, and {12} can I. Luckily, {13} is a new pizzeria in our street."
+    }
+   ],
+   "text": "People recall how, after Diana’s death, she took quite a while to realize that she had to change her royal self-image – which she subsequently {1}. … The day after her death, {2} became clearer to the British: King Charles III was now their king. Today, Hopi corn is used to make tortillas, muffins, pancakes, and porridge, but for an authentic Hopi dish, {3} can beat piki bread. Piki consists of rolled-up sheets of wafer-thin pastry, and the cooking of this blue bread is a ritual in {4}. … The Hopi say that people are corn and, in {5} sense, that’s true. The assortment of food pyramids that many of us are familiar with from childhood aren’t that helpful in Ian’s opinion, as they tend to cover a whole day’s intake, {6} an individual meal. … For a main meal you should be looking at a piece of protein that is {7} more than the size of your tightly clenched fist. Now open up your hands and imagine the palm densely covered with vegetables, choosing those that are easily grown above the ground (in other words, green not starchy vegetables). The area represented by your fingers is where the carbs should easily fit but go easy on {8}. Some major junctions even have a special set of traffic lights for cyclists, allowing {9} a head start ahead of motorists. … The city authorities have launched an online survey in {10} to help identify trouble spots. Berlin also expects its cyclists to stick to the rules more than London {11}. My brother can’t cook, and {12} can I. Luckily, {13} is a new pizzeria in our street.",
+   "items": [
+    {
+     "n": 1,
+     "a": [
+      "did"
+     ],
+     "why": "she had to change her self-image – which she subsequently did = čo aj neskôr urobila (did zastupuje changed).",
+     "ref": "M13.1",
+     "zdroj": "NÚCEM 2025, úloha 57"
+    },
+    {
+     "n": 2,
+     "a": [
+      "it"
+     ],
+     "why": "it became clearer to the British: King Charles III was now their king = bolo jasnejšie, že (it odkazuje na vetu za dvojbodkou).",
+     "ref": "M13.2",
+     "zdroj": "NÚCEM 2025, úloha 60"
+    },
+    {
+     "n": 3,
+     "a": [
+      "nothing"
+     ],
+     "why": "for an authentic Hopi dish, nothing can beat piki bread = nič neprekoná.",
+     "ref": "M13.2",
+     "zdroj": "NÚCEM 2024, úloha 55"
+    },
+    {
+     "n": 4,
+     "a": [
+      "itself"
+     ],
+     "why": "the cooking of this bread is a ritual in itself = je sám osebe rituál.",
+     "ref": "M13.2",
+     "zdroj": "NÚCEM 2024, úloha 56"
+    },
+    {
+     "n": 5,
+     "a": [
+      "a",
+      "one"
+     ],
+     "why": "in a sense, that’s true = v istom zmysle je to pravda. Kľúč berie aj one.",
+     "ref": "M13.3",
+     "zdroj": "NÚCEM 2024, úloha 59"
+    },
+    {
+     "n": 6,
+     "a": [
+      "not"
+     ],
+     "why": "they cover a whole day’s intake, not an individual meal = celý deň, nie jedno jedlo.",
+     "ref": "M13.1",
+     "zdroj": "NÚCEM 2018, úloha 55"
+    },
+    {
+     "n": 7,
+     "a": [
+      "no",
+      "not"
+     ],
+     "why": "no more than the size of your fist = nie väčší ako päsť (no more than). Kľúč berie aj not.",
+     "ref": "M13.3",
+     "zdroj": "NÚCEM 2018, úloha 57"
+    },
+    {
+     "n": 8,
+     "a": [
+      "these",
+      "them"
+     ],
+     "why": "go easy on these = s nimi to nepreháňaj (sacharidy, množné číslo). Kľúč berie these aj them.",
+     "ref": "M13.2",
+     "zdroj": "NÚCEM 2018, úloha 60"
+    },
+    {
+     "n": 9,
+     "a": [
+      "them"
+     ],
+     "why": "traffic lights for cyclists, allowing them a head start = dávajú im náskok (cyklistom → them).",
+     "ref": "M13.2",
+     "zdroj": "NÚCEM 2015, úloha 53"
+    },
+    {
+     "n": 10,
+     "a": [
+      "order"
+     ],
+     "why": "launched an online survey in order to help identify = aby pomohli (in order to).",
+     "ref": "M13.4",
+     "zdroj": "NÚCEM 2015, úloha 57"
+    },
+    {
+     "n": 11,
+     "a": [
+      "does"
+     ],
+     "why": "more than London does = viac ako Londýn (does zastupuje expects; London = it).",
+     "ref": "M13.1",
+     "zdroj": "NÚCEM 2015, úloha 58"
+    },
+    {
+     "n": 12,
+     "a": [
+      "neither",
+      "nor"
+     ],
+     "why": "Ani on, ani ja → neither / nor can I.",
+     "ref": "M13.2"
+    },
+    {
+     "n": 13,
+     "a": [
+      "there"
+     ],
+     "why": "Existencia → there is.",
+     "ref": "M13.4"
+    }
+   ]
+  }
+ ],
+ "realne": {
+  "urovne": {
+   "u1": [
+    4,
+    6
+   ],
+   "u2": [
+    14,
+    17
+   ],
+   "u3a": [
+    4,
+    6
+   ],
+   "u3b": [
+    11,
+    13
+   ]
+  },
+  "spolu": [
+   33,
+   42
+  ],
+  "unikatne_realne": 29
+ }
+}

@@ -1,0 +1,1091 @@
+{
+ "id": "chyby",
+ "prefix": "e",
+ "nazov": "Časté chyby z tvojich testov",
+ "kap": 16,
+ "zdroj": "Poznámky, kap. 16",
+ "podkapitoly": {
+  "16": "Časté chyby"
+ },
+ "teoria": {
+  "nadpis": "Časté chyby na jednu obrazovku",
+  "uvod": "Chyby z tvojich testov a cvičení. Cvičenia sú úlohy z maturít, ktoré testujú to isté pravidlo. Staré chyby si precvičíš aj v denníku chýb. Klikni na riadok a zobrazí sa vysvetlenie s príkladmi.",
+  "stlpce": [
+   "✗ Chyba",
+   "✓ Správne",
+   "Prečo",
+   "Kde"
+  ],
+  "akcent": 1,
+  "riadky": [
+   [
+    "Before I had written the exam, I went over my notes.",
+    "Before I wrote the exam, I had gone over my notes.",
+    "past perfect = skorší dej",
+    "kap. 16, 2.9"
+   ],
+   [
+    "How much of milk is left?",
+    "How much milk is left?",
+    "bez of",
+    "kap. 16, 3.4"
+   ],
+   [
+    "Let's go out, will you?",
+    "Let's go out, shall we?",
+    "pri Let's vždy shall we",
+    "kap. 16, 3.7"
+   ],
+   [
+    "What a nice weather!",
+    "What nice weather!",
+    "weather je nepočítateľné",
+    "kap. 16, 1.7"
+   ],
+   [
+    "The most people think…",
+    "Most people think…",
+    "most = väčšina, bez the",
+    "kap. 16, 11.5"
+   ],
+   [
+    "The milk is good for the children.",
+    "Milk is good for children.",
+    "všeobecne bez člena",
+    "kap. 16, 11.5"
+   ],
+   [
+    "We travelled to the Italy by a car.",
+    "We travelled to Italy by car.",
+    "krajina a by + doprava bez člena",
+    "kap. 16, 11.5"
+   ],
+   [
+    "The Chinese have invented printing.",
+    "The Chinese invented printing.",
+    "história = past simple",
+    "kap. 16, 2.7"
+   ],
+   [
+    "Where have you been born?",
+    "Where were you born?",
+    "born je vždy past simple passive",
+    "kap. 16, 6.2"
+   ],
+   [
+    "I have bought a car last week.",
+    "I bought a car last week.",
+    "konkrétny čas = past simple",
+    "kap. 16, 2.7"
+   ],
+   [
+    "When I will get home, I'll call.",
+    "When I get home, I'll call.",
+    "časová veta bez will",
+    "kap. 16, 2.10"
+   ],
+   [
+    "Would you mind to open the window?",
+    "Would you mind opening the window?",
+    "mind + -ing",
+    "kap. 16, 8.1"
+   ],
+   [
+    "He suggested to go.",
+    "He suggested going.",
+    "suggest + -ing",
+    "kap. 16, 1.5"
+   ],
+   [
+    "I must to go. / He cans.",
+    "I must go. / He can.",
+    "modály bez to, bez -s",
+    "kap. 16, 4"
+   ],
+   [
+    "It can be true (= možno).",
+    "It may/might/could be true.",
+    "pravdepodobnosť nie can",
+    "kap. 16, 4.4"
+   ],
+   [
+    "Are you believing in God?",
+    "Do you believe in God?",
+    "stavové sloveso",
+    "kap. 16, 2.4"
+   ],
+   [
+    "I don't know where is the bus stop.",
+    "I don't know where the bus stop is.",
+    "nepriama otázka",
+    "kap. 16, 3.5"
+   ],
+   [
+    "a six-months holiday",
+    "a six-month holiday",
+    "zložené príd. meno bez -s",
+    "kap. 16, 10.5"
+   ],
+   [
+    "My camera was disappeared.",
+    "My camera disappeared.",
+    "disappear nemá trpný rod",
+    "kap. 16, 6.5"
+   ],
+   [
+    "Who did call Mandy? (otázka na podmet)",
+    "Who called Mandy?",
+    "otázka na podmet bez did",
+    "kap. 16, 3.2"
+   ],
+   [
+    "I'm used to drink coffee.",
+    "I'm used to drinking coffee.",
+    "be used to + -ing",
+    "kap. 16, 2.11"
+   ],
+   [
+    "an university",
+    "a university",
+    "výslovnosť [ju:]",
+    "kap. 16, 11.3"
+   ],
+   [
+    "two millions",
+    "two million",
+    "bez -s po čísle",
+    "kap. 16, 1.7"
+   ]
+  ],
+  "detaily": [
+   [
+    {
+     "h": "Prečo je to tak",
+     "t": "Had patrí k deju, ktorý bol PRVÝ. Najprv som si prešiel poznámky, potom som písal test.",
+     "ex": [
+      "✗ Before I had written the exam, I went over my notes.",
+      "Before I wrote the exam, I had gone over my notes. ✓"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo je to tak",
+     "t": "Po how much a how many ide rovno podstatné meno. Of by tam bolo len pred the/my (how much of the milk).",
+     "ex": [
+      "✗ How much of milk is left?",
+      "How much milk is left? ✓"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo je to tak",
+     "t": "Let's je výnimka. Tag je vždy shall we.",
+     "ex": [
+      "✗ Let's go out, will you?",
+      "Let's go out, shall we? ✓"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo je to tak",
+     "t": "weather je nepočítateľné, preto bez a. Pri počítateľnom: What a nice day!",
+     "ex": [
+      "✗ What a nice weather!",
+      "What nice weather! ✓"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo je to tak",
+     "t": "most people = väčšina ľudí, bez the. The most je 3. stupeň (the most interesting).",
+     "ex": [
+      "✗ The most people think…",
+      "Most people think… ✓"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo je to tak",
+     "t": "Všeobecné tvrdenie (každé mlieko, všetky deti) je bez člena.",
+     "ex": [
+      "✗ The milk is good for the children.",
+      "Milk is good for children. ✓"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo je to tak",
+     "t": "Krajiny bez Republic/Kingdom/States sú bez the. by + doprava je vždy bez člena.",
+     "ex": [
+      "✗ We travelled to the Italy by a car.",
+      "We travelled to Italy by car. ✓"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo je to tak",
+     "t": "História je uzavretá minulosť, preto past simple.",
+     "ex": [
+      "✗ The Chinese have invented printing.",
+      "The Chinese invented printing. ✓"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo je to tak",
+     "t": "Narodil si sa raz v minulosti: past simple v trpnom rode, was/were born.",
+     "ex": [
+      "✗ Where have you been born?",
+      "Where were you born? ✓"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo je to tak",
+     "t": "last week je časový údaj z minulosti, ten zabíja present perfect (WHEN KILLS PERFECT).",
+     "ex": [
+      "✗ I have bought a car last week.",
+      "I bought a car last week. ✓"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo je to tak",
+     "t": "Po when, if, as soon as… ide prítomný čas aj o budúcnosti. Will ide len do druhej časti.",
+     "ex": [
+      "✗ When I will get home, I'll call.",
+      "When I get home, I'll call. ✓"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo je to tak",
+     "t": "mind patrí medzi slovesá, po ktorých ide -ing.",
+     "ex": [
+      "✗ Would you mind to open the window?",
+      "Would you mind opening the window? ✓"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo je to tak",
+     "t": "suggest + -ing (alebo suggest that…), nikdy suggest to.",
+     "ex": [
+      "✗ He suggested to go.",
+      "He suggested going. ✓"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo je to tak",
+     "t": "Po modálnych slovesách ide holé sloveso bez to a v 3. osobe nemajú -s.",
+     "ex": [
+      "✗ I must to go. / He cans.",
+      "I must go. / He can. ✓"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo je to tak",
+     "t": "Na pravdepodobnosť „možno“ sa používa may, might alebo could. can't = určite nie.",
+     "ex": [
+      "✗ It can be true (= možno).",
+      "It may/might/could be true. ✓"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo je to tak",
+     "t": "believe je stavové sloveso (hlava), preto nemá -ing.",
+     "ex": [
+      "✗ Are you believing in God?",
+      "Do you believe in God? ✓"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo je to tak",
+     "t": "V nepriamej otázke sa slovosled neprevracia: where + podmet + sloveso.",
+     "ex": [
+      "✗ I don't know where is the bus stop.",
+      "I don't know where the bus stop is. ✓"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo je to tak",
+     "t": "Zložené prídavné meno pred podstatným menom nemá množné číslo.",
+     "ex": [
+      "✗ a six-months holiday",
+      "a six-month holiday ✓"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo je to tak",
+     "t": "disappear nemá predmet, preto nemá ani trpný rod.",
+     "ex": [
+      "✗ My camera was disappeared.",
+      "My camera disappeared. ✓"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo je to tak",
+     "t": "Pýtaš sa, kto volal (podmet), preto bez did.",
+     "ex": [
+      "✗ Who did call Mandy? (otázka na podmet)",
+      "Who called Mandy? ✓"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo je to tak",
+     "t": "be used to = som zvyknutý, a to je predložka, preto -ing. Iba used to (kedysi) má holé sloveso.",
+     "ex": [
+      "✗ I'm used to drink coffee.",
+      "I'm used to drinking coffee. ✓"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo je to tak",
+     "t": "university sa vyslovuje [ju:], teda začína spoluhláskou, preto a.",
+     "ex": [
+      "✗ an university",
+      "a university ✓"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Prečo je to tak",
+     "t": "Po čísle ide hundred, thousand, million bez -s. Ale millions of people.",
+     "ex": [
+      "✗ two millions",
+      "two million ✓"
+     ]
+    }
+   ]
+  ]
+ },
+ "pomocky_nove": [],
+ "pasce": [],
+ "obrazky": [],
+ "karticky": [
+  {
+   "id": "ek01",
+   "f": "✗ Before I had written the exam, I went over my notes.",
+   "b": "✓ Before I wrote the exam, I had gone over my notes. (had = skorší dej)",
+   "ref": "16"
+  },
+  {
+   "id": "ek02",
+   "f": "✗ The Chinese have invented printing.",
+   "b": "✓ The Chinese invented printing. (história = past simple)",
+   "ref": "16"
+  },
+  {
+   "id": "ek03",
+   "f": "✗ Where have you been born?",
+   "b": "✓ Where were you born?",
+   "ref": "16"
+  },
+  {
+   "id": "ek04",
+   "f": "✗ I have bought a car last week.",
+   "b": "✓ I bought a car last week. (konkrétny čas)",
+   "ref": "16"
+  },
+  {
+   "id": "ek05",
+   "f": "✗ When I will get home, I'll call.",
+   "b": "✓ When I get home, I'll call.",
+   "ref": "16"
+  },
+  {
+   "id": "ek06",
+   "f": "✗ Would you mind to open the window?",
+   "b": "✓ Would you mind opening the window?",
+   "ref": "16"
+  },
+  {
+   "id": "ek07",
+   "f": "✗ He suggested to go.",
+   "b": "✓ He suggested going.",
+   "ref": "16"
+  },
+  {
+   "id": "ek08",
+   "f": "✗ It can be true (= možno).",
+   "b": "✓ It may / might / could be true.",
+   "ref": "16"
+  },
+  {
+   "id": "ek09",
+   "f": "✗ Are you believing in God?",
+   "b": "✓ Do you believe in God?",
+   "ref": "16"
+  },
+  {
+   "id": "ek10",
+   "f": "✗ I don't know where is the bus stop.",
+   "b": "✓ I don't know where the bus stop is.",
+   "ref": "16"
+  },
+  {
+   "id": "ek11",
+   "f": "✗ My camera was disappeared.",
+   "b": "✓ My camera disappeared.",
+   "ref": "16"
+  },
+  {
+   "id": "ek12",
+   "f": "✗ Who did call Mandy?",
+   "b": "✓ Who called Mandy?",
+   "ref": "16"
+  },
+  {
+   "id": "ek13",
+   "f": "✗ I'm used to drink coffee.",
+   "b": "✓ I'm used to drinking coffee.",
+   "ref": "16"
+  },
+  {
+   "id": "ek14",
+   "f": "✗ an university · two millions · a six-months holiday",
+   "b": "✓ a university · two million · a six-month holiday",
+   "ref": "16"
+  }
+ ],
+ "stare_chyby": [],
+ "uroven1": [
+  {
+   "id": "e1-31",
+   "q": "Donna ___ back to work full time, so Kay offered to do the cooking.",
+   "opts": [
+    "has gone",
+    "had gone",
+    "would have gone",
+    "would go"
+   ],
+   "a": 1,
+   "why": "Chyba z testov: had patrí k skoršiemu deju. Najprv sa Donna vrátila do práce, potom Kay ponúkla varenie → had gone.",
+   "ref": "16, 2.9",
+   "zdroj": "NÚCEM 2017, úloha 24"
+  },
+  {
+   "id": "e1-32",
+   "q": "The following day, she knew she ___ a life that day.",
+   "opts": [
+    "has saved",
+    "had saved",
+    "was saving",
+    "would save"
+   ],
+   "a": 1,
+   "why": "had patrí k skoršiemu deju: život zachránila skôr, než to na druhý deň vedela → had saved.",
+   "ref": "16, 2.9",
+   "zdroj": "NÚCEM 2025, úloha 34"
+  },
+  {
+   "id": "e1-33",
+   "q": "But it’s the statue of Walsh and Sitting Bull near the visitors’ centre that impresses visitors: two men on horseback, talking as if they ___ in the woods.",
+   "opts": [
+    "had just met",
+    "just had met",
+    "has just met",
+    "just has met"
+   ],
+   "a": 0,
+   "why": "had patrí k skoršiemu deju (stretnutie bolo skôr). just stojí pred 3. tvarom: had just met.",
+   "ref": "16, 2.9",
+   "zdroj": "NÚCEM 2019, úloha 40"
+  },
+  {
+   "id": "e1-34",
+   "q": "It ___ the Palme d’Or at the 2006 Cannes Film Festival.",
+   "opts": [
+    "has won",
+    "had won",
+    "won",
+    "would win"
+   ],
+   "a": 2,
+   "why": "Konkrétny čas (at the 2006 festival) = past simple, nie present perfect. Ako ✗ I have bought a car last week.",
+   "ref": "16, 2.5",
+   "zdroj": "NÚCEM 2024, úloha 39"
+  },
+  {
+   "id": "e1-35",
+   "q": "“I’m really sorry ___ out like that.",
+   "opts": [
+    "for stepping",
+    "of stepping",
+    "for being stepped",
+    "of being stepped"
+   ],
+   "a": 0,
+   "why": "Po predložke ide -ing (ako mind + -ing, suggest + -ing): for stepping.",
+   "ref": "16, 8.1",
+   "zdroj": "NÚCEM 2016, úloha 38"
+  },
+  {
+   "id": "e1-36",
+   "q": "Health and fitness are a key part of Santa Monica’s culture, but far from ___ a closed shop for the young, people of all ages, shapes and sizes can be seen making the most of the lifestyle.",
+   "opts": [
+    "being",
+    "to be",
+    "been",
+    "be"
+   ],
+   "a": 0,
+   "why": "Po predložke (far from) ide -ing: far from being.",
+   "ref": "16, 8.1",
+   "zdroj": "NÚCEM 2018, úloha 39"
+  },
+  {
+   "id": "e1-37",
+   "q": "Stonehenge stones probably came from different sources – some ___ have come from Goedog but he is sure some also came from Menyn.",
+   "opts": [
+    "may",
+    "can’t",
+    "should",
+    "needn’t"
+   ],
+   "a": 0,
+   "why": "Pravdepodobnosť (možno) → may, nie can. ✗ It can be true.",
+   "ref": "16, 4.4",
+   "zdroj": "NÚCEM 2015, úloha 40"
+  },
+  {
+   "id": "e1-38",
+   "q": "It was in November last year that a package which had been dispatched by Amazon, where she ___ a regular customer for more than a decade, turned up unexpectedly at her door.",
+   "opts": [
+    "was",
+    "has been",
+    "is",
+    "would be"
+   ],
+   "a": 1,
+   "why": "for more than a decade a zákazníčkou je stále → present perfect. be je stavové sloveso, preto nie continuous. SURE: Since/for.",
+   "ref": "16, 2.7",
+   "zdroj": "NÚCEM 2022, úloha 23"
+  },
+  {
+   "id": "e1-39",
+   "q": "Nicky was fascinated ___ the negotiators formed a relationship with the protestors.",
+   "opts": [
+    "how",
+    "why",
+    "which",
+    "where"
+   ],
+   "a": 0,
+   "why": "Nepriama otázka bez prevrátenia a bez did: how the negotiators formed. Ako ✓ I don't know where the bus stop is.",
+   "ref": "16, 3.5",
+   "zdroj": "NÚCEM 2025, úloha 29"
+  },
+  {
+   "id": "e1-40",
+   "q": "Just to the north, on the Canadian side, the Milk River ___ a small valley into sandstone cliffs.",
+   "opts": [
+    "digs",
+    "dug",
+    "has dug",
+    "is dug"
+   ],
+   "a": 2,
+   "why": "Rieka údolie vyhĺbila sama → činný rod has dug, nie is dug. Ako ✓ My camera disappeared.",
+   "ref": "16, 6.5",
+   "zdroj": "NÚCEM 2019, úloha 25"
+  },
+  {
+   "id": "e1-41",
+   "q": "‘I accepted it because I’m used ___ goods from there,’ she says.",
+   "opts": [
+    "to buying",
+    "to buy",
+    "buying",
+    "buy"
+   ],
+   "a": 0,
+   "why": "be used to + -ing: I'm used to buying. ✗ I'm used to buy.",
+   "ref": "16, 2.11",
+   "zdroj": "NÚCEM 2022, úloha 25"
+  },
+  {
+   "id": "e1-42",
+   "q": "The daughter of ___ university professor and a toxicologist from Bratislava, Hantuchova began her tennis education aged six.",
+   "opts": [
+    "a",
+    "an",
+    "the",
+    "-"
+   ],
+   "a": 0,
+   "why": "university sa vyslovuje [ju:] → a university, nie an university.",
+   "ref": "16, 11.3",
+   "zdroj": "NÚCEM 2011, úloha 33"
+  },
+  {
+   "q": "Would you mind ___ the window?",
+   "opts": [
+    "to open",
+    "opening",
+    "open",
+    "opened"
+   ],
+   "a": 1,
+   "why": "mind + -ing.",
+   "ref": "16, 8.1",
+   "id": "e1-43"
+  },
+  {
+   "q": "He suggested ___ to the cinema.",
+   "opts": [
+    "to go",
+    "go",
+    "going",
+    "that we going"
+   ],
+   "a": 2,
+   "why": "suggest + -ing.",
+   "ref": "16, 1.5",
+   "id": "e1-44"
+  },
+  {
+   "q": "My camera ___ yesterday.",
+   "opts": [
+    "disappeared",
+    "was disappeared",
+    "has been disappeared",
+    "was disappearing"
+   ],
+   "a": 0,
+   "why": "disappear nemá trpný rod.",
+   "ref": "16, 6.5",
+   "id": "e1-45"
+  }
+ ],
+ "uroven2": [
+  {
+   "id": "e2-31",
+   "q": "He promised to investigate the incidents, cancel pending charges and refund those who ___ (pay, already) the fine.",
+   "a": [
+    "had already paid"
+   ],
+   "why": "had patrí k skoršiemu deju: zaplatili skôr, než šéf polície sľúbil vrátenie → had already paid.",
+   "ref": "16, 2.9",
+   "zdroj": "NÚCEM 2010, úloha 59"
+  },
+  {
+   "id": "e2-32",
+   "q": "Designed originally as an economy car – the Suez Crisis of 1956 ___ caused a fuel shortage – the Mini soon became popular with the young and trendy in Britain.",
+   "a": [
+    "had"
+   ],
+   "why": "had patrí k skoršiemu deju: kríza spôsobila nedostatok skôr, než sa Mini stalo populárnym.",
+   "ref": "16, 2.9",
+   "zdroj": "NÚCEM 2017, úloha 56"
+  },
+  {
+   "id": "e2-33",
+   "q": "More than one-half of the soldiers who ___ (fight) in the Revolutionary War had Irish ancestors.",
+   "a": [
+    "fought"
+   ],
+   "why": "História = past simple (ako The Chinese invented printing): fought.",
+   "ref": "16, 2.5",
+   "zdroj": "NÚCEM 2011, úloha 51"
+  },
+  {
+   "id": "e2-34",
+   "q": "In spite of ___ desperately short of money, Berlin has taken steps to make cycling safer.",
+   "a": [
+    "being"
+   ],
+   "why": "Po predložke ide -ing: in spite of being.",
+   "ref": "16, 8.1",
+   "zdroj": "NÚCEM 2015, úloha 56"
+  },
+  {
+   "id": "e2-35",
+   "q": "They’d say: “I ___ see this book going ahead, this book will get lost.”",
+   "a": [
+    "don't",
+    "can't",
+    "cannot"
+   ],
+   "why": "Po modálnom slovese holé sloveso bez to: can't see. ✗ I must to go.",
+   "ref": "16, 4.1",
+   "zdroj": "NÚCEM 2022, úloha 54"
+  },
+  {
+   "id": "e2-36",
+   "q": "When some Germans were discussing why they even needed a federal president, one journalist answered spontaneously: ‘Because we ___ have a queen.’",
+   "a": [
+    "don't"
+   ],
+   "why": "have = vlastniť je stavové sloveso → present simple: we don't have.",
+   "ref": "16, 2.4",
+   "zdroj": "NÚCEM 2025, úloha 51"
+  },
+  {
+   "id": "e2-37",
+   "q": "There were times when they thought of their old apartment and wondered ___ they hadn’t just retired there.",
+   "a": [
+    "why"
+   ],
+   "why": "Nepriama otázka bez prevrátenia: wondered why they hadn't retired.",
+   "ref": "16, 3.5",
+   "zdroj": "NÚCEM 2019, úloha 59"
+  },
+  {
+   "id": "e2-38",
+   "q": "What sustained them was their vision of ___ the place could become.",
+   "a": [
+    "what"
+   ],
+   "why": "Nepriama otázka bez prevrátenia: what the place could become.",
+   "ref": "16, 3.5",
+   "zdroj": "NÚCEM 2019, úloha 60"
+  },
+  {
+   "id": "e2-39",
+   "q": "One reason for this is self-policing: try cycling down a path on the wrong side of the road, even in ___ alternative district such as Kreuzberg, and you will soon be shouted at by other cyclists or by pedestrians.",
+   "a": [
+    "an"
+   ],
+   "why": "a/an podľa výslovnosti: an alternative. Opačne a university.",
+   "ref": "16, 11.3",
+   "zdroj": "NÚCEM 2015, úloha 59"
+  },
+  {
+   "id": "e2-40",
+   "q": "What calm she showed, in large part because of her experience, which promised stability in unstable times, but she knew that she had ___ always done everything right during her long reign.",
+   "a": [
+    "not"
+   ],
+   "why": "Skorší dej pred knew → past perfect. Zápor: had not + 3. tvar.",
+   "ref": "16, 2.9",
+   "zdroj": "NÚCEM 2025, úloha 55"
+  },
+  {
+   "q": "Where ___ you born?",
+   "a": [
+    "were"
+   ],
+   "why": "born je vždy past simple passive: Where were you born?",
+   "ref": "16, 6.2",
+   "id": "e2-41"
+  },
+  {
+   "q": "Who ___ Mandy yesterday? (call)",
+   "a": [
+    "called"
+   ],
+   "why": "Otázka na podmet bez did: Who called Mandy?",
+   "ref": "16, 3.2",
+   "id": "e2-42"
+  },
+  {
+   "q": "Two ___ people live in this city. (million)",
+   "a": [
+    "million"
+   ],
+   "why": "Po čísle bez -s: two million.",
+   "ref": "16, 1.7",
+   "id": "e2-43"
+  }
+ ],
+ "uroven3": [
+  {
+   "id": "e3-a",
+   "typ": "abcd",
+   "nazov": "Text A · výber zo 4 možností",
+   "pokyn": "Úryvky z maturitných testov. Pre každú medzeru (1–8) vyber jednu správnu možnosť A, B, C alebo D.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2013",
+     "nazov": "NÚCEM 2013 · Moving is a Process of Loss and Gain",
+     "text": "For one thing, the job skills she {1} up at an investment bank didn’t apply in Australia. From the start childcare {2} another issue."
+    },
+    {
+     "zdroj": "NÚCEM 2023",
+     "nazov": "NÚCEM 2023 · Wexford Love Song",
+     "text": "The former abbey manages to convey an idea of just how important the religious orders were in the medieval times when it {3}. Its solitary setting lets the modern visitor take in the massive scale of the former monastery, without {4} by modern developments that encroach upon the historic setting."
+    },
+    {
+     "zdroj": "NÚCEM 2024",
+     "nazov": "NÚCEM 2024 · Cillian Murphy",
+     "text": "The film {5} well in the UK and around the world, shortly after {6}."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "Last summer we travelled to {7} Italy by car. {8} people think it is a long journey, but it isn't."
+    }
+   ],
+   "text": "For one thing, the job skills she {1} up at an investment bank didn’t apply in Australia. From the start childcare {2} another issue. The former abbey manages to convey an idea of just how important the religious orders were in the medieval times when it {3}. Its solitary setting lets the modern visitor take in the massive scale of the former monastery, without {4} by modern developments that encroach upon the historic setting. The film {5} well in the UK and around the world, shortly after {6}. Last summer we travelled to {7} Italy by car. {8} people think it is a long journey, but it isn't.",
+   "items": [
+    {
+     "n": 1,
+     "opts": [
+      "has built",
+      "built",
+      "was built",
+      "had built"
+     ],
+     "a": 3,
+     "why": "Zručnosti získala skôr (v banke v Anglicku), než zistila, že v Austrálii neplatia → had + 3. tvar. FIRST GETS HAD.",
+     "ref": "2.9",
+     "zdroj": "NÚCEM 2013, úloha 30"
+    },
+    {
+     "n": 2,
+     "opts": [
+      "has been",
+      "will be",
+      "would be",
+      "can be"
+     ],
+     "a": 0,
+     "why": "From the start = od začiatku a stále to platí → present perfect. SURE: Since/for.",
+     "ref": "2.7",
+     "zdroj": "NÚCEM 2013, úloha 31"
+    },
+    {
+     "n": 3,
+     "opts": [
+      "had been built",
+      "built",
+      "had built",
+      "was built"
+     ],
+     "a": 3,
+     "why": "Opátstvo postavili v stredoveku → past simple passive: was built.",
+     "ref": "6.1",
+     "zdroj": "NÚCEM 2023, úloha 38"
+    },
+    {
+     "n": 4,
+     "opts": [
+      "distract",
+      "being distracted",
+      "distracting",
+      "distracted"
+     ],
+     "a": 1,
+     "why": "Po predložke without → being + 3. tvar: without being distracted.",
+     "ref": "6.4",
+     "zdroj": "NÚCEM 2023, úloha 39"
+    },
+    {
+     "n": 5,
+     "opts": [
+      "received",
+      "was received",
+      "has received",
+      "has been received"
+     ],
+     "a": 1,
+     "why": "Film prijali (diváci a kritici) → trpný rod, minulosť → was received.",
+     "ref": "6.1",
+     "zdroj": "NÚCEM 2024, úloha 34"
+    },
+    {
+     "n": 6,
+     "opts": [
+      "released",
+      "releasing",
+      "been released",
+      "being released"
+     ],
+     "a": 3,
+     "why": "Po predložke after → being + 3. tvar: after being released.",
+     "ref": "6.4",
+     "zdroj": "NÚCEM 2024, úloha 35"
+    },
+    {
+     "opts": [
+      "the",
+      "—",
+      "a",
+      "an"
+     ],
+     "a": 1,
+     "why": "Krajina bez člena: to Italy. ✗ to the Italy",
+     "ref": "16, 11.5",
+     "n": 7
+    },
+    {
+     "opts": [
+      "The most",
+      "Most",
+      "Most of",
+      "A most"
+     ],
+     "a": 1,
+     "why": "most = väčšina, bez the: Most people.",
+     "ref": "16, 11.5",
+     "n": 8
+    }
+   ]
+  },
+  {
+   "id": "e3-b",
+   "typ": "slovo",
+   "nazov": "Text B · správny tvar slovesa",
+   "pokyn": "Úryvky z maturitného testu 2009. Do každej medzery (1–8) napíš správny tvar slovesa v zátvorke. Pravopisná chyba sa ráta ako chyba.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2009",
+     "nazov": "NÚCEM 2009 · A Celebrity Chef",
+     "text": "Two weeks after {1} (give) birth to her youngest son, she died. She complained of feeling unwell and the last sight six-year-old Marco had of his mother was as she {2} (help) into an ambulance. The three boys {3} (raise) by their dad."
+    },
+    {
+     "zdroj": "NÚCEM 2009",
+     "nazov": "NÚCEM 2009 · A Celebrity Chef",
+     "text": "By 20, he {4} (give) a job by the great Albert Roux, and was on his way to becoming a superstar chef."
+    },
+    {
+     "zdroj": "NÚCEM 2009",
+     "nazov": "NÚCEM 2009 · A Celebrity Chef",
+     "text": "‘Spending your life in a kitchen limits your life. All your energy {5} (go) into your food and you live in that small room with four walls covered in white tiles and a stove in the middle. When I stepped out of the kitchen at 38, I wasn’t really 38, inside I still {6} (feel) 16."
+    },
+    {
+     "zdroj": "NÚCEM 2009",
+     "nazov": "NÚCEM 2009 · A Celebrity Chef",
+     "text": "These days, his life {7} (spend) doing business deals to expand his ‘Frankie’s’ restaurant empire, being a full-time dad, and making the odd TV show."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "Before I {8} (write) the exam, I had gone over all my notes."
+    }
+   ],
+   "text": "Two weeks after {1} (give) birth to her youngest son, she died. She complained of feeling unwell and the last sight six-year-old Marco had of his mother was as she {2} (help) into an ambulance. The three boys {3} (raise) by their dad. By 20, he {4} (give) a job by the great Albert Roux, and was on his way to becoming a superstar chef. ‘Spending your life in a kitchen limits your life. All your energy {5} (go) into your food and you live in that small room with four walls covered in white tiles and a stove in the middle. When I stepped out of the kitchen at 38, I wasn’t really 38, inside I still {6} (feel) 16. These days, his life {7} (spend) doing business deals to expand his ‘Frankie’s’ restaurant empire, being a full-time dad, and making the odd TV show. Before I {8} (write) the exam, I had gone over all my notes.",
+   "items": [
+    {
+     "n": 1,
+     "a": [
+      "giving",
+      "having given"
+     ],
+     "why": "after + -ing: after giving birth (kľúč uznáva aj having given).",
+     "ref": "8.1",
+     "zdroj": "NÚCEM 2009, úloha 51"
+    },
+    {
+     "n": 2,
+     "a": [
+      "was helped",
+      "was being helped"
+     ],
+     "why": "Do sanitky jej niekto pomáhal (trpný rod), dej v minulosti → was helped (kľúč uznáva aj was being helped).",
+     "ref": "6.1",
+     "zdroj": "NÚCEM 2009, úloha 52"
+    },
+    {
+     "n": 3,
+     "a": [
+      "were raised"
+     ],
+     "why": "Chlapcov vychoval otec (by their dad) → past simple passive: were raised.",
+     "ref": "6.1",
+     "zdroj": "NÚCEM 2009, úloha 53"
+    },
+    {
+     "n": 4,
+     "a": [
+      "had been given"
+     ],
+     "why": "Prácu dostal skôr (By 20) než ďalšie deje v minulosti → had been + 3. tvar. Dva predmety: he was given a job.",
+     "ref": "6.1, 6.3",
+     "zdroj": "NÚCEM 2009, úloha 55"
+    },
+    {
+     "n": 5,
+     "a": [
+      "goes"
+     ],
+     "why": "Všeobecne, tak to v kuchyni vždy je → present simple, energy = it → goes.",
+     "ref": "2.2",
+     "zdroj": "NÚCEM 2009, úloha 57"
+    },
+    {
+     "n": 6,
+     "a": [
+      "felt"
+     ],
+     "why": "Minulosť (when I stepped out… at 38). feel tu znamená stav → past simple: felt.",
+     "ref": "2.5, 2.4",
+     "zdroj": "NÚCEM 2009, úloha 58"
+    },
+    {
+     "n": 7,
+     "a": [
+      "is spent"
+     ],
+     "why": "Jeho život sa trávi (niekto ho trávi), These days → present simple passive: is spent.",
+     "ref": "6.1",
+     "zdroj": "NÚCEM 2009, úloha 60"
+    },
+    {
+     "a": [
+      "wrote"
+     ],
+     "why": "Chyba z testov: had patrí k skoršiemu deju (gone over), písanie bolo neskôr → past simple.",
+     "ref": "16, 2.9",
+     "n": 8
+    }
+   ]
+  }
+ ],
+ "realne": {
+  "urovne": {
+   "u1": [
+    12,
+    15
+   ],
+   "u2": [
+    10,
+    13
+   ],
+   "u3a": [
+    6,
+    8
+   ],
+   "u3b": [
+    7,
+    8
+   ]
+  },
+  "spolu": [
+   35,
+   44
+  ]
+ }
+}

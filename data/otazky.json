@@ -1,0 +1,936 @@
+{
+ "id": "otazky",
+ "prefix": "o",
+ "nazov": "Otázky (Questions)",
+ "kap": 3,
+ "zdroj": "Poznámky, kap. 3, 1.1, 2.12 a 16",
+ "podkapitoly": {
+  "1.1": "Otázky (Debilníček)",
+  "3.1": "Slovosled",
+  "3.2": "Otázka na podmet vs na predmet",
+  "3.3": "Predložka na konci otázky",
+  "3.4": "Otázka na podčiarknutú časť",
+  "3.5": "Nepriame otázky",
+  "3.6": "Ďalšie",
+  "3.7": "Prívesné otázky",
+  "16": "Časté chyby"
+ },
+ "teoria": {
+  "nadpis": "Otázky na jednu obrazovku",
+  "uvod": "Opytovacie slovo + pomocné sloveso + podmet + hlavné sloveso. Výnimky: otázka na podmet (bez do) a nepriama otázka (bez prevrátenia). Klikni na riadok a zobrazí sa vysvetlenie s príkladmi.",
+  "stlpce": [
+   "Čo",
+   "Pravidlo",
+   "Príklad",
+   "Kde"
+  ],
+  "akcent": 0,
+  "riadky": [
+   [
+    "slovosled",
+    "opytovacie slovo + pomocné sloveso + podmet + hlavné sloveso (QUASI)",
+    "Where do you live? How long have you been waiting?",
+    "kap. 3.1"
+   ],
+   [
+    "otázka na podmet",
+    "pýtaš sa, KTO to robí → bez do/does/did",
+    "Who teaches you? What happened? Who lent you his car?",
+    "kap. 3.2"
+   ],
+   [
+    "otázka na predmet",
+    "s do/does/did",
+    "What subject does she teach? Who did you call?",
+    "kap. 3.2"
+   ],
+   [
+    "predložka",
+    "ide na koniec otázky",
+    "Who are you looking at? What is it used for? Which town do you live in?",
+    "kap. 3.3"
+   ],
+   [
+    "How much / many / far / long",
+    "How much milk (bez of) · How many people · How far is … from … · How long does the journey take?",
+    "How much did the car cost?",
+    "kap. 3.4"
+   ],
+   [
+    "nepriama otázka",
+    "bez prevrátenia slovosledu, bez do · áno/nie otázka → if",
+    "I don't know where the bus stop is. Do you know if he has arrived?",
+    "kap. 3.5"
+   ],
+   [
+    "práca a voľný čas",
+    "What's your job? = What do you do (for a living)? · What do you do in your free time?",
+    "",
+    "kap. 1.1"
+   ],
+   [
+    "opis",
+    "What is Trenčín like? · How old / tall are you? · What size are you?",
+    "",
+    "kap. 3.6"
+   ],
+   [
+    "prívesné otázky",
+    "+ veta → − tag, − veta → + tag; zopakuj pomocné sloveso, bez neho do/does/did",
+    "She speaks French, doesn't she? You weren't listening, were you?",
+    "kap. 3.7"
+   ],
+   [
+    "výnimky v tagoch",
+    "I'm … → aren't I · Let's … → shall we · Sit down → will you · There is … → isn't there · never, nobody → kladný tag",
+    "I'm hungry, aren't I? Let's go out, shall we?",
+    "kap. 3.7, 1.1"
+   ]
+  ],
+  "detaily": [
+   [
+    {
+     "h": "Poradie slov: QUASI",
+     "t": "Question word (opytovacie slovo) + Auxiliary (pomocné sloveso) + Subject (podmet) + Infinitive (hlavné sloveso).",
+     "ex": [
+      "Where do you live?",
+      "What are you doing?",
+      "How long have you been waiting?"
+     ]
+    },
+    {
+     "h": "Ktoré pomocné sloveso?",
+     "t": "Ak je vo vete be, have (pomocné) alebo modálne sloveso, presunie sa pred podmet. Ak tam nie je, pridáš do/does/did.",
+     "ex": [
+      "She is tired. → Is she tired?",
+      "She can swim. → Can she swim?",
+      "She swims. → Does she swim?"
+     ],
+     "m": true
+    }
+   ],
+   [
+    {
+     "h": "Bez do/does/did",
+     "t": "Pýtaš sa, KTO alebo ČO robí dej. Opytovacie slovo je samo podmetom, preto ostáva oznamovací slovosled. Skratka NO DO.",
+     "ex": [
+      "Who teaches you?",
+      "Who lent you his car?",
+      "What happened?",
+      "✗ Who did call Mandy? → Who called Mandy? ✓"
+     ]
+    },
+    {
+     "h": "Rozdiel oproti otázke na predmet",
+     "t": "Predstav si odpoveď. Ak Who nahrádza toho, kto robí, do sa nepridáva.",
+     "ex": [
+      "Who called you? → Mandy called me. (Mandy je podmet)",
+      "Who did you call? → I called Mandy. (Mandy je predmet)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "S do/does/did",
+     "t": "Pýtaš sa na to, ČO alebo KOHO niekto robí. Podmet je iná osoba, preto normálny slovosled otázky.",
+     "ex": [
+      "What subject does she teach?",
+      "Who did you call?",
+      "What did the madman do to the President?"
+     ]
+    },
+    {
+     "h": "V trpnom rode",
+     "t": "Pýtaš sa na toho, s kým sa niečo stalo.",
+     "ex": [
+      "Who was murdered by a madman?"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Predložka na koniec",
+     "t": "V hovorenej angličtine ostane predložka pri slovese, teda na konci otázky. Skratka PREP GOES TO THE END.",
+     "ex": [
+      "Who are you looking at?",
+      "What is it used for?",
+      "Which town do you live in?",
+      "Who do you work for? (formálne: For whom do you work?)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "much vs. many",
+     "t": "much = nepočítateľné, many = počítateľné. Skratka MUCH = MILK, MANY = MOBILES. Po much nie je of.",
+     "ex": [
+      "How much milk is left? ✓ · ✗ How much of milk",
+      "How many people were there at the concert?",
+      "How much did the car cost? (cena)"
+     ]
+    },
+    {
+     "h": "far vs. long",
+     "t": "far = vzdialenosť. long = trvanie (čas).",
+     "ex": [
+      "How far is Hastings from London? (60 miles)",
+      "How long does the journey take? (2 hours)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Bez prevrátenia a bez do",
+     "t": "Nepriama otázka začína úvodom (Do you know…, Could you tell me…, I don't know…). Za opytovacím slovom už nasleduje oznamovací slovosled. Skratka POLITE = NO FLIP.",
+     "ex": [
+      "Where is the bus stop? → Could you tell me where the bus stop is?",
+      "✗ I don't know where is the bus stop.",
+      "What time is it? → Could you tell me what time it is?"
+     ]
+    },
+    {
+     "h": "Áno/nie otázka → if",
+     "t": "Keď priama otázka nemá opytovacie slovo, v nepriamej otázke pridáš if.",
+     "ex": [
+      "Has he arrived? → Do you know if he has arrived?"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Čo robíš?",
+     "t": "What do you do? sa pýta na povolanie, nie na to, čo práve robíš.",
+     "ex": [
+      "What's your job? = What do you do (for a living)?",
+      "What are you doing right now? (teraz)",
+      "What do you do in your free time? (hobby)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "What is … like?",
+     "t": "Pýtaš sa, aký niekto alebo niečo je (povaha, opis). Nemá to nič spoločné so slovesom like (mať rád).",
+     "ex": [
+      "What is Trenčín like? – It's small and beautiful.",
+      "What does he like? – He likes football. (čo má rád)"
+     ]
+    },
+    {
+     "h": "Vek, výška, veľkosť",
+     "t": "",
+     "ex": [
+      "How old are you?",
+      "How tall are you?",
+      "What size are you? (S, M, L, XL)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Pravidlo zrkadla (MIRROR)",
+     "t": "Kladná veta → záporný tag. Záporná veta → kladný tag. Zopakuj pomocné sloveso z vety. Ak tam nie je, použi do/does/did v správnom čase.",
+     "ex": [
+      "She is very nice, isn't she?",
+      "You weren't listening, were you?",
+      "She speaks French, doesn't she? (nemá pomocné → does)",
+      "Ann has replied, hasn't she?",
+      "He'd never met her before, had he?"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Výnimky, ktoré treba vedieť",
+     "t": "Tieto tvary nejdú podľa pravidla zrkadla, treba sa ich naučiť.",
+     "ex": [
+      "I'm hungry, aren't I? (nie amn't I)",
+      "Let's go out, shall we? (✗ will you)",
+      "Sit down, will you? (rozkaz)",
+      "There are a lot of people, aren't there?"
+     ]
+    },
+    {
+     "h": "never, nobody = zápor",
+     "t": "Veta s never alebo nobody je záporná, aj keď nemá not. Preto dostane kladný tag.",
+     "ex": [
+      "He'd never met her before, had he?"
+     ]
+    }
+   ]
+  ]
+ },
+ "pomocky_nove": [
+  {
+   "skratka": "WHO DID IT? NO DO",
+   "vyznam": "Keď je odpoveďou podmet (kto to urobil), do/does/did nepatrí do otázky: Who called Mandy?"
+  }
+ ],
+ "pasce": [
+  {
+   "pravidlo": "Otázka na podmet bez did",
+   "priklad": "✓ Who called Mandy? ✗ Who did call Mandy?",
+   "skratka": "NO DO",
+   "ref": "3.2, 16"
+  },
+  {
+   "pravidlo": "Nepriama otázka bez prevrátenia",
+   "priklad": "✓ I don't know where the bus stop is. ✗ where is the bus stop",
+   "skratka": "POLITE = NO FLIP",
+   "ref": "3.5, 16"
+  },
+  {
+   "pravidlo": "Let's → shall we",
+   "priklad": "✓ Let's go out, shall we? ✗ will you",
+   "skratka": "I AM → AREN'T I, LET'S → SHALL WE",
+   "ref": "3.7, 16"
+  },
+  {
+   "pravidlo": "Predložka na koniec",
+   "priklad": "✓ Who are you looking at? ✓ What is it used for?",
+   "skratka": "PREP GOES TO THE END",
+   "ref": "3.3"
+  },
+  {
+   "pravidlo": "How much + nepočítateľné, bez of",
+   "priklad": "✓ How much milk is left? ✗ How much of milk",
+   "skratka": "MUCH = MILK, MANY = MOBILES",
+   "ref": "3.4, 16"
+  }
+ ],
+ "obrazky": [],
+ "karticky": [
+  {
+   "id": "ok01",
+   "f": "QUASI",
+   "b": "Question word, Auxiliary, Subject, Infinitive (hlavné sloveso): Where do you live?",
+   "ref": "2.12, 3.1"
+  },
+  {
+   "id": "ok02",
+   "f": "NO DO",
+   "b": "Otázka na podmet bez do/does/did: Who teaches you? What happened?",
+   "ref": "2.12, 3.2"
+  },
+  {
+   "id": "ok03",
+   "f": "PREP GOES TO THE END",
+   "b": "Who are you looking at? What is it used for? Who do you work for?",
+   "ref": "2.12, 3.3"
+  },
+  {
+   "id": "ok04",
+   "f": "POLITE = NO FLIP",
+   "b": "Could you tell me where the bus stop is? Áno/nie otázka → if: Do you know if he has arrived?",
+   "ref": "2.12, 3.5"
+  },
+  {
+   "id": "ok05",
+   "f": "MIRROR",
+   "b": "Question tags: + → −, − → +, zopakuj pomocné sloveso; bez neho do/does/did.",
+   "ref": "2.12, 3.7"
+  },
+  {
+   "id": "ok06",
+   "f": "I AM → AREN'T I, LET'S → SHALL WE",
+   "b": "I'm hungry, aren't I? Let's go out, shall we? Sit down, will you?",
+   "ref": "2.12, 3.7"
+  },
+  {
+   "id": "ok07",
+   "f": "There are a lot of people, …?",
+   "b": "aren't there?",
+   "ref": "3.7"
+  },
+  {
+   "id": "ok08",
+   "f": "He'd never met her before, …?",
+   "b": "had he? (never → kladný tag)",
+   "ref": "3.7"
+  },
+  {
+   "id": "ok09",
+   "f": "What's your job?",
+   "b": "= What do you do? = What do you do for a living?",
+   "ref": "1.1"
+  },
+  {
+   "id": "ok10",
+   "f": "What is Trenčín like?",
+   "b": "Pýta sa na opis (aký je). Pozri aj kap. 14.1.",
+   "ref": "3.6"
+  },
+  {
+   "id": "ok11",
+   "f": "Hastings is 60 miles from London.",
+   "b": "How far is Hastings from London?",
+   "ref": "3.4"
+  },
+  {
+   "id": "ok12",
+   "f": "Who was murdered by a madman?",
+   "b": "Otázka v trpnom rode: was + 3. tvar.",
+   "ref": "3.2"
+  }
+ ],
+ "stare_chyby": [
+  {
+   "id": "os1",
+   "zle": "Who did call Mandy? (otázka na podmet)",
+   "dobre": "Who called Mandy?",
+   "why": "otázka na podmet bez did.",
+   "ref": "16"
+  },
+  {
+   "id": "os2",
+   "zle": "I don't know where is the bus stop.",
+   "dobre": "I don't know where the bus stop is.",
+   "why": "nepriama otázka.",
+   "ref": "16"
+  },
+  {
+   "id": "os3",
+   "zle": "Let's go out, will you?",
+   "dobre": "Let's go out, shall we?",
+   "why": "pri Let's vždy shall we.",
+   "ref": "16"
+  }
+ ],
+ "uroven1": [
+  {
+   "id": "o1-31",
+   "q": "Nicky was fascinated ___ the negotiators formed a relationship with the protestors.",
+   "opts": [
+    "how",
+    "why",
+    "which",
+    "where"
+   ],
+   "a": 0,
+   "why": "Nepriama otázka (ako vytvárali vzťah) → oznamovací slovosled: how the negotiators formed, bez did.",
+   "ref": "3.5",
+   "zdroj": "NÚCEM 2025, úloha 29"
+  },
+  {
+   "q": "Who ___ you English?",
+   "opts": [
+    "does teach",
+    "teaches",
+    "is teach",
+    "do teaches"
+   ],
+   "a": 1,
+   "why": "Otázka na podmet (kto ťa učí) → bez does: Who teaches you?",
+   "ref": "3.2",
+   "id": "o1-32"
+  },
+  {
+   "q": "What subject ___ she teach?",
+   "opts": [
+    "does",
+    "is",
+    "do",
+    "did she"
+   ],
+   "a": 0,
+   "why": "Otázka na predmet → s does.",
+   "ref": "3.2",
+   "id": "o1-33"
+  },
+  {
+   "q": "Who ___ Mandy yesterday?",
+   "opts": [
+    "did call",
+    "called",
+    "does called",
+    "did called"
+   ],
+   "a": 1,
+   "why": "Otázka na podmet → bez did: Who called Mandy?",
+   "ref": "3.2, 16",
+   "id": "o1-34"
+  },
+  {
+   "q": "Who are you looking ___?",
+   "opts": [
+    "at",
+    "to",
+    "for it",
+    "on"
+   ],
+   "a": 0,
+   "why": "Predložka ide na koniec otázky: Who are you looking at?",
+   "ref": "3.3",
+   "id": "o1-35"
+  },
+  {
+   "q": "Could you tell me where ___?",
+   "opts": [
+    "is the bus stop",
+    "does the bus stop",
+    "the bus stop it is",
+    "the bus stop is"
+   ],
+   "a": 3,
+   "why": "Nepriama otázka → bez prevrátenia: where the bus stop is.",
+   "ref": "3.5, 16",
+   "id": "o1-36"
+  },
+  {
+   "q": "Do you know ___ he has arrived?",
+   "opts": [
+    "that",
+    "what",
+    "if",
+    "does"
+   ],
+   "a": 2,
+   "why": "Nepriama áno/nie otázka → if.",
+   "ref": "3.5",
+   "id": "o1-37"
+  },
+  {
+   "q": "I'm hungry, ___?",
+   "opts": [
+    "amn't I",
+    "aren't I",
+    "am I",
+    "don't I"
+   ],
+   "a": 1,
+   "why": "I'm … → aren't I (nie amn't I).",
+   "ref": "3.7, 1.1",
+   "id": "o1-38"
+  },
+  {
+   "q": "Let's go out tonight, ___?",
+   "opts": [
+    "shall we",
+    "will you",
+    "don't we",
+    "aren't we"
+   ],
+   "a": 0,
+   "why": "Let's … → shall we.",
+   "ref": "3.7, 16",
+   "id": "o1-39"
+  },
+  {
+   "q": "She speaks French, ___?",
+   "opts": [
+    "does she",
+    "don't she",
+    "doesn't she",
+    "isn't she"
+   ],
+   "a": 2,
+   "why": "Kladná veta bez pomocného slovesa → doesn't she.",
+   "ref": "3.7",
+   "id": "o1-40"
+  },
+  {
+   "q": "How ___ milk is left?",
+   "opts": [
+    "many",
+    "much of",
+    "much",
+    "many of"
+   ],
+   "a": 2,
+   "why": "milk je nepočítateľné → How much, bez of.",
+   "ref": "3.4, 16",
+   "id": "o1-41"
+  },
+  {
+   "q": "___ is Hastings from London? – 60 miles.",
+   "opts": [
+    "How long",
+    "How far",
+    "How much",
+    "How many"
+   ],
+   "a": 1,
+   "why": "Vzdialenosť → How far.",
+   "ref": "3.4",
+   "id": "o1-42"
+  },
+  {
+   "q": "What ___ Trenčín like?",
+   "opts": [
+    "does",
+    "is",
+    "do",
+    "looks"
+   ],
+   "a": 1,
+   "why": "Opis mesta: What is Trenčín like?",
+   "ref": "3.6, 14.1",
+   "id": "o1-43"
+  },
+  {
+   "q": "You weren't listening, ___?",
+   "opts": [
+    "were you",
+    "weren't you",
+    "did you",
+    "was you"
+   ],
+   "a": 0,
+   "why": "Záporná veta → kladný tag, zopakuj were.",
+   "ref": "3.7",
+   "id": "o1-44"
+  }
+ ],
+ "uroven2": [
+  {
+   "id": "o2-31",
+   "q": "You may have read advice about having so many grams of this and not more than a certain amount of that, but what ___ that look like and how do we assess this when time is short?",
+   "a": [
+    "does"
+   ],
+   "why": "Otázka QUASI: What + does + that + look like? Podmet that (= it) → does. Ako What does she look like?",
+   "ref": "3.1, 14.1",
+   "zdroj": "NÚCEM 2018, úloha 56"
+  },
+  {
+   "id": "o2-32",
+   "q": "There were times when they thought of their old apartment and wondered ___ they hadn’t just retired there.",
+   "a": [
+    "why"
+   ],
+   "why": "Rozmýšľali, prečo tam neostali → nepriama otázka why + oznamovací slovosled (why they hadn't…).",
+   "ref": "3.5",
+   "zdroj": "NÚCEM 2019, úloha 59"
+  },
+  {
+   "id": "o2-33",
+   "q": "What sustained them was their vision of ___ the place could become.",
+   "a": [
+    "what"
+   ],
+   "why": "Čím sa to miesto môže stať → nepriama otázka what + oznamovací slovosled: what the place could become.",
+   "ref": "3.5",
+   "zdroj": "NÚCEM 2019, úloha 60"
+  },
+  {
+   "id": "o2-34",
+   "q": "This is ___ celebrities love Berlin – they get to be themselves.",
+   "a": [
+    "why"
+   ],
+   "why": "Preto (to je dôvod, prečo) → why + oznamovací slovosled: why celebrities love Berlin, bez do.",
+   "ref": "3.5",
+   "zdroj": "NÚCEM 2014, úloha 58"
+  },
+  {
+   "id": "o2-35",
+   "q": "It’s ___ they do things.",
+   "a": [
+    "how"
+   ],
+   "why": "Taký je ich spôsob (ako to robia) → how + oznamovací slovosled: how they do things, bez do.",
+   "ref": "3.5",
+   "zdroj": "NÚCEM 2014, úloha 60"
+  },
+  {
+   "q": "How long ___ the journey take? – Two hours.",
+   "a": [
+    "does"
+   ],
+   "why": "Otázka na predmet / okolnosť → does: How long does the journey take?",
+   "ref": "3.4",
+   "id": "o2-36"
+  },
+  {
+   "q": "Which town do you live ___?",
+   "a": [
+    "in"
+   ],
+   "why": "Predložka ide na koniec otázky.",
+   "ref": "3.3",
+   "id": "o2-37"
+  },
+  {
+   "q": "What is it used ___?",
+   "a": [
+    "for"
+   ],
+   "why": "be used for; predložka na konci otázky.",
+   "ref": "3.3",
+   "id": "o2-38"
+  },
+  {
+   "q": "How ___ people were there at the concert?",
+   "a": [
+    "many"
+   ],
+   "why": "people je počítateľné → How many.",
+   "ref": "3.4",
+   "id": "o2-39"
+  },
+  {
+   "q": "There are a lot of people, ___ there?",
+   "a": [
+    "aren't"
+   ],
+   "why": "There are … → aren't there?",
+   "ref": "3.7",
+   "id": "o2-40"
+  },
+  {
+   "q": "He won't mind, ___ he?",
+   "a": [
+    "will"
+   ],
+   "why": "Záporná veta (won't) → kladný tag will.",
+   "ref": "3.7",
+   "id": "o2-41"
+  },
+  {
+   "q": "Sit down, ___ you?",
+   "a": [
+    "will"
+   ],
+   "why": "Rozkaz → will you?",
+   "ref": "3.7",
+   "id": "o2-42"
+  },
+  {
+   "q": "I don't know where the station ___.",
+   "a": [
+    "is"
+   ],
+   "why": "Nepriama otázka → oznamovací slovosled, is na konci.",
+   "ref": "3.5",
+   "id": "o2-43"
+  },
+  {
+   "q": "What ___? Why is everybody laughing? (stať sa)",
+   "a": [
+    "happened"
+   ],
+   "why": "Otázka na podmet → bez did: What happened?",
+   "ref": "3.2",
+   "id": "o2-44"
+  }
+ ],
+ "uroven3": [
+  {
+   "id": "o3-a",
+   "typ": "abcd",
+   "nazov": "Text A · výber zo 4 možností",
+   "pokyn": "Pre každú medzeru (1–8) vyber jednu správnu možnosť A, B, C alebo D.",
+   "odseky": [
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "A: Hi Peter! What {1} you doing here? B: I'm waiting for Anna. Do you know where she {2}? A: No idea. Who {3} you about the party? B: Tom did. It's tonight, {4}? A: Yes. What time {5} it start? B: At eight. Who are you going {6}? A: With my sister. Let's take a taxi, {7}? B: OK. Could you tell me how much a taxi {8}?"
+    }
+   ],
+   "text": "A: Hi Peter! What {1} you doing here? B: I'm waiting for Anna. Do you know where she {2}? A: No idea. Who {3} you about the party? B: Tom did. It's tonight, {4}? A: Yes. What time {5} it start? B: At eight. Who are you going {6}? A: With my sister. Let's take a taxi, {7}? B: OK. Could you tell me how much a taxi {8}?",
+   "items": [
+    {
+     "opts": [
+      "are",
+      "do",
+      "did",
+      "have"
+     ],
+     "a": 0,
+     "why": "Present continuous: What are you doing?",
+     "ref": "3.1",
+     "n": 1
+    },
+    {
+     "opts": [
+      "is she",
+      "is",
+      "does",
+      "she is it"
+     ],
+     "a": 1,
+     "why": "Nepriama otázka → oznamovací slovosled: where she is.",
+     "ref": "3.5",
+     "n": 2
+    },
+    {
+     "opts": [
+      "did tell",
+      "does tell",
+      "told",
+      "tell"
+     ],
+     "a": 2,
+     "why": "Otázka na podmet (kto ti povedal) → bez did: Who told you?",
+     "ref": "3.2",
+     "n": 3
+    },
+    {
+     "opts": [
+      "is it",
+      "isn't it",
+      "doesn't it",
+      "wasn't it"
+     ],
+     "a": 1,
+     "why": "Kladná veta s is → isn't it?",
+     "ref": "3.7",
+     "n": 4
+    },
+    {
+     "opts": [
+      "is",
+      "do",
+      "does",
+      "did"
+     ],
+     "a": 2,
+     "why": "Otázka na predmet / čas, podmet it → does.",
+     "ref": "3.1",
+     "n": 5
+    },
+    {
+     "opts": [
+      "with",
+      "by",
+      "to",
+      "at"
+     ],
+     "a": 0,
+     "why": "Predložka ide na koniec otázky: Who are you going with?",
+     "ref": "3.3",
+     "n": 6
+    },
+    {
+     "opts": [
+      "will you",
+      "shall we",
+      "do we",
+      "won't we"
+     ],
+     "a": 1,
+     "why": "Let's … → shall we?",
+     "ref": "3.7",
+     "n": 7
+    },
+    {
+     "opts": [
+      "costs",
+      "does cost",
+      "is cost",
+      "cost it"
+     ],
+     "a": 0,
+     "why": "Nepriama otázka → bez does: how much a taxi costs.",
+     "ref": "3.5",
+     "n": 8
+    }
+   ]
+  },
+  {
+   "id": "o3-b",
+   "typ": "slovo",
+   "nazov": "Text B · doplň jedno slovo",
+   "pokyn": "Do každej medzery (1–8) napíš jedno slovo. Pravopisná chyba sa ráta ako chyba.",
+   "odseky": [
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "\"How long {1} you been working here?\" \"Ten years.\" \"What do you do {2} a living?\" \"I'm a nurse.\" \"Which hospital do you work {3}?\" \"In Trenčín.\" \"You like your job, {4} you?\" \"Yes, I do.\" \"You can speak German, {5} you?\" \"A little.\" \"Do you know {6} the hospital needs new nurses?\" \"Yes, it does.\" \"Could you tell me what time it {7}?\" \"Half past two.\" \"And what {8} you doing tomorrow?\" \"Working again!\""
+    }
+   ],
+   "text": "\"How long {1} you been working here?\" \"Ten years.\" \"What do you do {2} a living?\" \"I'm a nurse.\" \"Which hospital do you work {3}?\" \"In Trenčín.\" \"You like your job, {4} you?\" \"Yes, I do.\" \"You can speak German, {5} you?\" \"A little.\" \"Do you know {6} the hospital needs new nurses?\" \"Yes, it does.\" \"Could you tell me what time it {7}?\" \"Half past two.\" \"And what {8} you doing tomorrow?\" \"Working again!\"",
+   "items": [
+    {
+     "a": [
+      "have"
+     ],
+     "why": "How long have you been + -ing?",
+     "ref": "3.1",
+     "n": 1
+    },
+    {
+     "a": [
+      "for"
+     ],
+     "why": "What do you do for a living? = What's your job?",
+     "ref": "1.1",
+     "n": 2
+    },
+    {
+     "a": [
+      "in"
+     ],
+     "why": "Predložka na konci otázky: Which hospital do you work in?",
+     "ref": "3.3",
+     "n": 3
+    },
+    {
+     "a": [
+      "don't"
+     ],
+     "why": "Kladná veta bez pomocného slovesa → don't you?",
+     "ref": "3.7",
+     "n": 4
+    },
+    {
+     "a": [
+      "can't"
+     ],
+     "why": "can → can't you?",
+     "ref": "3.7",
+     "n": 5
+    },
+    {
+     "a": [
+      "if",
+      "whether"
+     ],
+     "why": "Nepriama áno/nie otázka → if.",
+     "ref": "3.5",
+     "n": 6
+    },
+    {
+     "a": [
+      "is"
+     ],
+     "why": "Nepriama otázka → oznamovací slovosled: what time it is.",
+     "ref": "3.5",
+     "n": 7
+    },
+    {
+     "a": [
+      "are"
+     ],
+     "why": "Present continuous: What are you doing tomorrow?",
+     "ref": "3.1",
+     "n": 8
+    }
+   ]
+  }
+ ],
+ "realne": {
+  "urovne": {
+   "u1": [
+    1,
+    14
+   ],
+   "u2": [
+    5,
+    14
+   ],
+   "u3a": [
+    0,
+    8
+   ],
+   "u3b": [
+    0,
+    8
+   ]
+  },
+  "spolu": [
+   6,
+   44
+  ]
+ }
+}

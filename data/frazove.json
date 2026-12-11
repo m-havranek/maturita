@@ -1,0 +1,899 @@
+{
+ "id": "frazove",
+ "prefix": "f",
+ "nazov": "Frázové slovesá (Phrasal verbs)",
+ "kap": 9,
+ "zdroj": "Poznámky, kap. 9",
+ "podkapitoly": {
+  "9": "Frázové slovesá"
+ },
+ "teoria": {
+  "nadpis": "Frázové slovesá na jednu obrazovku",
+  "uvod": "Sloveso + častica (up, off, after, over…) má nový význam. V poznámkach je 13 slovies z tvojho testu. Zámeno ide medzi sloveso a časticu: pick it up, turn it off. Klikni na riadok a zobrazí sa vysvetlenie s príkladmi.",
+  "stlpce": [
+   "Sloveso",
+   "Význam",
+   "Príklad",
+   "Kde"
+  ],
+  "akcent": 0,
+  "riadky": [
+   [
+    "pick up",
+    "vyzdvihnúť; naučiť sa mimochodom",
+    "They will pick me up in front of the school. She picked up a little Spanish on vacation.",
+    "kap. 9"
+   ],
+   [
+    "look after",
+    "starať sa",
+    "He's not going to look after his parents.",
+    "kap. 9"
+   ],
+   [
+    "get over",
+    "prekonať, preniesť sa cez",
+    "I can't get over that problem.",
+    "kap. 9"
+   ],
+   [
+    "go over / go through",
+    "prejsť (poznámky, cvičenia)",
+    "We didn't go over all the exercises yesterday.",
+    "kap. 9"
+   ],
+   [
+    "bring up",
+    "vychovať",
+    "My grandma has brought me up.",
+    "kap. 9"
+   ],
+   [
+    "look up",
+    "vyhľadať (v slovníku)",
+    "Are you looking it up in the book?",
+    "kap. 9"
+   ],
+   [
+    "take off",
+    "vzlietnuť",
+    "The plane hasn't taken off yet.",
+    "kap. 9"
+   ],
+   [
+    "turn off / turn on",
+    "vypnúť / zapnúť",
+    "Turn it off!",
+    "kap. 9"
+   ],
+   [
+    "fill in / fill out",
+    "vyplniť",
+    "We were filling out this form for 2 hours.",
+    "kap. 9"
+   ],
+   [
+    "try on",
+    "vyskúšať si (oblečenie)",
+    "I want to try on these shoes.",
+    "kap. 9"
+   ],
+   [
+    "look for",
+    "hľadať",
+    "What are you still looking for?",
+    "kap. 9"
+   ],
+   [
+    "get on with",
+    "vychádzať s",
+    "How does he get on with his neighbours?",
+    "kap. 9"
+   ],
+   [
+    "give up",
+    "vzdať sa, prestať",
+    "Why didn't you give it up? He gave up smoking.",
+    "kap. 9"
+   ],
+   [
+    "zámeno do stredu",
+    "it, him, me… medzi sloveso a časticu",
+    "✓ pick it up, turn it off, look it up ✗ turn off it",
+    "kap. 9"
+   ]
+  ],
+  "detaily": [
+   [
+    {
+     "h": "Dva významy",
+     "t": "Vyzdvihnúť niekoho alebo niečo. Alebo naučiť sa niečo mimochodom, bez učenia.",
+     "ex": [
+      "They will pick me up in front of the school.",
+      "She picked up a little Spanish on vacation."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "starať sa o",
+     "t": "Predmet je až za časticou, nedá sa rozdeliť.",
+     "ex": [
+      "He's not going to look after his parents.",
+      "Who looks after your dog?"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "prekonať, preniesť sa cez",
+     "t": "Problém, chorobu alebo sklamanie.",
+     "ex": [
+      "I can't get over that problem."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "prejsť (znova)",
+     "t": "Prejsť si poznámky, cvičenia, text.",
+     "ex": [
+      "We didn't go over all the exercises yesterday.",
+      "Before the exam I had gone over all my notes."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "vychovať",
+     "t": "Pozor, nie „priniesť hore“.",
+     "ex": [
+      "My grandma has brought me up."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "vyhľadať",
+     "t": "Slovo v slovníku alebo informáciu. Zámeno ide do stredu.",
+     "ex": [
+      "Are you looking it up in the book?",
+      "Look up the word in the dictionary."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "vzlietnuť",
+     "t": "Lietadlo. Ďalší bežný význam: vyzliecť si (oblečenie).",
+     "ex": [
+      "The plane hasn't taken off yet.",
+      "Take off your shoes. (vyzleč si)"
+     ],
+     "m": true
+    }
+   ],
+   [
+    {
+     "h": "vypnúť / zapnúť",
+     "t": "Prístroj, svetlo. Zámeno ide do stredu.",
+     "ex": [
+      "Turn it off! ✓ · ✗ Turn off it!",
+      "Can you turn on the light?"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "vyplniť",
+     "t": "Formulár, dotazník. Obe varianty znamenajú to isté.",
+     "ex": [
+      "We were filling out this form for 2 hours."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "vyskúšať si oblečenie",
+     "t": "Iba oblečenie, topánky. Vyskúšať niečo iné = try.",
+     "ex": [
+      "I want to try on these shoes.",
+      "Can I try it on?"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "hľadať",
+     "t": "Ešte si to nenašiel. Rozdiel: look up = vyhľadať informáciu, look after = starať sa.",
+     "ex": [
+      "What are you still looking for?"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "vychádzať s",
+     "t": "Mať dobrý vzťah s niekým.",
+     "ex": [
+      "How does he get on with his neighbours?",
+      "I get on well with my sister."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "vzdať sa, prestať",
+     "t": "Po give up ide -ing, keď prestaneš s nejakou činnosťou.",
+     "ex": [
+      "He gave up smoking.",
+      "Why didn't you give it up?"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "it, him, me patrí do stredu",
+     "t": "Pri oddeliteľných frázových slovesách ide zámeno vždy medzi sloveso a časticu. Podstatné meno môže byť pred aj za časticou.",
+     "ex": [
+      "Turn the TV off. = Turn off the TV.",
+      "Turn it off. ✓ · ✗ Turn off it.",
+      "Pick it up. · Look it up."
+     ]
+    }
+   ]
+  ]
+ },
+ "pomocky_nove": [
+  {
+   "skratka": "IT GOES IN THE MIDDLE",
+   "vyznam": "Zámeno sa vkladá do stredu: turn it off, pick me up, look it up."
+  },
+  {
+   "skratka": "LOOK: AFTER – FOR – UP",
+   "vyznam": "after = starám sa, for = hľadám, up = vyhľadám v slovníku."
+  },
+  {
+   "skratka": "GET: OVER – ON WITH",
+   "vyznam": "get over = preniesť sa cez niečo, get on with = vychádzať s niekým."
+  }
+ ],
+ "pasce": [
+  {
+   "pravidlo": "Zámeno medzi sloveso a časticu",
+   "priklad": "✓ Turn it off! ✓ pick it up ✗ turn off it",
+   "skratka": "IT GOES IN THE MIDDLE",
+   "ref": "9"
+  },
+  {
+   "pravidlo": "look after / look for / look up",
+   "priklad": "look after = starať sa · look for = hľadať · look up = vyhľadať v slovníku",
+   "skratka": "LOOK: AFTER – FOR – UP",
+   "ref": "9"
+  },
+  {
+   "pravidlo": "give up + -ing",
+   "priklad": "He gave up smoking. ✗ gave up to smoke",
+   "skratka": null,
+   "ref": "9, 8.1"
+  },
+  {
+   "pravidlo": "pick up má dva významy",
+   "priklad": "They will pick me up (vyzdvihnú ma). She picked up a little Spanish (naučila sa mimochodom).",
+   "skratka": null,
+   "ref": "9"
+  },
+  {
+   "pravidlo": "fill in = fill out, go over = go through",
+   "priklad": "We were filling out this form. We didn't go over all the exercises.",
+   "skratka": null,
+   "ref": "9"
+  }
+ ],
+ "obrazky": [],
+ "karticky": [
+  {
+   "id": "fk01",
+   "f": "pick up",
+   "b": "vyzdvihnúť; naučiť sa mimochodom – They will pick me up in front of the school. She picked up a little Spanish on vacation.",
+   "ref": "9"
+  },
+  {
+   "id": "fk02",
+   "f": "look after",
+   "b": "starať sa – He's not going to look after his parents.",
+   "ref": "9"
+  },
+  {
+   "id": "fk03",
+   "f": "get over",
+   "b": "prekonať, preniesť sa cez – I can't get over that problem.",
+   "ref": "9"
+  },
+  {
+   "id": "fk04",
+   "f": "go over / go through",
+   "b": "prejsť (poznámky, cvičenia) – We didn't go over all the exercises yesterday.",
+   "ref": "9"
+  },
+  {
+   "id": "fk05",
+   "f": "bring up",
+   "b": "vychovať – My grandma has brought me up.",
+   "ref": "9"
+  },
+  {
+   "id": "fk06",
+   "f": "look up",
+   "b": "vyhľadať (v slovníku) – Are you looking it up in the book?",
+   "ref": "9"
+  },
+  {
+   "id": "fk07",
+   "f": "take off",
+   "b": "vzlietnuť – The plane hasn't taken off yet.",
+   "ref": "9"
+  },
+  {
+   "id": "fk08",
+   "f": "turn off / turn on",
+   "b": "vypnúť / zapnúť – Turn it off!",
+   "ref": "9"
+  },
+  {
+   "id": "fk09",
+   "f": "fill in / fill out",
+   "b": "vyplniť – We were filling out this form for 2 hours.",
+   "ref": "9"
+  },
+  {
+   "id": "fk10",
+   "f": "try on",
+   "b": "vyskúšať si (oblečenie) – I want to try on these shoes.",
+   "ref": "9"
+  },
+  {
+   "id": "fk11",
+   "f": "look for",
+   "b": "hľadať – What are you still looking for?",
+   "ref": "9"
+  },
+  {
+   "id": "fk12",
+   "f": "get on with",
+   "b": "vychádzať s – How does he get on with his neighbours?",
+   "ref": "9"
+  },
+  {
+   "id": "fk13",
+   "f": "give up",
+   "b": "vzdať sa, prestať – Why didn't you give it up? He gave up smoking.",
+   "ref": "9"
+  },
+  {
+   "id": "fk14",
+   "f": "Kam ide zámeno?",
+   "b": "Medzi sloveso a časticu: pick it up, turn it off, look it up ✗ turn off it.",
+   "ref": "9"
+  }
+ ],
+ "stare_chyby": [],
+ "uroven1": [
+  {
+   "id": "f1-31",
+   "q": "Each time she was sewing something, she’d call for Michelle to try ___ her creations.",
+   "opts": [
+    "up",
+    "of",
+    "on",
+    "for"
+   ],
+   "a": 2,
+   "why": "try on = vyskúšať si (oblečenie): try on her creations.",
+   "ref": "9",
+   "zdroj": "NÚCEM 2009, úloha 29"
+  },
+  {
+   "id": "f1-32",
+   "q": "At the age of forty, divorced and with a two-year-old daughter to ___, she moved in with her parents.",
+   "opts": [
+    "look for",
+    "look forward to",
+    "look after",
+    "look up"
+   ],
+   "a": 2,
+   "why": "look after = starať sa (o dcéru). look for = hľadať, look up = vyhľadať v slovníku.",
+   "ref": "9",
+   "zdroj": "NÚCEM 2009, úloha 32"
+  },
+  {
+   "id": "f1-33",
+   "q": "Sasha felt Toby ___ looked after properly, so she had to take him out.",
+   "opts": [
+    "wasn’t being",
+    "hasn’t been",
+    "isn’t being",
+    "shouldn’t be"
+   ],
+   "a": 0,
+   "why": "look after = starať sa. O Tobyho sa (v škôlke) nestarali dobre a dej prebiehal v minulosti → wasn't being looked after.",
+   "ref": "9, 6.1",
+   "zdroj": "NÚCEM 2013, úloha 34"
+  },
+  {
+   "q": "They will ___ me up in front of the school.",
+   "opts": [
+    "take",
+    "pick",
+    "look",
+    "give"
+   ],
+   "a": 1,
+   "why": "pick up = vyzdvihnúť (niekoho autom).",
+   "ref": "9",
+   "id": "f1-34"
+  },
+  {
+   "q": "I can't ___ over that problem.",
+   "opts": [
+    "give",
+    "look",
+    "get",
+    "bring"
+   ],
+   "a": 2,
+   "why": "get over = prekonať, preniesť sa cez.",
+   "ref": "9",
+   "id": "f1-35"
+  },
+  {
+   "q": "My grandma has ___ me up.",
+   "opts": [
+    "brought",
+    "picked",
+    "given",
+    "taken"
+   ],
+   "a": 0,
+   "why": "bring up = vychovať: brought me up.",
+   "ref": "9",
+   "id": "f1-36"
+  },
+  {
+   "q": "If you don't know a word, look it ___ in the dictionary.",
+   "opts": [
+    "after",
+    "for",
+    "up",
+    "on"
+   ],
+   "a": 2,
+   "why": "look up = vyhľadať v slovníku.",
+   "ref": "9",
+   "id": "f1-37"
+  },
+  {
+   "q": "The plane hasn't ___ off yet.",
+   "opts": [
+    "turned",
+    "taken",
+    "given",
+    "got"
+   ],
+   "a": 1,
+   "why": "take off = vzlietnuť: The plane hasn't taken off yet.",
+   "ref": "9",
+   "id": "f1-38"
+  },
+  {
+   "q": "The TV is too loud. Please, ___!",
+   "opts": [
+    "turn off it",
+    "turn it off",
+    "turn it of",
+    "turn of it"
+   ],
+   "a": 1,
+   "why": "Zámeno ide medzi sloveso a časticu: turn it off.",
+   "ref": "9",
+   "id": "f1-39"
+  },
+  {
+   "q": "We were ___ out this form for two hours.",
+   "opts": [
+    "filling",
+    "giving",
+    "looking",
+    "taking"
+   ],
+   "a": 0,
+   "why": "fill out = fill in = vyplniť.",
+   "ref": "9",
+   "id": "f1-40"
+  },
+  {
+   "q": "What are you still looking ___?",
+   "opts": [
+    "after",
+    "up",
+    "for",
+    "on"
+   ],
+   "a": 2,
+   "why": "look for = hľadať. Predložka ide na koniec otázky.",
+   "ref": "9, 3.3",
+   "id": "f1-41"
+  },
+  {
+   "q": "How does he get ___ with his neighbours?",
+   "opts": [
+    "over",
+    "up",
+    "on",
+    "off"
+   ],
+   "a": 2,
+   "why": "get on with = vychádzať s niekým.",
+   "ref": "9",
+   "id": "f1-42"
+  },
+  {
+   "q": "He gave ___ smoking last year.",
+   "opts": [
+    "off",
+    "in",
+    "over",
+    "up"
+   ],
+   "a": 3,
+   "why": "give up = prestať, vzdať sa (+ -ing).",
+   "ref": "9, 8.1",
+   "id": "f1-43"
+  },
+  {
+   "q": "She ___ up a little Spanish on vacation.",
+   "opts": [
+    "looked",
+    "brought",
+    "gave",
+    "picked"
+   ],
+   "a": 3,
+   "why": "pick up = naučiť sa mimochodom.",
+   "ref": "9",
+   "id": "f1-44"
+  }
+ ],
+ "uroven2": [
+  {
+   "q": "Can you look ___ my cat while I'm on holiday?",
+   "a": [
+    "after"
+   ],
+   "why": "look after = starať sa.",
+   "ref": "9",
+   "id": "f2-31"
+  },
+  {
+   "q": "Have you found your keys? – No, I'm still looking ___ them.",
+   "a": [
+    "for"
+   ],
+   "why": "look for = hľadať.",
+   "ref": "9",
+   "id": "f2-32"
+  },
+  {
+   "q": "We didn't go ___ all the exercises yesterday.",
+   "a": [
+    "over",
+    "through"
+   ],
+   "why": "go over / go through = prejsť (cvičenia, poznámky).",
+   "ref": "9",
+   "id": "f2-33"
+  },
+  {
+   "q": "Please, fill ___ this form.",
+   "a": [
+    "in",
+    "out"
+   ],
+   "why": "fill in / fill out = vyplniť.",
+   "ref": "9",
+   "id": "f2-34"
+  },
+  {
+   "q": "Can I try ___ these shoes?",
+   "a": [
+    "on"
+   ],
+   "why": "try on = vyskúšať si (oblečenie).",
+   "ref": "9",
+   "id": "f2-35"
+  },
+  {
+   "q": "It's dark here. Turn the light ___, please.",
+   "a": [
+    "on"
+   ],
+   "why": "turn on = zapnúť.",
+   "ref": "9",
+   "id": "f2-36"
+  },
+  {
+   "q": "I'll pick you ___ at 7.",
+   "a": [
+    "up"
+   ],
+   "why": "pick up = vyzdvihnúť.",
+   "ref": "9",
+   "id": "f2-37"
+  },
+  {
+   "q": "It took her a long time to get ___ the illness.",
+   "a": [
+    "over"
+   ],
+   "why": "get over = prekonať, preniesť sa cez.",
+   "ref": "9",
+   "id": "f2-38"
+  },
+  {
+   "q": "He was brought ___ by his grandparents.",
+   "a": [
+    "up"
+   ],
+   "why": "bring up = vychovať (tu v trpnom rode).",
+   "ref": "9, 6",
+   "id": "f2-39"
+  },
+  {
+   "q": "Smoking is bad for you. Why don't you give it ___?",
+   "a": [
+    "up"
+   ],
+   "why": "give up = prestať. Zámeno ide do stredu: give it up.",
+   "ref": "9",
+   "id": "f2-40"
+  },
+  {
+   "q": "I get ___ well with my sister.",
+   "a": [
+    "on"
+   ],
+   "why": "get on with = vychádzať s niekým.",
+   "ref": "9",
+   "id": "f2-41"
+  },
+  {
+   "q": "The plane took ___ at 6 a.m.",
+   "a": [
+    "off"
+   ],
+   "why": "take off = vzlietnuť.",
+   "ref": "9",
+   "id": "f2-42"
+  }
+ ],
+ "uroven3": [
+  {
+   "id": "f3-a",
+   "typ": "abcd",
+   "nazov": "Text A · výber zo 4 možností",
+   "pokyn": "Pre každú medzeru (1–8) vyber jednu správnu možnosť A, B, C alebo D.",
+   "odseky": [
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "Hi Jana! Last week my parents flew to London, so my aunt looked {1} us. On Monday she picked us {2} from school. In the evening my brother couldn't find his phone, so we looked {3} it everywhere. Then I had to fill {4} a form for the school trip. I didn't know one word, so I looked it {5} online. On Friday my parents' plane took {6} late, but they arrived safely. Mum brought me a T-shirt and I tried it {7} immediately. I get {8} really well with my aunt, so it was a great week."
+    }
+   ],
+   "text": "Hi Jana! Last week my parents flew to London, so my aunt looked {1} us. On Monday she picked us {2} from school. In the evening my brother couldn't find his phone, so we looked {3} it everywhere. Then I had to fill {4} a form for the school trip. I didn't know one word, so I looked it {5} online. On Friday my parents' plane took {6} late, but they arrived safely. Mum brought me a T-shirt and I tried it {7} immediately. I get {8} really well with my aunt, so it was a great week.",
+   "items": [
+    {
+     "opts": [
+      "for",
+      "up",
+      "after",
+      "on"
+     ],
+     "a": 2,
+     "why": "look after = starať sa.",
+     "ref": "9",
+     "n": 1
+    },
+    {
+     "opts": [
+      "up",
+      "on",
+      "off",
+      "over"
+     ],
+     "a": 0,
+     "why": "pick up = vyzdvihnúť.",
+     "ref": "9",
+     "n": 2
+    },
+    {
+     "opts": [
+      "after",
+      "for",
+      "up",
+      "over"
+     ],
+     "a": 1,
+     "why": "look for = hľadať.",
+     "ref": "9",
+     "n": 3
+    },
+    {
+     "opts": [
+      "on",
+      "up",
+      "in",
+      "off"
+     ],
+     "a": 2,
+     "why": "fill in = vyplniť.",
+     "ref": "9",
+     "n": 4
+    },
+    {
+     "opts": [
+      "for",
+      "after",
+      "over",
+      "up"
+     ],
+     "a": 3,
+     "why": "look up = vyhľadať (v slovníku, online).",
+     "ref": "9",
+     "n": 5
+    },
+    {
+     "opts": [
+      "up",
+      "off",
+      "over",
+      "on"
+     ],
+     "a": 1,
+     "why": "take off = vzlietnuť.",
+     "ref": "9",
+     "n": 6
+    },
+    {
+     "opts": [
+      "on",
+      "up",
+      "off",
+      "in"
+     ],
+     "a": 0,
+     "why": "try on = vyskúšať si oblečenie: tried it on.",
+     "ref": "9",
+     "n": 7
+    },
+    {
+     "opts": [
+      "over",
+      "up",
+      "off",
+      "on"
+     ],
+     "a": 3,
+     "why": "get on (with) = vychádzať s niekým.",
+     "ref": "9",
+     "n": 8
+    }
+   ]
+  },
+  {
+   "id": "f3-b",
+   "typ": "slovo",
+   "nazov": "Text B · doplň jedno slovo",
+   "pokyn": "Do každej medzery (1–8) napíš jedno slovo. Pravopisná chyba sa ráta ako chyba.",
+   "odseky": [
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "My grandad {1} me up because my parents worked abroad. He taught me never to give {2}. When I failed my driving test, it took me a month to get {3} it. Before the second test we went {4} all the rules together. On the day of the test, he picked me {5} at 7 and said: \"Turn your phone {6} and focus.\" I passed! Now he is old and I look {7} him. I really get on {8} him."
+    }
+   ],
+   "text": "My grandad {1} me up because my parents worked abroad. He taught me never to give {2}. When I failed my driving test, it took me a month to get {3} it. Before the second test we went {4} all the rules together. On the day of the test, he picked me {5} at 7 and said: \"Turn your phone {6} and focus.\" I passed! Now he is old and I look {7} him. I really get on {8} him.",
+   "items": [
+    {
+     "a": [
+      "brought"
+     ],
+     "why": "bring up = vychovať, minulosť: brought me up.",
+     "ref": "9",
+     "n": 1
+    },
+    {
+     "a": [
+      "up"
+     ],
+     "why": "give up = vzdať sa.",
+     "ref": "9",
+     "n": 2
+    },
+    {
+     "a": [
+      "over"
+     ],
+     "why": "get over = preniesť sa cez niečo.",
+     "ref": "9",
+     "n": 3
+    },
+    {
+     "a": [
+      "over",
+      "through"
+     ],
+     "why": "go over / go through = prejsť (pravidlá, poznámky).",
+     "ref": "9",
+     "n": 4
+    },
+    {
+     "a": [
+      "up"
+     ],
+     "why": "pick up = vyzdvihnúť.",
+     "ref": "9",
+     "n": 5
+    },
+    {
+     "a": [
+      "off"
+     ],
+     "why": "turn off = vypnúť.",
+     "ref": "9",
+     "n": 6
+    },
+    {
+     "a": [
+      "after"
+     ],
+     "why": "look after = starať sa.",
+     "ref": "9",
+     "n": 7
+    },
+    {
+     "a": [
+      "with"
+     ],
+     "why": "get on with = vychádzať s niekým.",
+     "ref": "9",
+     "n": 8
+    }
+   ]
+  }
+ ],
+ "realne": {
+  "urovne": {
+   "u1": [
+    3,
+    14
+   ],
+   "u2": [
+    0,
+    12
+   ],
+   "u3a": [
+    0,
+    8
+   ],
+   "u3b": [
+    0,
+    8
+   ]
+  },
+  "spolu": [
+   3,
+   42
+  ]
+ }
+}

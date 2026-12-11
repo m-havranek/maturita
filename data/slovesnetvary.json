@@ -1,0 +1,932 @@
+{
+ "id": "slovesnetvary",
+ "prefix": "gt",
+ "nazov": "Slovesné tvary mimo poznámok",
+ "cast": 2,
+ "cislo": 12,
+ "zdroj": "Mimo poznámok – vysvetlenia pripravila appka, úlohy z maturitných testov 2009–2026 (odpovede podľa oficiálnych kľúčov)",
+ "mimo_poznamok": true,
+ "pokyn_slovo": "Do medzery napíš správny tvar slovesa v zátvorke.",
+ "urovne_nazvy": {
+  "1": "1 · Výber z možností",
+  "2": "2 · Tvar slovesa",
+  "3a": "3A · Text z testu A–D",
+  "3b": "3B · Text, tvar slovesa"
+ },
+ "podkapitoly": {
+  "M12.1": "Participiálne vety (-ing, having + 3. tvar, being + 3. tvar, 3. tvar)",
+  "M12.2": "wish a inverzia (so are, nor does he)",
+  "M12.3": "Infinitív a väzby (to have had, be visiting, about to be…)",
+  "M12.4": "would a modálne tvary",
+  "M12.5": "Frázové slovesá a ustálené spojenia"
+ },
+ "teoria": {
+  "nadpis": "Slovesné tvary mimo poznámok na jednu obrazovku",
+  "uvod": "Tvary, ktoré v tvojich poznámkach nie sú, ale v testoch sa objavili. Najčastejšie participiálne vety: skrátená vedľajšia veta bez podmetu, podmet je rovnaký ako v hlavnej vete. Klikni na riadok a zobrazí sa vysvetlenie s príkladmi.",
+  "stlpce": [
+   "Tvar",
+   "Kedy",
+   "Príklad z testu",
+   "Kde"
+  ],
+  "akcent": 0,
+  "riadky": [
+   [
+    "-ing",
+    "činný význam, súčasný dej",
+    "Using geochemical techniques, experts have compared … · He lived there for years herding sheep. · Simply having someone to babysit would help.",
+    "časť 2 · 12.1"
+   ],
+   [
+    "having + 3. tvar",
+    "dej sa stal skôr",
+    "By 1999, having achieved his ambition, he handed them back.",
+    "časť 2 · 12.1"
+   ],
+   [
+    "being + 3. tvar / 3. tvar",
+    "trpný význam (niekto to robil jemu / s vecou)",
+    "Being encouraged by his father, Marco started … · the computers used in patrol cars",
+    "časť 2 · 12.1"
+   ],
+   [
+    "wish + past perfect",
+    "ľutovanie minulosti",
+    "This is something I wish hadn’t happened.",
+    "časť 2 · 12.2"
+   ],
+   [
+    "so / neither / nor + pomocné sloveso + podmet",
+    "aj / ani (inverzia)",
+    "Money is important, and so are health and freedom. · Nor does he drive.",
+    "časť 2 · 12.2"
+   ],
+   [
+    "infinitív",
+    "to have + 3. tvar = minulosť · be + -ing = priebeh · about to be = práve sa chystá",
+    "honoured to have had the career · excited to be visiting · research about to be published",
+    "časť 2 · 12.3"
+   ],
+   [
+    "worth + -ing",
+    "oplatí sa",
+    "It’s well worth wandering around the food hall",
+    "časť 2 · 12.3"
+   ],
+   [
+    "holé sloveso",
+    "po cannot help but, why not, hear somebody",
+    "cannot help but be amazed · why not take your time · hear somebody say",
+    "časť 2 · 12.3"
+   ],
+   [
+    "would",
+    "opakovaný dej v minulosti · budúcnosť v minulosti · podmienka",
+    "her mum would buy patterns · they were not going to be popular · every girl would be after",
+    "časť 2 · 12.4"
+   ],
+   [
+    "frázové a ustálené",
+    "",
+    "turn up (objaviť sa) · show off (predviesť) · blow away (odfúknuť) · take the risk",
+    "časť 2 · 12.5"
+   ]
+  ],
+  "detaily": [
+   [
+    {
+     "h": "Skrátená veta s -ing",
+     "t": "-ing tvar nahrádza celú vedľajšiu vetu, keď ten, kto koná, je rovnaký ako podmet hlavnej vety. Význam je činný.",
+     "ex": [
+      "Using new techniques, experts have compared… (= Experts used new techniques and…)",
+      "He lived there for years herding sheep.",
+      "Simply having someone to babysit would help. (-ing ako podmet)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Dej sa stal skôr",
+     "t": "Ako past perfect, len v skrátenej vete. Najprv jedno, potom druhé.",
+     "ex": [
+      "Having achieved his ambition, he handed them back. (najprv dosiahol, potom vrátil)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Trpný význam",
+     "t": "3. tvar v skrátenej vete znamená, že niekto robil niečo s ním alebo s vecou.",
+     "ex": [
+      "the computers used in patrol cars (= which are used)",
+      "Being encouraged by his father, Marco started…"
+     ]
+    },
+    {
+     "h": "-ing vs. 3. tvar",
+     "t": "-ing = robí sám. 3. tvar = robí sa s ním.",
+     "ex": [
+      "a man using a computer (používa)",
+      "a computer used by a man (je používaný)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Ľutovanie minulosti",
+     "t": "Kiežby sa niečo v minulosti nebolo stalo.",
+     "ex": [
+      "I wish it hadn't happened.",
+      "I wish I had studied more."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "aj ja / ani ja",
+     "t": "Po so, neither, nor ide najprv pomocné sloveso, potom podmet. so = aj (kladná veta). neither/nor = ani (záporná veta).",
+     "ex": [
+      "Money is important, and so are health and freedom.",
+      "He doesn't smoke. Nor does he drive.",
+      "I like it. – So do I. · I don't like it. – Neither do I."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Tvary infinitívu",
+     "t": "to have + 3. tvar = minulosť. to be + -ing = práve prebieha. about to = práve sa chystá.",
+     "ex": [
+      "honoured to have had the career (že mal)",
+      "excited to be visiting (že práve navštevuje)",
+      "about to be published (čoskoro vyjde)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Oplatí sa",
+     "t": "Po worth vždy -ing.",
+     "ex": [
+      "It's worth wandering around. ✓ · ✗ worth to wander"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Bez to",
+     "t": "Po týchto výrazoch ide sloveso bez to.",
+     "ex": [
+      "cannot help but be amazed (nedá sa nežasnúť)",
+      "Why not take your time?",
+      "I heard somebody say… (počul som niekoho povedať)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Tri významy",
+     "t": "Opakovaný zvyk v minulosti (ako used to), budúcnosť z pohľadu minulosti, podmienka.",
+     "ex": [
+      "Her mum would buy patterns. (zvykla kupovať)",
+      "He knew they would win. (budúcnosť v minulosti)",
+      "I would go if I could."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Z testov",
+     "t": "",
+     "ex": [
+      "turn up = objaviť sa",
+      "show off = predvádzať sa",
+      "blow away = odfúknuť (aj ohromiť)",
+      "take the risk = riskovať"
+     ]
+    }
+   ]
+  ]
+ },
+ "pomocky_nove": [
+  {
+   "skratka": "ROBÍ SÁM → -ING, ROBIA S NÍM → 3. TVAR",
+   "vyznam": "Using techniques, experts … (experti používajú) · the computers used in cars (počítače sú používané)."
+  },
+  {
+   "skratka": "SKÔR → HAVING + 3. TVAR",
+   "vyznam": "Having achieved his ambition, he handed them back. Najprv dosiahol, potom vrátil."
+  },
+  {
+   "skratka": "SO ARE / NOR DOES HE",
+   "vyznam": "Po so / neither / nor ide najprv pomocné sloveso, potom podmet."
+  }
+ ],
+ "pasce": [
+  {
+   "pravidlo": "Being encouraged × Encouraging",
+   "priklad": "Being encouraged into the business by his father = otec povzbudzoval jeho (trpný) · Encouraging = on by povzbudzoval niekoho",
+   "skratka": "ROBÍ SÁM → -ING, ROBIA S NÍM → 3. TVAR",
+   "ref": "M12.1"
+  },
+  {
+   "pravidlo": "wish + had + 3. tvar",
+   "priklad": "I wish it hadn’t happened (minulosť) ✓ · I wish it didn’t happen ✗",
+   "skratka": null,
+   "ref": "M12.2"
+  },
+  {
+   "pravidlo": "so are, nie are so",
+   "priklad": "Money is important, and so are health and freedom.",
+   "skratka": "SO ARE / NOR DOES HE",
+   "ref": "M12.2"
+  },
+  {
+   "pravidlo": "cannot help but + holé sloveso",
+   "priklad": "one cannot help but be amazed ✓ · cannot help being amazed ✓ · cannot help but being ✗",
+   "skratka": null,
+   "ref": "M12.3"
+  },
+  {
+   "pravidlo": "would = zvykol",
+   "priklad": "her mum would buy patterns and create her own look (opakovane v minulosti)",
+   "skratka": null,
+   "ref": "M12.4"
+  }
+ ],
+ "obrazky": [],
+ "karticky": [
+  {
+   "id": "gtk01",
+   "f": "Using techniques, experts …",
+   "b": "-ing = podmet robí dej sám",
+   "ref": "M12.1"
+  },
+  {
+   "id": "gtk02",
+   "f": "Having achieved his ambition, …",
+   "b": "having + 3. tvar = skorší dej",
+   "ref": "M12.1"
+  },
+  {
+   "id": "gtk03",
+   "f": "Being encouraged by his father, …",
+   "b": "being + 3. tvar = trpný význam",
+   "ref": "M12.1"
+  },
+  {
+   "id": "gtk04",
+   "f": "the computers ___ (use) in cars",
+   "b": "used (trpný význam)",
+   "ref": "M12.1"
+  },
+  {
+   "id": "gtk05",
+   "f": "I wish it ___ (not happen).",
+   "b": "hadn’t happened",
+   "ref": "M12.2"
+  },
+  {
+   "id": "gtk06",
+   "f": "…, and so ___ health and freedom",
+   "b": "are",
+   "ref": "M12.2"
+  },
+  {
+   "id": "gtk07",
+   "f": "Nor ___ (drive, he).",
+   "b": "does he drive",
+   "ref": "M12.2"
+  },
+  {
+   "id": "gtk08",
+   "f": "honoured ___ (have) the career",
+   "b": "to have had",
+   "ref": "M12.3"
+  },
+  {
+   "id": "gtk09",
+   "f": "research ___ published (práve sa chystá)",
+   "b": "about to be",
+   "ref": "M12.3"
+  },
+  {
+   "id": "gtk10",
+   "f": "cannot help but ___ amazed",
+   "b": "be",
+   "ref": "M12.3"
+  },
+  {
+   "id": "gtk11",
+   "f": "her mum ___ buy patterns (zvykla)",
+   "b": "would",
+   "ref": "M12.4"
+  },
+  {
+   "id": "gtk12",
+   "f": "a package ___ at her door",
+   "b": "turned up",
+   "ref": "M12.5"
+  }
+ ],
+ "stare_chyby": [],
+ "uroven1": [
+  {
+   "id": "gt1-31",
+   "q": "There are multiple lakes and ponds with artificial grottoes and waterfalls, a children’s amusement park and regular summer events ___.",
+   "opts": [
+    "enjoying",
+    "enjoyed",
+    "enjoy",
+    "to enjoy"
+   ],
+   "a": 3,
+   "why": "regular summer events to enjoy = podujatia, ktoré si môžeš užiť (podstatné meno + to + sloveso).",
+   "ref": "M12.3",
+   "zdroj": "NÚCEM 2026, úloha 26"
+  },
+  {
+   "id": "gt1-32",
+   "q": "It’s well worth ___ around the food hall, where you can buy beautiful chocolates and candied chestnuts to take home as an edible souvenir.",
+   "opts": [
+    "wander",
+    "wandering",
+    "wandered",
+    "to wander"
+   ],
+   "a": 1,
+   "why": "It’s well worth wandering around = oplatí sa poprechádzať (worth + -ing).",
+   "ref": "M12.3",
+   "zdroj": "NÚCEM 2026, úloha 32"
+  },
+  {
+   "id": "gt1-33",
+   "q": "She feels honoured ___ the career she did and privileged that she found her position in life.",
+   "opts": [
+    "to have had",
+    "having had",
+    "to have",
+    "having"
+   ],
+   "a": 0,
+   "why": "She feels honoured to have had the career she did = že mala takú kariéru (to have + 3. tvar = minulosť). having had sa po honoured nepoužíva, to have / having = mať teraz.",
+   "ref": "M12.3",
+   "zdroj": "NÚCEM 2025, úloha 40"
+  },
+  {
+   "id": "gt1-34",
+   "q": "Money is important, and ___ health and freedom.",
+   "opts": [
+    "so are",
+    "such are",
+    "are so",
+    "are such"
+   ],
+   "a": 0,
+   "why": "Money is important, and so are health and freedom = a takisto aj zdravie a sloboda (so + pomocné sloveso + podmet).",
+   "ref": "M12.2",
+   "zdroj": "NÚCEM 2019, úloha 23"
+  },
+  {
+   "id": "gt1-35",
+   "q": "On that particular day I was very excited to ___ Newbury Berkshire, England (and it’ll be a long time before you hear somebody say that again), scene of some historically significant Civil War events back in the 1600s.",
+   "opts": [
+    "be visiting",
+    "be being visited",
+    "be visited",
+    "have been visited"
+   ],
+   "a": 0,
+   "why": "excited to be visiting Newbury = nadšený, že navštevujem (priebehový infinitív). be visited / be being visited / have been visited = trpný rod (niekto by navštevoval mňa).",
+   "ref": "M12.3",
+   "zdroj": "NÚCEM 2016, úloha 24"
+  },
+  {
+   "id": "gt1-36",
+   "q": "New research ___ published suggests that over the decades the archaelogists may have been chipping away at the wrong rocks.",
+   "opts": [
+    "is to be",
+    "will be",
+    "about to be",
+    "may be"
+   ],
+   "a": 2,
+   "why": "New research about to be published = výskum, ktorý bude čoskoro uverejnený (about to be = práve sa chystá). is to be / will be / may be by potrebovali which.",
+   "ref": "M12.3",
+   "zdroj": "NÚCEM 2015, úloha 27"
+  },
+  {
+   "id": "gt1-37",
+   "q": "Walking into the shop, one cannot help but ___ at the skill and productivity of these ladies – and some men, too.",
+   "opts": [
+    "amazed",
+    "be amazed",
+    "being amazed",
+    "amazing"
+   ],
+   "a": 1,
+   "why": "one cannot help but be amazed = človek musí žasnúť (cannot help but + holé sloveso).",
+   "ref": "M12.3",
+   "zdroj": "NÚCEM 2014, úloha 30"
+  },
+  {
+   "id": "gt1-38",
+   "q": "Simply ___ someone to babysit would make a huge difference.",
+   "opts": [
+    "having had",
+    "having",
+    "had",
+    "had had"
+   ],
+   "a": 1,
+   "why": "Simply having someone to babysit would make a difference = už len to, že by mali niekoho (-ing ako podmet vety).",
+   "ref": "M12.1",
+   "zdroj": "NÚCEM 2013, úloha 28"
+  },
+  {
+   "id": "gt1-39",
+   "q": "Michelle’s mum was trendy, and when Michelle was young her mum ___ patterns and create her own unique look.",
+   "opts": [
+    "would buy",
+    "bought",
+    "had bought",
+    "have bought"
+   ],
+   "a": 0,
+   "why": "her mum would buy patterns and create her own look = zvykla kupovať (would = opakovaný dej v minulosti; create bez -ed to prezrádza).",
+   "ref": "M12.4",
+   "zdroj": "NÚCEM 2009, úloha 28"
+  },
+  {
+   "id": "gt1-40",
+   "q": "So, why ___ your time and spend a day or two in Wexford, home of the Kennedy clan, when visiting Ireland?",
+   "opts": [
+    "not take",
+    "not to take",
+    "not taking",
+    "don’t take"
+   ],
+   "a": 0,
+   "why": "So, why not take your time = prečo si nedať čas (why not + holé sloveso).",
+   "ref": "M12.3",
+   "zdroj": "NÚCEM 2023, úloha 40"
+  },
+  {
+   "id": "gt1-41",
+   "q": "On that particular day I was very excited to be visiting Newbury Berkshire, England (and it’ll be a long time before you hear somebody ___ that again), scene of some historically significant Civil War events back in the 1600s.",
+   "opts": [
+    "to say",
+    "say",
+    "having said",
+    "said"
+   ],
+   "a": 1,
+   "why": "you hear somebody say that = počuť niekoho povedať (hear + osoba + holé sloveso).",
+   "ref": "M12.3",
+   "zdroj": "NÚCEM 2016, úloha 25"
+  },
+  {
+   "id": "gt1-42",
+   "q": "___ geochemical techniques, experts from National Museum of Wales have compared samples of rock from Stonehenge with data from the Preseli site and have concluded the bluestones in fact came from Carn Goedog.",
+   "opts": [
+    "Use",
+    "To use",
+    "Using",
+    "Used"
+   ],
+   "a": 2,
+   "why": "Using geochemical techniques, experts have compared = s použitím (participiálna veta, experti používajú techniky sami).",
+   "ref": "M12.1",
+   "zdroj": "NÚCEM 2015, úloha 31"
+  },
+  {
+   "id": "gt1-43",
+   "q": "It was in November last year that a package which had been dispatched by Amazon, where she has been a regular customer for more than a decade, ___ unexpectedly at her door.",
+   "opts": [
+    "called up",
+    "drew up",
+    "turned up",
+    "showed up"
+   ],
+   "a": 2,
+   "why": "a package turned up unexpectedly at her door = balík sa nečakane objavil. called up = zavolal, drew up = vypracoval, showed up sa hovorí skôr o ľuďoch (prišiel).",
+   "ref": "M12.5",
+   "zdroj": "NÚCEM 2022, úloha 24"
+  },
+  {
+   "id": "gt1-1",
+   "q": "I wish I ___ more time to study for yesterday’s test.",
+   "opts": [
+    "have",
+    "had had",
+    "would have",
+    "had"
+   ],
+   "a": 1,
+   "why": "Ľutovanie minulosti (yesterday) → wish + past perfect: had had.",
+   "ref": "M12.2"
+  },
+  {
+   "id": "gt1-2",
+   "q": "___ the door, she saw a big dog in the garden.",
+   "opts": [
+    "Opening",
+    "Opened",
+    "To open",
+    "Open"
+   ],
+   "a": 0,
+   "why": "Ona otvorila dvere (činný význam, súčasný dej) → Opening.",
+   "ref": "M12.1"
+  },
+  {
+   "id": "gt1-3",
+   "q": "I can’t swim, and neither ___ my brother.",
+   "opts": [
+    "does",
+    "can",
+    "is",
+    "has"
+   ],
+   "a": 1,
+   "why": "neither + rovnaké pomocné sloveso ako v prvej vete (can’t) + podmet → neither can my brother.",
+   "ref": "M12.2"
+  }
+ ],
+ "uroven2": [
+  {
+   "id": "gt2-31",
+   "q": "He lived there for several years ___ (herd) sheep.",
+   "a": [
+    "herding"
+   ],
+   "why": "He lived there for several years herding sheep = žil tam a pásol ovce (súčasný dej → -ing).",
+   "ref": "M12.1",
+   "zdroj": "NÚCEM 2011, úloha 59"
+  },
+  {
+   "id": "gt2-32",
+   "q": "Police officials in the Texas city of 1.3 million people believe the error originates in a menu on the computers ___ (use) in patrol cars.",
+   "a": [
+    "used"
+   ],
+   "why": "the computers used in patrol cars = počítače používané v autách (trpný význam → 3. tvar).",
+   "ref": "M12.1",
+   "zdroj": "NÚCEM 2010, úloha 56"
+  },
+  {
+   "id": "gt2-33",
+   "q": "‘This is something I wish ___ (happen, not).",
+   "a": [
+    "had not happened",
+    "hadn't happened"
+   ],
+   "why": "something I wish hadn’t happened = kiež by sa to nebolo stalo (wish + past perfect = ľutovanie minulosti). Kľúč berie aj had not happened.",
+   "ref": "M12.2",
+   "zdroj": "NÚCEM 2010, úloha 58"
+  },
+  {
+   "id": "gt2-34",
+   "q": "Everything Marco did was inspired by his childhood. ___ (Encourage) into the restaurant business by his father, himself a chef, Marco started, at 17, in the best hotel in Harrogate.",
+   "a": [
+    "being encouraged"
+   ],
+   "why": "Being encouraged into the business by his father, Marco started = keďže ho otec povzbudzoval (trpný význam → being + 3. tvar).",
+   "ref": "M12.1",
+   "zdroj": "NÚCEM 2009, úloha 54"
+  },
+  {
+   "id": "gt2-35",
+   "q": "By 1999, ___ (achieve) his ambition, he handed them back and hung up his apron.",
+   "a": [
+    "having achieved"
+   ],
+   "why": "By 1999, having achieved his ambition, he handed them back = keď už dosiahol svoj cieľ (skorší dej → having + 3. tvar).",
+   "ref": "M12.1",
+   "zdroj": "NÚCEM 2009, úloha 56"
+  },
+  {
+   "id": "gt2-36",
+   "q": "Nor ___ (drive, he).",
+   "a": [
+    "does he drive"
+   ],
+   "why": "Nor does he drive = ani nešoféruje (po nor inverzia: pomocné sloveso + podmet + sloveso).",
+   "ref": "M12.2",
+   "zdroj": "NÚCEM 2009, úloha 59"
+  },
+  {
+   "id": "gt2-1",
+   "q": "___ (finish) her homework, she went out with her friends.",
+   "a": [
+    "having finished"
+   ],
+   "why": "Najprv dokončila úlohu, potom odišla → having + 3. tvar.",
+   "ref": "M12.1"
+  },
+  {
+   "id": "gt2-2",
+   "q": "I wish I ___ (know) the answer to this question now.",
+   "a": [
+    "knew"
+   ],
+   "why": "Prianie o prítomnosti (now) → wish + minulý čas: knew.",
+   "ref": "M12.2"
+  }
+ ],
+ "uroven3": [
+  {
+   "id": "gt3-a",
+   "typ": "abcd",
+   "nazov": "Text A · výber zo 4 možností",
+   "pokyn": "Úryvky z maturitných testov a jeden vymyslený odsek. Pre každú medzeru (1–9) vyber jednu správnu možnosť A, B, C alebo D.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2019",
+     "nazov": "NÚCEM 2019 · Canada",
+     "text": "The first {1} here were aboriginal – or First Nations – peoples."
+    },
+    {
+     "zdroj": "NÚCEM 2015",
+     "nazov": "NÚCEM 2015 · Stonehenge’s Origins",
+     "text": "Richard Bevins, one of those involved in the study, pointed out that they {2} be terribly popular with some fellow experts."
+    },
+    {
+     "zdroj": "NÚCEM 2014",
+     "nazov": "NÚCEM 2014 · From Home to Market",
+     "text": "In today’s globalised society, it is incredibly difficult to be sure you {3} a genuine article, rather than one made with wool without the characteristics that have made Icelandic wool so special for hundreds of years."
+    },
+    {
+     "zdroj": "NÚCEM 2013",
+     "nazov": "NÚCEM 2013 · Moving is a Process of Loss and Gain",
+     "text": "The riots, the economic downturn and the crime all helped them decide to {4} the risk."
+    },
+    {
+     "zdroj": "NÚCEM 2012",
+     "nazov": "NÚCEM 2012 · A Perfect Heroine for Hard Times",
+     "text": "She could easily inspire a line of clothes that every young girl {5} after."
+    },
+    {
+     "zdroj": "NÚCEM 2018",
+     "nazov": "NÚCEM 2018 · Santa Monica",
+     "text": "If you have a wildly printed bathing suit that’s too loud for the community pool at home, this is your time to wear it and {6} some personality."
+    },
+    {
+     "zdroj": "NÚCEM 2010",
+     "nazov": "NÚCEM 2010 · Discovering Drylands",
+     "text": "These winds can blow {7} rain clouds."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "{8} by a young architect, our new school library is very modern. When I was a child, my grandfather {9} tell me stories every evening."
+    }
+   ],
+   "text": "The first {1} here were aboriginal – or First Nations – peoples. Richard Bevins, one of those involved in the study, pointed out that they {2} be terribly popular with some fellow experts. In today’s globalised society, it is incredibly difficult to be sure you {3} a genuine article, rather than one made with wool without the characteristics that have made Icelandic wool so special for hundreds of years. The riots, the economic downturn and the crime all helped them decide to {4} the risk. She could easily inspire a line of clothes that every young girl {5} after. If you have a wildly printed bathing suit that’s too loud for the community pool at home, this is your time to wear it and {6} some personality. These winds can blow {7} rain clouds. {8} by a young architect, our new school library is very modern. When I was a child, my grandfather {9} tell me stories every evening.",
+   "items": [
+    {
+     "n": 1,
+     "opts": [
+      "settling",
+      "settled",
+      "settle",
+      "to settle"
+     ],
+     "a": 3,
+     "why": "The first to settle here were aboriginal peoples = prví, ktorí sa tu usadili (the first + to + sloveso).",
+     "ref": "M12.3",
+     "zdroj": "NÚCEM 2019, úloha 26"
+    },
+    {
+     "n": 2,
+     "opts": [
+      "ought not to",
+      "were not going to",
+      "should not",
+      "could not"
+     ],
+     "a": 1,
+     "why": "pointed out that they were not going to be popular = že nebudú obľúbení (budúcnosť v minulosti). ought not to / should not = nemali by, could not = nemohli.",
+     "ref": "M12.4",
+     "zdroj": "NÚCEM 2015, úloha 33"
+    },
+    {
+     "n": 3,
+     "opts": [
+      "are getting",
+      "have to get",
+      "should get",
+      "might get"
+     ],
+     "a": 0,
+     "why": "difficult to be sure you are getting a genuine article = že dostávaš pravý výrobok (práve teraz pri kúpe). have to / should / might get menia význam: musíš, mal by si, možno.",
+     "ref": "M12.4",
+     "zdroj": "NÚCEM 2014, úloha 27"
+    },
+    {
+     "n": 4,
+     "opts": [
+      "make",
+      "do",
+      "take",
+      "have"
+     ],
+     "a": 2,
+     "why": "decide to take the risk = rozhodnúť sa riskovať (take a risk). make, do, have sa s risk nespájajú.",
+     "ref": "M12.5",
+     "zdroj": "NÚCEM 2013, úloha 23"
+    },
+    {
+     "n": 5,
+     "opts": [
+      "has been",
+      "was",
+      "can be",
+      "would be"
+     ],
+     "a": 3,
+     "why": "a line of clothes that every young girl would be after = po ktorých by túžilo každé dievča (would ako v podmienke; could easily inspire).",
+     "ref": "M12.4",
+     "zdroj": "NÚCEM 2012, úloha 38"
+    },
+    {
+     "n": 6,
+     "opts": [
+      "speak up",
+      "show off",
+      "succeed in",
+      "prevail over"
+     ],
+     "a": 1,
+     "why": "wear it and show off some personality = predviesť svoju osobnosť (show off). speak up = hovoriť nahlas, succeed in = uspieť v, prevail over = zvíťaziť nad.",
+     "ref": "M12.5",
+     "zdroj": "NÚCEM 2018, úloha 31"
+    },
+    {
+     "n": 7,
+     "opts": [
+      "down",
+      "away",
+      "up",
+      "off"
+     ],
+     "a": 1,
+     "why": "winds can blow away rain clouds = odfúknuť dažďové mraky (blow away).",
+     "ref": "M12.5",
+     "zdroj": "NÚCEM 2010, úloha 24"
+    },
+    {
+     "n": 8,
+     "opts": [
+      "Designing",
+      "Designed",
+      "Having designed",
+      "To design"
+     ],
+     "a": 1,
+     "why": "Knižnicu niekto navrhol (trpný význam) → Designed.",
+     "ref": "M12.1"
+    },
+    {
+     "n": 9,
+     "opts": [
+      "would",
+      "will",
+      "was",
+      "used"
+     ],
+     "a": 0,
+     "why": "Opakovaný dej v minulosti + holé sloveso → would (used by potrebovalo to).",
+     "ref": "M12.4"
+    }
+   ]
+  },
+  {
+   "id": "gt3-b",
+   "typ": "slovo",
+   "nazov": "Text B · tvar slovesa",
+   "pokyn": "Úryvky z maturitných testov a jeden vymyslený odsek. Do každej medzery (1–8) napíš správny tvar slovesa v zátvorke.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2009",
+     "nazov": "NÚCEM 2009 · A Celebrity Chef",
+     "text": "Everything Marco did was inspired by his childhood. {1} (Encourage) into the restaurant business by his father, himself a chef, Marco started, at 17, in the best hotel in Harrogate. … By 1999, {2} (achieve) his ambition, he handed them back and hung up his apron. … Nor {3} (drive, he)."
+    },
+    {
+     "zdroj": "NÚCEM 2010",
+     "nazov": "NÚCEM 2010 · Fined for Not Speaking English",
+     "text": "Police officials in the Texas city of 1.3 million people believe the error originates in a menu on the computers {4} (use) in patrol cars. … ‘This is something I wish {5} (happen, not)."
+    },
+    {
+     "zdroj": "NÚCEM 2011",
+     "nazov": "NÚCEM 2011 · St. Patrick’s Day",
+     "text": "He lived there for several years {6} (herd) sheep."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "{7} (be) very tired after the trip, we went to bed early. I wish I {8} (bring) my camera with me."
+    }
+   ],
+   "text": "Everything Marco did was inspired by his childhood. {1} (Encourage) into the restaurant business by his father, himself a chef, Marco started, at 17, in the best hotel in Harrogate. … By 1999, {2} (achieve) his ambition, he handed them back and hung up his apron. … Nor {3} (drive, he). Police officials in the Texas city of 1.3 million people believe the error originates in a menu on the computers {4} (use) in patrol cars. … ‘This is something I wish {5} (happen, not). He lived there for several years {6} (herd) sheep. {7} (be) very tired after the trip, we went to bed early. I wish I {8} (bring) my camera with me.",
+   "items": [
+    {
+     "n": 1,
+     "a": [
+      "being encouraged"
+     ],
+     "why": "Being encouraged into the business by his father, Marco started = keďže ho otec povzbudzoval (trpný význam → being + 3. tvar).",
+     "ref": "M12.1",
+     "zdroj": "NÚCEM 2009, úloha 54"
+    },
+    {
+     "n": 2,
+     "a": [
+      "having achieved"
+     ],
+     "why": "By 1999, having achieved his ambition, he handed them back = keď už dosiahol svoj cieľ (skorší dej → having + 3. tvar).",
+     "ref": "M12.1",
+     "zdroj": "NÚCEM 2009, úloha 56"
+    },
+    {
+     "n": 3,
+     "a": [
+      "does he drive"
+     ],
+     "why": "Nor does he drive = ani nešoféruje (po nor inverzia: pomocné sloveso + podmet + sloveso).",
+     "ref": "M12.2",
+     "zdroj": "NÚCEM 2009, úloha 59"
+    },
+    {
+     "n": 4,
+     "a": [
+      "used"
+     ],
+     "why": "the computers used in patrol cars = počítače používané v autách (trpný význam → 3. tvar).",
+     "ref": "M12.1",
+     "zdroj": "NÚCEM 2010, úloha 56"
+    },
+    {
+     "n": 5,
+     "a": [
+      "had not happened",
+      "hadn't happened"
+     ],
+     "why": "something I wish hadn’t happened = kiež by sa to nebolo stalo (wish + past perfect = ľutovanie minulosti). Kľúč berie aj had not happened.",
+     "ref": "M12.2",
+     "zdroj": "NÚCEM 2010, úloha 58"
+    },
+    {
+     "n": 6,
+     "a": [
+      "herding"
+     ],
+     "why": "He lived there for several years herding sheep = žil tam a pásol ovce (súčasný dej → -ing).",
+     "ref": "M12.1",
+     "zdroj": "NÚCEM 2011, úloha 59"
+    },
+    {
+     "n": 7,
+     "a": [
+      "being"
+     ],
+     "why": "Dôvod v participiálnej vete → Being very tired (keďže sme boli unavení).",
+     "ref": "M12.1"
+    },
+    {
+     "n": 8,
+     "a": [
+      "had brought"
+     ],
+     "why": "Ľutovanie minulosti → wish + had + 3. tvar: had brought.",
+     "ref": "M12.2"
+    }
+   ]
+  }
+ ],
+ "realne": {
+  "urovne": {
+   "u1": [
+    13,
+    16
+   ],
+   "u2": [
+    6,
+    8
+   ],
+   "u3a": [
+    7,
+    9
+   ],
+   "u3b": [
+    6,
+    8
+   ]
+  },
+  "spolu": [
+   32,
+   41
+  ],
+  "unikatne_realne": 26
+ }
+}

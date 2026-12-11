@@ -1,0 +1,1243 @@
+{
+ "id": "tvorbapridavne",
+ "prefix": "wa",
+ "nazov": "Tvorba slov 2 – prídavné mená a príslovky",
+ "cast": 2,
+ "cislo": 6,
+ "zdroj": "Mimo poznámok – vysvetlenia pripravila appka, úlohy z maturitných testov 2009–2026 (odpovede podľa oficiálnych kľúčov)",
+ "mimo_poznamok": true,
+ "urovne_nazvy": {
+  "1": "1 · Slovo v zátvorke",
+  "2": "2 · Slovo v zátvorke – ťažšie",
+  "3a": "3A · Text z testu",
+  "3b": "3B · Text z testu"
+ },
+ "podkapitoly": {
+  "M6.1": "Prídavné mená -able / -ible",
+  "M6.2": "Prídavné mená -al / -ial",
+  "M6.3": "Prídavné mená -ful / -less",
+  "M6.4": "Prídavné mená -ous / -ive",
+  "M6.5": "Iné prípony prídavných mien (-ate, -ent, -ic, -y, -ed, -ing)",
+  "M6.6": "Príslovky -ly"
+ },
+ "teoria": {
+  "nadpis": "Prídavné mená a príslovky na jednu obrazovku",
+  "uvod": "Pred podstatným menom alebo za be / become / seem ide prídavné meno (a powerful antioxidant, she is fearless). Pri slovese, prídavnom mene alebo celej vete ide príslovka (repeatedly crossed, seemingly endless, Truly, …). Klikni na riadok a zobrazí sa vysvetlenie s príkladmi.",
+  "stlpce": [
+   "Prípona",
+   "Význam",
+   "Príklady z testov",
+   "Pravopis",
+   "Kde"
+  ],
+  "akcent": 0,
+  "riadky": [
+   [
+    "-able / -ible",
+    "dá sa, je možné",
+    "navigate → navigable, avail → available, comfort → comfortable, enjoy → enjoyable, suit → suitable, sense → sensible",
+    "-ate odpadne: navigate → navigable · sensible = rozumný, sensitive = citlivý",
+    "časť 2 · 6.1"
+   ],
+   [
+    "-al / -ial",
+    "týkajúci sa",
+    "commerce → commercial, globe → global, office → official, spirit → spiritual, universe → universal, medicine → medical, tradition → traditional",
+    "-e odpadne: globe → global · office → official, commerce → commercial (-ce → -cial)",
+    "časť 2 · 6.2"
+   ],
+   [
+    "-ful",
+    "plný niečoho",
+    "power → powerful, thought → thoughtful, youth → youthful, beauty → beautiful",
+    "vždy jedno l · -y → -i: beauty → beautiful",
+    "časť 2 · 6.3"
+   ],
+   [
+    "-less",
+    "bez niečoho",
+    "count → countless, wire → wireless, fear → fearless, mind → mindless",
+    "countless = nespočetné (veľmi veľa)",
+    "časť 2 · 6.3"
+   ],
+   [
+    "-ous",
+    "majúci vlastnosť",
+    "religion → religious, courage → courageous, glamour → glamorous",
+    "courage → courageous (e zostáva) · glamour → glamorous (u odpadne)",
+    "časť 2 · 6.4"
+   ],
+   [
+    "-ive",
+    "majúci vlastnosť, schopný",
+    "comprehend → comprehensive, extend → extensive, impression → impressive, act → active",
+    "-d → -sive: extend → extensive",
+    "časť 2 · 6.4"
+   ],
+   [
+    "iné: -ate, -ent, -ant, -ic, -y, -ist, -ed, -ing",
+    "rôzne",
+    "passion → passionate, accuracy → accurate, literacy → literate, suffice → sufficient, vibrancy → vibrant, specify → specific, grass → grassy, might → mighty, touch → touchy, sex → sexist, choose → chosen, wound → wounded, width → wide, like → likely, amaze → amazing",
+    "-acy → -ate: accuracy → accurate · the + prídavné meno = skupina ľudí: the wounded · likely je prídavné meno, aj keď končí na -ly",
+    "časť 2 · 6.5"
+   ],
+   [
+    "príslovky -ly",
+    "ako? ako veľmi? celá veta",
+    "seem → seemingly, true → truly, repeat → repeatedly, strategy → strategically, occasion → occasionally, ready → readily, serious → seriously, joint → jointly",
+    "-y → -ily: ready → readily · -ic → -ically: strategically · true → truly (e odpadne) · -al + ly = -ally: occasionally",
+    "časť 2 · 6.6 · kap. 10.2"
+   ]
+  ],
+  "detaily": [
+   [
+    {
+     "h": "dá sa",
+     "t": "Väčšinou -able. -ate na konci odpadne.",
+     "ex": [
+      "enjoy → enjoyable, comfort → comfortable",
+      "navigate → navigable",
+      "sense → sensible (rozumný) · sensitive (citlivý)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "týkajúci sa",
+     "t": "Koncové -e odpadne. -ce sa často mení na -cial.",
+     "ex": [
+      "globe → global, tradition → traditional",
+      "office → official, commerce → commercial"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "plný niečoho",
+     "t": "Vždy len jedno l. Koncové y sa mení na i.",
+     "ex": [
+      "power → powerful, beauty → beautiful",
+      "✗ beautifull"
+     ]
+    },
+    {
+     "h": "-ful vs. -less",
+     "t": "Často tvoria protiklady.",
+     "ex": [
+      "careful (opatrný) · careless (neopatrný)",
+      "useful · useless"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "bez niečoho",
+     "t": "Opak -ful. Pozor, countless neznamená „bez počtu“ v zmysle malo, ale nespočetne veľa.",
+     "ex": [
+      "fear → fearless (nebojácny)",
+      "wire → wireless (bezdrôtový)",
+      "count → countless (nespočetné)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "majúci vlastnosť",
+     "t": "Pravopis: courage → courageous (e zostane), glamour → glamorous (u odpadne).",
+     "ex": [
+      "religion → religious",
+      "danger → dangerous, fame → famous"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "majúci vlastnosť",
+     "t": "Sloveso na -d mení koncovku na -sive.",
+     "ex": [
+      "act → active, impress → impressive",
+      "extend → extensive, comprehend → comprehensive"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Menej časté prípony",
+     "t": "Rozhodni podľa významu vety. -ed/-ing platí rovnako ako pri bored/boring.",
+     "ex": [
+      "passion → passionate, accuracy → accurate",
+      "suffice → sufficient, vibrancy → vibrant",
+      "grass → grassy, might → mighty",
+      "the wounded = zranení (skupina ľudí)",
+      "likely je prídavné meno, aj keď končí na -ly"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Opisuje sloveso alebo celú vetu",
+     "t": "Ak slovo v medzere opisuje, AKO sa niečo deje, alebo stojí na začiatku vety, je to príslovka.",
+     "ex": [
+      "ready → readily (y → ily)",
+      "strategic → strategically (-ic → -ically)",
+      "true → truly (e odpadne)",
+      "occasional → occasionally (dve l)"
+     ]
+    }
+   ]
+  ]
+ },
+ "pomocky_nove": [
+  {
+   "skratka": "PRED PODSTATNÝM MENOM = PRÍDAVNÉ",
+   "vyznam": "a ___ antioxidant, the ___ atmosphere, ___ reasons → prídavné meno. Za be / become / seem tiež: she is fearless, became literate."
+  },
+  {
+   "skratka": "PRED PRÍDAVNÝM MENOM = PRÍSLOVKA",
+   "vyznam": "___ endless, ___ difficult, ___ complicated → príslovka -ly: seemingly endless, comparatively difficult."
+  },
+  {
+   "skratka": "FUL = 1 L",
+   "vyznam": "-ful má vždy jedno l: powerful, beautiful. Až príslovka má dve: beautifully."
+  },
+  {
+   "skratka": "Y → I",
+   "vyznam": "beauty → beautiful, ready → readily, lazy → lazily. Pred -ful a -ly sa koncové y mení na i."
+  },
+  {
+   "skratka": "IC → ICALLY",
+   "vyznam": "strategic → strategically, basic → basically. Príslovka z -ic má -ally (výnimka publicly)."
+  }
+ ],
+ "pasce": [
+  {
+   "pravidlo": "sensible ≠ sensitive",
+   "priklad": "sensible advice = rozumná rada · a sensitive person = citlivý človek",
+   "skratka": null,
+   "ref": "M6.1"
+  },
+  {
+   "pravidlo": "likely je prídavné meno",
+   "priklad": "the shocking pages most likely to grab our attention · likely = pravdepodobný (be likely to). Rovnako friendly, lovely, lonely.",
+   "skratka": null,
+   "ref": "M6.5"
+  },
+  {
+   "pravidlo": "countless = veľmi veľa",
+   "priklad": "There are countless examples = nespočetné množstvo. -less tu neznamená málo.",
+   "skratka": null,
+   "ref": "M6.3"
+  },
+  {
+   "pravidlo": "the + prídavné meno = skupina ľudí",
+   "priklad": "Walking With The Wounded · the rights of the disabled · the rich, the poor. Bez -s.",
+   "skratka": null,
+   "ref": "M6.5"
+  },
+  {
+   "pravidlo": "width → wide, nie width",
+   "priklad": "a wide vocal range · podstatné meno width (šírka) zmeň na prídavné meno wide.",
+   "skratka": "PRED PODSTATNÝM MENOM = PRÍDAVNÉ",
+   "ref": "M6.5"
+  },
+  {
+   "pravidlo": "-ing = vec, -ed = človek",
+   "priklad": "the amazing thing, inspiring stories · I was amazed. Rovnako ako v kap. 10.3.",
+   "skratka": null,
+   "ref": "M6.5, 10.3"
+  },
+  {
+   "pravidlo": "Príslovka pred prídavným menom",
+   "priklad": "seemingly endless, comparatively difficult, madly complicated, strategically important",
+   "skratka": "PRED PRÍDAVNÝM MENOM = PRÍSLOVKA",
+   "ref": "M6.6, 10.2"
+  },
+  {
+   "pravidlo": "Pravopis -ly",
+   "priklad": "true → truly (bez e) · ready → readily · occasional → occasionally (ll) · strategic → strategically",
+   "skratka": "Y → I",
+   "ref": "M6.6"
+  }
+ ],
+ "obrazky": [],
+ "karticky": [
+  {
+   "id": "wak01",
+   "f": "avail / suit / enjoy",
+   "b": "available / suitable / enjoyable",
+   "ref": "M6.1"
+  },
+  {
+   "id": "wak02",
+   "f": "navigate / sense",
+   "b": "navigable / sensible (rozumný)",
+   "ref": "M6.1"
+  },
+  {
+   "id": "wak03",
+   "f": "commerce / office / globe",
+   "b": "commercial / official / global",
+   "ref": "M6.2"
+  },
+  {
+   "id": "wak04",
+   "f": "spirit / universe / medicine / tradition",
+   "b": "spiritual / universal / medical / traditional",
+   "ref": "M6.2"
+  },
+  {
+   "id": "wak05",
+   "f": "power / thought / youth / beauty",
+   "b": "powerful / thoughtful / youthful / beautiful (jedno l)",
+   "ref": "M6.3"
+  },
+  {
+   "id": "wak06",
+   "f": "count / wire / fear / mind",
+   "b": "countless / wireless / fearless / mindless",
+   "ref": "M6.3"
+  },
+  {
+   "id": "wak07",
+   "f": "religion / courage / glamour",
+   "b": "religious / courageous / glamorous",
+   "ref": "M6.4"
+  },
+  {
+   "id": "wak08",
+   "f": "comprehend / extend / impression / act",
+   "b": "comprehensive / extensive / impressive / active",
+   "ref": "M6.4"
+  },
+  {
+   "id": "wak09",
+   "f": "passion / accuracy / literacy",
+   "b": "passionate / accurate / literate",
+   "ref": "M6.5"
+  },
+  {
+   "id": "wak10",
+   "f": "suffice / vibrancy / specify",
+   "b": "sufficient / vibrant / specific",
+   "ref": "M6.5"
+  },
+  {
+   "id": "wak11",
+   "f": "grass / might / touch",
+   "b": "grassy / mighty / touchy",
+   "ref": "M6.5"
+  },
+  {
+   "id": "wak12",
+   "f": "width / choose / wound",
+   "b": "wide / chosen / the wounded",
+   "ref": "M6.5"
+  },
+  {
+   "id": "wak13",
+   "f": "like (prídavné meno)",
+   "b": "likely = pravdepodobný",
+   "ref": "M6.5"
+  },
+  {
+   "id": "wak14",
+   "f": "amaze / inspire",
+   "b": "amazing / inspiring (vec)",
+   "ref": "M6.5, 10.3"
+  },
+  {
+   "id": "wak15",
+   "f": "seem / true / ready",
+   "b": "seemingly / truly / readily",
+   "ref": "M6.6"
+  },
+  {
+   "id": "wak16",
+   "f": "repeat / strategy / occasion",
+   "b": "repeatedly / strategically / occasionally",
+   "ref": "M6.6"
+  }
+ ],
+ "stare_chyby": [],
+ "uroven1": [
+  {
+   "id": "wa1-31",
+   "q": "Adopted by members of royalty, high-ranking officers, aristocrats and fellow prime ministers Stanley Baldwin and Winston Churchill, its ___ (time) wisdom, particularly in the face of the rise of the people’s stress, made it a policy of the powerful.",
+   "a": [
+    "timeless"
+   ],
+   "why": "its timeless wisdom = nadčasová múdrosť: time → timeless.",
+   "ref": "M6.3",
+   "zdroj": "NÚCEM 2026, úloha 42"
+  },
+  {
+   "id": "wa1-32",
+   "q": "Adopted by members of royalty, high-ranking officers, aristocrats and fellow prime ministers Stanley Baldwin and Winston Churchill, its timeless wisdom, particularly in the face of the rise of the people’s stress, made it a policy of the ___ (power).",
+   "a": [
+    "powerful"
+   ],
+   "why": "a policy of the powerful = politika mocných (the + prídavné meno = skupina ľudí): power → powerful.",
+   "ref": "M6.3",
+   "zdroj": "NÚCEM 2026, úloha 43"
+  },
+  {
+   "id": "wa1-33",
+   "q": "We make ourselves ___ (avail) to our mates and this reassures them about the sincerity of our affection for them.",
+   "a": [
+    "available"
+   ],
+   "why": "make ourselves ___ = byť k dispozícii: avail → available.",
+   "ref": "M6.1",
+   "zdroj": "NÚCEM 2017, úloha 45"
+  },
+  {
+   "id": "wa1-34",
+   "q": "More worrying still are the remedies ___ (avail) on the internet to treat self-diagnosed problems.",
+   "a": [
+    "available"
+   ],
+   "why": "the remedies ___ on the internet = dostupné: avail → available.",
+   "ref": "M6.1",
+   "zdroj": "NÚCEM 2012, úloha 50"
+  },
+  {
+   "id": "wa1-35",
+   "q": "For those interested in wild flowers, early summer is also the best time to spot unusual orchids amongst other ___ (enjoy) flowers, particularly in meadows or hedgerows.",
+   "a": [
+    "enjoyable"
+   ],
+   "why": "Pred podstatným menom flowers ide prídavné meno: enjoy → enjoyable.",
+   "ref": "M6.1",
+   "zdroj": "NÚCEM 2009, úloha 48"
+  },
+  {
+   "id": "wa1-36",
+   "q": "Even relatively new hedges and man-made environments, such as reservoirs and disused railway embankments, can still be awash with flowers and provide a ___ (suit) home for a variety of wildlife.",
+   "a": [
+    "suitable"
+   ],
+   "why": "Pred podstatným menom home ide prídavné meno: suit → suitable (vhodný).",
+   "ref": "M6.1",
+   "zdroj": "NÚCEM 2009, úloha 49"
+  },
+  {
+   "id": "wa1-37",
+   "q": "First of all, it showed the triumph of justice that through the action of a hero, innocence can be asserted in spite of the confusions of circumstances and ___ (office) incompetence.",
+   "a": [
+    "official"
+   ],
+   "why": "Pred incompetence ide prídavné meno: office → official (úradný).",
+   "ref": "M6.2",
+   "zdroj": "NÚCEM 2023, úloha 42"
+  },
+  {
+   "id": "wa1-38",
+   "q": "In her career, she’s fought to make the ___ (legalize) system more of the realities of women’s lives.",
+   "a": [
+    "legal"
+   ],
+   "why": "Pred system ide prídavné meno: legalize → legal (právny).",
+   "ref": "M6.2",
+   "zdroj": "NÚCEM 2013, úloha 41"
+  },
+  {
+   "id": "wa1-39",
+   "q": "Dr Google is ready to solve their ___ (medicine) mysteries and provide advice on treatment(s).",
+   "a": [
+    "medical",
+    "medicinal"
+   ],
+   "why": "Pred mysteries ide prídavné meno: medicine → medical. Kľúč berie aj medicinal.",
+   "ref": "M6.2",
+   "zdroj": "NÚCEM 2012, úloha 44"
+  },
+  {
+   "id": "wa1-40",
+   "q": "A man who role-models a ___ (tradition) male attribute such as holding a door open for a woman can be accused of being sexist, or aggressive.",
+   "a": [
+    "traditional"
+   ],
+   "why": "Pred male attribute ide prídavné meno: tradition → traditional.",
+   "ref": "M6.2",
+   "zdroj": "NÚCEM 2011, úloha 48"
+  },
+  {
+   "id": "wa1-41",
+   "q": "There are ___ (count) examples, from caterpillars that mimic snakes to hoverflies that look like wasps.",
+   "a": [
+    "countless"
+   ],
+   "why": "Pred examples ide prídavné meno: count → countless (nespočetné, veľmi veľa).",
+   "ref": "M6.3",
+   "zdroj": "NÚCEM 2025, úloha 47"
+  },
+  {
+   "id": "wa1-42",
+   "q": "We take the time for small, ___ (thought) gestures as well as celebrating big events with them.",
+   "a": [
+    "thoughtful"
+   ],
+   "why": "small, ___ gestures → prídavné meno: thought → thoughtful (ohľaduplný).",
+   "ref": "M6.3",
+   "zdroj": "NÚCEM 2017, úloha 44"
+  },
+  {
+   "id": "wa1-43",
+   "q": "I’m pretty ___ (fear) all around,” Vonn said.",
+   "a": [
+    "fearless"
+   ],
+   "why": "I’m pretty ___ → prídavné meno za be: fear → fearless (nebojácna).",
+   "ref": "M6.3",
+   "zdroj": "NÚCEM 2015, úloha 42"
+  },
+  {
+   "id": "wa1-44",
+   "q": "At his age, the time for ___ (youth) self-indulgence has gone.",
+   "a": [
+    "youthful"
+   ],
+   "why": "Pred self-indulgence ide prídavné meno: youth → youthful (mladícky).",
+   "ref": "M6.3",
+   "zdroj": "NÚCEM 2018, úloha 49"
+  },
+  {
+   "id": "wa1-45",
+   "q": "The new law is the first of its kind in the world and should help the Maori to keep control over the river for environmental and ___ (religion) reasons.",
+   "a": [
+    "religious"
+   ],
+   "why": "environmental and ___ reasons → prídavné meno: religion → religious.",
+   "ref": "M6.4",
+   "zdroj": "NÚCEM 2019, úloha 49"
+  },
+  {
+   "id": "wa1-46",
+   "q": "Vonn, who had staged a comeback in December with an ___ (impression) fifth place finish in the opening Audi FIS Alpine World Cup super G in Lake Louise, felt that a subsequent racing injury in France from December made it impossible to stabilize her knee and be ready to safely ski again next month.",
+   "a": [
+    "impressive"
+   ],
+   "why": "an ___ fifth place → prídavné meno: impression → impressive.",
+   "ref": "M6.4",
+   "zdroj": "NÚCEM 2015, úloha 47"
+  },
+  {
+   "id": "wa1-47",
+   "q": "Lots of them, such as deer, badgers, foxes and bats are most ___ (act) at dawn and dusk, so that is when you are most likely to see them.",
+   "a": [
+    "active"
+   ],
+   "why": "are most ___ at dawn → prídavné meno za be: act → active (aktívne).",
+   "ref": "M6.4",
+   "zdroj": "NÚCEM 2009, úloha 43"
+  },
+  {
+   "id": "wa1-48",
+   "q": "While this is the first recorded example of acoustic mimicry, any time scientists find examples where evolution may have led to adaptation, it’s more evidence for how ___ (amaze) life is.",
+   "a": [
+    "amazing"
+   ],
+   "why": "how ___ life is → prídavné meno o veci: amaze → amazing (-ing = vec).",
+   "ref": "M6.5, 10.3",
+   "zdroj": "NÚCEM 2025, úloha 50"
+  },
+  {
+   "id": "wa1-49",
+   "q": "But beware: online diagnoses can ___ (serious) damage your health … Going online sounds like the perfect solution for busy young women.",
+   "a": [
+    "seriously"
+   ],
+   "why": "can ___ damage → príslovka pri slovese: serious → seriously.",
+   "ref": "M6.6, 10.2",
+   "zdroj": "NÚCEM 2012, úloha 41"
+  },
+  {
+   "id": "wa1-50",
+   "q": "This ties in ___ (neat) with his passion to set up the next Invictus Games.",
+   "a": [
+    "neatly"
+   ],
+   "why": "ties in ___ → príslovka pri slovese: neat → neatly.",
+   "ref": "M6.6, 10.2",
+   "zdroj": "NÚCEM 2018, úloha 43"
+  },
+  {
+   "id": "wa1-51",
+   "q": "For at least 150 years, the Maori people have been fighting to have New Zealand’s third-longest river, the Whanganui, recognised ___ (legal) as a living being.",
+   "a": [
+    "legally"
+   ],
+   "why": "recognised ___ → príslovka pri slovese: legal → legally.",
+   "ref": "M6.6, 10.2",
+   "zdroj": "NÚCEM 2019, úloha 42"
+  },
+  {
+   "id": "wa1-52",
+   "q": "The river will be ___ (joint) represented by one member appointed by the Maori community, or Iwi, and one appointed by the government.",
+   "a": [
+    "jointly"
+   ],
+   "why": "be ___ represented → príslovka pri slovese: joint → jointly (spoločne).",
+   "ref": "M6.6, 10.2",
+   "zdroj": "NÚCEM 2019, úloha 47"
+  },
+  {
+   "id": "wa1-1",
+   "q": "We had a ___ (wonder) day at the seaside.",
+   "a": [
+    "wonderful"
+   ],
+   "why": "Pred podstatným menom day ide prídavné meno: wonder → wonderful (jedno l).",
+   "ref": "M6.3"
+  },
+  {
+   "id": "wa1-2",
+   "q": "A dictionary is very ___ (use) when you learn a new language.",
+   "a": [
+    "useful"
+   ],
+   "why": "very ___ za be → prídavné meno: use → useful (užitočný).",
+   "ref": "M6.3"
+  },
+  {
+   "id": "wa1-3",
+   "q": "This old phone is completely ___ (use) – it doesn’t even turn on.",
+   "a": [
+    "useless"
+   ],
+   "why": "Telefón nefunguje → bez úžitku: use → useless.",
+   "ref": "M6.3"
+  },
+  {
+   "id": "wa1-4",
+   "q": "Please drive ___ (care), the road is icy.",
+   "a": [
+    "carefully"
+   ],
+   "why": "drive ___ → ako? → príslovka: care → careful → carefully.",
+   "ref": "M6.6, 10.2"
+  },
+  {
+   "id": "wa1-5",
+   "q": "Bratislava is an important ___ (culture) centre with many theatres.",
+   "a": [
+    "cultural"
+   ],
+   "why": "Pred podstatným menom centre ide prídavné meno: culture → cultural (-e odpadne + -al).",
+   "ref": "M6.2"
+  }
+ ],
+ "uroven2": [
+  {
+   "id": "wa2-31",
+   "q": "And, ultimately, that is why the current approach is ___ (like) to continue.",
+   "a": [
+    "likely"
+   ],
+   "why": "is likely to continue = pravdepodobne bude pokračovať: like → likely (prídavné meno, be likely to).",
+   "ref": "M6.5",
+   "zdroj": "NÚCEM 2026, úloha 48"
+  },
+  {
+   "id": "wa2-32",
+   "q": "The Whanganui River is the longest ___ (navigate) river in New Zealand that attracts canoeists and day trippers.",
+   "a": [
+    "navigable"
+   ],
+   "why": "Pred podstatným menom river ide prídavné meno: navigate → navigable (splavná) · -ate odpadne.",
+   "ref": "M6.1",
+   "zdroj": "NÚCEM 2019, úloha 50"
+  },
+  {
+   "id": "wa2-33",
+   "q": "There’s no grading of websites to give preference to those offering ___ (sense), unbiased advice, with the shocking pages most likely to grab our attention.",
+   "a": [
+    "sensible"
+   ],
+   "why": "offering ___, unbiased advice → prídavné meno: sense → sensible (rozumný). sensitive = citlivý.",
+   "ref": "M6.1",
+   "zdroj": "NÚCEM 2012, úloha 48"
+  },
+  {
+   "id": "wa2-34",
+   "q": "The river – of enormous ___ (spirit) meaning to the indigenous peoples – was, in fact, recently granted official recognition as a legal entity by New Zealand’s parliament.",
+   "a": [
+    "spiritual"
+   ],
+   "why": "Pred meaning ide prídavné meno: spirit → spiritual (duchovný).",
+   "ref": "M6.2",
+   "zdroj": "NÚCEM 2019, úloha 43"
+  },
+  {
+   "id": "wa2-35",
+   "q": "These role-models have been replaced by Sylvester Stallone, Bruce Willis and Jean Claude Van Damme playing characters who use violence to solve their problems and cause ___ (mind) destruction of other people’s property.",
+   "a": [
+    "mindless"
+   ],
+   "why": "Pred destruction ide prídavné meno: mind → mindless (bezduchý, nezmyselný).",
+   "ref": "M6.3",
+   "zdroj": "NÚCEM 2011, úloha 47"
+  },
+  {
+   "id": "wa2-36",
+   "q": "Next, it demonstrated problem-solving, the triumph of observation and ___ (comprehend) logic over prejudice and laziness.",
+   "a": [
+    "comprehensive"
+   ],
+   "why": "Pred logic ide prídavné meno: comprehend → comprehensive (komplexný).",
+   "ref": "M6.4",
+   "zdroj": "NÚCEM 2023, úloha 43"
+  },
+  {
+   "id": "wa2-37",
+   "q": "The earliest kind of crime fiction were stories based on the defects of legal decisions involving ___ (extend) evidence.",
+   "a": [
+    "extensive",
+    "extended"
+   ],
+   "why": "Pred evidence ide prídavné meno: extend → extensive (rozsiahly). Kľúč berie aj extended.",
+   "ref": "M6.4",
+   "zdroj": "NÚCEM 2023, úloha 45"
+  },
+  {
+   "id": "wa2-38",
+   "q": "The bats have a ___ (width) vocal range and communicate by using numerous sounds.",
+   "a": [
+    "wide"
+   ],
+   "why": "Pred vocal range ide prídavné meno: width (šírka) → wide (široký).",
+   "ref": "M6.5",
+   "zdroj": "NÚCEM 2025, úloha 45"
+  },
+  {
+   "id": "wa2-39",
+   "q": "He also decided to embark on a charity trek for Walking With The ___ (wound) in the autumn.",
+   "a": [
+    "wounded"
+   ],
+   "why": "Walking With The ___ = s ranenými → the + prídavné meno = skupina ľudí: wound → wounded.",
+   "ref": "M6.5",
+   "zdroj": "NÚCEM 2018, úloha 44"
+  },
+  {
+   "id": "wa2-40",
+   "q": "Those ___ (choose) individuals know they can count on us no matter what.",
+   "a": [
+    "chosen"
+   ],
+   "why": "Those ___ individuals = tí vybraní → 3. tvar ako prídavné meno: choose → chosen.",
+   "ref": "M6.5",
+   "zdroj": "NÚCEM 2017, úloha 43"
+  },
+  {
+   "id": "wa2-41",
+   "q": "On the other hand, flattered by the idea of being the other person’s friend, and disappointed that they don’t give us the attention we desire, we can become ___ (touch) and perceive even the biggest compliments as slights.",
+   "a": [
+    "touchy"
+   ],
+   "why": "we can become ___ → prídavné meno za become: touch → touchy (urážlivý).",
+   "ref": "M6.5",
+   "zdroj": "NÚCEM 2017, úloha 50"
+  },
+  {
+   "id": "wa2-42",
+   "q": "Vonn will undergo a surgical operation shortly so that she has ___ (suffice) time to focus on the World Cup season.",
+   "a": [
+    "sufficient"
+   ],
+   "why": "Pred time ide prídavné meno: suffice → sufficient (dostatočný).",
+   "ref": "M6.5",
+   "zdroj": "NÚCEM 2015, úloha 50"
+  },
+  {
+   "id": "wa2-43",
+   "q": "A man who role-models a traditional male attribute such as holding a door open for a woman can be accused of being ___ (sex), or aggressive.",
+   "a": [
+    "sexist"
+   ],
+   "why": "accused of being ___ → prídavné meno: sex → sexist.",
+   "ref": "M6.5",
+   "zdroj": "NÚCEM 2011, úloha 49"
+  },
+  {
+   "id": "wa2-44",
+   "q": "Some listeners expect that I will pronounce every word in the most traditional, most ___ (accuracy), most conservative way.",
+   "a": [
+    "accurate"
+   ],
+   "why": "most traditional, most ___ → prídavné meno: accuracy → accurate (-acy → -ate).",
+   "ref": "M6.5",
+   "zdroj": "NÚCEM 2010, úloha 42"
+  },
+  {
+   "id": "wa2-45",
+   "q": "Some historical linguists have suggested that the T-ful pronunciation had a resurgence after more people became ___ (literacy).",
+   "a": [
+    "literate"
+   ],
+   "why": "people became ___ → prídavné meno za become: literacy → literate (gramotný).",
+   "ref": "M6.5",
+   "zdroj": "NÚCEM 2010, úloha 50"
+  },
+  {
+   "id": "wa2-46",
+   "q": "Many mammals in Britain are comparatively difficult to spot, unless they happen to be squirrels, rabbits or domestic livestock, or unless you go somewhere ___ (specify) to see the ponies or deer in parks.",
+   "a": [
+    "specific",
+    "specifically"
+   ],
+   "why": "go somewhere ___ → somewhere + prídavné meno: specify → specific. Kľúč berie aj specifically.",
+   "ref": "M6.5",
+   "zdroj": "NÚCEM 2009, úloha 42"
+  },
+  {
+   "id": "wa2-47",
+   "q": "There’s no grading of websites to give preference to those offering sensible, unbiased advice, with the shocking pages most ___ (like) to grab our attention.",
+   "a": [
+    "likely"
+   ],
+   "why": "most ___ to grab = s najväčšou pravdepodobnosťou → be likely to: like → likely (prídavné meno).",
+   "ref": "M6.5",
+   "zdroj": "NÚCEM 2012, úloha 49"
+  },
+  {
+   "id": "wa2-48",
+   "q": "Lindsey Vonn, a professional ski racer, has ___ (repeat) crossed this line throughout her illustrious ski racing career.",
+   "a": [
+    "repeatedly"
+   ],
+   "why": "has ___ crossed → príslovka pri slovese: repeat → repeatedly (opakovane).",
+   "ref": "M6.6",
+   "zdroj": "NÚCEM 2015, úloha 41"
+  },
+  {
+   "id": "wa2-49",
+   "q": "While I ___ (ready) admit that ‘offen’ is the most common pronunciation, any claims that it’s more correct or more sophisticated are unsupportable.",
+   "a": [
+    "readily"
+   ],
+   "why": "I ___ admit → príslovka pri slovese: ready → readily (ochotne) · y → i.",
+   "ref": "M6.6",
+   "zdroj": "NÚCEM 2010, úloha 48"
+  },
+  {
+   "id": "wa2-50",
+   "q": "Many mammals in Britain are ___ (comparative) difficult to spot, unless they happen to be squirrels, rabbits or domestic livestock, or unless you go somewhere specific to see the ponies or deer in parks.",
+   "a": [
+    "comparatively"
+   ],
+   "why": "Pred prídavným menom difficult ide príslovka: comparative → comparatively.",
+   "ref": "M6.6, 10.2",
+   "zdroj": "NÚCEM 2009, úloha 41"
+  },
+  {
+   "id": "wa2-1",
+   "q": "She is a very ___ (create) person – she paints, writes songs and designs clothes.",
+   "a": [
+    "creative"
+   ],
+   "why": "Pred person ide prídavné meno: create → creative (-e odpadne + -ive).",
+   "ref": "M6.4"
+  },
+  {
+   "id": "wa2-2",
+   "q": "Climbing without a rope is extremely ___ (danger).",
+   "a": [
+    "dangerous"
+   ],
+   "why": "extremely ___ za be → prídavné meno: danger → dangerous.",
+   "ref": "M6.4"
+  },
+  {
+   "id": "wa2-3",
+   "q": "The exam was ___ (surprise) easy, so everybody passed.",
+   "a": [
+    "surprisingly"
+   ],
+   "why": "Pred prídavným menom easy ide príslovka: surprise → surprising → surprisingly.",
+   "ref": "M6.6"
+  },
+  {
+   "id": "wa2-4",
+   "q": "Don’t worry, the water from this tap is ___ (drink).",
+   "a": [
+    "drinkable"
+   ],
+   "why": "Dá sa piť → -able: drink → drinkable.",
+   "ref": "M6.1"
+  },
+  {
+   "id": "wa2-5",
+   "q": "After three attempts, he ___ (final) passed his driving test.",
+   "a": [
+    "finally"
+   ],
+   "why": "he ___ passed → príslovka pri slovese: final → finally (ll).",
+   "ref": "M6.6"
+  }
+ ],
+ "uroven3": [
+  {
+   "id": "wa3-a",
+   "typ": "slovo",
+   "nazov": "Text A · slovo v zátvorke",
+   "pokyn": "Úryvky z maturitných testov a jeden vymyslený odsek. Do každej medzery (1–15) napíš správny tvar slova v zátvorke. Pravopisná chyba sa ráta ako chyba.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2024",
+     "nazov": "NÚCEM 2024 · Is the BBC Broken?",
+     "text": "Or of David Attenborough’s {1} (passion) ecological and wildlife programmes. Almost every survey of the world-wide reputation of British brands shows the BBC in the top ten – yet it has no shareholders. It is structured around a {2} (mad) complicated model that includes government money, {3} (commerce) partnerships, advertising sales, programme sales and even magazines and hardback books. It has websites, local radio stations in quiet country towns and a {4} (globe) news service that over 40 per cent of Americans used more than once during their 2020 election. It’s an organization unlike any other that’s ever existed and it may be reaching the end of the line. The BBC began life in the early 1920s as an awkward, uncomfortable compromise, managed by a government that didn’t really understand the new {5} (wire) world and the state postal system, known back then as the GPO (General Post Office), which was very good at delivering letters but had no experience in broadcasting. … At its head was a conservative and deeply {6} (religion) former soldier, John Reith."
+    },
+    {
+     "zdroj": "NÚCEM 2016",
+     "nazov": "NÚCEM 2016 · A Tale of Four Cities",
+     "text": "Toronto is a {7} (vibrancy), modern city with more than seven miles of underground tunnels linking shops, offices and car parks. Head north and a {8} (comfort) morning’s drive brings you to Ottawa, the Canadian capital. Canada is officially a bilingual country, but you don’t really notice it until you get to Montreal, the world’s second largest French-speaking city after Paris. Linguists will notice marked differences in accent and vocabulary from Parisian French! Montreal has its {9} (extension) subterranean side – a staggering 20 miles of underground corridors. Visit in summer, though, to enjoy the {10} (grass) hill of the Plateau Mont-Royal, home to the Royal Canadian Mounted Police, and the striking 1976 Olympic Park Stadium. Then it’s on to Quebec City, founded in 1608 by French cartographer and explorer Samuel de Champlain. With its quaint streets and historical buildings, the {11} (impression) atmosphere is different here yet again. Browse the craft shops at the foot of the cliffs, visit the fort, and imagine this {12} (might) frozen solid place in winter."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "Trenčín is a {13} (history) town with a {14} (fame) castle. In summer it is {15} (extreme) busy because of the music festival."
+    }
+   ],
+   "text": "Or of David Attenborough’s {1} (passion) ecological and wildlife programmes. Almost every survey of the world-wide reputation of British brands shows the BBC in the top ten – yet it has no shareholders. It is structured around a {2} (mad) complicated model that includes government money, {3} (commerce) partnerships, advertising sales, programme sales and even magazines and hardback books. It has websites, local radio stations in quiet country towns and a {4} (globe) news service that over 40 per cent of Americans used more than once during their 2020 election. It’s an organization unlike any other that’s ever existed and it may be reaching the end of the line. The BBC began life in the early 1920s as an awkward, uncomfortable compromise, managed by a government that didn’t really understand the new {5} (wire) world and the state postal system, known back then as the GPO (General Post Office), which was very good at delivering letters but had no experience in broadcasting. … At its head was a conservative and deeply {6} (religion) former soldier, John Reith. Toronto is a {7} (vibrancy), modern city with more than seven miles of underground tunnels linking shops, offices and car parks. Head north and a {8} (comfort) morning’s drive brings you to Ottawa, the Canadian capital. Canada is officially a bilingual country, but you don’t really notice it until you get to Montreal, the world’s second largest French-speaking city after Paris. Linguists will notice marked differences in accent and vocabulary from Parisian French! Montreal has its {9} (extension) subterranean side – a staggering 20 miles of underground corridors. Visit in summer, though, to enjoy the {10} (grass) hill of the Plateau Mont-Royal, home to the Royal Canadian Mounted Police, and the striking 1976 Olympic Park Stadium. Then it’s on to Quebec City, founded in 1608 by French cartographer and explorer Samuel de Champlain. With its quaint streets and historical buildings, the {11} (impression) atmosphere is different here yet again. Browse the craft shops at the foot of the cliffs, visit the fort, and imagine this {12} (might) frozen solid place in winter. Trenčín is a {13} (history) town with a {14} (fame) castle. In summer it is {15} (extreme) busy because of the music festival.",
+   "items": [
+    {
+     "n": 1,
+     "a": [
+      "passionate",
+      "impassioned"
+     ],
+     "why": "Pred programmes ide prídavné meno: passion → passionate (zanietený). Kľúč berie aj impassioned.",
+     "ref": "M6.5",
+     "zdroj": "NÚCEM 2024, úloha 41"
+    },
+    {
+     "n": 2,
+     "a": [
+      "madly",
+      "maddeningly"
+     ],
+     "why": "Pred prídavným menom complicated ide príslovka: mad → madly. Kľúč berie aj maddeningly.",
+     "ref": "M6.6, 10.2",
+     "zdroj": "NÚCEM 2024, úloha 42"
+    },
+    {
+     "n": 3,
+     "a": [
+      "commercial"
+     ],
+     "why": "Pred partnerships ide prídavné meno: commerce → commercial (-ce → -cial).",
+     "ref": "M6.2",
+     "zdroj": "NÚCEM 2024, úloha 43"
+    },
+    {
+     "n": 4,
+     "a": [
+      "global"
+     ],
+     "why": "Pred news service ide prídavné meno: globe → global (-e odpadne).",
+     "ref": "M6.2",
+     "zdroj": "NÚCEM 2024, úloha 44"
+    },
+    {
+     "n": 5,
+     "a": [
+      "wireless"
+     ],
+     "why": "Pred world ide prídavné meno: wire → wireless (bezdrôtový = rádio).",
+     "ref": "M6.3",
+     "zdroj": "NÚCEM 2024, úloha 48"
+    },
+    {
+     "n": 6,
+     "a": [
+      "religious"
+     ],
+     "why": "deeply ___ former soldier → prídavné meno: religion → religious (veriaci).",
+     "ref": "M6.4",
+     "zdroj": "NÚCEM 2024, úloha 50"
+    },
+    {
+     "n": 7,
+     "a": [
+      "vibrant"
+     ],
+     "why": "a ___, modern city → prídavné meno: vibrancy → vibrant (živý).",
+     "ref": "M6.5",
+     "zdroj": "NÚCEM 2016, úloha 42"
+    },
+    {
+     "n": 8,
+     "a": [
+      "comfortable"
+     ],
+     "why": "Pred morning’s drive ide prídavné meno: comfort → comfortable.",
+     "ref": "M6.1",
+     "zdroj": "NÚCEM 2016, úloha 43"
+    },
+    {
+     "n": 9,
+     "a": [
+      "extensive"
+     ],
+     "why": "Pred subterranean side ide prídavné meno: extension → extensive (rozsiahly).",
+     "ref": "M6.4",
+     "zdroj": "NÚCEM 2016, úloha 46"
+    },
+    {
+     "n": 10,
+     "a": [
+      "grassy",
+      "grassed"
+     ],
+     "why": "Pred hill ide prídavné meno: grass → grassy (trávnatý). Kľúč berie aj grassed.",
+     "ref": "M6.5",
+     "zdroj": "NÚCEM 2016, úloha 47"
+    },
+    {
+     "n": 11,
+     "a": [
+      "impressive"
+     ],
+     "why": "Pred atmosphere ide prídavné meno: impression → impressive (pôsobivý).",
+     "ref": "M6.4",
+     "zdroj": "NÚCEM 2016, úloha 49"
+    },
+    {
+     "n": 12,
+     "a": [
+      "mighty",
+      "mightily"
+     ],
+     "why": "this ___ frozen solid place → prídavné meno: might → mighty (mohutný). Kľúč berie aj mightily.",
+     "ref": "M6.5",
+     "zdroj": "NÚCEM 2016, úloha 50"
+    },
+    {
+     "n": 13,
+     "a": [
+      "historic",
+      "historical"
+     ],
+     "why": "Pred town ide prídavné meno: history → historic / historical.",
+     "ref": "M6.2"
+    },
+    {
+     "n": 14,
+     "a": [
+      "famous"
+     ],
+     "why": "Pred castle ide prídavné meno: fame → famous (-e odpadne + -ous).",
+     "ref": "M6.4"
+    },
+    {
+     "n": 15,
+     "a": [
+      "extremely"
+     ],
+     "why": "Pred prídavným menom busy ide príslovka: extreme → extremely (e zostáva).",
+     "ref": "M6.6"
+    }
+   ]
+  },
+  {
+   "id": "wa3-b",
+   "typ": "slovo",
+   "nazov": "Text B · slovo v zátvorke",
+   "pokyn": "Úryvky z maturitných testov a jeden vymyslený odsek. Do každej medzery (1–16) napíš správny tvar slova v zátvorke. Pravopisná chyba sa ráta ako chyba.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2014",
+     "nazov": "NÚCEM 2014 · The Monotonous Song of the Tracks",
+     "text": "The dialect and the words are Corsican, but the feeling is {1} (universe). U Trinighellu means The Shaker, and that’s what this inconvenient, narrow railway train does: it shakes the passengers during the whole, slow trip of 85 miles between Corsica’s largest cities, Bastia and Ajaccio. Even though travelling by car is the best way to visit Mediterranean island’s most {2} (beauty) spots and bays, an adventurous ride on The Shaker is a perfect introduction to the mentality of pleasantly {3} (courage) Corsicans. The railway was built towards the end of the nineteenth century, in an attempt by the French government in Paris to further tighten its grip on the freedom-loving Corsicans. By linking the two {4} (strategy) most important cities (situated on the northern and western coasts) they gained access to Corsica’s first sovereign capital, Corte – otherwise hard to capture, situated as it is in the heart of the interior. Thanks to the huge popularity of these uncomfortable trains, cars are {5} (occasion) spotted, occupied by small groups of backpacking tourists and locals on their way home from town."
+    },
+    {
+     "zdroj": "NÚCEM 2022",
+     "nazov": "NÚCEM 2022 · Is Cabbage Good for Your Eyes?",
+     "text": "Cabbage is richer in vitamin C than even oranges, making it a {6} (power) antioxidant, which helps repair wear-and-tear in your body and overcome the problems of ageing. The list of disorders that cabbage can save you from is {7} (seem) endless: it regulates blood pressure, keeps bones sturdy, improves your skin, helps strengthen your hair, and of course, reduces eye ailments. It reduces the likelihood of arthritis, headaches, rheumatism, heart disease, etc. {8} (true), these remedies are not the result of cabbage marketers having a madcap day, inventing ways to promote their vegetable’s extraordinary powers. They point to a number of medical trials to support their claims. Research {9} (excited) demonstrates that cabbage has been proven to be an excellent anti-inflammatory agent, and reduces allergy problems, and joint pain."
+    },
+    {
+     "zdroj": "NÚCEM 2013",
+     "nazov": "NÚCEM 2013 · The Women of the Year",
+     "text": "The law now has changed {10} (significant) but women have still got a long way to go. Women of the Year is an extension of that fight, keeping women and their achievements on the agenda, and showing what they can do if they put their minds to it. The {11} (amaze) thing about the lunch is that it brings together such an incredible cross-section of women, recognising the exceptional in all forms – whether it’s high-achievers succeeding in a very male world, or those who might call themselves ordinary women, who by their commitment to their community make a huge difference to the lives of the others. Some of the guests are {12} (glamour) and on the television every night, and some work quietly to hold their communities together by starting a soup kitchen. … The nomination process involves a council with women from all over the country who put out the message, connect to local women’s organisations, and scan local newspapers for {13} (inspire) stories."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "Our school trip to Italy was great. The food was {14} (taste) and the local people were very {15} (friend). {16} (luck), the weather was perfect all week."
+    }
+   ],
+   "text": "The dialect and the words are Corsican, but the feeling is {1} (universe). U Trinighellu means The Shaker, and that’s what this inconvenient, narrow railway train does: it shakes the passengers during the whole, slow trip of 85 miles between Corsica’s largest cities, Bastia and Ajaccio. Even though travelling by car is the best way to visit Mediterranean island’s most {2} (beauty) spots and bays, an adventurous ride on The Shaker is a perfect introduction to the mentality of pleasantly {3} (courage) Corsicans. The railway was built towards the end of the nineteenth century, in an attempt by the French government in Paris to further tighten its grip on the freedom-loving Corsicans. By linking the two {4} (strategy) most important cities (situated on the northern and western coasts) they gained access to Corsica’s first sovereign capital, Corte – otherwise hard to capture, situated as it is in the heart of the interior. Thanks to the huge popularity of these uncomfortable trains, cars are {5} (occasion) spotted, occupied by small groups of backpacking tourists and locals on their way home from town. Cabbage is richer in vitamin C than even oranges, making it a {6} (power) antioxidant, which helps repair wear-and-tear in your body and overcome the problems of ageing. The list of disorders that cabbage can save you from is {7} (seem) endless: it regulates blood pressure, keeps bones sturdy, improves your skin, helps strengthen your hair, and of course, reduces eye ailments. It reduces the likelihood of arthritis, headaches, rheumatism, heart disease, etc. {8} (true), these remedies are not the result of cabbage marketers having a madcap day, inventing ways to promote their vegetable’s extraordinary powers. They point to a number of medical trials to support their claims. Research {9} (excited) demonstrates that cabbage has been proven to be an excellent anti-inflammatory agent, and reduces allergy problems, and joint pain. The law now has changed {10} (significant) but women have still got a long way to go. Women of the Year is an extension of that fight, keeping women and their achievements on the agenda, and showing what they can do if they put their minds to it. The {11} (amaze) thing about the lunch is that it brings together such an incredible cross-section of women, recognising the exceptional in all forms – whether it’s high-achievers succeeding in a very male world, or those who might call themselves ordinary women, who by their commitment to their community make a huge difference to the lives of the others. Some of the guests are {12} (glamour) and on the television every night, and some work quietly to hold their communities together by starting a soup kitchen. … The nomination process involves a council with women from all over the country who put out the message, connect to local women’s organisations, and scan local newspapers for {13} (inspire) stories. Our school trip to Italy was great. The food was {14} (taste) and the local people were very {15} (friend). {16} (luck), the weather was perfect all week.",
+   "items": [
+    {
+     "n": 1,
+     "a": [
+      "universal"
+     ],
+     "why": "the feeling is ___ → prídavné meno za be: universe → universal (všeobecný).",
+     "ref": "M6.2",
+     "zdroj": "NÚCEM 2014, úloha 41"
+    },
+    {
+     "n": 2,
+     "a": [
+      "beautiful"
+     ],
+     "why": "most ___ spots → prídavné meno v 3. stupni: beauty → beautiful (y → i, jedno l).",
+     "ref": "M6.3",
+     "zdroj": "NÚCEM 2014, úloha 43"
+    },
+    {
+     "n": 3,
+     "a": [
+      "courageous"
+     ],
+     "why": "pleasantly ___ Corsicans → prídavné meno: courage → courageous (e zostáva).",
+     "ref": "M6.4",
+     "zdroj": "NÚCEM 2014, úloha 45"
+    },
+    {
+     "n": 4,
+     "a": [
+      "strategically"
+     ],
+     "why": "Pred most important ide príslovka: strategy → strategic → strategically (-ically).",
+     "ref": "M6.6",
+     "zdroj": "NÚCEM 2014, úloha 47"
+    },
+    {
+     "n": 5,
+     "a": [
+      "occasionally"
+     ],
+     "why": "cars are ___ spotted → príslovka pri slovese: occasion → occasional → occasionally (ll).",
+     "ref": "M6.6",
+     "zdroj": "NÚCEM 2014, úloha 50"
+    },
+    {
+     "n": 6,
+     "a": [
+      "powerful"
+     ],
+     "why": "Pred antioxidant ide prídavné meno: power → powerful (silný).",
+     "ref": "M6.3",
+     "zdroj": "NÚCEM 2022, úloha 42"
+    },
+    {
+     "n": 7,
+     "a": [
+      "seemingly"
+     ],
+     "why": "Pred prídavným menom endless ide príslovka: seem → seemingly (zdanlivo).",
+     "ref": "M6.6",
+     "zdroj": "NÚCEM 2022, úloha 44"
+    },
+    {
+     "n": 8,
+     "a": [
+      "truly"
+     ],
+     "why": "Na začiatku vety pred čiarkou → príslovka k celej vete: true → truly (e odpadne).",
+     "ref": "M6.6",
+     "zdroj": "NÚCEM 2022, úloha 47"
+    },
+    {
+     "n": 9,
+     "a": [
+      "excitedly"
+     ],
+     "why": "Research ___ demonstrates → príslovka pri slovese: excited → excitedly.",
+     "ref": "M6.6, 10.2",
+     "zdroj": "NÚCEM 2022, úloha 50"
+    },
+    {
+     "n": 10,
+     "a": [
+      "significantly"
+     ],
+     "why": "has changed ___ → príslovka pri slovese: significant → significantly.",
+     "ref": "M6.6, 10.2",
+     "zdroj": "NÚCEM 2013, úloha 42"
+    },
+    {
+     "n": 11,
+     "a": [
+      "amazing"
+     ],
+     "why": "The ___ thing → prídavné meno o veci: amaze → amazing.",
+     "ref": "M6.5, 10.3",
+     "zdroj": "NÚCEM 2013, úloha 45"
+    },
+    {
+     "n": 12,
+     "a": [
+      "glamorous",
+      "glamourous"
+     ],
+     "why": "Some of the guests are ___ → prídavné meno za be: glamour → glamorous (u odpadne). Kľúč berie aj glamourous.",
+     "ref": "M6.4",
+     "zdroj": "NÚCEM 2013, úloha 48"
+    },
+    {
+     "n": 13,
+     "a": [
+      "inspiring",
+      "inspirational"
+     ],
+     "why": "Pred stories ide prídavné meno o veci: inspire → inspiring. Kľúč berie aj inspirational.",
+     "ref": "M6.5, 10.3",
+     "zdroj": "NÚCEM 2013, úloha 50"
+    },
+    {
+     "n": 14,
+     "a": [
+      "tasty"
+     ],
+     "why": "za be → prídavné meno: taste → tasty (-e odpadne + -y).",
+     "ref": "M6.5"
+    },
+    {
+     "n": 15,
+     "a": [
+      "friendly"
+     ],
+     "why": "very ___ za be → prídavné meno: friend → friendly. Končí na -ly, ale je to prídavné meno.",
+     "ref": "M6.5"
+    },
+    {
+     "n": 16,
+     "a": [
+      "luckily"
+     ],
+     "why": "Na začiatku vety pred čiarkou → príslovka: luck → lucky → luckily (y → i).",
+     "ref": "M6.6"
+    }
+   ]
+  }
+ ],
+ "realne": {
+  "urovne": {
+   "u1": [
+    22,
+    27
+   ],
+   "u2": [
+    20,
+    25
+   ],
+   "u3a": [
+    12,
+    15
+   ],
+   "u3b": [
+    13,
+    16
+   ]
+  },
+  "spolu": [
+   67,
+   83
+  ],
+  "unikatne_realne": 67
+ }
+}

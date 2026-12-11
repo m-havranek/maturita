@@ -1,0 +1,788 @@
+{
+ "id": "spojovacie",
+ "prefix": "gs",
+ "nazov": "Spojovacie výrazy",
+ "cast": 2,
+ "cislo": 10,
+ "zdroj": "Mimo poznámok – vysvetlenia pripravila appka, úlohy z maturitných testov 2009–2026 (odpovede podľa oficiálnych kľúčov)",
+ "mimo_poznamok": true,
+ "pokyn_slovo": "Do medzery napíš jedno slovo.",
+ "urovne_nazvy": {
+  "1": "1 · Výber z možností",
+  "2": "2 · Jedno slovo",
+  "3a": "3A · Text z testu A–D",
+  "3b": "3B · Text, jedno slovo"
+ },
+ "podkapitoly": {
+  "M10.1": "Kontrast a prípustka (although, despite, however, whereas…)",
+  "M10.2": "Ďalšie spojovacie výrazy (according to, after all, as, such as, as if…)"
+ },
+ "teoria": {
+  "nadpis": "Spojovacie výrazy na jednu obrazovku",
+  "uvod": "Rozhoduje to, čo ide za medzerou: celá veta (podmet + sloveso), podstatné meno / -ing, alebo čiarka. Klikni na riadok a zobrazí sa vysvetlenie s príkladmi.",
+  "stlpce": [
+   "Výraz",
+   "Čo ide za ním",
+   "Príklad z testu",
+   "Kde"
+  ],
+  "akcent": 0,
+  "riadky": [
+   [
+    "although / though / even if",
+    "celá veta",
+    "Although it was a horror film, the film is much deeper … · even if her parents can’t forget",
+    "časť 2 · 10.1"
+   ],
+   [
+    "despite / in spite of",
+    "podstatné meno alebo -ing",
+    "despite having returned it · despite all the complications",
+    "časť 2 · 10.1"
+   ],
+   [
+    "however / in contrast / though (na konci)",
+    "stoja samostatne, oddelené čiarkou",
+    "Malaysia, in contrast, gets … · One job sticks in her mind, though.",
+    "časť 2 · 10.1"
+   ],
+   [
+    "whereas",
+    "veta – porovnanie dvoch vecí (zatiaľ čo)",
+    "whereas Alice and Dorothy are relics of the past, Coraline …",
+    "časť 2 · 10.1"
+   ],
+   [
+    "not just … but … too",
+    "nielen …, ale aj",
+    "not just physically, but emotionally, too",
+    "časť 2 · 10.2"
+   ],
+   [
+    "according to / such as / as opposed to",
+    "podstatné meno",
+    "According to the report · rituals such as naming ceremonies · as opposed to the red",
+    "časť 2 · 10.2"
+   ],
+   [
+    "after all / on the whole / once",
+    "na začiatku vety s čiarkou",
+    "After all, you are going to the beach (veď) · On the whole (celkovo) · Once, she spent hours (raz)",
+    "časť 2 · 10.2"
+   ],
+   [
+    "as / as if / if / either … or / how",
+    "veta",
+    "as they sit at their computers (keďže) · as if she’d not eaten (akoby) · so that a computer can understand (aby) · either hot or cold · How I loved … (zvolanie)",
+    "časť 2 · 10.2"
+   ]
+  ],
+  "detaily": [
+   [
+    {
+     "h": "Za nimi ide celá veta",
+     "t": "Znamenajú „hoci, aj keď“. Za nimi je podmet a sloveso.",
+     "ex": [
+      "Although it was a horror film, it is much deeper.",
+      "even if her parents can't forget (aj keby)"
+     ]
+    },
+    {
+     "h": "although vs. despite",
+     "t": "Rovnaký význam, iná gramatika. although + veta. despite + podstatné meno alebo -ing.",
+     "ex": [
+      "Although it rained, we went out.",
+      "Despite the rain, we went out.",
+      "✗ Despite it rained…"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Podstatné meno alebo -ing",
+     "t": "Nie celá veta. despite bez of, in spite of s of.",
+     "ex": [
+      "despite all the complications",
+      "despite having returned it",
+      "Ak chceš vetu: despite the fact that…"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Stoja samostatne",
+     "t": "Spájajú dve vety, ale oddeľujú sa čiarkou. though na konci vety znamená „však“.",
+     "ex": [
+      "It was expensive. However, we bought it.",
+      "Malaysia, in contrast, gets…",
+      "One job sticks in her mind, though. (však)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "zatiaľ čo (porovnanie)",
+     "t": "Porovnáva dve odlišné veci v jednej vete.",
+     "ex": [
+      "Alice is a relic of the past, whereas Coraline is modern."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "nielen…, ale aj",
+     "t": "Rovnako not only … but also.",
+     "ex": [
+      "not just physically, but emotionally, too",
+      "not only fast but also cheap"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Za nimi ide podstatné meno",
+     "t": "",
+     "ex": [
+      "according to the report (podľa)",
+      "rituals such as naming ceremonies (ako napríklad)",
+      "as opposed to the red one (na rozdiel od)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Úvod vety s čiarkou",
+     "t": "Každý má iný význam.",
+     "ex": [
+      "After all, you are going to the beach. (veď predsa)",
+      "On the whole, it was good. (celkovo)",
+      "Once, she spent hours… (raz, kedysi)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Za nimi ide veta",
+     "t": "",
+     "ex": [
+      "as they sit at their computers (keďže, ako)",
+      "as if she'd not eaten (akoby)",
+      "either hot or cold (buď – alebo)",
+      "How I loved it! (zvolanie: ako veľmi)"
+     ]
+    }
+   ]
+  ]
+ },
+ "pomocky_nove": [
+  {
+   "skratka": "VETA → ALTHOUGH, PODSTATNÉ MENO → DESPITE",
+   "vyznam": "Ak je za medzerou podmet a sloveso, ide although / though. Ak podstatné meno alebo -ing, ide despite / in spite of."
+  },
+  {
+   "skratka": "HOWEVER MÁ ČIARKU",
+   "vyznam": "However, … / …, however, … Nikdy nespája dve vety bez čiarky ako although."
+  },
+  {
+   "skratka": "AFTER ALL = VEĎ",
+   "vyznam": "Don’t forget your swimsuit! After all, you are going to the beach."
+  }
+ ],
+ "pasce": [
+  {
+   "pravidlo": "although × despite",
+   "priklad": "Although it was a horror film (veta) · despite having returned it (-ing)",
+   "skratka": "VETA → ALTHOUGH, PODSTATNÉ MENO → DESPITE",
+   "ref": "M10.1"
+  },
+  {
+   "pravidlo": "though na konci vety",
+   "priklad": "One job sticks in her mind, though. = však. although na konci vety nestojí.",
+   "skratka": null,
+   "ref": "M10.1"
+  },
+  {
+   "pravidlo": "after all ≠ nakoniec",
+   "priklad": "After all, you are going to the beach = veď predsa · nakoniec = in the end / eventually",
+   "skratka": "AFTER ALL = VEĎ",
+   "ref": "M10.2"
+  },
+  {
+   "pravidlo": "as = keďže",
+   "priklad": "Her parents are preoccupied with work, as they sit at their computers all day = keďže, pretože",
+   "skratka": null,
+   "ref": "M10.2"
+  },
+  {
+   "pravidlo": "whereas = zatiaľ čo",
+   "priklad": "whereas Alice is a relic of the past, Coraline is modern · porovnanie dvoch vecí",
+   "skratka": null,
+   "ref": "M10.1"
+  }
+ ],
+ "obrazky": [],
+ "karticky": [
+  {
+   "id": "gsk01",
+   "f": "although × despite",
+   "b": "+ veta × + podstatné meno / -ing",
+   "ref": "M10.1"
+  },
+  {
+   "id": "gsk02",
+   "f": "though na konci vety",
+   "b": "však (One job sticks in her mind, though.)",
+   "ref": "M10.1"
+  },
+  {
+   "id": "gsk03",
+   "f": "whereas",
+   "b": "zatiaľ čo (porovnanie)",
+   "ref": "M10.1"
+  },
+  {
+   "id": "gsk04",
+   "f": "in contrast",
+   "b": "naproti tomu",
+   "ref": "M10.1"
+  },
+  {
+   "id": "gsk05",
+   "f": "even if",
+   "b": "aj keď",
+   "ref": "M10.1"
+  },
+  {
+   "id": "gsk06",
+   "f": "according to",
+   "b": "podľa",
+   "ref": "M10.2"
+  },
+  {
+   "id": "gsk07",
+   "f": "after all",
+   "b": "veď, koniec koncov",
+   "ref": "M10.2"
+  },
+  {
+   "id": "gsk08",
+   "f": "on the whole",
+   "b": "celkovo",
+   "ref": "M10.2"
+  },
+  {
+   "id": "gsk09",
+   "f": "as opposed to",
+   "b": "na rozdiel od",
+   "ref": "M10.2"
+  },
+  {
+   "id": "gsk10",
+   "f": "such as",
+   "b": "ako napríklad",
+   "ref": "M10.2"
+  },
+  {
+   "id": "gsk11",
+   "f": "as if / as though",
+   "b": "akoby",
+   "ref": "M10.2"
+  },
+  {
+   "id": "gsk12",
+   "f": "not just … but … too",
+   "b": "nielen …, ale aj",
+   "ref": "M10.2"
+  }
+ ],
+ "stare_chyby": [],
+ "uroven1": [
+  {
+   "id": "gs1-31",
+   "q": "One job sticks in her mind, ___.",
+   "opts": [
+    "though",
+    "although",
+    "too",
+    "yet"
+   ],
+   "a": 0,
+   "why": "One job sticks in her mind, though. = jedna práca jej však utkvela v pamäti (though na konci vety = však). although na konci nestojí, too = tiež, yet = ešte.",
+   "ref": "M10.1",
+   "zdroj": "NÚCEM 2025, úloha 32"
+  },
+  {
+   "id": "gs1-32",
+   "q": "Murphy was cast as the lead in Danny Boyle’s 2002 film 28 Days Later. ___ it was a horror film about zombies in a post-apocalyptic London, the film is much deeper than what zombie films had offered before.",
+   "opts": [
+    "However",
+    "Despite",
+    "In spite of",
+    "Although"
+   ],
+   "a": 3,
+   "why": "Although it was a horror film, the film is much deeper = hoci (za ním celá veta). However stojí samostatne s čiarkou, Despite / In spite of + podstatné meno.",
+   "ref": "M10.1",
+   "zdroj": "NÚCEM 2024, úloha 33"
+  },
+  {
+   "id": "gs1-33",
+   "q": "The 2017 World Happiness Report ranked Canada in seventh place, well ahead of the US, Britain and Germany. ___ the report, one of the single most important factors for national happiness is generosity.",
+   "opts": [
+    "Due to",
+    "According to",
+    "Regardless of",
+    "Because of"
+   ],
+   "a": 1,
+   "why": "According to the report = podľa správy. Due to / Because of = kvôli, Regardless of = bez ohľadu na.",
+   "ref": "M10.2",
+   "zdroj": "NÚCEM 2019, úloha 22"
+  },
+  {
+   "id": "gs1-34",
+   "q": "Only recently has it been reconstructed as a tourist attraction. ___, however, the NWMP had more than enough to do.",
+   "opts": [
+    "On the contrary",
+    "Alternatively",
+    "On the whole",
+    "Consequently"
+   ],
+   "a": 2,
+   "why": "On the whole, however, the NWMP had more than enough to do = celkovo však. On the contrary = naopak, Alternatively = prípadne, Consequently = preto.",
+   "ref": "M10.2",
+   "zdroj": "NÚCEM 2019, úloha 30"
+  },
+  {
+   "id": "gs1-35",
+   "q": "When considering what to pack on vacation to Santa Monica, don’t forget your swimsuit! ___, you are going to the beach.",
+   "opts": [
+    "In addition",
+    "In fact",
+    "After all",
+    "At first"
+   ],
+   "a": 2,
+   "why": "Don’t forget your swimsuit! After all, you are going to the beach. = veď ideš na pláž. In addition = navyše, In fact = v skutočnosti, At first = najprv.",
+   "ref": "M10.2",
+   "zdroj": "NÚCEM 2018, úloha 28"
+  },
+  {
+   "id": "gs1-36",
+   "q": "They have had some great weekends, on the beach or at theme parks, but Sasha finds herself missing little things, like quality sausages and bacon. ___, she spent hours searching for cranberry jam.",
+   "opts": [
+    "Thus",
+    "Nevertheless",
+    "However",
+    "Once"
+   ],
+   "a": 3,
+   "why": "Once, she spent hours searching for cranberry jam = raz (jedného dňa). Thus = takto, preto, Nevertheless / However = napriek tomu, však.",
+   "ref": "M10.2",
+   "zdroj": "NÚCEM 2013, úloha 38"
+  },
+  {
+   "id": "gs1-37",
+   "q": "But ___ she wanted to make a fresh start, she wasn’t enjoying it.",
+   "opts": [
+    "despite",
+    "in spite of",
+    "although",
+    "however"
+   ],
+   "a": 2,
+   "why": "But although she wanted to make a fresh start, she wasn’t enjoying it = hoci (+ veta). despite / in spite of + podstatné meno, however nespája dve vety.",
+   "ref": "M10.1",
+   "zdroj": "NÚCEM 2009, úloha 33"
+  },
+  {
+   "id": "gs1-1",
+   "q": "___ the rain, we went for a walk in the park.",
+   "opts": [
+    "Although",
+    "Despite",
+    "However",
+    "Because"
+   ],
+   "a": 1,
+   "why": "Za medzerou je podstatné meno (the rain) → Despite.",
+   "ref": "M10.1"
+  },
+  {
+   "id": "gs1-2",
+   "q": "I like tea, ___ my sister prefers coffee.",
+   "opts": [
+    "whereas",
+    "despite",
+    "however",
+    "in spite of"
+   ],
+   "a": 0,
+   "why": "Porovnanie dvoch ľudí, za medzerou veta → whereas (zatiaľ čo).",
+   "ref": "M10.1"
+  }
+ ],
+ "uroven2": [
+  {
+   "id": "gs2-31",
+   "q": "The words and sentences in these collections are analysed ___ that a computer can understand how they are used in various contexts and situations.",
+   "a": [
+    "so"
+   ],
+   "why": "analysed so that a computer can understand = aby počítač pochopil (so that + veta = účel).",
+   "ref": "M10.2",
+   "zdroj": "NÚCEM 2026, úloha 53"
+  },
+  {
+   "id": "gs2-32",
+   "q": "In Germany, the monarchy abdicated more than a century ago, and people are not monarchists; but despite all the complications, they envy the Commonwealth for its Royal Family, and ___ they mourned when their Queen died!",
+   "a": [
+    "how"
+   ],
+   "why": "and how they mourned when their Queen died! = a ako veľmi smútili (zvolanie).",
+   "ref": "M10.2",
+   "zdroj": "NÚCEM 2025, úloha 53"
+  },
+  {
+   "id": "gs2-33",
+   "q": "The ears of the corn were used in sacred rituals ___ as naming ceremonies for newborns and marriages.",
+   "a": [
+    "such"
+   ],
+   "why": "sacred rituals such as naming ceremonies = ako napríklad.",
+   "ref": "M10.2",
+   "zdroj": "NÚCEM 2024, úloha 53"
+  },
+  {
+   "id": "gs2-34",
+   "q": "To distinguish the new Metropolitan Police from the military, Robert Peel chose a blue uniform for the police ( ___ opposed to the red which was worn by the military at the time!).",
+   "a": [
+    "as"
+   ],
+   "why": "a blue uniform (as opposed to the red) = na rozdiel od červenej.",
+   "ref": "M10.2",
+   "zdroj": "NÚCEM 2023, úloha 57"
+  },
+  {
+   "id": "gs2-35",
+   "q": "Visitors should take the train to Humlebaek and head for Louisiana, one of the most interesting modern art museums in the world ___ modern art is their priority.",
+   "a": [
+    "if",
+    "when"
+   ],
+   "why": "one of the most interesting museums if modern art is their priority = ak je moderné umenie ich priorita. Kľúč berie aj when.",
+   "ref": "M10.2",
+   "zdroj": "NÚCEM 2013, úloha 59"
+  },
+  {
+   "id": "gs2-36",
+   "q": "He’s one of the strongest men in the world, not just physically, ___ emotionally, too.",
+   "a": [
+    "but"
+   ],
+   "why": "not just physically, but emotionally, too = nielen fyzicky, ale aj citovo.",
+   "ref": "M10.2",
+   "zdroj": "NÚCEM 2012, úloha 57"
+  },
+  {
+   "id": "gs2-1",
+   "q": "___ I was tired, I finished all my homework.",
+   "a": [
+    "although",
+    "though"
+   ],
+   "why": "Za medzerou celá veta s kontrastom → Although / Though.",
+   "ref": "M10.1"
+  },
+  {
+   "id": "gs2-2",
+   "q": "You can borrow my bike as long ___ you bring it back tomorrow.",
+   "a": [
+    "as"
+   ],
+   "why": "as long as = pokiaľ, za predpokladu, že.",
+   "ref": "M10.2"
+  }
+ ],
+ "uroven3": [
+  {
+   "id": "gs3-a",
+   "typ": "abcd",
+   "nazov": "Text A · výber zo 4 možností",
+   "pokyn": "Úryvky z maturitných testov a jeden vymyslený odsek. Pre každú medzeru (1–10) vyber jednu správnu možnosť A, B, C alebo D.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2022",
+     "nazov": "NÚCEM 2022 · Happy Returns after Surprise Delivery",
+     "text": "The surprise delivery of a laptop she didn’t order cost Jean Morrell dear when she was charged almost £2,000 {1} having returned it. … ‘It was a good job that there was enough money in my account or I would have faced overdraft charges.’ A delay of this length for a sum of this size appeared very strange, however, if this was {2} a case of mistaken details."
+    },
+    {
+     "zdroj": "NÚCEM 2012",
+     "nazov": "NÚCEM 2012 · A Perfect Heroine for Hard Times",
+     "text": "But {3} the proper and very British Alice and the pig-tailed and very Midwestern Dorothy are relics of the past despite the timelessness of their tales, 11-year-old Coraline is the absolute model of a 21st century adolescent. … Her well-meaning parents are preoccupied with work, {4} they sit at their computers all day while writing a gardening catalogue from home. … She has found a way to prove herself, {5} her parents can’t forget their hard times."
+    },
+    {
+     "zdroj": "NÚCEM 2010",
+     "nazov": "NÚCEM 2010 · Discovering Drylands",
+     "text": "Today, deserts cover about 20% of the earth. {6} every desert is unique, you can classify them as {7} hot or cold, sandy or rocky. … Malaysia, {8}, gets between 200 cm and 400 cm of rain per year and has lots of rivers and ponds filled with freshwater too."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "{9} it was cold, we went swimming in the lake. {10}, the water was warmer than we expected."
+    }
+   ],
+   "text": "The surprise delivery of a laptop she didn’t order cost Jean Morrell dear when she was charged almost £2,000 {1} having returned it. … ‘It was a good job that there was enough money in my account or I would have faced overdraft charges.’ A delay of this length for a sum of this size appeared very strange, however, if this was {2} a case of mistaken details. But {3} the proper and very British Alice and the pig-tailed and very Midwestern Dorothy are relics of the past despite the timelessness of their tales, 11-year-old Coraline is the absolute model of a 21st century adolescent. … Her well-meaning parents are preoccupied with work, {4} they sit at their computers all day while writing a gardening catalogue from home. … She has found a way to prove herself, {5} her parents can’t forget their hard times. Today, deserts cover about 20% of the earth. {6} every desert is unique, you can classify them as {7} hot or cold, sandy or rocky. … Malaysia, {8}, gets between 200 cm and 400 cm of rain per year and has lots of rivers and ponds filled with freshwater too. {9} it was cold, we went swimming in the lake. {10}, the water was warmer than we expected.",
+   "items": [
+    {
+     "n": 1,
+     "opts": [
+      "although",
+      "despite",
+      "though",
+      "however"
+     ],
+     "a": 1,
+     "why": "charged almost £2,000 despite having returned it = napriek tomu, že ho vrátila (despite + -ing). although / though + veta, however = však.",
+     "ref": "M10.1",
+     "zdroj": "NÚCEM 2022, úloha 21"
+    },
+    {
+     "n": 2,
+     "opts": [
+      "yet",
+      "just",
+      "such",
+      "but"
+     ],
+     "a": 1,
+     "why": "if this was just a case of mistaken details = iba prípad zámeny údajov. yet, such, but tu nedávajú zmysel.",
+     "ref": "M10.2",
+     "zdroj": "NÚCEM 2022, úloha 29"
+    },
+    {
+     "n": 3,
+     "opts": [
+      "whereas",
+      "despite",
+      "because",
+      "alongside"
+     ],
+     "a": 0,
+     "why": "But whereas Alice and Dorothy are relics of the past, Coraline is… = zatiaľ čo (porovnanie). despite + podstatné meno, because = pretože, alongside = vedľa.",
+     "ref": "M10.1",
+     "zdroj": "NÚCEM 2012, úloha 26"
+    },
+    {
+     "n": 4,
+     "opts": [
+      "but",
+      "as",
+      "although",
+      "if"
+     ],
+     "a": 1,
+     "why": "preoccupied with work, as they sit at their computers all day = keďže celý deň sedia pri počítačoch (as = pretože). but = ale, although = hoci, if = ak.",
+     "ref": "M10.2",
+     "zdroj": "NÚCEM 2012, úloha 34"
+    },
+    {
+     "n": 5,
+     "opts": [
+      "even if",
+      "due to",
+      "much as",
+      "because of"
+     ],
+     "a": 0,
+     "why": "She has found a way to prove herself, even if her parents can’t forget = aj keď. due to / because of + podstatné meno, much as = akokoľvek.",
+     "ref": "M10.1",
+     "zdroj": "NÚCEM 2012, úloha 39"
+    },
+    {
+     "n": 6,
+     "opts": [
+      "Whereas",
+      "Despite",
+      "In spite of",
+      "Although"
+     ],
+     "a": 3,
+     "why": "Although every desert is unique, you can classify them = hoci (+ veta). Whereas = zatiaľ čo (porovnanie dvoch vecí), Despite / In spite of + podstatné meno.",
+     "ref": "M10.1",
+     "zdroj": "NÚCEM 2010, úloha 32"
+    },
+    {
+     "n": 7,
+     "opts": [
+      "either",
+      "nor",
+      "neither",
+      "or"
+     ],
+     "a": 0,
+     "why": "classify them as either hot or cold = buď …, alebo. neither … nor = ani …, ani.",
+     "ref": "M10.2",
+     "zdroj": "NÚCEM 2010, úloha 33"
+    },
+    {
+     "n": 8,
+     "opts": [
+      "in conclusion",
+      "on purpose",
+      "in contrast",
+      "on condition"
+     ],
+     "a": 2,
+     "why": "Malaysia, in contrast, gets 200–400 cm of rain = naproti tomu (oproti púšti). in conclusion = na záver, on purpose = úmyselne, on condition = pod podmienkou.",
+     "ref": "M10.1",
+     "zdroj": "NÚCEM 2010, úloha 37"
+    },
+    {
+     "n": 9,
+     "opts": [
+      "Although",
+      "Despite",
+      "However",
+      "In spite of"
+     ],
+     "a": 0,
+     "why": "Za medzerou veta (it was cold) → Although.",
+     "ref": "M10.1"
+    },
+    {
+     "n": 10,
+     "opts": [
+      "In fact",
+      "Either",
+      "Whereas",
+      "Despite"
+     ],
+     "a": 0,
+     "why": "In fact, … = v skutočnosti (voda bola teplejšia, než sme čakali).",
+     "ref": "M10.2"
+    }
+   ]
+  },
+  {
+   "id": "gs3-b",
+   "typ": "slovo",
+   "nazov": "Text B · jedno slovo",
+   "pokyn": "Úryvky z maturitných testov a jeden vymyslený odsek. Do každej medzery (1–7) napíš jedno slovo.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2016",
+     "nazov": "NÚCEM 2016 · I Spy with My Little Eye",
+     "text": "It was to be her first overnight stay with us since we’d met her two years before, {1} Jim and I had taken her out for day visits many times. She’d particularly loved the animal sanctuary and the lambs at the farm, and I’d lost count of the times she’d come for dinner. {2} I loved her tucking into my shepherd’s pie as {3} she’d not eaten for a week!"
+    },
+    {
+     "zdroj": "NÚCEM 2024",
+     "nazov": "NÚCEM 2024 · Blue Corn",
+     "text": "The ears of the corn were used in sacred rituals {4} as naming ceremonies for newborns and marriages."
+    },
+    {
+     "zdroj": "NÚCEM 2012",
+     "nazov": "NÚCEM 2012 · The World’s Oldest Strongman",
+     "text": "He’s one of the strongest men in the world, not just physically, {5} emotionally, too."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "I enjoy outdoor sports {6} as hiking and cycling. My brother, on the {7} hand, prefers computer games."
+    }
+   ],
+   "text": "It was to be her first overnight stay with us since we’d met her two years before, {1} Jim and I had taken her out for day visits many times. She’d particularly loved the animal sanctuary and the lambs at the farm, and I’d lost count of the times she’d come for dinner. {2} I loved her tucking into my shepherd’s pie as {3} she’d not eaten for a week! The ears of the corn were used in sacred rituals {4} as naming ceremonies for newborns and marriages. He’s one of the strongest men in the world, not just physically, {5} emotionally, too. I enjoy outdoor sports {6} as hiking and cycling. My brother, on the {7} hand, prefers computer games.",
+   "items": [
+    {
+     "n": 1,
+     "a": [
+      "although",
+      "though",
+      "but"
+     ],
+     "why": "her first overnight stay with us, although Jim and I had taken her out = hoci sme ju už brávali von (kontrast). Kľúč berie although, though aj but.",
+     "ref": "M10.1",
+     "zdroj": "NÚCEM 2016, úloha 53"
+    },
+    {
+     "n": 2,
+     "a": [
+      "how"
+     ],
+     "why": "How I loved her tucking into my shepherd’s pie! = ako rada som sa pozerala, ako sa pustila do jedla (zvolanie).",
+     "ref": "M10.2",
+     "zdroj": "NÚCEM 2016, úloha 56"
+    },
+    {
+     "n": 3,
+     "a": [
+      "if",
+      "though"
+     ],
+     "why": "as if she’d not eaten for a week = akoby týždeň nejedla. Kľúč berie as if aj as though.",
+     "ref": "M10.2",
+     "zdroj": "NÚCEM 2016, úloha 57"
+    },
+    {
+     "n": 4,
+     "a": [
+      "such"
+     ],
+     "why": "sacred rituals such as naming ceremonies = ako napríklad.",
+     "ref": "M10.2",
+     "zdroj": "NÚCEM 2024, úloha 53"
+    },
+    {
+     "n": 5,
+     "a": [
+      "but"
+     ],
+     "why": "not just physically, but emotionally, too = nielen fyzicky, ale aj citovo.",
+     "ref": "M10.2",
+     "zdroj": "NÚCEM 2012, úloha 57"
+    },
+    {
+     "n": 6,
+     "a": [
+      "such"
+     ],
+     "why": "such as = ako napríklad.",
+     "ref": "M10.2"
+    },
+    {
+     "n": 7,
+     "a": [
+      "other"
+     ],
+     "why": "on the other hand = na druhej strane.",
+     "ref": "M10.1"
+    }
+   ]
+  }
+ ],
+ "realne": {
+  "urovne": {
+   "u1": [
+    7,
+    9
+   ],
+   "u2": [
+    6,
+    8
+   ],
+   "u3a": [
+    8,
+    10
+   ],
+   "u3b": [
+    5,
+    7
+   ]
+  },
+  "spolu": [
+   26,
+   34
+  ],
+  "unikatne_realne": 24
+ }
+}

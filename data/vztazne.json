@@ -1,0 +1,728 @@
+{
+ "id": "vztazne",
+ "prefix": "gv",
+ "nazov": "Vzťažné vety",
+ "cast": 2,
+ "cislo": 11,
+ "zdroj": "Mimo poznámok – vysvetlenia pripravila appka, úlohy z maturitných testov 2009–2026 (odpovede podľa oficiálnych kľúčov)",
+ "mimo_poznamok": true,
+ "pokyn_slovo": "Do medzery napíš jedno slovo.",
+ "urovne_nazvy": {
+  "1": "1 · Výber z možností",
+  "2": "2 · Jedno slovo",
+  "3a": "3A · Text z testu A–D",
+  "3b": "3B · Text, jedno slovo"
+ },
+ "podkapitoly": {
+  "M11.1": "who / which / that / whose / where",
+  "M11.2": "Predložka + which / whom",
+  "M11.3": "what / whatever"
+ },
+ "teoria": {
+  "nadpis": "Vzťažné vety na jednu obrazovku",
+  "uvod": "Vzťažné zámeno nahrádza podstatné meno pred ním. Otázky: je to osoba alebo vec? Je pred medzerou čiarka? Je pred medzerou predložka? Klikni na riadok a zobrazí sa vysvetlenie s príkladmi.",
+  "stlpce": [
+   "Zámeno",
+   "Kedy",
+   "Príklad z testu",
+   "Pozor",
+   "Kde"
+  ],
+  "akcent": 0,
+  "riadky": [
+   [
+    "who",
+    "osoba (podmet)",
+    "Coraline, who wears nine outfits",
+    "",
+    "časť 2 · 11.1"
+   ],
+   [
+    "which",
+    "vec, aj celá myšlienka",
+    "her communication skills, which she had always thought … · Her third book, which she is trying to write",
+    "po čiarke nikdy that",
+    "časť 2 · 11.1"
+   ],
+   [
+    "that",
+    "osoba aj vec, iba bez čiarky",
+    "the riots that happened (v teste bolo which)",
+    "nie po čiarke, nie po predložke",
+    "časť 2 · 11.1"
+   ],
+   [
+    "whose",
+    "ktorého, ktorej (vlastníctvo) + podstatné meno",
+    "the girl whose bike was stolen",
+    "",
+    "časť 2 · 11.1"
+   ],
+   [
+    "where",
+    "miesto + celá veta s podmetom",
+    "the town where I was born",
+    "the Hills, which are situated … (bez podmetu → which)",
+    "časť 2 · 11.1"
+   ],
+   [
+    "predložka + which / whom",
+    "vec → which, osoba → whom",
+    "the stuff from which its traditions are made · all members of which · after whom the fort was named",
+    "po predložke nikdy that ani who",
+    "časť 2 · 11.2"
+   ],
+   [
+    "what / whatever",
+    "what = to, čo (bez podstatného mena pred) · whatever = čokoľvek",
+    "at what appears to be a boom time · whatever you do",
+    "",
+    "časť 2 · 11.3"
+   ]
+  ],
+  "detaily": [
+   [
+    {
+     "h": "Osoba",
+     "t": "who odkazuje na človeka. Môže byť s čiarkou aj bez nej.",
+     "ex": [
+      "Coraline, who wears nine outfits, …",
+      "The man who called you is my uncle."
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Vec alebo celá myšlienka",
+     "t": "which odkazuje na vec. Po čiarke môže odkazovať aj na celú predchádzajúcu vetu.",
+     "ex": [
+      "Her third book, which she is trying to write, …",
+      "He passed the exam, which surprised everyone. (to, že prešiel)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Iba bez čiarky",
+     "t": "that môže nahradiť who aj which, ale nikdy nie po čiarke a nikdy po predložke.",
+     "ex": [
+      "the riots that happened ✓",
+      "✗ My car, that is red, … → My car, which is red, … ✓",
+      "✗ the house in that I live → the house in which I live ✓"
+     ]
+    },
+    {
+     "h": "S čiarkou alebo bez?",
+     "t": "Bez čiarky = informácia je nutná, bez nej nevieš, o kom je reč. S čiarkou = doplnková informácia, dá sa vynechať.",
+     "ex": [
+      "The students who passed got a prize. (iba tí, čo prešli)",
+      "The students, who passed, got a prize. (všetci prešli)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Komu to patrí",
+     "t": "whose = ktorého, ktorej, ktorých. Za ním vždy ide podstatné meno.",
+     "ex": [
+      "the girl whose bike was stolen",
+      "the writer whose books I love"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Miesto + celá veta",
+     "t": "where použi, keď za ním nasleduje podmet a sloveso. Ak za ním hneď je sloveso, potrebuješ which.",
+     "ex": [
+      "the town where I was born (I = podmet)",
+      "the Hills, which are situated… (bez podmetu → which)"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "Po predložke",
+     "t": "Vec → which, osoba → whom. Nikdy that ani who.",
+     "ex": [
+      "the stuff from which its traditions are made",
+      "the man after whom the fort was named",
+      "Hovorovo: the man the fort was named after"
+     ]
+    }
+   ],
+   [
+    {
+     "h": "what = to, čo",
+     "t": "what nemá pred sebou podstatné meno, samo znamená „to, čo“. which/that potrebujú slovo, na ktoré odkazujú.",
+     "ex": [
+      "I don't understand what you mean. ✓",
+      "✗ the thing what you said → the thing that you said",
+      "whatever you do (čokoľvek)"
+     ]
+    }
+   ]
+  ]
+ },
+ "pomocky_nove": [
+  {
+   "skratka": "ČIARKA → ŽIADNE THAT",
+   "vyznam": "Ak je pred medzerou čiarka, that nemôže byť: …, which / …, who."
+  },
+  {
+   "skratka": "PREDLOŽKA → WHICH / WHOM",
+   "vyznam": "from which, of which, after whom. Po predložke nikdy that ani who."
+  },
+  {
+   "skratka": "WHAT = TO, ČO",
+   "vyznam": "Ak pred medzerou nie je podstatné meno, na ktoré by zámeno odkazovalo, ide what: at what appears to be."
+  }
+ ],
+ "pasce": [
+  {
+   "pravidlo": "po čiarke nie that",
+   "priklad": "her skills, which she had always thought … ✓ · her skills, that … ✗",
+   "skratka": "ČIARKA → ŽIADNE THAT",
+   "ref": "M11.1"
+  },
+  {
+   "pravidlo": "after whom, nie after who",
+   "priklad": "Inspector Walsh, after whom the fort was named",
+   "skratka": "PREDLOŽKA → WHICH / WHOM",
+   "ref": "M11.2"
+  },
+  {
+   "pravidlo": "which × where",
+   "priklad": "the Sweet Grass Hills, which are situated in Montana (chýba podmet → which) · the town where I was born (I = podmet → where)",
+   "skratka": null,
+   "ref": "M11.1"
+  },
+  {
+   "pravidlo": "what × which",
+   "priklad": "at what appears to be a boom time (to, čo) · the book which I read (odkazuje na book)",
+   "skratka": "WHAT = TO, ČO",
+   "ref": "M11.3"
+  }
+ ],
+ "obrazky": [],
+ "karticky": [
+  {
+   "id": "gvk01",
+   "f": "osoba / vec",
+   "b": "who / which (that bez čiarky)",
+   "ref": "M11.1"
+  },
+  {
+   "id": "gvk02",
+   "f": "po čiarke",
+   "b": "who / which, nie that",
+   "ref": "M11.1"
+  },
+  {
+   "id": "gvk03",
+   "f": "ktorého (vlastníctvo)",
+   "b": "whose + podstatné meno",
+   "ref": "M11.1"
+  },
+  {
+   "id": "gvk04",
+   "f": "miesto + veta s podmetom",
+   "b": "where",
+   "ref": "M11.1"
+  },
+  {
+   "id": "gvk05",
+   "f": "from ___ its traditions are made",
+   "b": "which (po predložke vec)",
+   "ref": "M11.2"
+  },
+  {
+   "id": "gvk06",
+   "f": "after ___ the fort was named",
+   "b": "whom (po predložke osoba)",
+   "ref": "M11.2"
+  },
+  {
+   "id": "gvk07",
+   "f": "all members of ___",
+   "b": "which",
+   "ref": "M11.2"
+  },
+  {
+   "id": "gvk08",
+   "f": "at ___ appears to be",
+   "b": "what (to, čo)",
+   "ref": "M11.3"
+  },
+  {
+   "id": "gvk09",
+   "f": "Whoever you are, ___ you do",
+   "b": "whatever",
+   "ref": "M11.3"
+  }
+ ],
+ "stare_chyby": [],
+ "uroven1": [
+  {
+   "id": "gv1-31",
+   "q": "It utilised her communication skills, ___ she had always thought were her strongest asset, but she needed more of a challenge.",
+   "opts": [
+    "that",
+    "whose",
+    "which",
+    "who"
+   ],
+   "a": 2,
+   "why": "her communication skills, which she had always thought were her strongest asset = ktoré (vec, po čiarke). that po čiarke nemôže byť, who = osoba, whose = ktorého.",
+   "ref": "M11.1",
+   "zdroj": "NÚCEM 2025, úloha 26"
+  },
+  {
+   "id": "gv1-32",
+   "q": "Heading south-east from Calgary towards the border with the US, tourists can reach the Sweet Grass Hills, ___ are situated across the border in Montana.",
+   "opts": [
+    "that",
+    "which",
+    "where",
+    "there"
+   ],
+   "a": 1,
+   "why": "the Sweet Grass Hills, which are situated in Montana = ktoré (vec, po čiarke). that po čiarke nie, where by potrebovalo podmet (where they are), there nie je zámeno.",
+   "ref": "M11.1",
+   "zdroj": "NÚCEM 2019, úloha 24"
+  },
+  {
+   "id": "gv1-33",
+   "q": "Inspector James Morrow Walsh, after ___ the fort was named, became famous when he helped negotiate the exile of Chief Sitting Bull and several thousand Sioux after they had crossed the border into Canada in 1876 following the famous Battle of the Little Bighorn.",
+   "opts": [
+    "who",
+    "whom",
+    "whose",
+    "which"
+   ],
+   "a": 1,
+   "why": "Walsh, after whom the fort was named = podľa ktorého (po predložke osoba → whom). who po predložke nie, whose + podstatné meno, which = vec.",
+   "ref": "M11.2",
+   "zdroj": "NÚCEM 2019, úloha 37"
+  },
+  {
+   "id": "gv1-34",
+   "q": "Sasha Person, 38, her husband Greg, 37, and children Poppy, five, and Toby, three, moved to Melbourne, Australia in November 2011, shortly after the riots ___ happened close to their home in Enfield, London.",
+   "opts": [
+    "who",
+    "whose",
+    "which",
+    "what"
+   ],
+   "a": 2,
+   "why": "the riots which happened close to their home = nepokoje, ktoré (vec). what = to, čo, whose = ktorých, who = osoba.",
+   "ref": "M11.1",
+   "zdroj": "NÚCEM 2013, úloha 21"
+  },
+  {
+   "id": "gv1-35",
+   "q": "Coraline, ___ wears nine hand-sewn outfits during the course of the film, displays distinctive style, a totally original look with massive appeal.",
+   "opts": [
+    "who",
+    "which",
+    "that",
+    "whom"
+   ],
+   "a": 0,
+   "why": "Coraline, who wears nine outfits = ktorá (osoba, po čiarke). that po čiarke nie, whom je predmet, nie podmet.",
+   "ref": "M11.1",
+   "zdroj": "NÚCEM 2012, úloha 35"
+  },
+  {
+   "id": "gv1-1",
+   "q": "The girl ___ bike was stolen called the police.",
+   "opts": [
+    "who",
+    "whose",
+    "which",
+    "whom"
+   ],
+   "a": 1,
+   "why": "Bicykel patrí dievčaťu, za medzerou podstatné meno → whose.",
+   "ref": "M11.1"
+  },
+  {
+   "id": "gv1-2",
+   "q": "This is the town ___ I was born.",
+   "opts": [
+    "which",
+    "where",
+    "who",
+    "that"
+   ],
+   "a": 1,
+   "why": "Miesto a za medzerou veta s podmetom (I was born) → where.",
+   "ref": "M11.1"
+  }
+ ],
+ "uroven2": [
+  {
+   "id": "gv2-31",
+   "q": "There are many ways in ___ it can do this.",
+   "a": [
+    "which"
+   ],
+   "why": "many ways in which it can do this = veľa spôsobov, ktorými to dokáže (po predložke vec → which).",
+   "ref": "M11.2",
+   "zdroj": "NÚCEM 2026, úloha 56"
+  },
+  {
+   "id": "gv2-32",
+   "q": "You can listen to the chatbots and read ___ it says.",
+   "a": [
+    "what"
+   ],
+   "why": "read what it says = čítať to, čo hovorí (what = to, čo).",
+   "ref": "M11.3",
+   "zdroj": "NÚCEM 2026, úloha 58"
+  },
+  {
+   "id": "gv2-33",
+   "q": "What calm she showed, in large part because of her experience, ___ promised stability in unstable times, but she knew that she had not always done everything right during her long reign.",
+   "a": [
+    "which"
+   ],
+   "why": "What calm she showed …, which promised stability = ktorý sľuboval stabilitu (odkazuje na calm, po čiarke).",
+   "ref": "M11.1",
+   "zdroj": "NÚCEM 2025, úloha 54"
+  },
+  {
+   "id": "gv2-34",
+   "q": "Blue corn is the mother grain of the Hopi’s society, the stuff from ___ its traditions are made.",
+   "a": [
+    "which"
+   ],
+   "why": "the stuff from which its traditions are made = z ktorého (po predložke vec → which).",
+   "ref": "M11.2",
+   "zdroj": "NÚCEM 2024, úloha 52"
+  },
+  {
+   "id": "gv2-35",
+   "q": "He looked at the state of policing in the city and decided that it was important that there should be a centralized, standardized police force, all members of ___ would be officially paid by the government and answerable to the public.",
+   "a": [
+    "which"
+   ],
+   "why": "a police force, all members of which would be paid = ktorej všetci členovia (po of vec → which).",
+   "ref": "M11.2",
+   "zdroj": "NÚCEM 2023, úloha 54"
+  },
+  {
+   "id": "gv2-36",
+   "q": "Burton has become successful at ___ appears to be a boom time for female fiction writers.",
+   "a": [
+    "what"
+   ],
+   "why": "successful at what appears to be a boom time = v tom, čo sa javí ako zlatá doba (what = to, čo).",
+   "ref": "M11.3",
+   "zdroj": "NÚCEM 2022, úloha 57"
+  },
+  {
+   "id": "gv2-37",
+   "q": "Her third book, ___ she is trying to write at home in Forest Hill, is on the way.",
+   "a": [
+    "which"
+   ],
+   "why": "Her third book, which she is trying to write = ktorú sa snaží napísať (vec, po čiarke).",
+   "ref": "M11.1",
+   "zdroj": "NÚCEM 2022, úloha 59"
+  },
+  {
+   "id": "gv2-38",
+   "q": "Whoever you are, ___ you do, never ask the people you meet what they do for a living.",
+   "a": [
+    "whatever"
+   ],
+   "why": "Whoever you are, whatever you do = nech si ktokoľvek, nech robíš čokoľvek.",
+   "ref": "M11.3",
+   "zdroj": "NÚCEM 2014, úloha 59"
+  },
+  {
+   "id": "gv2-1",
+   "q": "The man ___ lives next door is a doctor.",
+   "a": [
+    "who",
+    "that"
+   ],
+   "why": "Osoba, bez čiarky → who alebo that.",
+   "ref": "M11.1"
+  },
+  {
+   "id": "gv2-2",
+   "q": "I don’t understand ___ you are saying.",
+   "a": [
+    "what"
+   ],
+   "why": "to, čo hovoríš → what (pred ním nie je podstatné meno).",
+   "ref": "M11.3"
+  }
+ ],
+ "uroven3": [
+  {
+   "id": "gv3-a",
+   "typ": "abcd",
+   "nazov": "Text A · výber zo 4 možností",
+   "pokyn": "Úryvky z maturitných testov a jeden vymyslený odsek. Pre každú medzeru (1–7) vyber jednu správnu možnosť A, B, C alebo D.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2025",
+     "nazov": "NÚCEM 2025 · My Job Was Dangerous but I Loved It",
+     "text": "It utilised her communication skills, {1} she had always thought were her strongest asset, but she needed more of a challenge."
+    },
+    {
+     "zdroj": "NÚCEM 2019",
+     "nazov": "NÚCEM 2019 · Canada",
+     "text": "Heading south-east from Calgary towards the border with the US, tourists can reach the Sweet Grass Hills, {2} are situated across the border in Montana. … Inspector James Morrow Walsh, after {3} the fort was named, became famous when he helped negotiate the exile of Chief Sitting Bull and several thousand Sioux after they had crossed the border into Canada in 1876 following the famous Battle of the Little Bighorn."
+    },
+    {
+     "zdroj": "NÚCEM 2013",
+     "nazov": "NÚCEM 2013 · Moving is a Process of Loss and Gain",
+     "text": "Sasha Person, 38, her husband Greg, 37, and children Poppy, five, and Toby, three, moved to Melbourne, Australia in November 2011, shortly after the riots {4} happened close to their home in Enfield, London."
+    },
+    {
+     "zdroj": "NÚCEM 2012",
+     "nazov": "NÚCEM 2012 · A Perfect Heroine for Hard Times",
+     "text": "Coraline, {5} wears nine hand-sewn outfits during the course of the film, displays distinctive style, a totally original look with massive appeal."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "My cousin, {6} lives in Prague, studies medicine. The university {7} she studies is one of the oldest in Europe."
+    }
+   ],
+   "text": "It utilised her communication skills, {1} she had always thought were her strongest asset, but she needed more of a challenge. Heading south-east from Calgary towards the border with the US, tourists can reach the Sweet Grass Hills, {2} are situated across the border in Montana. … Inspector James Morrow Walsh, after {3} the fort was named, became famous when he helped negotiate the exile of Chief Sitting Bull and several thousand Sioux after they had crossed the border into Canada in 1876 following the famous Battle of the Little Bighorn. Sasha Person, 38, her husband Greg, 37, and children Poppy, five, and Toby, three, moved to Melbourne, Australia in November 2011, shortly after the riots {4} happened close to their home in Enfield, London. Coraline, {5} wears nine hand-sewn outfits during the course of the film, displays distinctive style, a totally original look with massive appeal. My cousin, {6} lives in Prague, studies medicine. The university {7} she studies is one of the oldest in Europe.",
+   "items": [
+    {
+     "n": 1,
+     "opts": [
+      "that",
+      "whose",
+      "which",
+      "who"
+     ],
+     "a": 2,
+     "why": "her communication skills, which she had always thought were her strongest asset = ktoré (vec, po čiarke). that po čiarke nemôže byť, who = osoba, whose = ktorého.",
+     "ref": "M11.1",
+     "zdroj": "NÚCEM 2025, úloha 26"
+    },
+    {
+     "n": 2,
+     "opts": [
+      "that",
+      "which",
+      "where",
+      "there"
+     ],
+     "a": 1,
+     "why": "the Sweet Grass Hills, which are situated in Montana = ktoré (vec, po čiarke). that po čiarke nie, where by potrebovalo podmet (where they are), there nie je zámeno.",
+     "ref": "M11.1",
+     "zdroj": "NÚCEM 2019, úloha 24"
+    },
+    {
+     "n": 3,
+     "opts": [
+      "who",
+      "whom",
+      "whose",
+      "which"
+     ],
+     "a": 1,
+     "why": "Walsh, after whom the fort was named = podľa ktorého (po predložke osoba → whom). who po predložke nie, whose + podstatné meno, which = vec.",
+     "ref": "M11.2",
+     "zdroj": "NÚCEM 2019, úloha 37"
+    },
+    {
+     "n": 4,
+     "opts": [
+      "who",
+      "whose",
+      "which",
+      "what"
+     ],
+     "a": 2,
+     "why": "the riots which happened close to their home = nepokoje, ktoré (vec). what = to, čo, whose = ktorých, who = osoba.",
+     "ref": "M11.1",
+     "zdroj": "NÚCEM 2013, úloha 21"
+    },
+    {
+     "n": 5,
+     "opts": [
+      "who",
+      "which",
+      "that",
+      "whom"
+     ],
+     "a": 0,
+     "why": "Coraline, who wears nine outfits = ktorá (osoba, po čiarke). that po čiarke nie, whom je predmet, nie podmet.",
+     "ref": "M11.1",
+     "zdroj": "NÚCEM 2012, úloha 35"
+    },
+    {
+     "n": 6,
+     "opts": [
+      "who",
+      "which",
+      "that",
+      "whose"
+     ],
+     "a": 0,
+     "why": "Osoba po čiarke → who.",
+     "ref": "M11.1"
+    },
+    {
+     "n": 7,
+     "opts": [
+      "which",
+      "where",
+      "that",
+      "what"
+     ],
+     "a": 1,
+     "why": "Miesto a za medzerou veta s podmetom (she studies) → where.",
+     "ref": "M11.1"
+    }
+   ]
+  },
+  {
+   "id": "gv3-b",
+   "typ": "slovo",
+   "nazov": "Text B · jedno slovo",
+   "pokyn": "Úryvky z maturitných testov a jeden vymyslený odsek. Do každej medzery (1–8) napíš jedno slovo.",
+   "odseky": [
+    {
+     "zdroj": "NÚCEM 2025",
+     "nazov": "NÚCEM 2025 · This Queen Was Cool",
+     "text": "What calm she showed, in large part because of her experience, {1} promised stability in unstable times, but she knew that she had not always done everything right during her long reign."
+    },
+    {
+     "zdroj": "NÚCEM 2024",
+     "nazov": "NÚCEM 2024 · Blue Corn",
+     "text": "Blue corn is the mother grain of the Hopi’s society, the stuff from {2} its traditions are made."
+    },
+    {
+     "zdroj": "NÚCEM 2023",
+     "nazov": "NÚCEM 2023 · Meet the Met – the Origins of London’s Police",
+     "text": "He looked at the state of policing in the city and decided that it was important that there should be a centralized, standardized police force, all members of {3} would be officially paid by the government and answerable to the public."
+    },
+    {
+     "zdroj": "NÚCEM 2022",
+     "nazov": "NÚCEM 2022 · I Just Write Novels I Hope People Want to Read",
+     "text": "Burton has become successful at {4} appears to be a boom time for female fiction writers. The Times Literary Supplement’s list of the best novelists of the moment is dominated by women but Burton doesn’t like labels. Her third book, {5} she is trying to write at home in Forest Hill, is on the way."
+    },
+    {
+     "zdroj": "NÚCEM 2014",
+     "nazov": "NÚCEM 2014 · Wild at the Art",
+     "text": "Whoever you are, {6} you do, never ask the people you meet what they do for a living."
+    },
+    {
+     "zdroj": null,
+     "nazov": "Vymyslený odsek",
+     "text": "Trenčín Castle, {7} stands on a rock above the town, is a popular tourist attraction. Everyone {8} visits Trenčín should see it."
+    }
+   ],
+   "text": "What calm she showed, in large part because of her experience, {1} promised stability in unstable times, but she knew that she had not always done everything right during her long reign. Blue corn is the mother grain of the Hopi’s society, the stuff from {2} its traditions are made. He looked at the state of policing in the city and decided that it was important that there should be a centralized, standardized police force, all members of {3} would be officially paid by the government and answerable to the public. Burton has become successful at {4} appears to be a boom time for female fiction writers. The Times Literary Supplement’s list of the best novelists of the moment is dominated by women but Burton doesn’t like labels. Her third book, {5} she is trying to write at home in Forest Hill, is on the way. Whoever you are, {6} you do, never ask the people you meet what they do for a living. Trenčín Castle, {7} stands on a rock above the town, is a popular tourist attraction. Everyone {8} visits Trenčín should see it.",
+   "items": [
+    {
+     "n": 1,
+     "a": [
+      "which"
+     ],
+     "why": "What calm she showed …, which promised stability = ktorý sľuboval stabilitu (odkazuje na calm, po čiarke).",
+     "ref": "M11.1",
+     "zdroj": "NÚCEM 2025, úloha 54"
+    },
+    {
+     "n": 2,
+     "a": [
+      "which"
+     ],
+     "why": "the stuff from which its traditions are made = z ktorého (po predložke vec → which).",
+     "ref": "M11.2",
+     "zdroj": "NÚCEM 2024, úloha 52"
+    },
+    {
+     "n": 3,
+     "a": [
+      "which"
+     ],
+     "why": "a police force, all members of which would be paid = ktorej všetci členovia (po of vec → which).",
+     "ref": "M11.2",
+     "zdroj": "NÚCEM 2023, úloha 54"
+    },
+    {
+     "n": 4,
+     "a": [
+      "what"
+     ],
+     "why": "successful at what appears to be a boom time = v tom, čo sa javí ako zlatá doba (what = to, čo).",
+     "ref": "M11.3",
+     "zdroj": "NÚCEM 2022, úloha 57"
+    },
+    {
+     "n": 5,
+     "a": [
+      "which"
+     ],
+     "why": "Her third book, which she is trying to write = ktorú sa snaží napísať (vec, po čiarke).",
+     "ref": "M11.1",
+     "zdroj": "NÚCEM 2022, úloha 59"
+    },
+    {
+     "n": 6,
+     "a": [
+      "whatever"
+     ],
+     "why": "Whoever you are, whatever you do = nech si ktokoľvek, nech robíš čokoľvek.",
+     "ref": "M11.3",
+     "zdroj": "NÚCEM 2014, úloha 59"
+    },
+    {
+     "n": 7,
+     "a": [
+      "which"
+     ],
+     "why": "Vec po čiarke → which.",
+     "ref": "M11.1"
+    },
+    {
+     "n": 8,
+     "a": [
+      "who",
+      "that"
+     ],
+     "why": "Osoba bez čiarky → who alebo that.",
+     "ref": "M11.1"
+    }
+   ]
+  }
+ ],
+ "realne": {
+  "urovne": {
+   "u1": [
+    5,
+    7
+   ],
+   "u2": [
+    8,
+    10
+   ],
+   "u3a": [
+    5,
+    7
+   ],
+   "u3b": [
+    6,
+    8
+   ]
+  },
+  "spolu": [
+   24,
+   32
+  ],
+  "unikatne_realne": 13
+ }
+}
