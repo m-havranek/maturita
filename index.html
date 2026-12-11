@@ -28,7 +28,7 @@ h1{font-size:18px;font-weight:600}h2{font-size:clamp(24px,3vw,30px);font-weight:
 a{color:inherit}
 header{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.6) blur(12px);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
 .top{max-width:1040px;margin:auto;padding:12px max(4vw,16px);display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;justify-content:space-between}
-.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;flex:1 1 0;min-width:0}.brand>div{min-width:0}.brand h1,.brand p{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.top>.tabs,.hr{flex:none}@media(min-width:761px) and (max-width:960px){.brand>div{display:none}}
 .mark{width:36px;height:36px;border-radius:11px;background:var(--acc);color:var(--onAcc);display:grid;place-items:center;font-weight:700;font-size:14px;flex:none}
 .brand p{margin:0;font-size:13px;color:var(--mut)}
 .tabs{display:flex;gap:4px;padding:5px;background:var(--card);border:1px solid var(--line);border-radius:999px;overflow-x:auto;scrollbar-width:none;max-width:100%}
@@ -288,7 +288,7 @@ html{scrollbar-color:var(--lineH) transparent}
   body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
   .inst{bottom:calc(76px + env(safe-area-inset-bottom))}#upd{bottom:calc(80px + env(safe-area-inset-bottom))}
   .brand p{display:none}.top{flex-wrap:nowrap;gap:10px}
-  .brand{min-width:0}.brand h1{font-size:16px}.hr{flex:none;gap:6px}.help{width:36px;min-height:36px}.subj button{padding:0 11px}
+  .brand{min-width:0}.brand h1{font-size:16px;white-space:normal}.hr{flex:none;gap:6px}.help{width:36px;min-height:36px}.subj button{padding:0 11px}
   header{backdrop-filter:none;-webkit-backdrop-filter:none}
 }
 </style>
