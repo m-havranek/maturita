@@ -9,13 +9,13 @@ jobs:
     runs-on: ubuntu-latest
     environment: {name: github-pages, url: "${{ steps.d.outputs.page_url }}"}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - name: Verzia a zoznam súborov do service workera
         run: |
           files=$(find data -name '*.json' | sort | sed 's/.*/"&"/' | paste -sd, -)
           sed -i "s|__VERSION__|${GITHUB_SHA::8}|; s|/\*FILES\*/|$files|" sw.js
           mkdir _site && cp -r index.html sw.js manifest.webmanifest icon* data _site/
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with: {path: _site}
       - id: d
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
