@@ -1267,7 +1267,9 @@ route().catch(fail);
 /* PWA: offline cez service worker; nová verzia čaká, kým ju používateľ potvrdí tlačidlom */
 if('serviceWorker' in navigator&&!window.claude&&(location.protocol==='https:'||location.hostname==='localhost')){
   navigator.serviceWorker.register('sw.js').then(r=>{
-    const ask=w=>{const b=$('#upd');b.hidden=false;b.onclick=()=>{b.disabled=true;w.postMessage('skip')}};
+    /* nová verzia: hneď, ak práve nič nerozpracovávaš (mapa alebo nič neodoslané); inak tlačidlo, alebo sa načíta pri prechode na stránku, kde nič nerozpracovávaš */
+    const quiet=()=>cur==='mapa'||(cur!=='test'&&!(run&&!run.done));
+    const ask=w=>{if(quiet())return w.postMessage('skip');const b=$('#upd');b.hidden=false;b.onclick=()=>{b.disabled=true;w.postMessage('skip')};addEventListener('hashchange',()=>setTimeout(()=>{if(quiet())w.postMessage('skip')}))};
     if(r.waiting&&navigator.serviceWorker.controller)ask(r.waiting);
     r.addEventListener('updatefound',()=>{const w=r.installing;w&&w.addEventListener('statechange',()=>{if(w.state==='installed'&&navigator.serviceWorker.controller)ask(w)})});
     document.addEventListener('visibilitychange',()=>{if(!document.hidden)r.update().catch(()=>{})});
