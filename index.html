@@ -848,9 +848,9 @@ function vDennik(){
   const conf=confirmAll?`<div class="confirm"><span>Vymazať všetky chyby z cvičení? Nedá sa to vrátiť.</span><div class="row"><button id="clearno">Zrušiť</button><button class="danger fill" id="clearyes">Vymazať</button></div></div>`:'';
   const practice=list.length+old.length;
   return `<div class="paper"><h2>Denník chýb</h2><p class="lead">${SJ()?'Chyby zo slovenčiny, zoradené podľa tém. Pri každej vidíš úroveň a zdroj úlohy.':'Chyby zo všetkých tém, zoradené podľa kapitol. Časť 2 (reálne cvičenia z testov) je na konci. Pri každej vidíš, v ktorom cvičení a na ktorom mieste vznikla.'}</p>
-  <p class="srnote">Chyba sa ti vráti na opakovanie o 1 deň, po správnej odpovedi o 3 dni a potom o 7 dní. Z denníka zmizne, keď ju pri opakovaní zvládneš 2× po sebe (<span class="dots"><i class="on"></i><i class="on"></i></span>). Zlá odpoveď ju vráti na zajtra.</p>
+  <p class="srnote">Chyba sa ti vráti na opakovanie o 1 deň, po správnej odpovedi o 3 dni a potom o 7 dní. Z denníka zmizne, keď ju pri opakovaní zvládneš 2× po sebe (<span class="dots"><i class="on"></i><i class="on"></i></span>). Zlá odpoveď ju vráti na zajtra. Ak nechceš čakať, „Zopakovať hneď“ ti ich dá aj skôr a plán nezmení.</p>
   ${dFilterBar()}<div class="stats"><div class="stat"><b>${due.length}</b><span>na dnes zopakovať</span></div><div class="stat"><b>${list.length}</b><span>${plural(list.length,'otázka','otázky','otázok')} v denníku</span></div><div class="stat"><b>${total}</b><span>chýb spolu</span></div></div>
-  ${conf}<div class="row"><button class="pri" id="mixdnes"${due.length?'':' disabled'}>Zopakovať dnešné (${due.length})</button><button id="mix"${practice?'':' disabled'}>Precvičiť všetky (${practice})</button>${list.length?'<button class="danger" id="clearall">Vymazať všetko a začať odznova</button>':''}</div>
+  ${conf}<div class="row"><button class="pri" id="mixdnes"${due.length?'':' disabled'}>Zopakovať dnešné (${due.length})</button>${list.length>due.length?`<button id="mixhned" title="Chyby, ktoré čakajú na neskorší deň. Plán sa tým nezmení.">Zopakovať hneď (${list.length-due.length})</button>`:''}<button id="mix"${practice?'':' disabled'}>Precvičiť všetky (${practice})</button>${list.length?'<button class="danger" id="clearall">Vymazať všetko a začať odznova</button>':''}</div>
   ${dF()==='stare'?'':`<div class="sec" style="margin-top:28px"><h3>Z cvičení v appke</h3>${top}</div>`}
   ${SJ()||!fOld()?'':`<div class="sec" style="margin-top:28px"><h3>Z tvojich testov</h3>${oldH}</div>`}</div>`;
 }
@@ -879,8 +879,8 @@ function thChart(){
   <p class="small mut" id="thtip" style="margin:6px 0 0">Ťukni alebo prejdi myšou na stĺpec, uvidíš detail.${A.some(x=>x.k==='liu')?' * = len úlohy 21–60.':''}</p></section>`;
 }
 function startMix(mode){
-  const L=fList(),items=(mode==='dnes'?L.filter(isDue):L).map(m=>({m}));
-  if(mode!=='dnes'&&fOld())oldOpen().forEach(s=>items.push({m:{id:s.id,kind:'pair',q:'Ktorá veta je správne?',opts:[s.dobre,s.zle],a:0,why:s.why,ref:s.ref,stara:true}}));
+  const L=fList(),items=(mode==='dnes'?L.filter(isDue):mode==='hned'?L.filter(m=>!isDue(m)):L).map(m=>({m}));
+  if(mode==='vsetky'&&fOld())oldOpen().forEach(s=>items.push({m:{id:s.id,kind:'pair',q:'Ktorá veta je správne?',opts:[s.dobre,s.zle],a:0,why:s.why,ref:s.ref,stara:true}}));
   run={level:'mix',mode,filt:dF(),items:shuffle(items).map(r=>({...r,perm:shuffle(r.m.opts?r.m.opts.map((_,i)=>i):[])})),done:false};
 }
 function ctxDet(m){
@@ -889,8 +889,8 @@ function ctxDet(m){
   return `<details class="ukd"><summary>Zobraziť text (${esc(s.nazov)})</summary><div class="rtext">${body}</div></details>`;
 }
 function vMix(){
-  const dn=run.mode==='dnes',wk=run.mode==='slabe',rq=run.mode==='rychly';
-  return `<div class="paper"><h2>${rq?'Rýchly mix':wk?'Precvičovanie slabých tém':dn?'Dnešné opakovanie':'Precvičovanie všetkých chýb'}${run.filt&&run.filt!=='all'?' · '+esc((DFL.find(x=>x[0]===run.filt)||['',''])[1]):''}</h2><p class="lead">${rq?'10 náhodných úloh zo všetkých tém. Zlé odpovede sa uložia do denníka chýb.':wk?'Úlohy z tém, v ktorých máš najnižšie posledné skóre. Zlé odpovede sa uložia do denníka chýb.':dn?'Chyby, ktoré sa ti podľa plánu vrátili na dnes. Správna odpoveď ich posunie na neskôr, po 2 správnych po sebe zmiznú.':'Všetky chyby z denníka'+(SJ()?'':' a staré chyby z testov')+'. Správne odpovede tu plán opakovania nemenia, zlá odpoveď vráti chybu na zajtra.'}</p><div id="score"></div><ol class="qs">${run.items.map((r,i)=>{const m=r.m;
+  const dn=run.mode==='dnes',wk=run.mode==='slabe',rq=run.mode==='rychly',hn=run.mode==='hned';
+  return `<div class="paper"><h2>${rq?'Rýchly mix':wk?'Precvičovanie slabých tém':dn?'Dnešné opakovanie':hn?'Opakovanie hneď':'Precvičovanie všetkých chýb'}${run.filt&&run.filt!=='all'?' · '+esc((DFL.find(x=>x[0]===run.filt)||['',''])[1]):''}</h2><p class="lead">${rq?'10 náhodných úloh zo všetkých tém. Zlé odpovede sa uložia do denníka chýb.':wk?'Úlohy z tém, v ktorých máš najnižšie posledné skóre. Zlé odpovede sa uložia do denníka chýb.':hn?'Chyby, ktoré ešte čakajú na svoj deň. Toto opakovanie plán nemení: či odpovieš dobre alebo zle, chyba sa ti vráti v naplánovaný deň.':dn?'Chyby, ktoré sa ti podľa plánu vrátili na dnes. Správna odpoveď ich posunie na neskôr, po 2 správnych po sebe zmiznú.':'Všetky chyby z denníka'+(SJ()?'':' a staré chyby z testov')+'. Správne odpovede tu plán opakovania nemenia, zlá odpoveď vráti chybu na zajtra.'}</p><div id="score"></div><ol class="qs">${run.items.map((r,i)=>{const m=r.m;
     let inner;
     if(m.kind==='slovo')inner=`<input type="text" data-i="${i}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Odpoveď ${i+1}">`;
     else if(m.kind==='tf')inner=`<div class="tfrow"><div class="lets"><label class="wide"><input type="radio" name="mt${i}" value="0">(A) true</label><label class="wide"><input type="radio" name="mt${i}" value="1">(B) false</label></div><span class="k">odsek</span><div class="lets">${[0,1,2,3,4].map(k=>`<label><input type="radio" name="mp${i}" value="${k}">${PAR[k]}</label>`).join('')}</div></div>`;
@@ -911,10 +911,10 @@ function evalMix(){
     else{const c=li.querySelector('input:checked'),ch=c?+c.value:-1;g=ch===m.a;markOpts(li,m.a,ch);li.querySelector('.fb').innerHTML=fbHtml(g,m.opts[m.a],m.why,m.ref,m.stara?undefined:(m.zdroj||null))}
     if(g)ok++;
     if(m.weak){if(!g){const {weak,...x}=m;addMistake(x);st.again++}}
-    else if(!m.stara){const x=srResult(m.id,g,dn);if(x&&st[x]!=null)st[x]++}
+    else if(!m.stara&&run.mode!=='hned'){const x=srResult(m.id,g,dn);if(x&&st[x]!=null)st[x]++}
   });
   run.done=true;save();updNav();
-  const note=run.mode==='slabe'?(st.again?`Chyby (${st.again}) sa uložili do denníka chýb, vrátia sa ti zajtra.`:'Bez chyby.'):dn?`Zvládnuté a vyradené z denníka: ${st.done} · vrátia sa neskôr: ${st.next} · zajtra znova: ${st.again}`:`Zlé odpovede (${st.again}) sa ti vrátia zajtra. Správne odpovede plán nemenia.`;
+  const note=run.mode==='slabe'?(st.again?`Chyby (${st.again}) sa uložili do denníka chýb, vrátia sa ti zajtra.`:'Bez chyby.'):run.mode==='hned'?'Plán opakovania sa nezmenil, chyby sa ti vrátia v naplánovaný deň.':dn?`Zvládnuté a vyradené z denníka: ${st.done} · vrátia sa neskôr: ${st.next} · zajtra znova: ${st.again}`:`Zlé odpovede (${st.again}) sa ti vrátia zajtra. Správne odpovede plán nemenia.`;
   $('#score').innerHTML=scoreHtml(ok,run.items.length,note);
   studied();save();$('#evalmix').disabled=true;$('#score').scrollIntoView({behavior:'smooth',block:'start'});
 }
@@ -1187,6 +1187,7 @@ document.addEventListener('click',e=>{
   else if(t.id==='allcards'){buildQ(true);render()}
   else if(t.id==='mix'){startMix('vsetky');render();window.scrollTo(0,0)}
   else if(t.id==='mixdnes'){startMix('dnes');render();window.scrollTo(0,0)}
+  else if(t.id==='mixhned'){startMix('hned');render();window.scrollTo(0,0)}
   else if(d.exstart){if(!(EX&&EX.subj===SUBJ&&!EX.done))exStart(+d.exstart)}
   else if(d.dfilt){dFilt=d.dfilt;try{localStorage.setItem('anj-dfilt',dFilt)}catch(e){}render()}
   else if(d.exliu){if(!(EX&&EX.subj===SUBJ&&!EX.done))exStart(+d.exliu,true)}
