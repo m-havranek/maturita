@@ -230,7 +230,7 @@ ol.vlist{list-style:none;padding:0;margin:0 0 20px;display:grid;gap:6px}ol.vlist
 .about ul{columns:2;column-gap:40px;margin:0;padding:0 0 0 18px;color:var(--mut);font-size:15px;line-height:1.45}
 .about li{break-inside:avoid;margin:0 0 7px}.about li::marker{color:var(--acc)}.about li b{color:var(--ink);font-weight:600}
 .about .x{position:absolute;top:14px;right:14px;width:40px;min-height:40px;padding:0;border:0;background:var(--soft);color:var(--mut);display:grid;place-items:center}
-.about .x svg{width:18px;height:18px}
+.about .x svg{width:18px;height:18px}.ainst{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin-top:18px;padding:14px 16px;border-radius:16px;background:var(--accS);font-size:14px;color:var(--ink)}.ainst span{color:var(--mut);flex:1 1 220px}.ainst button{margin-left:auto}
 .about .ft{display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center;margin-top:18px;font-size:13px;color:var(--mut)}
 .today{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:22px 26px;display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:22px 34px;margin-bottom:32px}
 .today .when{margin:0 0 4px;font-size:14px;color:var(--mut)}
@@ -456,7 +456,7 @@ function aboutHtml(){
     <li><b>Offline a na ploche</b> – funguje bez internetu, dá sa pridať na plochu mobilu, vie pripomenúť opakovanie.</li>
     <li><b>Záloha</b> – postup si uložíš do súboru a obnovíš na inom zariadení.</li>
   </ul>
-  <div class="ft"><button class="pri" id="aboutx2">Rozumiem, ideme na to</button><span>Toto okno nájdeš znova pod otáznikom hore.</span></div></section>`;
+  ${instHtml()}<div class="ft"><button class="pri" id="aboutx2">Rozumiem, ideme na to</button><span>Toto okno nájdeš znova pod otáznikom hore.</span></div></section>`;
 }
 function vMapa(){
   const c=CFG[SUBJ],now=Date.now(),cd=Math.round((new Date(c.datum+'T00:00').getTime()-day0(now))/DAY);
@@ -1221,7 +1221,8 @@ document.addEventListener('click',e=>{
   else if(t.id==='backmix'){const w=run&&(run.mode==='slabe'||run.mode==='rychly');run=null;if(w)location.hash='#mapa';else render()}
   else if(t.id==='quick'){startWeak(true);if(location.hash==='#dennik')render();else location.hash='#dennik';window.scrollTo(0,0)}
   else if(t.id==='todue'){dFilt='all';startMix('dnes');if(location.hash==='#dennik')render();else location.hash='#dennik';window.scrollTo(0,0)}
-  else if(t.id==='aboutx'||t.id==='aboutx2'){try{localStorage.setItem('maturita-about','1')}catch(e){}render()}
+  else if(t.id==='aboutx'||t.id==='aboutx2'){try{localStorage.setItem('maturita-about','1')}catch(e){}render();setTimeout(instShow,1500)}
+  else if(t.id==='aboutgo')instPrompt();
   else if(t.id==='thm'){const c=document.documentElement.dataset.theme||'auto';applyTheme({auto:'light',light:'dark',dark:'auto'}[c])}
   else if(t.id==='help'){try{localStorage.removeItem('maturita-about')}catch(e){}if(SUBJ&&location.hash!=='#mapa')location.hash='#mapa';else render();window.scrollTo(0,0)}
   else if(d.chip){chip=d.chip;render()}
@@ -1273,16 +1274,23 @@ if('serviceWorker' in navigator&&!window.claude&&(location.protocol==='https:'||
   }).catch(()=>{});
   const had=!!navigator.serviceWorker.controller;let rl=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&!rl){rl=true;location.reload()}});
 }
-/* výzva „pridaj na plochu“ na mobile, kým appka nie je nainštalovaná; po zatvorení sa už neukáže */
-if(!window.claude&&matchMedia('(pointer:coarse)').matches&&!matchMedia('(display-mode: standalone)').matches&&!navigator.standalone&&!(()=>{try{return localStorage.getItem('maturita-inst-skryt')}catch(e){return 1}})()){
-  let bip=null;const box=$('#inst'),ios=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);
-  const show=()=>{$('#instt').innerHTML=bip?'<b>Pridaj si appku na plochu.</b> Otvoríš ju jedným ťuknutím a funguje aj bez internetu.':ios?'<b>Pridaj si appku na plochu:</b> ťukni na tlačidlo Zdieľať (štvorček so šípkou hore) a vyber „Pridať na plochu“.':'<b>Pridaj si appku na plochu:</b> v menu prehliadača ⋮ vyber „Pridať na plochu“ alebo „Inštalovať aplikáciu“.';$('#instgo').hidden=!bip;box.hidden=false};
-  addEventListener('beforeinstallprompt',e=>{e.preventDefault();bip=e;show()});
-  setTimeout(()=>{if(box.hidden)show()},ios?1500:4000);
-  $('#instgo').onclick=async()=>{bip.prompt();const r=await bip.userChoice;bip=null;if(r.outcome==='accepted')box.hidden=true;else show()};
-  $('#instx').onclick=()=>{box.hidden=true;try{localStorage.setItem('maturita-inst-skryt','1')}catch(e){}};
-  addEventListener('appinstalled',()=>{box.hidden=true});
+/* výzva „pridaj na plochu“: kým je otvorené úvodné okno, je v ňom (instHtml); spodná lišta len na mobile, keď úvod nie je otvorený; po zatvorení lišty sa už neukáže */
+var bip=null;
+function isIOS(){return /iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)}
+function installed(){return matchMedia('(display-mode: standalone)').matches||!!navigator.standalone||!!window.claude}
+function instHtml(){
+  if(installed())return '';
+  return `<div class="ainst"><b>Pridaj si appku na plochu.</b> <span>${bip?'Otvoríš ju jedným ťuknutím a funguje aj bez internetu.':isIOS()?'Ťukni na Zdieľať (štvorček so šípkou hore) a vyber „Pridať na plochu“.':'V menu prehliadača ⋮ vyber „Pridať na plochu“ alebo „Inštalovať aplikáciu“.'}</span>${bip?'<button class="pri" id="aboutgo">Pridať na plochu</button>':''}</div>`;
 }
+async function instPrompt(){if(!bip)return;bip.prompt();const r=await bip.userChoice;bip=null;if(r.outcome==='accepted')$('#inst').hidden=true;const a=$('.ainst');if(a)a.outerHTML=instHtml()}
+const instBar=!installed()&&matchMedia('(pointer:coarse)').matches&&!(()=>{try{return localStorage.getItem('maturita-inst-skryt')}catch(e){return 1}})();
+const box=$('#inst');
+const instShow=()=>{if(!instBar||$('.about'))return;$('#instt').innerHTML=bip?'<b>Pridaj si appku na plochu.</b> Otvoríš ju jedným ťuknutím a funguje aj bez internetu.':isIOS()?'<b>Pridaj si appku na plochu:</b> ťukni na tlačidlo Zdieľať (štvorček so šípkou hore) a vyber „Pridať na plochu“.':'<b>Pridaj si appku na plochu:</b> v menu prehliadača ⋮ vyber „Pridať na plochu“ alebo „Inštalovať aplikáciu“.';$('#instgo').hidden=!bip;box.hidden=false};
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();bip=e;const a=$('.ainst');if(a)a.outerHTML=instHtml();instShow()});
+setTimeout(()=>{if(box.hidden)instShow()},isIOS()?1500:4000);
+$('#instgo').onclick=instPrompt;
+$('#instx').onclick=()=>{box.hidden=true;try{localStorage.setItem('maturita-inst-skryt','1')}catch(e){}};
+addEventListener('appinstalled',()=>{box.hidden=true;const a=$('.ainst');if(a)a.remove()});
 }
 </script>
 </body>
