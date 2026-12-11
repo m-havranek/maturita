@@ -6,6 +6,7 @@
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f5f1ea">
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0c0b10">
 <link rel="manifest" href="manifest.webmanifest">
+<script>try{const t=localStorage.getItem('maturita-tema');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="icon" href="icon.svg">
 <link rel="apple-touch-icon" href="icon-180.png">
 <title>Maturita SJL/ANJ B2</title>
@@ -300,7 +301,7 @@ html{scrollbar-color:var(--lineH) transparent}
     <a href="#dennik" data-v="dennik" id="navDen" title="Denník chýb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.5v.5"/></svg>Chyby<span id="navC"></span></a>
     <a href="#test" data-v="test" id="navTest" title="Celý test"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg>Test</a>
   </nav>
-  <div class="hr"><button class="help" id="help" aria-label="Čo táto aplikácia robí">?</button><div class="subj" role="group" aria-label="Predmet"><button data-subj="anj" id="sbanj">ANJ</button><button data-subj="sjl" id="sbsjl">SJL</button></div></div>
+  <div class="hr"><button class="help" id="help" aria-label="Čo táto aplikácia robí">?</button><button class="help" id="thm" aria-label="Prepnúť svetlý alebo tmavý režim" title="Svetlý / tmavý režim"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button><div class="subj" role="group" aria-label="Predmet"><button data-subj="anj" id="sbanj">ANJ</button><button data-subj="sjl" id="sbsjl">SJL</button></div></div>
 </div></header>
 <main id="app"><div class="paper"><p>Načítavam…</p></div></main>
 <footer><span id="foot">Postup sa ukladá v tomto prehliadači.</span> <span class="bk"><button class="dl" id="expbtn">Zálohovať postup</button><button class="dl" id="impbtn">Obnoviť zo zálohy</button><button class="dl" id="remind">Zapnúť pripomienky</button><input type="file" id="impf" accept="application/json,.json" hidden><span id="bkmsg" role="status"></span></span></footer>
@@ -441,7 +442,7 @@ function aboutHtml(){
     <li><b>Denník chýb</b> – každá chyba sa uloží a pripomenie, kým ju nevieš.</li>
     <li><b>Slabé miesta a Rýchly mix</b> – úlohy z tvojich najslabších tém alebo 10 náhodných zo všetkého.</li>
     <li><b>Celý test na čas</b> – ako naostro, s grafom tvojich výsledkov.</li>
-    <li><b>Odhad výsledku</b> – koľko percent by si asi mal, keby si písal dnes.</li>
+    <li><b>Prehľad</b> – koľko percent cvičení máš za sebou a koľko dní do maturity.</li>
     <li><b>Offline a na ploche</b> – funguje bez internetu, dá sa pridať na plochu mobilu, vie pripomenúť opakovanie.</li>
     <li><b>Záloha</b> – postup si uložíš do súboru a obnovíš na inom zariadení.</li>
   </ul>
@@ -451,9 +452,9 @@ function vMapa(){
   const c=CFG[SUBJ],now=Date.now(),cd=Math.round((new Date(c.datum+'T00:00').getTime()-day0(now))/DAY);
   const K=SJ()?M.kapitoly:M.kapitoly.filter(k=>k.cast!==2).concat(M.kapitoly.filter(k=>k.cast===2).sort((a,b)=>a.cislo-b.cislo));
   const ids=[...new Set(K.filter(k=>!SJ()||k.hotove).map(k=>k.id))].filter(t=>T[t]);
-  /* odhad výsledku: vážený priemer vyskúšaných tém, váha = koľko úloh z témy bývalo v testoch */
-  let ws=0,wn=0;ids.forEach(t=>{const p=topicScore(t);if(p==null)return;const w=kapOf(t).uloh||1;ws+=p*w;wn+=w});
-  const est=wn?Math.round(ws/wn):null,due=dueList().length,W=weakTopics();
+  /* urobené cvičenia: koľko úrovní (Ú1, Ú2, …) zo všetkých tém má aspoň jedno vyhodnotenie */
+  let lvT=0,lvD=0;ids.forEach(t=>{const D=T[t],u3=D.uroven3||[];const n=D.citanie?1:(D.uroven1?.length?1:0)+(D.uroven2?.length?1:0)+(SJ()?(u3.length?1:0):Math.min(u3.length,2));lvT+=n;lvD+=Math.min(n,new Set([...Object.keys(S.sc?.[t]||{}),...Object.keys(S.best?.[t]||{})]).size)});
+  const est=lvT?Math.round(lvD/lvT*100):0,due=dueList().length,W=weakTopics();
   let ct=ids.includes(topic)?topic:ids[0];
   if((topicScore(ct)??0)>=90&&W[0])ct=W[0];
   const cp=topicScore(ct);
@@ -464,7 +465,7 @@ function vMapa(){
   let wd=0;const week=['Po','Ut','St','Št','Pi','So','Ne'].map((n,i)=>{const d=new Date(base);d.setDate(base.getDate()+i);const on=(S.dni||{})[dk(d)];if(on)wd++;return `<span class="${dk(d)===dk(now)?'t':''}${on?' d':''}">${n}<i>${on?IC_OK:d.getDate()}</i></span>`}).join('');
   const td=new Date(now);
   const today=`<section class="today"><div><p class="when">${DNI[td.getDay()]} ${td.getDate()}. ${td.getMonth()+1}.</p><h2>${tasks.length>1?'Na dnes máš dve veci':'Na dnes ti stačí jedna vec'}</h2><div class="tasks">${tasks.join('')}</div></div>
-  <div class="side"><div class="nums">${cd>=0?`<div class="cd" title="${esc(c.dnote)}"><b>${cd}</b><span>${cd===0?'dnes píšeš maturitu':plural(cd,'deň','dni','dní')+' do maturity'}</span></div>`:''}<div title="Vážený priemer tvojich tém podľa toho, koľko úloh z nich býva v testoch"><b>${est==null?'—':est+' %'}</b><span>${est==null?'odhad po prvých cvičeniach':'odhad výsledku'}</span></div></div>
+  <div class="side"><div class="nums">${cd>=0?`<div class="cd" title="${esc(c.dnote)}"><b>${cd}</b><span>${cd===0?'dnes píšeš maturitu':plural(cd,'deň','dni','dní')+' do maturity'}</span></div>`:''}<div title="Spravil si ${lvD} z ${lvT} cvičení aspoň raz"><b>${est} %</b><span>urobených cvičení</span></div></div>
   <div><div class="week" role="img" aria-label="Tento týždeň si sa učil ${wd} ${plural(wd,'deň','dni','dní')}">${week}</div><span class="wk">${wd?`Tento týždeň si sa učil ${wd} ${plural(wd,'deň','dni','dní')}`:'Tento týždeň si sa ešte neučil'}</span></div></div></section>`;
   const cdue=ids.map(t=>[t,(T[t].karticky||[]).filter(x=>!S.cards[x.id]||S.cards[x.id].due<=now).length]).sort((a,b)=>b[1]-a[1]);
   const cn=cdue.reduce((a,x)=>a+x[1],0),lt=Object.values(S.th||{}).sort((a,b)=>b.d-a.d)[0];
@@ -1207,6 +1208,7 @@ document.addEventListener('click',e=>{
   else if(t.id==='quick'){startWeak(true);if(location.hash==='#dennik')render();else location.hash='#dennik';window.scrollTo(0,0)}
   else if(t.id==='todue'){dFilt='all';startMix('dnes');if(location.hash==='#dennik')render();else location.hash='#dennik';window.scrollTo(0,0)}
   else if(t.id==='aboutx'||t.id==='aboutx2'){try{localStorage.setItem('maturita-about','1')}catch(e){}render()}
+  else if(t.id==='thm'){const r=document.documentElement,d=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches,n=d?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('maturita-tema',n)}catch(e){}}
   else if(t.id==='help'){try{localStorage.removeItem('maturita-about')}catch(e){}if(SUBJ&&location.hash!=='#mapa')location.hash='#mapa';else render();window.scrollTo(0,0)}
   else if(d.chip){chip=d.chip;render()}
   else if(t.id==='remind')remindOn();
