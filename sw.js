@@ -13,7 +13,7 @@ self.addEventListener('fetch',e=>{
    Stav (deň učenia, počet chýb na dnes) zapisuje appka do cache maturita-stav. */
 const dk=()=>{const d=new Date();return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()};
 self.addEventListener('periodicsync',e=>{if(e.tag!=='pripomienka')return;e.waitUntil((async()=>{
-  const h=new Date().getHours();if(h<14||h>21)return;
+  const h=new Date().getHours();if(h<9||h>21)return;
   const c=await caches.open('maturita-stav'),get=async k=>{const r=await c.match(k);return r?r.json():null},t=dk();
   const A=[await get('stav-anj'),await get('stav-sjl')].filter(Boolean);
   if(!A.length||A.some(x=>x.den===t)||(await get('ozn'))===t)return;

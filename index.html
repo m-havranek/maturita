@@ -287,7 +287,8 @@ html{scrollbar-color:var(--lineH) transparent}
   .tabs a .c{position:absolute;top:1px;left:calc(50% + 6px)}
   body{padding-bottom:calc(72px + env(safe-area-inset-bottom))}
   .inst{bottom:calc(76px + env(safe-area-inset-bottom))}#upd{bottom:calc(80px + env(safe-area-inset-bottom))}
-  .brand p{display:none}.top{flex-wrap:nowrap}
+  .brand p{display:none}.top{flex-wrap:nowrap;gap:10px}
+  .brand{min-width:0}.brand h1{font-size:16px}.hr{flex:none;gap:6px}.help{width:36px;min-height:36px}.subj button{padding:0 11px}
   header{backdrop-filter:none;-webkit-backdrop-filter:none}
 }
 </style>
@@ -301,7 +302,7 @@ html{scrollbar-color:var(--lineH) transparent}
     <a href="#dennik" data-v="dennik" id="navDen" title="Denník chýb"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5.5M12 16.5v.5"/></svg>Chyby<span id="navC"></span></a>
     <a href="#test" data-v="test" id="navTest" title="Celý test"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg>Test</a>
   </nav>
-  <div class="hr"><button class="help" id="help" aria-label="Čo táto aplikácia robí">?</button><button class="help" id="thm" aria-label="Prepnúť svetlý alebo tmavý režim" title="Svetlý / tmavý režim"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></button><div class="subj" role="group" aria-label="Predmet"><button data-subj="anj" id="sbanj">ANJ</button><button data-subj="sjl" id="sbsjl">SJL</button></div></div>
+  <div class="hr"><button class="help" id="help" aria-label="Čo táto aplikácia robí">?</button><button class="help" id="thm"></button><div class="subj" role="group" aria-label="Predmet"><button data-subj="anj" id="sbanj">ANJ</button><button data-subj="sjl" id="sbsjl">SJL</button></div></div>
 </div></header>
 <main id="app"><div class="paper"><p>Načítavam…</p></div></main>
 <footer><span id="foot">Postup sa ukladá v tomto prehliadači.</span> <span class="bk"><button class="dl" id="expbtn">Zálohovať postup</button><button class="dl" id="impbtn">Obnoviť zo zálohy</button><button class="dl" id="remind">Zapnúť pripomienky</button><input type="file" id="impf" accept="application/json,.json" hidden><span id="bkmsg" role="status"></span></span></footer>
@@ -321,6 +322,15 @@ let M=null,T={},PK={},PFX={},dref=null,writing=false,again=false,saveT=null,run=
 let cur='mapa',topic='casy',sub='teoria';
 const SJ=()=>SUBJ==='sjl';
 const $=s=>document.querySelector(s);
+/* režim: auto (podľa systému) → svetlý → tmavý; uložené v maturita-tema */
+const THM={auto:['Režim podľa systému','<circle cx="12" cy="12" r="8"/><path d="M12 4a8 8 0 0 1 0 16z" fill="currentColor"/>'],light:['Svetlý režim','<circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>'],dark:['Tmavý režim','<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>']};
+function applyTheme(t){
+  if(!THM[t])t='auto';const r=document.documentElement;if(t==='auto')delete r.dataset.theme;else r.dataset.theme=t;
+  document.querySelectorAll('meta[name=theme-color]').forEach((m,i)=>m.content=t==='auto'?['#f5f1ea','#0c0b10'][i]:t==='dark'?'#0c0b10':'#f5f1ea');
+  const b=$('#thm');if(b){b.innerHTML=`<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${THM[t][1]}</svg>`;b.title=THM[t][0]+' · ťukni na zmenu';b.setAttribute('aria-label',THM[t][0]+', prepnúť režim')}
+  try{t==='auto'?localStorage.removeItem('maturita-tema'):localStorage.setItem('maturita-tema',t)}catch(e){}
+}
+applyTheme((()=>{try{return localStorage.getItem('maturita-tema')}catch(e){}})()||'auto');
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const zad=(sk,en,ex)=>`<div class="zad"><span class="zh">Zadanie</span><p>${sk}</p>${ex?`<p class="small">${ex}</p>`:''}${en?`<span class="en">V teste po anglicky: ${esc(en)}</span>`:''}</div>`;
 const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -468,9 +478,9 @@ function vMapa(){
   <div class="side"><div class="nums">${cd>=0?`<div class="cd" title="${esc(c.dnote)}"><b>${cd}</b><span>${cd===0?'dnes píšeš maturitu':plural(cd,'deň','dni','dní')+' do maturity'}</span></div>`:''}<div title="Spravil si ${lvD} z ${lvT} cvičení aspoň raz"><b>${est} %</b><span>urobených cvičení</span></div></div>
   <div><div class="week" role="img" aria-label="Tento týždeň si sa učil ${wd} ${plural(wd,'deň','dni','dní')}">${week}</div><span class="wk">${wd?`Tento týždeň si sa učil ${wd} ${plural(wd,'deň','dni','dní')}`:'Tento týždeň si sa ešte neučil'}</span></div></div></section>`;
   const cdue=ids.map(t=>[t,(T[t].karticky||[]).filter(x=>!S.cards[x.id]||S.cards[x.id].due<=now).length]).sort((a,b)=>b[1]-a[1]);
-  const cn=cdue.reduce((a,x)=>a+x[1],0),lt=Object.values(S.th||{}).sort((a,b)=>b.d-a.d)[0];
+  const cn=cdue.reduce((a,x)=>a+x[1],0),lt=[S.th,S.testy,S.testyLiu].flatMap(o=>Object.values(o||{})).filter(x=>x&&x.d).sort((a,b)=>b.d-a.d)[0];
   const quick=`<section><div class="sec"><h2>Precvičuj</h2></div><div class="quick">
-    <button class="qk" id="weak"${W.length?'':' disabled'}><span class="big">${W.length*5}<small> úloh</small></span><b>Slabé miesta</b><small>${W.length?`z ${W.length} najslabších tém`:'najprv si vyskúšaj pár tém'}</small></button>
+    <button class="qk" id="weak"${W.length?'':' disabled'}><span class="big">${W.reduce((a,t)=>a+Math.min(5,[...(T[t].uroven1||[]),...(T[t].uroven2||[])].filter(it=>it.q&&it.a!=null).length),0)}<small> úloh</small></span><b>Slabé miesta</b><small>${W.length?`z ${W.length} najslabších tém`:'najprv si vyskúšaj pár tém'}</small></button>
     <button class="qk" id="quick"><span class="big">10<small> úloh</small></span><b>Rýchly mix</b><small>náhodne zo všetkých tém</small></button>
     <a class="qk" href="#${cdue[0][0]}-karticky"><span class="big">${cn}<small> na dnes</small></span><b>Kartičky</b><small>${cn?'najviac: '+esc(T[cdue[0][0]].nazov):'na dnes hotovo'}</small></a>
     <a class="qk" href="#test"><span class="big">${lt?lt.p:'—'}<small>${lt?' %':''}</small></span><b>Celý test</b><small>${lt?'naposledy':'ešte si ho nepísal'} · na čas</small></a></div></section>`;
@@ -1117,7 +1127,7 @@ function render(){
   else if(cur==='test')html=vTest();
   else html=band()+SUBV[sub]();
   $('#app').innerHTML=html;
-  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===cur));
+  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.dataset.v===(cur==='dennik'&&run&&(run.mode==='rychly'||run.mode==='slabe')?'mapa':cur)));
   updNav();stackLabels();kbdPrep();afterRender();
 }
 async function route(){
@@ -1133,13 +1143,15 @@ async function route(){
   if(nv==='tema'&&sub==='karticky'&&!(cur==='tema'&&sub==='karticky'))cardQ=null;
   if(cur==='test'&&nv!=='test')exCollect();
   confirmAll=false;exConfirm=false;exResetConf=false;cur=nv;render();window.scrollTo(0,0);
+  clearTimeout(thT);if(nv==='tema'&&sub==='teoria')thT=setTimeout(()=>{if(cur==='tema'&&sub==='teoria'){studied();save()}},60000);
 }
+var thT=0;/* minúta na teórii = deň učenia */
 /* chyby: text chyby sa dá skopírovať a poslať */
 let lastErr='';
 const errTxt=e=>String(e&&(e.stack||e.message)||e||'neznáma chyba');
 const fail=e=>{lastErr=errTxt(e);$('#app').innerHTML=`<div class="paper"><p>Dáta sa nepodarilo načítať. Obnov stránku. Ak to nepomôže, skopíruj text chyby a pošli ho.</p><pre class="errt">${esc(lastErr)}</pre><button id="errcopy">Kopírovať text chyby</button></div>`};
-function showErr(e){lastErr=errTxt(e);if(!$('#errbar'))document.body.insertAdjacentHTML('beforeend','<div id="errbar" class="inst" role="alert"><span>Niečo sa pokazilo. Skopíruj text chyby a pošli ho.</span><button id="errcopy">Kopírovať chybu</button><button class="ghost" id="errx" aria-label="Zavrieť">✕</button></div>')}
-window.addEventListener('error',e=>showErr(e.error||e.message));
+function showErr(e){lastErr=errTxt(e);const eb=$('#errbar #errcopy');if(eb)eb.textContent='Kopírovať chybu';if(!$('#errbar'))document.body.insertAdjacentHTML('beforeend','<div id="errbar" class="inst" role="alert"><span>Niečo sa pokazilo. Skopíruj text chyby a pošli ho.</span><button id="errcopy">Kopírovať chybu</button><button class="ghost" id="errx" aria-label="Zavrieť">✕</button></div>')}
+window.addEventListener('error',e=>{if(e.filename&&!e.filename.startsWith(location.origin))return;if(/^ResizeObserver loop/.test(e.message||''))return;showErr(e.error||e.message)});
 window.addEventListener('unhandledrejection',e=>showErr(e.reason));
 async function copyErr(b){
   try{await navigator.clipboard.writeText(lastErr)}catch(e){const t=document.createElement('textarea');t.value=lastErr;document.body.append(t);t.select();document.execCommand('copy');t.remove()}
@@ -1150,11 +1162,12 @@ async function copyErr(b){
 async function pushState(){try{if(!SUBJ||!('caches' in window))return;const c=await caches.open('maturita-stav');await c.put('stav-'+SUBJ,new Response(JSON.stringify({den:(S.dni||{})[dk()]?dk():'',due:dueList().length})))}catch(e){}}
 async function remindOn(){
   const m=x=>{$('#bkmsg').textContent=x};
-  if(!('Notification' in window)||!navigator.serviceWorker||!navigator.serviceWorker.controller)return m('Tu pripomienky nefungujú. Otvor appku v Chrome a pridaj si ju na plochu.');
+  if(!('Notification' in window)||!('serviceWorker' in navigator))return m('Tu pripomienky nefungujú. Otvor appku v Chrome a pridaj si ju na plochu.');
   if(await Notification.requestPermission()!=='granted')return m('Pripomienky sú zakázané v nastaveniach prehliadača.');
-  const r=await navigator.serviceWorker.ready;
+  const r=await Promise.race([navigator.serviceWorker.ready,new Promise(z=>setTimeout(z,4000))]);
+  if(!r)return m('Appka sa ešte pripravuje na offline. Obnov stránku a skús to znova.');
   if(!('periodicSync' in r))return m('Tento prehliadač nevie pripomínať na pozadí (napr. iPhone). Funguje to v Chrome na Androide.');
-  try{await r.periodicSync.register('pripomienka',{minInterval:12*36e5});pushState();m('Pripomienky sú zapnuté: ak sa v daný deň neučíš, popoludní ti appka pripomenie opakovanie.')}
+  try{await r.periodicSync.register('pripomienka',{minInterval:12*36e5});pushState();m('Pripomienky sú zapnuté: ak sa v daný deň neučíš, cez deň ti appka pripomenie opakovanie. Kedy presne, rozhoduje Chrome.')}
   catch(e){m('Pripomienky fungujú, len keď je appka pridaná na plochu.')}
 }
 
@@ -1209,7 +1222,7 @@ document.addEventListener('click',e=>{
   else if(t.id==='quick'){startWeak(true);if(location.hash==='#dennik')render();else location.hash='#dennik';window.scrollTo(0,0)}
   else if(t.id==='todue'){dFilt='all';startMix('dnes');if(location.hash==='#dennik')render();else location.hash='#dennik';window.scrollTo(0,0)}
   else if(t.id==='aboutx'||t.id==='aboutx2'){try{localStorage.setItem('maturita-about','1')}catch(e){}render()}
-  else if(t.id==='thm'){const r=document.documentElement,d=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches,n=d?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('maturita-tema',n)}catch(e){}}
+  else if(t.id==='thm'){const c=document.documentElement.dataset.theme||'auto';applyTheme({auto:'light',light:'dark',dark:'auto'}[c])}
   else if(t.id==='help'){try{localStorage.removeItem('maturita-about')}catch(e){}if(SUBJ&&location.hash!=='#mapa')location.hash='#mapa';else render();window.scrollTo(0,0)}
   else if(d.chip){chip=d.chip;render()}
   else if(t.id==='remind')remindOn();
