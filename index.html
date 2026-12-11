@@ -615,7 +615,7 @@ function vCitanie(){
   if(!run||run.topic!==topic||!run.cit)newCit('rand');
   const L=T[topic].uroven1,s=run.set,best=(S.best[topic]||{})['1'];
   const sel=`<div class="rsel"><label class="mut small" for="citSel">Text</label><select id="citSel"><option value="rand"${run.pick==='rand'?' selected':''}>Náhodný text</option>${L.map(x=>`<option value="${x.id}"${run.pick===x.id?' selected':''}>${x.vymyslena?'Vymyslený':x.rok} · ${esc(x.nazov)}</option>`).join('')}</select>${best!=null?`<span class="pill">najlepšie ${best} %</span>`:''}<span class="mut small">${L.filter(x=>!x.vymyslena).length} textov z testov, ${L.filter(x=>x.vymyslena).length} vymyslené</span></div>`;
-  return `<div class="paper">${sel}<div id="score"></div>${citBody(s)}<div class="row" style="margin-top:22px"><button class="pri" id="eval">Vyhodnotiť</button><button id="again">Iný text</button></div></div>`;
+  return `<div class="paper">${sel}<div id="score"></div>${citBody(s)}${KBD}<div class="row" style="margin-top:22px"><button class="pri" id="eval">Vyhodnotiť</button><button id="again">Iný text</button></div></div>`;
 }
 function finishEval(ok,total){
   const pct=total?Math.round(ok/total*100):0;
@@ -788,7 +788,7 @@ function vDennik(){
   ${dF()==='stare'?'':`<div class="sec" style="margin-top:28px"><h3>Z cvičení v appke</h3>${top}</div>`}
   ${SJ()||!fOld()?'':`<div class="sec" style="margin-top:28px"><h3>Z tvojich testov</h3>${oldH}</div>`}</div>`;
 }
-const KBD='<p class="kbd mut small">Klávesnica: <kbd>A</kbd>–<kbd>D</kbd> alebo <kbd>1</kbd>–<kbd>4</kbd> vyberie odpoveď v ďalšej nevyplnenej otázke · <kbd>Enter</kbd> skočí na ďalšie políčko · <kbd>Ctrl</kbd>+<kbd>Enter</kbd> vyhodnotí</p>';
+const KBD='<p class="kbd mut small">Klávesnica: písmeno (<kbd>A</kbd>, <kbd>B</kbd>…) alebo číslo (<kbd>1</kbd>, <kbd>2</kbd>…) vyberie odpoveď v ďalšej nevyplnenej otázke · <kbd>Enter</kbd> skočí na ďalšie políčko · <kbd>Ctrl</kbd>+<kbd>Enter</kbd> vyhodnotí</p>';
 const cdHtml=()=>{const c=CFG[SUBJ],d=Math.round((new Date(c.datum+'T00:00').getTime()-day0(Date.now()))/DAY);return d<0?'':`<p class="cdn"><b>${d===0?'Dnes':d+' '+plural(d,'deň','dni','dní')}</b>${d===0?' píšeš maturitu':' do písomnej maturity'} · ${esc(c.dnote)}</p>`};
 /* slabé témy: 3 témy s najnižším posledným skóre (bez čítania), z každej 5 náhodných úloh */
 const weakTopics=()=>TOPICS.filter(t=>T[t]&&!T[t].citanie&&(S.last||{})[t]&&S.last[t].p<100&&((T[t].uroven1||[]).length+(T[t].uroven2||[]).length)).sort((a,b)=>S.last[a].p-S.last[b].p).slice(0,3);
@@ -1143,11 +1143,14 @@ document.addEventListener('keydown',e=>{
     const L=[...document.querySelectorAll('#app input[type=text]:not(:disabled)')],i=L.indexOf(e.target);
     if(i>=0&&i<L.length-1){L[i+1].focus();L[i+1].scrollIntoView({block:'center',behavior:'smooth'})}else{e.target.blur();if(ev)ev.scrollIntoView({block:'center',behavior:'smooth'})}
     return}
-  if((!ev&&!ex)||e.ctrlKey||e.metaKey||/^(SELECT|TEXTAREA|INPUT)$/.test(e.target.tagName))return;
-  const k='abcd1234'.indexOf(e.key.toLowerCase());if(k<0)return;
-  const open=()=>[...document.querySelectorAll('#app .opts')].find(o=>!o.querySelector('input:checked')&&!o.querySelector('input:disabled'));
-  const q=open();if(!q)return;const inp=q.querySelectorAll('input')[k%4];if(!inp)return;
-  e.preventDefault();inp.click();const nx=open();(nx||ev||q).scrollIntoView({block:'center',behavior:'smooth'});
+  /* po kliknutí myšou ostáva focus na skrytom prepínači (radio), ten skratky nesmie blokovať */
+  if((!ev&&!ex)||e.ctrlKey||e.metaKey||/^(SELECT|TEXTAREA)$/.test(e.target.tagName)||(e.target.tagName==='INPUT'&&e.target.type!=='radio'))return;
+  const key=e.key.toLowerCase(),k=/^[a-j]$/.test(key)?key.charCodeAt(0)-97:/^[1-9]$/.test(key)?+key-1:-1;if(k<0)return;
+  /* najbližšia nevyplnená skupina odpovedí: A–D, vety A–J, true/false a potom odsek a–e */
+  const open=()=>{const seen=new Set();for(const i of document.querySelectorAll('#app input[type=radio]:not(:disabled)')){if(seen.has(i.name))continue;seen.add(i.name);if(!document.querySelector(`#app input[name="${CSS.escape(i.name)}"]:checked`))return i.name}return null};
+  const n=open();if(!n)return;const inp=document.querySelectorAll(`#app input[name="${CSS.escape(n)}"]`)[k];if(!inp)return;
+  e.preventDefault();inp.click();inp.blur();
+  const nx=open(),el=nx?document.querySelector(`#app input[name="${CSS.escape(nx)}"]`).closest('.q,.sr'):ev;if(el)el.scrollIntoView({block:'center',behavior:'smooth'});
 });
 route().catch(fail);
 /* PWA: offline cez service worker; nová verzia čaká, kým ju používateľ potvrdí tlačidlom */
