@@ -257,7 +257,7 @@ a.btn:hover{border-color:var(--lineH)}a.btn.pri{background:var(--acc);border-col
 .qk .big{font-size:30px;font-weight:700;letter-spacing:-.02em;line-height:1.1;margin-bottom:8px;font-variant-numeric:tabular-nums}.qk .big small{font-size:14px;font-weight:500;color:var(--mut);letter-spacing:0}
 .qk b{font-size:16px;font-weight:600}.qk>small{font-size:13px;color:var(--mut)}
 .chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;max-width:100%}
-.chips button{flex:none;min-height:40px;font-size:14px}.chips button.on{background:var(--acc);border-color:var(--acc);color:var(--onAcc)}
+.chips button{flex:none;min-height:40px;font-size:14px}.chips .cp{margin-left:7px;font-weight:500;opacity:.75;font-variant-numeric:tabular-nums}.chips button.on{background:var(--acc);border-color:var(--acc);color:var(--onAcc)}
 .glead{margin:-4px 0 14px;color:var(--mut);font-size:14px;max-width:72ch}
 .tps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .tp{display:flex;flex-direction:column;gap:14px;padding:20px 22px;border-radius:24px;background:var(--card);border:1px solid var(--line);text-decoration:none;color:inherit;transition:border-color .15s}
@@ -502,12 +502,13 @@ function vMapa(){
   const G=SJ()?M.skupiny.map(g=>({id:g.id,n:g.nazov,p:g.popis,K:K.filter(k=>k.skupina===g.id)}))
     :[{id:'c1',n:'Z poznámok',p:M.popis_cast1,K:K.filter(k=>k.cast!==2)}].concat((M.skupiny_cast2||[]).map(g=>({id:g.id,n:g.nazov,p:`Úlohy ${g.rozsah}. ${g.popis||''}`,K:K.filter(k=>k.cast===2&&k.skupina===g.id)})));
   const gs=G.filter(g=>g.K.length),sel=gs.find(g=>g.id===chip);
+  const gPct=g=>{let d=0,n=0;new Set(g.K.filter(k=>!SJ()||k.hotove).map(k=>k.id)).forEach(t=>{if(!T[t])return;const [a,b]=lvOf(t);d+=a;n+=b});return n?Math.round(d/n*100):0};
   const card=k=>{
     if(SJ()&&!k.hotove)return `<div class="tp off"><div class="hd"><div><h3>${esc(k.nazov)}</h3><span class="s">${esc(lab(k))} · pripravuje sa</span></div></div></div>`;
     const p=topicScore(k.id),dp=donePct(k.id);
     return `<a class="tp${k.id===ct?' cur':dp===100?' ok':''}" href="#${k.id}-teoria"><div class="hd"><div><h3>${esc(k.nazov)}</h3><span class="s">${SJ()?esc(lab(k)):lab(k)}${k.testov!=null?` · v ${k.testov} ${zo(totT(k))} ${totT(k)} testoch`:''}${p!=null?` · priemer ${p} %`:''}</span></div><span class="ch">${IC_CH}</span></div><div class="pr" title="Koľko cvičení z tejto témy máš urobených"><div class="bar"><i style="width:${dp}%"></i></div>${p==null&&!dp?'<b class="nz">Nezačaté</b>':`<b>${dp} %<small>hotové</small></b>`}</div></a>`;
   };
-  const topics=`<section><div class="sec"><h2>Témy</h2><div class="chips" role="group" aria-label="Filter tém">${[['all','Všetko'],...gs.map(g=>[g.id,g.n])].map(([i,n])=>`<button data-chip="${i}" class="${(sel?sel.id:'all')===i?'on':''}" aria-pressed="${(sel?sel.id:'all')===i}">${esc(n)}</button>`).join('')}</div></div>
+  const topics=`<section><div class="sec"><h2>Témy</h2><div class="chips" role="group" aria-label="Filter tém">${[['all','Všetko',est],...gs.map(g=>[g.id,g.n,gPct(g)])].map(([i,n,pc])=>`<button data-chip="${i}" class="${(sel?sel.id:'all')===i?'on':''}" aria-pressed="${(sel?sel.id:'all')===i}" title="Hotové ${pc} % cvičení">${esc(n)}<span class="cp">${pc} %</span></button>`).join('')}</div></div>
   ${sel&&sel.p?`<p class="glead">${esc(sel.p)}</p>`:''}<div class="tps">${(sel?sel.K:gs.flatMap(g=>g.K)).map(card).join('')}</div>
   <div class="mapft"><button class="dl" id="dlnotes">Stiahnuť poznámky (Word)</button><span id="dlmsg" class="mut small" role="status"></span></div></section>`;
   return aboutHtml()+today+quick+topics;
