@@ -128,6 +128,9 @@ input.good{border-color:var(--ok);background:var(--okS)}input.bad{border-color:v
 .fb{margin-top:12px;font-size:15px;padding:10px 12px;border-radius:10px;background:var(--soft)}.fb:empty{display:none}
 .slv{margin-top:8px}.slv summary{cursor:pointer;font-weight:500;color:var(--acc)}.slv ul{margin:8px 0 0;padding:0;list-style:none;display:grid;gap:6px}.slv li{line-height:1.45}.slv li b{display:inline-block;min-width:1.4em}.slv li.ok{color:var(--ok)}.slv li.ok b::after{content:' · správna'}
 .fb .y{color:var(--ok);font-weight:600}.fb .x{color:var(--bad);font-weight:600}
+.aibox{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.aibox>button{min-height:34px;padding:4px 12px;font-size:14px}
+.aiout{flex-basis:100%}.aiout:empty{display:none}.aiout p{margin:8px 0 0}.aiout .aiu{color:var(--mut);font-style:italic}
+.aiq{display:flex;gap:6px;flex-basis:100%}.aiq[hidden]{display:none}.aiq input{flex:1;font:inherit;font-size:16px;min-height:40px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}.aiq input:focus{border-color:var(--acc);outline:none;box-shadow:0 0 0 3px var(--accS)}
 .text{font-size:17px;line-height:2.15;margin:0 0 22px;padding:20px;border-radius:var(--r);background:var(--soft)}
 .text .num{font-size:13px;font-weight:600;color:var(--acc)}
 .paras{display:grid;gap:14px;margin:0 0 22px}.para .text{margin:6px 0 0}
@@ -743,6 +746,40 @@ function whenTxt(m){const d=Math.round((dueOf(m)-day0(Date.now()))/DAY);if(d<=0)
 const dots=m=>`<span class="dots" title="Správne po sebe: ${m.ok||0} z 2"><i class="${(m.ok||0)>=1?'on':''}"></i><i class="${(m.ok||0)>=2?'on':''}"></i></span>`;
 const srcTag=z=>`<span class="src">${z?esc(z):'vymyslená úloha'}</span>`;
 function fbHtml(ok,correct,why,ref,z){return (ok?`<span class="y">Správne.</span> `:`<span class="x">Nesprávne. Správne je: ${esc(correct)}.</span> `)+`${esc(why)} <span class="mut">(${kapRef(ref)})</span>${z!==undefined?' '+srcTag(z):''}`}
+/* ---------- vysvetlenie cez Gemini (Supabase Edge Function supabase/functions/vysvetli) ----------
+   ku každej vyhodnotenej úlohe (.fb) pridá tlačidlá; kontext úlohy sa poskladá z toho, čo je na obrazovke */
+const AI_URL='https://akqxhunpxyeoblkzdrpd.supabase.co/functions/v1/vysvetli';
+new MutationObserver(()=>document.querySelectorAll('.fb:not(:empty)').forEach(fb=>{
+  if(fb.querySelector('.aibox'))return;
+  fb.insertAdjacentHTML('beforeend',`<div class="aibox">${fb.querySelector('.x')?'<button type="button" data-ai="zle">Prečo je to zle?</button>':''}<button type="button" data-ai="tak">Prečo je to tak?</button><div class="aiout" aria-live="polite"></div><form class="aiq" hidden><input type="search" enterkeyhint="send" maxlength="500" placeholder="Doplňujúca otázka…" aria-label="Doplňujúca otázka"><button>Opýtaj sa</button></form></div>`);
+})).observe(document.body,{childList:true,subtree:true});
+function aiCtx(fb){
+  const q=fb.closest('.q,.sr')||fb.parentElement,c=q.cloneNode(true);c.querySelectorAll('.fb,input').forEach(x=>x.remove());
+  const your=[...q.querySelectorAll('input:not(.aiq input)')].map(i=>i.type==='radio'?(i.checked?i.closest('label').innerText:''):i.value.trim()).filter(Boolean).join(' · ');
+  const f=fb.cloneNode(true);f.querySelector('.aibox').remove();
+  const tx=$('#app .rtext'),vl=$('#app .vlist');
+  return [`Téma: ${(T[topic]&&T[topic].nazov)||''}`,tx&&`Text k úlohe:\n${cut(tx.innerText,8000)}`,vl&&`Vety na výber:\n${vl.innerText}`,`Úloha:\n${c.innerText.trim()}`,`Odpoveď študenta: ${your||'(bez odpovede)'}`,`Vyhodnotenie v appke: ${f.innerText.trim()}`].filter(Boolean).join('\n\n');
+}
+async function aiAsk(box){
+  const out=box.querySelector('.aiout'),form=box.querySelector('.aiq');
+  out.insertAdjacentHTML('beforeend','<p class="aiw mut">Premýšľam…</p>');box.querySelectorAll('button,input').forEach(x=>x.disabled=true);
+  let t=null;
+  try{const r=await fetch(AI_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({mode:box.mode,ctx:box.ctx,hist:box.hist})});t=(await r.json()).text||null}catch(e){}
+  out.querySelector('.aiw').remove();box.querySelectorAll('button,input').forEach(x=>x.disabled=false);
+  if(t){box.hist.push(t);out.insertAdjacentHTML('beforeend',`<p>${esc(t).replace(/\n+/g,'<br>')}</p>`)}
+  else{if(box.hist.length%2)box.hist.pop();out.insertAdjacentHTML('beforeend',`<p class="mut small">${navigator.onLine?'Vysvetlenie sa teraz nepodarilo získať, skús to o chvíľu.':'Bez internetu sa vysvetlenie nedá získať.'}</p>`)}
+  form.hidden=!box.hist.length||box.hist.length>=11;
+}
+document.addEventListener('click',e=>{
+  const b=e.target.closest('[data-ai]');if(!b)return;
+  const box=b.closest('.aibox');box.mode=b.dataset.ai;box.ctx=aiCtx(box.closest('.fb'));box.hist=[];
+  box.querySelector('.aiout').innerHTML='';box.querySelector('.aiq').hidden=true;aiAsk(box);
+});
+document.addEventListener('submit',e=>{
+  const f=e.target.closest('.aiq');if(!f)return;e.preventDefault();
+  const i=f.querySelector('input'),q=i.value.trim(),box=f.closest('.aibox');if(!q)return;
+  i.value='';box.hist.push(q);box.querySelector('.aiout').insertAdjacentHTML('beforeend',`<p class="aiu">${esc(q)}</p>`);aiAsk(box);
+});
 function markOpts(box,a,chosen){box.querySelectorAll('label.opt').forEach(l=>{const o=+l.dataset.o,g=o===a,b=o===chosen&&!g;l.classList.toggle('good',g);l.classList.toggle('bad',b);const tg=g?(o===chosen?'tvoja odpoveď · správne':'správna odpoveď'):b?'tvoja odpoveď':'';if(tg&&!l.querySelector('.tag'))l.insertAdjacentHTML('beforeend',`<span class="tag">${tg}</span>`);l.querySelector('input').disabled=true})}
 function scoreHtml(ok,total,note){const pct=Math.round(ok/total*100);return `<div class="score"><b>${pct} %</b><span>${ok} z ${total} správne</span><span class="mut small">${note}</span></div>`}
 function evaluate(){
