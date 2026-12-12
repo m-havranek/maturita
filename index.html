@@ -80,6 +80,7 @@ a.kap:hover{border-color:var(--acc);box-shadow:var(--sh);transform:translateY(-2
 .band{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:20px clamp(18px,3.4vw,28px) 0;margin-bottom:16px}
 .band .t{display:flex;flex-wrap:wrap;gap:12px 20px;justify-content:space-between;align-items:flex-start}
 .band h2{margin:2px 0 8px}
+.mapback{margin-bottom:10px;min-height:36px;font-size:14px}
 .band .meta{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .band .ctl{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .sub{display:flex;gap:4px;margin-top:16px;overflow-x:auto;scrollbar-width:none}
@@ -442,7 +443,9 @@ function vPredmet(){
   <div class="pick"><a href="#" data-pick="anj"><div class="mark">B2</div><h3>Angličtina B2</h3><span class="mut small">Písomný test, úlohy 21–80: gramatika, kolokácie, tvorba slov, čítanie s porozumením.</span></a>
   <a href="#" data-pick="sjl"><div class="mark">SJ</div><h3>Slovenčina</h3><span class="mut small">Externá časť: 64 úloh k 8 ukážkam – diela, teória literatúry, jazyk, práca s textom, sloh.</span></a></div></div>`;
 }
-let chip='all';
+let chip='all',mapTo=null;
+/* po návrate z témy nascrolluje mapu na jej kartu (ak ju skrýva filter, vypne ho) */
+function mapScroll(){const f=()=>$(`#app a.tp[href="#${mapTo}-teoria"]`);if(!f()){chip='all';render()}const el=f();mapTo=null;if(el){el.scrollIntoView({block:'center'});el.focus({preventScroll:true})}}
 const SVG=p=>`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
 const IC_OK=SVG('<path d="M5 12.5 10 17l9-10"/>'),IC_CH=SVG('<path d="m9 6 6 6-6 6"/>'),IC_X=SVG('<path d="M6 6l12 12M18 6 6 18"/>');
 const DNI=['Nedeľa','Pondelok','Utorok','Streda','Štvrtok','Piatok','Sobota'];
@@ -523,7 +526,7 @@ function band(){
   if(SJ()){
     const subs=[['teoria','Teória'],['cvicenia','Cvičenia'],['karticky','Kartičky']],p=pctTests(k),R=D.realne||{};
     const rl=R.u1?Math.round((R.u1[0]+R.u2[0]+R.u3[0])/(R.u1[1]+R.u2[1]+R.u3[1])*100):null;
-    return `<div class="band"><div class="t"><div><span class="mut small">${esc(lab(k))}</span><h2>${esc(D.nazov)}</h2>
+    return `<div class="band"><button class="mapback" data-mapto="${k.id}">← Späť na mapu</button><div class="t"><div><span class="mut small">${esc(lab(k))}</span><h2>${esc(D.nazov)}</h2>
     <div class="meta">${p!=null?`<span class="pill acc">${krat(k)}</span>`:''}${rl!=null?`<span class="pill">${rl} % reálnych úloh</span>`:''}${lastPill(topic)}</div></div>
     <div class="ctl"><select id="topicSel" aria-label="Téma">${M.skupiny.map(g=>{const L=TOPICS.filter(t=>kapOf(t).skupina===g.id);return L.length?`<optgroup label="${esc(g.nazov)}">${L.map(t=>`<option value="${t}"${t===topic?' selected':''}>${esc(T[t].nazov)}</option>`).join('')}</optgroup>`:''}).join('')}</select>
     </div></div>
@@ -531,7 +534,7 @@ function band(){
   }
   const p=pctTests(k);
   const subs=[['teoria','Teória'],['cvicenia','Cvičenia'],['karticky','Kartičky']];
-  return `<div class="band"><div class="t"><div><span class="mut small">${lab(k)}${k.spolu_s?' a '+k.spolu_s:''}</span><h2>${esc(D.nazov)}</h2>
+  return `<div class="band"><button class="mapback" data-mapto="${k.id}">← Späť na mapu</button><div class="t"><div><span class="mut small">${lab(k)}${k.spolu_s?' a '+k.spolu_s:''}</span><h2>${esc(D.nazov)}</h2>
     <div class="meta">${D.mimo_poznamok?'<span class="pill warn">mimo poznámok</span>':''}${p!=null?`<span class="pill acc">${krat(k)}</span>`:''}${lastPill(topic)}</div></div>
     <div class="ctl"><select id="topicSel" aria-label="Téma">${[['Časť 1 · Cvičenia z poznámok',TOPICS.filter(t=>kapOf(t).cast!==2)],['Časť 2 · Reálne cvičenia z testov',TOPICS.filter(t=>kapOf(t).cast===2)]].map(([g,L])=>`<optgroup label="${g}">${L.map(t=>{const k=kapOf(t);return `<option value="${t}"${t===topic?' selected':''}>${k.cast===2?k.cislo+'.':'Kap. '+k.kap+(k.spolu_s?'+'+k.spolu_s:'')} ${esc(T[t].nazov)}</option>`}).join('')}</optgroup>`).join('')}</select>
     </div></div>
@@ -1172,6 +1175,7 @@ async function route(){
   if(nv==='tema'&&sub==='karticky'&&!(cur==='tema'&&sub==='karticky'))cardQ=null;
   if(cur==='test'&&nv!=='test')exCollect();
   confirmAll=false;exConfirm=false;exResetConf=false;cur=nv;render();window.scrollTo(0,0);
+  if(cur==='mapa'&&mapTo)mapScroll();
   clearTimeout(thT);if(nv==='tema'&&sub==='teoria')thT=setTimeout(()=>{if(cur==='tema'&&sub==='teoria'){studied();save()}},60000);
 }
 var thT=0;/* minúta na teórii = deň učenia */
@@ -1256,6 +1260,7 @@ document.addEventListener('click',e=>{
   else if(t.id==='thm'){const c=document.documentElement.dataset.theme||'auto';applyTheme({auto:'light',light:'dark',dark:'auto'}[c])}
   else if(t.id==='help'){try{localStorage.removeItem('maturita-about')}catch(e){}if(SUBJ&&location.hash!=='#mapa')location.hash='#mapa';else render();window.scrollTo(0,0)}
   else if(d.chip){chip=d.chip;render()}
+  else if(d.mapto){mapTo=d.mapto;location.hash='#mapa'}
   else if(t.id==='remind')remindOn();
   else if(t.id==='errcopy')copyErr(t);
   else if(t.id==='errx')$('#errbar').remove();
