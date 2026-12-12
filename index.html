@@ -267,7 +267,7 @@ a.tp:hover{border-color:var(--acc)}
 .tp .ch{width:42px;height:42px;border-radius:50%;background:var(--accS);color:var(--acc);display:grid;place-items:center;flex:none}
 .tp .ch svg{width:18px;height:18px}
 .tp .pr{display:flex;align-items:center;gap:14px}.tp .bar{flex:1;height:10px;background:var(--soft);border-radius:10px}.tp .bar i{border-radius:10px}
-.tp .pr b{font-size:20px;min-width:3.2em;text-align:right;font-variant-numeric:tabular-nums}.tp .pr .nz{font-size:13px;color:var(--mut);font-weight:500}
+.tp .pr b{font-size:20px;min-width:3.2em;text-align:right;font-variant-numeric:tabular-nums}.tp .pr b small{display:block;font-size:11px;font-weight:500;color:var(--mut);margin-top:-2px}.tp .pr .nz{font-size:13px;color:var(--mut);font-weight:500}
 .tp.cur{border:2px solid var(--acc);padding:19px 21px}.tp.cur .ch{background:var(--acc);color:var(--onAcc)}.tp.cur .pr b{color:var(--acc)}
 .tp.ok .bar i{background:var(--ok)}.tp.ok .pr b{color:var(--ok)}
 .tp.off{background:var(--soft);border-color:transparent}.tp.off h3{color:var(--mut)}
@@ -352,7 +352,11 @@ const dk=(t=Date.now())=>{const d=new Date(t);return d.getFullYear()+'-'+(d.getM
 const studied=()=>{S.dni=S.dni||{};S.dni[dk()]=1};
 /* skóre témy = priemer z priemerov jednotlivých cvičení (úrovní); kartičky sa nerátajú; staré dáta bez sc → posledný pokus */
 const topicScore=id=>{const L=Object.values((S.sc||{})[id]||{});return L.length?Math.round(L.reduce((a,[x,n])=>a+x/n,0)/L.length):((S.last||{})[id]?S.last[id].p:null)};
-const lastPill=id=>{const p=topicScore(id);return p==null?'<span class="pill" title="Zatiaľ žiadne cvičenie">bez cvičenia</span>':`<span class="pill ${p>=80?'good':p<50?'bad':'acc'}" title="Priemer z priemerov jednotlivých cvičení">priemer ${p} %</span>`};
+/* urobené cvičenia témy: [koľko úrovní má aspoň jedno vyhodnotenie, koľko úrovní téma má] */
+const lvOf=t=>{const D=T[t],u3=D.uroven3||[];const n=D.citanie?1:(D.uroven1?.length?1:0)+(D.uroven2?.length?1:0)+(SJ()?(u3.length?1:0):Math.min(u3.length,2));return [Math.min(n,new Set([...Object.keys(S.sc?.[t]||{}),...Object.keys(S.best?.[t]||{}),...(S.last?.[t]?[S.last[t].l]:[])]).size),n]};
+const donePct=t=>{const [d,n]=lvOf(t);return n?Math.round(d/n*100):0};
+const lastPill=id=>{const [d,n]=lvOf(id);return (n?`<span class="pill${d===n?' good':''}" title="Urobené cvičenia z tejto témy">hotové ${d} z ${n} · ${donePct(id)} %</span>`:'')+lastPill0(id)};
+const lastPill0=id=>{const p=topicScore(id);return p==null?'<span class="pill" title="Zatiaľ žiadne cvičenie">bez cvičenia</span>':`<span class="pill ${p>=80?'good':p<50?'bad':'acc'}" title="Priemer z priemerov jednotlivých cvičení">priemer ${p} %</span>`};
 const kapOf=id=>M.kapitoly.find(k=>k.id===id);
 const totT=k=>k.testov_z||M.testov_spolu;
 const pctTests=k=>k.testov!=null?Math.round(k.testov/totT(k)*100):null;
@@ -474,7 +478,7 @@ function vMapa(){
   const K=SJ()?M.kapitoly:M.kapitoly.filter(k=>k.cast!==2).concat(M.kapitoly.filter(k=>k.cast===2).sort((a,b)=>a.cislo-b.cislo));
   const ids=[...new Set(K.filter(k=>!SJ()||k.hotove).map(k=>k.id))].filter(t=>T[t]);
   /* urobené cvičenia: koľko úrovní (Ú1, Ú2, …) zo všetkých tém má aspoň jedno vyhodnotenie */
-  let lvT=0,lvD=0;ids.forEach(t=>{const D=T[t],u3=D.uroven3||[];const n=D.citanie?1:(D.uroven1?.length?1:0)+(D.uroven2?.length?1:0)+(SJ()?(u3.length?1:0):Math.min(u3.length,2));lvT+=n;lvD+=Math.min(n,new Set([...Object.keys(S.sc?.[t]||{}),...Object.keys(S.best?.[t]||{})]).size)});
+  let lvT=0,lvD=0;ids.forEach(t=>{const [d,n]=lvOf(t);lvT+=n;lvD+=d});
   const est=lvT?Math.round(lvD/lvT*100):0,due=dueList().length,W=weakTopics();
   let ct=ids.includes(topic)?topic:ids[0];
   if((topicScore(ct)??0)>=90&&W[0])ct=W[0];
@@ -500,8 +504,8 @@ function vMapa(){
   const gs=G.filter(g=>g.K.length),sel=gs.find(g=>g.id===chip);
   const card=k=>{
     if(SJ()&&!k.hotove)return `<div class="tp off"><div class="hd"><div><h3>${esc(k.nazov)}</h3><span class="s">${esc(lab(k))} · pripravuje sa</span></div></div></div>`;
-    const p=topicScore(k.id);
-    return `<a class="tp${k.id===ct?' cur':p!=null&&p>=80?' ok':''}" href="#${k.id}-teoria"><div class="hd"><div><h3>${esc(k.nazov)}</h3><span class="s">${SJ()?esc(lab(k)):lab(k)}${k.testov!=null?` · v ${k.testov} ${zo(totT(k))} ${totT(k)} testoch`:''}</span></div><span class="ch">${IC_CH}</span></div><div class="pr"><div class="bar"><i style="width:${p||0}%"></i></div>${p==null?'<b class="nz">Nezačaté</b>':`<b>${p} %</b>`}</div></a>`;
+    const p=topicScore(k.id),dp=donePct(k.id);
+    return `<a class="tp${k.id===ct?' cur':dp===100?' ok':''}" href="#${k.id}-teoria"><div class="hd"><div><h3>${esc(k.nazov)}</h3><span class="s">${SJ()?esc(lab(k)):lab(k)}${k.testov!=null?` · v ${k.testov} ${zo(totT(k))} ${totT(k)} testoch`:''}${p!=null?` · priemer ${p} %`:''}</span></div><span class="ch">${IC_CH}</span></div><div class="pr" title="Koľko cvičení z tejto témy máš urobených"><div class="bar"><i style="width:${dp}%"></i></div>${p==null&&!dp?'<b class="nz">Nezačaté</b>':`<b>${dp} %<small>hotové</small></b>`}</div></a>`;
   };
   const topics=`<section><div class="sec"><h2>Témy</h2><div class="chips" role="group" aria-label="Filter tém">${[['all','Všetko'],...gs.map(g=>[g.id,g.n])].map(([i,n])=>`<button data-chip="${i}" class="${(sel?sel.id:'all')===i?'on':''}" aria-pressed="${(sel?sel.id:'all')===i}">${esc(n)}</button>`).join('')}</div></div>
   ${sel&&sel.p?`<p class="glead">${esc(sel.p)}</p>`:''}<div class="tps">${(sel?sel.K:gs.flatMap(g=>g.K)).map(card).join('')}</div>
