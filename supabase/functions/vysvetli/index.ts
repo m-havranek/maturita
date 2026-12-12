@@ -4,7 +4,8 @@
 // ponytail: Origin sa dá sfalšovať mimo prehliadača; ak niekto začne míňať kvótu, pridať rate limit (tabuľka podľa IP).
 const ALLOWED = ['https://m-havranek.github.io', 'http://localhost:8765', 'http://127.0.0.1:8765'];
 const KEY = Deno.env.get('GEMINI_API_KEY') ?? '';
-const MODEL = Deno.env.get('GEMINI_MODEL') ?? 'gemini-3.5-flash-lite';
+// natvrdo, nie GEMINI_MODEL: ten je spoločný s druhy-mozog; flash-lite robil vecné chyby v slovenskej gramatike
+const MODEL = 'gemini-3.5-flash';
 
 const SYSTEM = `Si trpezlivý doučovateľ, ktorý pomáha študentovi pripraviť sa na slovenskú maturitu (anglický jazyk úroveň B1/B2 a slovenský jazyk a literatúra).
 Dostaneš úlohu tak, ako ju študent vidí v appke: zadanie, možnosti, jeho odpoveď, správnu odpoveď a krátke vysvetlenie z appky, prípadne aj text, ku ktorému úloha patrí.
