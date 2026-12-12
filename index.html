@@ -361,7 +361,14 @@ function migrate(){
   if(['1','2','3a','3b'].some(k=>typeof S.best[k]==='number')){const o={};for(const k of ['1','2','3a','3b'])if(typeof S.best[k]==='number')o[k]=S.best[k];S.best={casy:o}}
 }
 function loadLocal(){S=emptyS();try{const t=localStorage.getItem(LS);if(t){const d=JSON.parse(t);for(const k of KEYS)if(d[k])S[k]=d[k]}const lt=localStorage.getItem(LS+'-topic');if(lt&&TOPICS.includes(lt))topic=lt}catch(e){}migrate()}
+const rKey=t=>LS+'-run-'+t;
+function runSave(){if(!run)return;try{const k=rKey(run.level==='mix'?'mix':run.topic);run.done?localStorage.removeItem(k):localStorage.setItem(k,JSON.stringify(run))}catch(e){}}
+function runLoad(t){try{const x=JSON.parse(localStorage.getItem(rKey(t))||'null');return x&&!x.done?x:null}catch(e){return null}}
+const inKey=(i,k)=>i.dataset.k||i.dataset.i||'#'+k;
+function runCollect(){if(!run||run.done||!$('#eval:not(:disabled),#evalmix:not(:disabled)'))return;const A={};document.querySelectorAll('#app input[type=radio]:checked').forEach(i=>A['r:'+i.name]=i.value);document.querySelectorAll('#app input[type=text]').forEach((i,k)=>{if(i.value.trim())A['t:'+inKey(i,k)]=i.value});run.ans=A;runSave()}
+function runRestore(){const A=run.ans||{};document.querySelectorAll('#app input[type=radio]').forEach(i=>{if(A['r:'+i.name]===i.value)i.checked=true});document.querySelectorAll('#app input[type=text]').forEach((i,k)=>{const v=A['t:'+inKey(i,k)];if(v!=null)i.value=v})}
 function save(){
+  runSave();
   try{localStorage.setItem(LS,JSON.stringify(S))}catch(e){}
   pushState();
   if(dref){clearTimeout(saveT);saveT=setTimeout(flush,800)}
@@ -570,7 +577,8 @@ function optsHtml(name,opts,perm){return `<div class="opts">${perm.map((oi,k)=>`
 const qn=i=>`<span class="qn">${i+1}.</span>`;
 function vCvicenia(){
   if(T[topic].citanie)return vCitanie();
-  if(!run||run.topic!==topic||run.level==='mix')newRun('1');
+  if(!run||run.topic!==topic||run.level==='mix')run=runLoad(topic);
+  if(!run||run.cit)newRun('1');
   const best=S.best[topic]||{};
   const LN=T[topic].urovne_nazvy||{};
   const seg=`<div class="seg">${LVS().map(([l,t])=>[l,LN[l]||t]).map(([l,t])=>`<button data-lv="${l}" class="${run.level===l?'on':''}">${t}${best[l]!=null?`<span class="b">${best[l]} %</span>`:''}</button>`).join('')}</div>`;
@@ -690,7 +698,8 @@ function citEval(s,tid,rec,labF){
   return [ok,total];
 }
 function vCitanie(){
-  if(!run||run.topic!==topic||!run.cit)newCit('rand');
+  if(!run||run.topic!==topic||!run.cit)run=runLoad(topic);
+  if(!run||!run.cit)newCit('rand');
   const L=T[topic].uroven1,s=run.set,best=(S.best[topic]||{})['1'];
   const sel=`<div class="rsel"><label class="mut small" for="citSel">Text</label><select id="citSel"><option value="rand"${run.pick==='rand'?' selected':''}>Náhodný text</option>${L.map(x=>`<option value="${x.id}"${run.pick===x.id?' selected':''}>${x.vymyslena?'Vymyslený':x.rok} · ${esc(x.nazov)}</option>`).join('')}</select>${best!=null?`<span class="pill">najlepšie ${best} %</span>`:''}<span class="mut small">${L.filter(x=>!x.vymyslena).length} textov z testov, ${L.filter(x=>x.vymyslena).length} vymyslené</span></div>`;
   return `<div class="paper">${sel}<div id="score"></div>${citBody(s)}${KBD}<div class="row" style="margin-top:22px"><button class="pri" id="eval">Vyhodnotiť</button><button id="again">Iný text</button></div></div>`;
@@ -842,6 +851,7 @@ function dFilterBar(){
   return `<p class="small mut" style="margin:18px 0 8px">Z čoho chceš opakovať:</p><div class="seg">${DFL.map(([k,t])=>`<button data-dfilt="${k}" class="${dF()===k?'on':''}">${t}<span class="c">${cnt[k]}</span></button>`).join('')}</div>`;
 }
 function vDennik(){
+  if(!run||run.level!=='mix')run=runLoad('mix')||run;
   if(run&&run.level==='mix')return vMix();
   const list=fList(),due=list.filter(isDue);
   const groups={};
@@ -998,7 +1008,7 @@ function exView(){
 }
 const overMsg=()=>`<div class="overbox"><b>Čas vypršal.</b> Na maturite by si už písať nemohol. Môžeš dokončiť a odovzdať, v hodnotení uvidíš, o koľko si čas prekročil.</div>`;
 function exCollect(){
-  if(!EX||EX.done)return;const A={};
+  if(!EX||EX.done||!$('#exam'))return;const A={};
   document.querySelectorAll('#exam input[type=radio]:checked').forEach(i=>A[i.name]=i.value);
   document.querySelectorAll('#exam input[type=text][data-k]').forEach(i=>{if(i.value.trim())A['k:'+i.dataset.k]=i.value});
   EX.ans=A;exSave();exProg();
@@ -1100,6 +1110,7 @@ function afterRender(){
     if(EX.done)exEvaluate(false);
     exTick();
   }else{clearInterval(tick);tick=null}
+  if(run&&!run.done&&$('#eval:not(:disabled),#evalmix:not(:disabled)')){runRestore();runSave()}
 }
 
 /* ---------- ROUTER ---------- */
@@ -1237,7 +1248,7 @@ document.addEventListener('click',e=>{
   else if(d.exryes){EX.start=Date.now();EX.over=false;delete EX.paused;exResetConf=false;exSave();render()}
   else if(d.exyes){exSubmit()}
   else if(t.id==='evalmix')evalMix();
-  else if(t.id==='backmix'){const w=run&&(run.mode==='slabe'||run.mode==='rychly');run=null;if(w)location.hash='#mapa';else render()}
+  else if(t.id==='backmix'){try{localStorage.removeItem(rKey('mix'))}catch(e){}const w=run&&(run.mode==='slabe'||run.mode==='rychly');run=null;if(w)location.hash='#mapa';else render()}
   else if(t.id==='quick'){startWeak(true);if(location.hash==='#dennik')render();else location.hash='#dennik';window.scrollTo(0,0)}
   else if(t.id==='todue'){dFilt='all';startMix('dnes');if(location.hash==='#dennik')render();else location.hash='#dennik';window.scrollTo(0,0)}
   else if(t.id==='aboutx'||t.id==='aboutx2'){try{localStorage.setItem('maturita-about','1')}catch(e){}render();setTimeout(instShow,1500)}
@@ -1255,10 +1266,11 @@ document.addEventListener('change',e=>{
   if(e.target.id==='topicSel'){location.hash=`${e.target.value}-${sub}`}
   else if(e.target.id==='citSel'){newCit(e.target.value);render()}
   else if(e.target.closest&&e.target.closest('#exam'))exCollect();
+  else runCollect();
 });
 const thTip=e=>{const g=e.target.closest&&e.target.closest('.thc g[data-tip]');if(g&&$('#thtip'))$('#thtip').textContent=g.dataset.tip};
 document.addEventListener('mouseover',thTip);document.addEventListener('focusin',thTip);document.addEventListener('click',thTip);
-document.addEventListener('input',e=>{if(e.target.closest&&e.target.closest('#exam'))exCollect()});
+document.addEventListener('input',e=>{if(e.target.closest&&e.target.closest('#exam'))exCollect();else runCollect()});
 document.addEventListener('keydown',e=>{
   if(!(cur==='tema'&&sub==='karticky')||e.target.tagName==='INPUT'||e.target.tagName==='SELECT')return;
   if(e.key===' '&&!cardFlip&&cardQ&&cardQ.q.length){e.preventDefault();cardFlip=true;render()}
