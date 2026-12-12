@@ -1,0 +1,1174 @@
+{
+ "nazov": "Gramatický test",
+ "min": 75,
+ "casti": [
+  {
+   "nazov": "Časť A · krúžkovanie (úlohy 1–60, 60 bodov)",
+   "pokyn": "Pri každej vete vyber jednu správnu možnosť A, B, C alebo D. Každá úloha = 1 bod.",
+   "od": 1,
+   "do": 60
+  },
+  {
+   "nazov": "Časť B · doplňovanie (úlohy 61–100, 40 bodov)",
+   "pokyn": "Doplň do medzery správny tvar slova v zátvorke. Ak je pri vete (jedno slovo), napíš presne jedno slovo bez nápovedy. Každá úloha = 1 bod, na pravopise záleží.",
+   "od": 61,
+   "do": 100
+  }
+ ],
+ "items": [
+  {
+   "n": 1,
+   "ref": "2.9",
+   "q": "By the time we got to the cinema, the film ___.",
+   "opts": [
+    "has already started",
+    "was already starting",
+    "had already started",
+    "already started"
+   ],
+   "a": 2,
+   "why": "Dej, ktorý sa skončil pred iným minulým dejom (got) → past perfect."
+  },
+  {
+   "n": 2,
+   "ref": "2.7",
+   "q": "I ___ in this town since 2019, and I still love it.",
+   "opts": [
+    "am living",
+    "lived",
+    "live",
+    "have lived"
+   ],
+   "a": 3,
+   "why": "since + bod v minulosti, dej trvá dodnes → present perfect."
+  },
+  {
+   "n": 3,
+   "ref": "2.10",
+   "q": "This time next week we ___ on a beach in Greece.",
+   "opts": [
+    "are lying",
+    "will have lain",
+    "will be lying",
+    "will lie"
+   ],
+   "a": 2,
+   "why": "Dej prebiehajúci v konkrétnom momente v budúcnosti → future continuous."
+  },
+  {
+   "n": 4,
+   "ref": "2.10",
+   "q": "By the end of this year, she ___ for the company for a decade.",
+   "opts": [
+    "is working",
+    "works",
+    "will work",
+    "will have worked"
+   ],
+   "a": 3,
+   "why": "by + budúci okamih, dej bude ukončený/zavŕšený → future perfect."
+  },
+  {
+   "n": 5,
+   "ref": "2.10",
+   "q": "Look at those black clouds! It ___ rain.",
+   "opts": [
+    "is going to",
+    "will",
+    "is raining to",
+    "shall"
+   ],
+   "a": 0,
+   "why": "Predpoveď na základe toho, čo vidím teraz → be going to."
+  },
+  {
+   "n": 6,
+   "ref": "2.8",
+   "q": "She was exhausted because she ___ all night.",
+   "opts": [
+    "had been studying",
+    "was studied",
+    "has been studying",
+    "studies"
+   ],
+   "a": 0,
+   "why": "Dlhotrvajúci dej pred iným minulým dejom → past perfect continuous."
+  },
+  {
+   "n": 7,
+   "ref": "M11.1",
+   "q": "The man ___ car was stolen called the police.",
+   "opts": [
+    "whom",
+    "who",
+    "which",
+    "whose"
+   ],
+   "a": 3,
+   "why": "Privlastnenie (jeho auto) → whose."
+  },
+  {
+   "n": 8,
+   "ref": "2.5",
+   "q": "I ___ to him about it yesterday, but he didn't listen.",
+   "opts": [
+    "speak",
+    "have been speaking",
+    "spoke",
+    "have spoken"
+   ],
+   "a": 2,
+   "why": "yesterday = ukončený čas v minulosti → past simple, nikdy present perfect."
+  },
+  {
+   "n": 9,
+   "ref": "2.11",
+   "q": "When I was a child, I ___ climb the trees in our garden every summer.",
+   "opts": [
+    "was used to",
+    "would",
+    "am used to",
+    "use to"
+   ],
+   "a": 1,
+   "why": "Opakovaný dej v minulosti → would / used to. 'be used to' = byť zvyknutý."
+  },
+  {
+   "n": 10,
+   "ref": "3.7",
+   "q": "You haven't seen my keys, ___?",
+   "opts": [
+    "did you",
+    "haven't you",
+    "do you",
+    "have you"
+   ],
+   "a": 3,
+   "why": "Záporná veta → kladná prívesná otázka s tým istým pomocným slovesom (have)."
+  },
+  {
+   "n": 11,
+   "ref": "3.7",
+   "q": "Let's go for a walk, ___?",
+   "opts": [
+    "will we",
+    "shall we",
+    "let we",
+    "don't we"
+   ],
+   "a": 1,
+   "why": "Po Let's je prívesná otázka vždy shall we."
+  },
+  {
+   "n": 12,
+   "ref": "3.5",
+   "q": "Could you tell me where ___?",
+   "opts": [
+    "the station is",
+    "is the station",
+    "is station",
+    "does the station be"
+   ],
+   "a": 0,
+   "why": "Nepriama otázka má slovosled oznamovacej vety (podmet + sloveso)."
+  },
+  {
+   "n": 13,
+   "ref": "3.7",
+   "q": "Nobody called while I was out, ___?",
+   "opts": [
+    "didn't they",
+    "was it",
+    "did he",
+    "did they"
+   ],
+   "a": 3,
+   "why": "Nobody je zápor → kladná otázka; nobody/somebody sa v prívesnej otázke mení na they."
+  },
+  {
+   "n": 14,
+   "ref": "3.2",
+   "q": "___ wrote this letter? — My sister did.",
+   "opts": [
+    "Whom did",
+    "Who",
+    "Whose",
+    "Who did"
+   ],
+   "a": 1,
+   "why": "Otázka na podmet → bez pomocného slovesa did."
+  },
+  {
+   "n": 15,
+   "ref": "4.5",
+   "q": "You ___ have told me! I would have helped you.",
+   "opts": [
+    "can",
+    "ought",
+    "should",
+    "must"
+   ],
+   "a": 2,
+   "why": "Výčitka za minulosť → should have + 3. tvar. Ought potrebuje to."
+  },
+  {
+   "n": 16,
+   "ref": "4.4",
+   "q": "He ___ be at home – his car isn't in the drive.",
+   "opts": [
+    "mustn't",
+    "can't",
+    "shouldn't",
+    "needn't"
+   ],
+   "a": 1,
+   "why": "Logický záver, že niečo nie je možné → can't (nie mustn't)."
+  },
+  {
+   "n": 17,
+   "ref": "4.5",
+   "q": "She ___ have taken the bus; I saw her get off it.",
+   "opts": [
+    "can't",
+    "should",
+    "needn't",
+    "must"
+   ],
+   "a": 3,
+   "why": "Istota o minulosti → must have + 3. tvar."
+  },
+  {
+   "n": 18,
+   "ref": "4.2",
+   "q": "You ___ bring any food – there will be plenty.",
+   "opts": [
+    "can't",
+    "needn't",
+    "couldn't",
+    "mustn't"
+   ],
+   "a": 1,
+   "why": "Nie je to potrebné → needn't / don't have to. Mustn't = zákaz."
+  },
+  {
+   "n": 19,
+   "ref": "4.1",
+   "q": "After hours of searching, they ___ find the missing child.",
+   "opts": [
+    "can",
+    "could",
+    "were able to",
+    "might"
+   ],
+   "a": 2,
+   "why": "Jednorazový úspech v minulosti → was/were able to, nie could."
+  },
+  {
+   "n": 20,
+   "ref": "4.2",
+   "q": "You ___ smoke here. It's strictly forbidden.",
+   "opts": [
+    "mustn't",
+    "needn't",
+    "don't have to",
+    "may not have"
+   ],
+   "a": 0,
+   "why": "Zákaz → mustn't."
+  },
+  {
+   "n": 21,
+   "ref": "5.1",
+   "q": "If I ___ you, I would apologise.",
+   "opts": [
+    "would be",
+    "were",
+    "had been",
+    "am"
+   ],
+   "a": 1,
+   "why": "2. kondicionál: If I were you…"
+  },
+  {
+   "n": 22,
+   "ref": "5.1",
+   "q": "If she had left earlier, she ___ the train.",
+   "opts": [
+    "had caught",
+    "caught",
+    "would have caught",
+    "would catch"
+   ],
+   "a": 2,
+   "why": "3. kondicionál: If + past perfect → would have + 3. tvar."
+  },
+  {
+   "n": 23,
+   "ref": "M10.1",
+   "q": "___ the heavy rain, the match went ahead.",
+   "opts": [
+    "Even though",
+    "Although",
+    "However",
+    "Despite"
+   ],
+   "a": 3,
+   "why": "Despite + podstatné meno; although/even though + veta; however je príslovka."
+  },
+  {
+   "n": 24,
+   "ref": "5.1",
+   "q": "If I had taken that job, I ___ rich now.",
+   "opts": [
+    "would have been",
+    "will be",
+    "would be",
+    "had been"
+   ],
+   "a": 2,
+   "why": "Zmiešaný kondicionál: minulá podmienka, dôsledok teraz (now) → would + sloveso."
+  },
+  {
+   "n": 25,
+   "ref": "M12.2",
+   "q": "___ you need any help, just give me a call.",
+   "opts": [
+    "Were",
+    "Should",
+    "Would",
+    "Had"
+   ],
+   "a": 1,
+   "why": "Inverzia namiesto if: Should you need… = If you need…"
+  },
+  {
+   "n": 26,
+   "ref": "5.2",
+   "q": "I'll lend you the money ___ you pay me back by Friday.",
+   "opts": [
+    "provided",
+    "in case",
+    "unless",
+    "even if"
+   ],
+   "a": 0,
+   "why": "provided (that) = pod podmienkou, že."
+  },
+  {
+   "n": 27,
+   "ref": "5.2",
+   "q": "Take an umbrella ___ it rains.",
+   "opts": [
+    "in case",
+    "unless",
+    "so that",
+    "as long as"
+   ],
+   "a": 0,
+   "why": "in case = pre prípad, že."
+  },
+  {
+   "n": 28,
+   "ref": "6.1",
+   "q": "The bridge ___ at the moment, so we have to take a detour.",
+   "opts": [
+    "is being repaired",
+    "has repaired",
+    "is repairing",
+    "is repaired"
+   ],
+   "a": 0,
+   "why": "Trpný rod v present continuous: is being + 3. tvar."
+  },
+  {
+   "n": 29,
+   "ref": "6.1",
+   "q": "The letter ___ before I arrived.",
+   "opts": [
+    "was sending",
+    "had been sent",
+    "has been sent",
+    "had sent"
+   ],
+   "a": 1,
+   "why": "Trpný rod v past perfect: had been + 3. tvar."
+  },
+  {
+   "n": 30,
+   "ref": "M12.3",
+   "q": "He is said ___ a fortune in the 1990s.",
+   "opts": [
+    "to have made",
+    "to make",
+    "making",
+    "that he made"
+   ],
+   "a": 0,
+   "why": "be said + to have + 3. tvar pre dej v minulosti."
+  },
+  {
+   "n": 31,
+   "ref": "6.4",
+   "q": "I'm going to ___ my hair cut tomorrow.",
+   "opts": [
+    "do",
+    "let",
+    "have",
+    "make"
+   ],
+   "a": 2,
+   "why": "Dať si niečo urobiť → have something done."
+  },
+  {
+   "n": 32,
+   "ref": "6.1",
+   "q": "The new hospital ___ by the end of next year.",
+   "opts": [
+    "will have been built",
+    "will have built",
+    "is built",
+    "will be building"
+   ],
+   "a": 0,
+   "why": "by + budúcnosť, trpný rod → will have been + 3. tvar."
+  },
+  {
+   "n": 33,
+   "ref": "7",
+   "q": "She said she ___ me the day before.",
+   "opts": [
+    "calls",
+    "has called",
+    "will call",
+    "had called"
+   ],
+   "a": 3,
+   "why": "Nepriama reč: past simple sa posúva na past perfect (the day before)."
+  },
+  {
+   "n": 34,
+   "ref": "3.5",
+   "q": "He asked me where ___.",
+   "opts": [
+    "did I live",
+    "I do live",
+    "I lived",
+    "do I live"
+   ],
+   "a": 2,
+   "why": "Nepriama otázka: oznamovací slovosled a posun času."
+  },
+  {
+   "n": 35,
+   "ref": "7",
+   "q": "„Don't touch it!“ → She told me ___ it.",
+   "opts": [
+    "not to touch",
+    "don't touch",
+    "to not touching",
+    "not touch"
+   ],
+   "a": 0,
+   "why": "Zákaz v nepriamej reči: tell somebody not to + sloveso."
+  },
+  {
+   "n": 36,
+   "ref": "7",
+   "q": "He asked if I ___ him the next day.",
+   "opts": [
+    "would help",
+    "have helped",
+    "will help",
+    "help"
+   ],
+   "a": 0,
+   "why": "will sa v nepriamej reči posúva na would."
+  },
+  {
+   "n": 37,
+   "ref": "8.1",
+   "q": "She suggested ___ a taxi.",
+   "opts": [
+    "us to take",
+    "to take",
+    "take",
+    "taking"
+   ],
+   "a": 3,
+   "why": "suggest + -ing (alebo suggest that…), nikdy suggest to."
+  },
+  {
+   "n": 38,
+   "ref": "8.1",
+   "q": "I'm really looking forward ___ you again.",
+   "opts": [
+    "to see",
+    "seeing",
+    "to seeing",
+    "for seeing"
+   ],
+   "a": 2,
+   "why": "look forward to + -ing (to je tu predložka)."
+  },
+  {
+   "n": 39,
+   "ref": "8.4",
+   "q": "She stopped ___ a cigarette; she needed a break.",
+   "opts": [
+    "to smoke",
+    "for smoking",
+    "smoke",
+    "smoking"
+   ],
+   "a": 0,
+   "why": "stop to + sloveso = zastaviť sa, aby; stop -ing = prestať."
+  },
+  {
+   "n": 40,
+   "ref": "8.4",
+   "q": "I remember ___ the door, but now it's open!",
+   "opts": [
+    "to have lock",
+    "locking",
+    "to lock",
+    "lock"
+   ],
+   "a": 1,
+   "why": "remember -ing = pamätám si, že som to urobil."
+  },
+  {
+   "n": 41,
+   "ref": "8.3",
+   "q": "They made us ___ for two hours.",
+   "opts": [
+    "to wait",
+    "wait",
+    "waited",
+    "waiting"
+   ],
+   "a": 1,
+   "why": "make somebody + holé sloveso (v činnom rode)."
+  },
+  {
+   "n": 42,
+   "ref": "2.11",
+   "q": "I'm not used to ___ up so early.",
+   "opts": [
+    "got",
+    "get",
+    "getting",
+    "have got"
+   ],
+   "a": 2,
+   "why": "be used to + -ing = byť zvyknutý na."
+  },
+  {
+   "n": 43,
+   "ref": "8.1",
+   "q": "He denied ___ the money.",
+   "opts": [
+    "to have stolen",
+    "stealing",
+    "steal",
+    "to steal"
+   ],
+   "a": 1,
+   "why": "deny + -ing."
+  },
+  {
+   "n": 44,
+   "ref": "8.1",
+   "q": "It's no use ___ about it now.",
+   "opts": [
+    "for complaining",
+    "to complain",
+    "complaining",
+    "complain"
+   ],
+   "a": 2,
+   "why": "It's no use + -ing."
+  },
+  {
+   "n": 45,
+   "ref": "9",
+   "q": "The meeting has been ___ until next week.",
+   "opts": [
+    "put out",
+    "put away",
+    "put up",
+    "put off"
+   ],
+   "a": 3,
+   "why": "put off = odložiť."
+  },
+  {
+   "n": 46,
+   "ref": "9",
+   "q": "I can't ___ with his rudeness any longer.",
+   "opts": [
+    "take up",
+    "put up",
+    "get on",
+    "put on"
+   ],
+   "a": 1,
+   "why": "put up with = zniesť, tolerovať."
+  },
+  {
+   "n": 47,
+   "ref": "9",
+   "q": "The plane ___ two hours late.",
+   "opts": [
+    "took in",
+    "took off",
+    "took up",
+    "took over"
+   ],
+   "a": 1,
+   "why": "take off = vzlietnuť."
+  },
+  {
+   "n": 48,
+   "ref": "9",
+   "q": "She ___ her grandmother – they have the same eyes.",
+   "opts": [
+    "looks after",
+    "takes over",
+    "takes after",
+    "looks up to"
+   ],
+   "a": 2,
+   "why": "take after = podobať sa (na príbuzného)."
+  },
+  {
+   "n": 49,
+   "ref": "9",
+   "q": "We've ___ milk; can you buy some?",
+   "opts": [
+    "run off",
+    "run over",
+    "run into",
+    "run out of"
+   ],
+   "a": 3,
+   "why": "run out of = minúť sa."
+  },
+  {
+   "n": 50,
+   "ref": "10.1",
+   "q": "This is ___ film I have ever seen.",
+   "opts": [
+    "the more boring",
+    "most boring",
+    "the boringest",
+    "the most boring"
+   ],
+   "a": 3,
+   "why": "Najvyšší stupeň s the; dlhé prídavné meno → the most."
+  },
+  {
+   "n": 51,
+   "ref": "10.1",
+   "q": "The ___ you practise, the better you get.",
+   "opts": [
+    "much",
+    "many",
+    "more",
+    "most"
+   ],
+   "a": 2,
+   "why": "The more…, the better… (čím viac, tým lepšie)."
+  },
+  {
+   "n": 52,
+   "ref": "M12.2",
+   "q": "Hardly ___ the house when it started to rain.",
+   "opts": [
+    "had I left",
+    "I left",
+    "I had left",
+    "did I leave"
+   ],
+   "a": 0,
+   "why": "Po Hardly na začiatku vety nasleduje inverzia: Hardly had I left… when."
+  },
+  {
+   "n": 53,
+   "ref": "10.3",
+   "q": "I was ___ by the film.",
+   "opts": [
+    "bored",
+    "bore",
+    "boring",
+    "boredom"
+   ],
+   "a": 0,
+   "why": "-ed opisuje pocit človeka, -ing vlastnosť veci."
+  },
+  {
+   "n": 54,
+   "ref": "10.2",
+   "q": "He worked ___ all day and was exhausted.",
+   "opts": [
+    "hardy",
+    "harsh",
+    "hard",
+    "hardly"
+   ],
+   "a": 2,
+   "why": "hard = tvrdo (príslovka); hardly = sotva."
+  },
+  {
+   "n": 55,
+   "ref": "11.4",
+   "q": "___ Danube flows through four capital cities.",
+   "opts": [
+    "– (bez člena)",
+    "An",
+    "A",
+    "The"
+   ],
+   "a": 3,
+   "why": "Rieky majú člen the."
+  },
+  {
+   "n": 56,
+   "ref": "11.4",
+   "q": "She plays ___ piano beautifully.",
+   "opts": [
+    "– (bez člena)",
+    "the",
+    "a",
+    "an"
+   ],
+   "a": 1,
+   "why": "Hra na hudobný nástroj → the."
+  },
+  {
+   "n": 57,
+   "ref": "11.2",
+   "q": "He gave me some useful ___.",
+   "opts": [
+    "the advices",
+    "an advice",
+    "advices",
+    "advice"
+   ],
+   "a": 3,
+   "why": "advice je nepočítateľné – nemá množné číslo ani a."
+  },
+  {
+   "n": 58,
+   "ref": "11.4",
+   "q": "___ unemployed often find it hard to get loans.",
+   "opts": [
+    "An",
+    "The",
+    "– (bez člena)",
+    "A"
+   ],
+   "a": 1,
+   "why": "the + prídavné meno = skupina ľudí (the unemployed, the rich)."
+  },
+  {
+   "n": 59,
+   "ref": "12",
+   "q": "They blamed ___ for the accident, though it wasn't their fault.",
+   "opts": [
+    "theirselves",
+    "each other's",
+    "them",
+    "themselves"
+   ],
+   "a": 3,
+   "why": "Podmet a predmet je tá istá osoba → zvratné zámeno themselves."
+  },
+  {
+   "n": 60,
+   "ref": "M10.2",
+   "q": "He looked at me ___ he had seen a ghost.",
+   "opts": [
+    "as if",
+    "like if",
+    "as long as",
+    "such as"
+   ],
+   "a": 0,
+   "why": "as if = akoby."
+  },
+  {
+   "n": 61,
+   "ref": "2.8",
+   "q": "I ___ (wait) for you for over an hour! Where have you been?",
+   "a": [
+    "have been waiting",
+    "'ve been waiting"
+   ],
+   "why": "Dej trvá doteraz a zdôrazňujeme dĺžku → present perfect continuous."
+  },
+  {
+   "n": 62,
+   "ref": "2.9",
+   "q": "When I arrived, they ___ (already / eat) dinner, so I was hungry all evening.",
+   "a": [
+    "had already eaten",
+    "'d already eaten"
+   ],
+   "why": "Dej ukončený pred iným minulým dejom → past perfect."
+  },
+  {
+   "n": 63,
+   "ref": "2.6",
+   "q": "While she ___ (cook), the phone rang.",
+   "a": [
+    "was cooking"
+   ],
+   "why": "Prebiehajúci dej prerušený iným → past continuous."
+  },
+  {
+   "n": 64,
+   "ref": "5.1",
+   "q": "If I ___ (know) about the party, I would have come.",
+   "a": [
+    "had known",
+    "'d known"
+   ],
+   "why": "3. kondicionál: If + past perfect."
+  },
+  {
+   "n": 65,
+   "ref": "M12.2",
+   "q": "I wish I ___ (be) taller.",
+   "a": [
+    "were",
+    "was"
+   ],
+   "why": "wish + minulý čas = želanie o prítomnosti."
+  },
+  {
+   "n": 66,
+   "ref": "M12.2",
+   "q": "I wish you ___ (stop) interrupting me!",
+   "a": [
+    "would stop",
+    "'d stop"
+   ],
+   "why": "wish + would = sťažnosť na správanie niekoho iného."
+  },
+  {
+   "n": 67,
+   "ref": "M12.4",
+   "q": "It's high time you ___ (find) a job.",
+   "a": [
+    "found"
+   ],
+   "why": "It's (high) time + minulý čas."
+  },
+  {
+   "n": 68,
+   "ref": "M12.4",
+   "q": "I'd rather you ___ (not tell) anyone about it.",
+   "a": [
+    "didn't tell",
+    "did not tell"
+   ],
+   "why": "would rather + iná osoba + minulý čas."
+  },
+  {
+   "n": 69,
+   "ref": "6.1",
+   "q": "The thief ___ (catch) by the police last night.",
+   "a": [
+    "was caught"
+   ],
+   "why": "Trpný rod v minulosti: was + 3. tvar."
+  },
+  {
+   "n": 70,
+   "ref": "6.1",
+   "q": "English ___ (speak) all over the world.",
+   "a": [
+    "is spoken"
+   ],
+   "why": "Trpný rod v prítomnosti: is + 3. tvar."
+  },
+  {
+   "n": 71,
+   "ref": "6.1",
+   "q": "The results ___ (publish) yesterday afternoon.",
+   "a": [
+    "were published"
+   ],
+   "why": "yesterday → past simple; trpný rod, množné číslo → were + 3. tvar."
+  },
+  {
+   "n": 72,
+   "ref": "2.7",
+   "q": "She ___ (not see) her brother since Christmas.",
+   "a": [
+    "hasn't seen",
+    "has not seen"
+   ],
+   "why": "since → present perfect."
+  },
+  {
+   "n": 73,
+   "ref": "4.3",
+   "q": "You'd better ___ (hurry) or you'll miss the bus.",
+   "a": [
+    "hurry"
+   ],
+   "why": "had better + holé sloveso."
+  },
+  {
+   "n": 74,
+   "ref": "2.11",
+   "q": "She is used to ___ (work) night shifts.",
+   "a": [
+    "working"
+   ],
+   "why": "be used to + -ing."
+  },
+  {
+   "n": 75,
+   "ref": "8.2",
+   "q": "He promised ___ (not be) late again.",
+   "a": [
+    "not to be"
+   ],
+   "why": "promise + to; zápor pred to: not to be."
+  },
+  {
+   "n": 76,
+   "ref": "8.4",
+   "q": "I'll never forget ___ (meet) the President.",
+   "a": [
+    "meeting"
+   ],
+   "why": "forget -ing = nezabudnem na to, čo sa stalo."
+  },
+  {
+   "n": 77,
+   "ref": "8.1",
+   "q": "Would you mind ___ (open) the window?",
+   "a": [
+    "opening"
+   ],
+   "why": "mind + -ing."
+  },
+  {
+   "n": 78,
+   "ref": "7",
+   "q": "He told me he ___ (finish) the report the previous day.",
+   "a": [
+    "had finished",
+    "'d finished"
+   ],
+   "why": "Posun času v nepriamej reči: past simple → past perfect."
+  },
+  {
+   "n": 79,
+   "ref": "7",
+   "q": "„I'll call you tomorrow.“ → He said he would call me the ___ day. (jedno slovo)",
+   "a": [
+    "next",
+    "following"
+   ],
+   "why": "tomorrow → the next / the following day."
+  },
+  {
+   "n": 80,
+   "ref": "M11.1",
+   "q": "This is the house ___ I was born. (jedno slovo)",
+   "a": [
+    "where"
+   ],
+   "why": "Miesto bez predložky na konci → where."
+  },
+  {
+   "n": 81,
+   "ref": "M11.2",
+   "q": "The woman to ___ I spoke was very kind. (jedno slovo)",
+   "a": [
+    "whom"
+   ],
+   "why": "Po predložke sa pri osobe používa whom (nie who, nie that)."
+  },
+  {
+   "n": 82,
+   "ref": "M10.1",
+   "q": "___ tired he was, he kept working. (jedno slovo)",
+   "a": [
+    "however"
+   ],
+   "why": "However + prídavné meno = nech bol akokoľvek…"
+  },
+  {
+   "n": 83,
+   "ref": "M10.1",
+   "q": "She loves jazz, ___ her brother prefers rock. (jedno slovo)",
+   "a": [
+    "whereas",
+    "while",
+    "whilst"
+   ],
+   "why": "Kontrast dvoch faktov → whereas / while."
+  },
+  {
+   "n": 84,
+   "ref": "10.1",
+   "q": "He speaks English ___ well as his brother. (jedno slovo)",
+   "a": [
+    "as"
+   ],
+   "why": "as … as = rovnako … ako."
+  },
+  {
+   "n": 85,
+   "ref": "M13.3",
+   "q": "Neither Tom ___ Jerry came to the party. (jedno slovo)",
+   "a": [
+    "nor"
+   ],
+   "why": "neither … nor."
+  },
+  {
+   "n": 86,
+   "ref": "2.10",
+   "q": "By the time you read this, I ___ (leave) the country.",
+   "a": [
+    "will have left",
+    "'ll have left"
+   ],
+   "why": "by the time + budúcnosť → future perfect."
+  },
+  {
+   "n": 87,
+   "ref": "M12.2",
+   "q": "No sooner ___ (she / sit) down than the phone rang.",
+   "a": [
+    "had she sat"
+   ],
+   "why": "No sooner na začiatku → inverzia s past perfect: had she sat."
+  },
+  {
+   "n": 88,
+   "ref": "M12.2",
+   "q": "Not only ___ he late, but he also forgot the tickets. (jedno slovo)",
+   "a": [
+    "was"
+   ],
+   "why": "Not only na začiatku → inverzia: was he."
+  },
+  {
+   "n": 89,
+   "ref": "13.3",
+   "q": "She apologised ___ being late. (jedno slovo)",
+   "a": [
+    "for"
+   ],
+   "why": "apologise for + -ing."
+  },
+  {
+   "n": 90,
+   "ref": "13.3",
+   "q": "He insisted ___ paying for dinner. (jedno slovo)",
+   "a": [
+    "on",
+    "upon"
+   ],
+   "why": "insist on + -ing."
+  },
+  {
+   "n": 91,
+   "ref": "12",
+   "q": "She has very ___ friends, so she often feels lonely. (jedno slovo)",
+   "a": [
+    "few"
+   ],
+   "why": "few + počítateľné = málo (negatívne); little je pre nepočítateľné."
+  },
+  {
+   "n": 92,
+   "ref": "12",
+   "q": "There's hardly ___ milk left. (jedno slovo)",
+   "a": [
+    "any"
+   ],
+   "why": "hardly už je zápor → any."
+  },
+  {
+   "n": 93,
+   "ref": "12",
+   "q": "___ of the twins likes football; they both prefer tennis. (jedno slovo)",
+   "a": [
+    "neither"
+   ],
+   "why": "Ani jeden z dvoch → neither (+ sloveso v jednotnom čísle)."
+  },
+  {
+   "n": 94,
+   "ref": "10.1",
+   "q": "This is the ___ (good) meal I've ever had.",
+   "a": [
+    "best"
+   ],
+   "why": "good – better – the best."
+  },
+  {
+   "n": 95,
+   "ref": "10.1",
+   "q": "She ran ___ (fast) than anyone else.",
+   "a": [
+    "faster"
+   ],
+   "why": "Krátke prídavné meno → -er."
+  },
+  {
+   "n": 96,
+   "ref": "10.4",
+   "q": "It was ___ a difficult exam that nobody passed. (jedno slovo)",
+   "a": [
+    "such"
+   ],
+   "why": "such a + prídavné meno + podstatné meno; so + samotné prídavné meno."
+  },
+  {
+   "n": 97,
+   "ref": "11.3",
+   "q": "He's ___ honest man. (jedno slovo)",
+   "a": [
+    "an"
+   ],
+   "why": "honest sa vyslovuje bez h → an."
+  },
+  {
+   "n": 98,
+   "ref": "11.1",
+   "q": "The police ___ (be) investigating the case for months.",
+   "a": [
+    "have been",
+    "'ve been"
+   ],
+   "why": "police je vždy množné číslo → have been."
+  },
+  {
+   "n": 99,
+   "ref": "14.2",
+   "q": "Can you ___ me a favour? (jedno slovo)",
+   "a": [
+    "do"
+   ],
+   "why": "do somebody a favour (make vs do)."
+  },
+  {
+   "n": 100,
+   "ref": "15",
+   "q": "Over two ___ (thousand) people attended the concert.",
+   "a": [
+    "thousand"
+   ],
+   "why": "Po čísle zostáva hundred / thousand / million bez -s."
+  }
+ ]
+}

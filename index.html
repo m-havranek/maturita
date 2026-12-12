@@ -876,13 +876,13 @@ function startWeak(quick){
 }
 /* graf výsledkov celých testov (aj 21–60), posledných 20 pokusov, s priemerom */
 function thChart(){
-  const L={};for(const [k,tk] of [['full','testy'],['liu','testyLiu']])for(const [r,x] of Object.entries(S[tk]||{}))if(x&&x.d)L[x.d]={r:+r,p:x.p,d:x.d,k};
+  const L={};for(const [k,tk] of [['full','testy'],['liu','testyLiu']])for(const [r,x] of Object.entries(S[tk]||{}))if(x&&x.d&&r!=='G')L[x.d]={r:+r,p:x.p,d:x.d,k};
   for(const x of Object.values(S.th||{}))L[x.d]=x;
   const A=Object.values(L).sort((a,b)=>a.d-b.d).slice(-20);if(!A.length)return '';
   const avg=Math.round(A.reduce((s,x)=>s+x.p,0)/A.length),W=400,H=210,pl=34,pb=28,step=(W-pl)/A.length,bw=Math.min(32,step-6),y=p=>10+(H-pb-10)*(1-p/100);
   const bar=(x,t,w,h)=>{const r=Math.min(4,h);return `M${x},${t+h}V${t+r}Q${x},${t} ${x+r},${t}H${x+w-r}Q${x+w},${t} ${x+w},${t+r}V${t+h}Z`};
   const grid=[0,50,100].map(p=>`<line x1="${pl}" x2="${W}" y1="${y(p)}" y2="${y(p)}" class="g"/><text x="${pl-6}" y="${y(p)+4}" text-anchor="end">${p}</text>`).join('');
-  const bars=A.map((x,i)=>{const cx=pl+step*i+step/2,h=y(0)-y(x.p),dt=new Date(x.d),nm=`${SJ()?'Test':x.k==='liu'?'Test 21–60':'Celý test'} ${x.r}: ${x.p} % (${dt.getDate()}. ${dt.getMonth()+1}. ${dt.getFullYear()})`;
+  const bars=A.map((x,i)=>{const cx=pl+step*i+step/2,h=y(0)-y(x.p),dt=new Date(x.d),nm=`${SJ()?'Test':x.k==='gram'?'Gramatický test':x.k==='liu'?'Test 21–60':'Celý test'}${x.k==='gram'?'':' '+x.r}: ${x.p} % (${dt.getDate()}. ${dt.getMonth()+1}. ${dt.getFullYear()})`;
     return `<g tabindex="0" aria-label="${nm}" data-tip="${nm}"><rect x="${cx-step/2}" y="0" width="${step}" height="${H}" fill="transparent"/>${h>0?`<path d="${bar(cx-bw/2,y(x.p),bw,h)}" class="b"/>`:''}${A.length<=12?`<text x="${cx}" y="${H-9}" text-anchor="middle">${x.r}${x.k==='liu'?'*':''}</text>`:''}</g>`}).join('');
   return `<section class="thc"><div class="row" style="justify-content:space-between"><h3>Výsledky testov (%)</h3><span class="pill acc">priemer ${avg} % · ${A.length} ${plural(A.length,'pokus','pokusy','pokusov')}</span></div>
   <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Výsledky testov v percentách, priemer ${avg} %">${grid}${bars}<line x1="${pl}" x2="${W}" y1="${y(avg)}" y2="${y(avg)}" class="avg"/><text x="${W}" y="${y(avg)-6}" text-anchor="end" class="avgt">priemer ${avg} %</text></svg>
@@ -939,7 +939,7 @@ async function loadExData(subj){
   if(EXDS[subj])return EXDS[subj];
   const url=subj==='anj'?'data/nucem_ulohy.json':'data/sjl/testy.json';
   const d=await fetch(url).then(r=>{if(!r.ok)throw 0;return r.json()});
-  if(subj==='anj')d.SLV=await fetch('data/slovicka.json').then(r=>r.ok?r.json():{}).catch(()=>({}));
+  if(subj==='anj'){d.SLV=await fetch('data/slovicka.json').then(r=>r.ok?r.json():{}).catch(()=>({}));d.GT=await fetch('data/gramtest.json').then(r=>r.ok?r.json():null).catch(()=>null)}
   if(subj==='sjl'&&CACHE.sjl)Object.assign(CACHE.sjl.UK,d.ukazky||{});
   return EXDS[subj]=d;
 }
@@ -952,9 +952,9 @@ function exList(){
   const minOf=r=>SJ()?d.testy.find(t=>t.rok===r).min:90;
   const R=S.testy||{};
   const info=SJ()?'Celý test externej časti: 64 úloh k 8 ukážkam. Čas podľa pokynov v teste: 2010–2015 90 minút, od 2016 100 minút.':'Písomný test bez počúvania: Language in Use (úlohy 21–60) a čítanie (úlohy 61–80). Na každú sekciu je v pokynoch testu približne 45 minút, spolu 90 minút.';
-  const cont=EX&&EX.subj===SUBJ?`<div class="overbox" style="border-color:var(--acc);background:var(--accS)"><b>${EX.done?'Výsledky testu':'Rozpísaný test'} ${EX.rok}${EX.liu?' (úlohy 21–60)':EX.sec?` (sekcia ${SECN[EX.sec]})`:''}</b> <span class="mut">${EX.done?'':'– čas beží ďalej'}</span><div class="row" style="margin-top:10px"><button class="pri" data-excont="1">${EX.done?'Zobraziť výsledky':'Pokračovať'}</button><button data-exdrop="1">${EX.done?'Zavrieť':'Zahodiť test'}</button></div></div>`:'';
+  const cont=EX&&EX.subj===SUBJ?`<div class="overbox" style="border-color:var(--acc);background:var(--accS)"><b>${EX.done?'Výsledky testu':'Rozpísaný test'} ${EX.gram?'– gramatika':EX.rok}${EX.liu?' (úlohy 21–60)':EX.sec?` (sekcia ${SECN[EX.sec]})`:''}</b> <span class="mut">${EX.done?'':'– čas beží ďalej'}</span><div class="row" style="margin-top:10px"><button class="pri" data-excont="1">${EX.done?'Zobraziť výsledky':'Pokračovať'}</button><button data-exdrop="1">${EX.done?'Zavrieť':'Zahodiť test'}</button></div></div>`:'';
   return `<div class="paper"><h2>Celý reálny test</h2><p class="lead">${info} Časovač ťa po uplynutí času upozorní, ale môžeš písať ďalej. Po odovzdaní uvidíš body za každú časť a chyby sa uložia do denníka chýb.${SJ()?'':' Pri možnosti „Len 21–60“ máš 45 minút a reading sa vôbec nehodnotí ani nezapisuje do chýb. „Iba sekcia“ spustí len jednu časť Language in Use – môžeš ju robiť a vyhodnocovať koľkokrát chceš a skóre celého testu sa tým nemení.'}</p>${thChart()}${cont}
-  <div class="tlist">${years.map(r=>{const x=R[r];return `<div class="tcard"><div class="row" style="justify-content:space-between"><h3>${r}</h3>${x?`<span class="pill ${x.p>=80?'good':x.p<50?'bad':'acc'}">minule ${x.p} %</span>`:'<span class="pill">zatiaľ nepísaný</span>'}</div><span class="mut small">${SJ()?'64 úloh':'60 úloh'} · ${minOf(r)} minút${r===2023&&!SJ()?' · úloha 76 zrušená':''}${SJ()&&d.testy.find(t=>t.rok===r).items.some(i=>i.zrusena)?' · 1 úloha zrušená':''}</span><button${EX&&EX.subj===SUBJ&&!EX.done?' disabled':''} data-exstart="${r}">Začať test</button>${SJ()?'':`<button${EX&&EX.subj===SUBJ&&!EX.done?' disabled':''} data-exliu="${r}">Len 21–60 (bez readingu)</button>${(S.testyLiu||{})[r]?`<span class="mut small">21–60 minule ${S.testyLiu[r].p} %</span>`:''}<div class="secrow"><span class="mut small">Iba sekcia:</span>${[1,2,3].map(k=>`<button${EX&&EX.subj===SUBJ&&!EX.done?' disabled':''} data-exsec="${r}:${k}">${SECN[k]}</button>`).join('')}</div>`}</div>`}).join('')}</div></div>`;
+  <div class="tlist">${!SJ()&&d.GT?(()=>{const x=R.G,dis=EX&&EX.subj===SUBJ&&!EX.done?' disabled':'';return `<div class="tcard"><div class="row" style="justify-content:space-between"><h3>Gramatika</h3>${x?`<span class="pill ${x.p>=80?'good':x.p<50?'bad':'acc'}">minule ${x.ok} b</span>`:'<span class="pill">zatiaľ nepísaný</span>'}</div><span class="mut small">100 úloh · 100 bodov · ${d.GT.min} minút. Všetka gramatika z kap. 2–15 a z témy Gramatika: 60 krúžkovanie, 40 doplňovanie.</span><button${dis} data-exgram="1">Začať gramatický test</button></div>`})():''}${years.map(r=>{const x=R[r];return `<div class="tcard"><div class="row" style="justify-content:space-between"><h3>${r}</h3>${x?`<span class="pill ${x.p>=80?'good':x.p<50?'bad':'acc'}">minule ${x.p} %</span>`:'<span class="pill">zatiaľ nepísaný</span>'}</div><span class="mut small">${SJ()?'64 úloh':'60 úloh'} · ${minOf(r)} minút${r===2023&&!SJ()?' · úloha 76 zrušená':''}${SJ()&&d.testy.find(t=>t.rok===r).items.some(i=>i.zrusena)?' · 1 úloha zrušená':''}</span><button${EX&&EX.subj===SUBJ&&!EX.done?' disabled':''} data-exstart="${r}">Začať test</button>${SJ()?'':`<button${EX&&EX.subj===SUBJ&&!EX.done?' disabled':''} data-exliu="${r}">Len 21–60 (bez readingu)</button>${(S.testyLiu||{})[r]?`<span class="mut small">21–60 minule ${S.testyLiu[r].p} %</span>`:''}<div class="secrow"><span class="mut small">Iba sekcia:</span>${[1,2,3].map(k=>`<button${EX&&EX.subj===SUBJ&&!EX.done?' disabled':''} data-exsec="${r}:${k}">${SECN[k]}</button>`).join('')}</div>`}</div>`}).join('')}</div></div>`;
 }
 function fmtT(ms){const neg=ms<0;ms=Math.abs(ms);const s=Math.floor(ms/1000),h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return (neg?'+':'')+(h?h+':'+String(m).padStart(2,'0'):m)+':'+String(x).padStart(2,'0')}
 const SECN=['','21–40','41–50','51–60'],SECMIN=[0,22,11,11];
@@ -962,6 +962,7 @@ const exLeft=()=>EX.start+EX.min*60000-(EX.paused||Date.now());
 let exResetConf=false;
 function exBody(){
   const d=EXDS[SUBJ],r=EX.rok;
+  if(EX.gram)return d.GT.casti.map(c=>`<div class="tpart"><h3>${esc(c.nazov)}</h3>${zad(c.pokyn)}<ol class="qs">${d.GT.items.filter(it=>it.n>=c.od&&it.n<=c.do).map(it=>`<li class="q" data-n="${it.n}"><p class="qt"><span class="qn">${it.n}.</span>${esc(it.q)}</p>${it.opts?optsHtml('g'+it.n,it.opts,[0,1,2,3]):`<input type="text" data-k="g${it.n}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Odpoveď ${it.n}">`}<div class="fb"></div></li>`).join('')}</ol></div>`).join('');
   if(SJ()){
     const t=d.testy.find(x=>x.rok===r);let last=null,html='';
     t.items.forEach(it=>{
@@ -989,9 +990,9 @@ function exView(){
   const left=exLeft(),over=left<0;
   const res=EX.done&&EX.res?`<div class="score"><b>${EX.res.p} %</b><span>${EX.res.ok} z ${EX.res.total} bodov</span><span class="mut small">Čas: ${fmtT(EX.res.cas)} z ${EX.min} minút${EX.res.cas>EX.min*60000?' (prekročený)':''}. ${EX.res.ok<EX.res.total?'Chyby sa uložili do denníka chýb.':'Bez chyby.'}</span></div>
     <table class="ptable"><thead><tr><th>Časť</th><th>Body</th><th>%</th></tr></thead><tbody>${EX.res.parts.map(p=>`<tr><td>${esc(p[0])}</td><td>${p[1]} / ${p[2]}</td><td>${p[2]?Math.round(p[1]/p[2]*100):0} %</td></tr>`).join('')}</tbody></table>`:'';
-  const bar=EX.done?`<div class="tbar"><span><b>${EX.sec?'Sekcia '+SECN[EX.sec]:'Test'} ${EX.rok}</b> · vyhodnotený</span><div class="row"><button data-exback="1">← Späť na testy</button>${EX.sec?'<button class="pri" data-exagain="1">Skúsiť znova</button>':''}<button data-exdrop="1">${EX.sec?'Zavrieť':'Zavrieť test'}</button></div></div>`
+  const bar=EX.done?`<div class="tbar"><span><b>${EX.gram?'Gramatický test':(EX.sec?'Sekcia '+SECN[EX.sec]:'Test')+' '+EX.rok}</b> · vyhodnotený</span><div class="row"><button data-exback="1">← Späť na testy</button>${EX.sec?'<button class="pri" data-exagain="1">Skúsiť znova</button>':''}<button data-exdrop="1">${EX.sec?'Zavrieť':'Zavrieť test'}</button></div></div>`
     :`<div class="tbar"><button data-exback="1">← Späť</button><span><span class="mut small">${EX.paused?'pozastavené':over?'po čase':'zostáva'}</span> <span class="tm${over?' over':''}" id="tleft">${fmtT(left)}</span></span><span class="mut small" id="tprog"></span><div class="row">${exConfirm?`<span class="small">Odovzdať test?</span><button data-exno="1">Ešte nie</button><button class="pri" data-exyes="1">Odovzdať</button>`:exResetConf?`<span class="small">Spustiť čas odznova? Odpovede ostanú.</span><button data-exrno="1">Nie</button><button class="pri" data-exryes="1">Áno, odznova</button>`:`${EX.paused?'<button class="pri" data-exresume="1">Pokračovať</button>':'<button data-expause="1">Zastaviť test</button>'}<button data-exreset="1">Resetovať časovač</button>${EX.paused?'':'<button class="pri" data-exsubmit="1">Odovzdať a vyhodnotiť</button>'}`}</div></div>`;
-  return `<div class="paper"><h2>${SJ()?'Slovenčina':'Angličtina B2'} – ${EX.liu?'Language in Use':EX.sec?'sekcia '+SECN[EX.sec]:'celý test'} ${EX.rok}</h2><p class="lead">${SJ()?`Externá časť, 64 úloh, ${EX.min} minút.`:EX.liu?'Len úlohy 21–60 bez readingu, 45 minút. Reading sa nehodnotí.':EX.sec?`Iba úlohy ${SECN[EX.sec]}, orientačne ${EX.min} minút. Výsledok sa nezapočíta do skóre celého testu, chyby idú do denníka chýb.`:'Bez počúvania: úlohy 21–80, 90 minút.'} Odpovede sa ukladajú priebežne v tomto prehliadači.</p>${bar}<div id="overbox">${over&&!EX.done?overMsg():''}</div>${res}${EX.paused&&!EX.done?'<div class="pausebox"><b>Test je zastavený.</b><br>Čas stojí a úlohy sú skryté. Pokračuj tlačidlom „Pokračovať“ hore.</div>':''}<div id="exam"${EX.paused&&!EX.done?' hidden':''}>${exBody()}</div>
+  return `<div class="paper"><h2>${SJ()?'Slovenčina':'Angličtina B2'} – ${EX.gram?'gramatický test':(EX.liu?'Language in Use':EX.sec?'sekcia '+SECN[EX.sec]:'celý test')+' '+EX.rok}</h2><p class="lead">${EX.gram?`100 úloh zo všetkej gramatiky, 100 bodov, ${EX.min} minút. Chyby sa po odovzdaní uložia do denníka chýb.`:SJ()?`Externá časť, 64 úloh, ${EX.min} minút.`:EX.liu?'Len úlohy 21–60 bez readingu, 45 minút. Reading sa nehodnotí.':EX.sec?`Iba úlohy ${SECN[EX.sec]}, orientačne ${EX.min} minút. Výsledok sa nezapočíta do skóre celého testu, chyby idú do denníka chýb.`:'Bez počúvania: úlohy 21–80, 90 minút.'} Odpovede sa ukladajú priebežne v tomto prehliadači.</p>${bar}<div id="overbox">${over&&!EX.done?overMsg():''}</div>${res}${EX.paused&&!EX.done?'<div class="pausebox"><b>Test je zastavený.</b><br>Čas stojí a úlohy sú skryté. Pokračuj tlačidlom „Pokračovať“ hore.</div>':''}<div id="exam"${EX.paused&&!EX.done?' hidden':''}>${exBody()}</div>
   ${EX.done||EX.paused?'':'<div class="row" style="margin-top:26px"><button class="pri" data-exsubmit="1">Odovzdať a vyhodnotiť</button></div>'}</div>`;
 }
 const overMsg=()=>`<div class="overbox"><b>Čas vypršal.</b> Na maturite by si už písať nemohol. Môžeš dokončiť a odovzdať, v hodnotení uvidíš, o koľko si čas prekročil.</div>`;
@@ -1022,8 +1023,8 @@ function exTick(){
   },1000);
 }
 function exStart(r,liu,sec){
-  const d=EXDS[SUBJ];liu=!!liu&&!SJ();sec=SJ()?0:(+sec||0);
-  EX={subj:SUBJ,rok:r,liu,sec,start:Date.now(),min:SJ()?d.testy.find(t=>t.rok===r).min:sec?SECMIN[sec]:liu?45:90,ans:{},done:false,view:true};
+  const d=EXDS[SUBJ],gram=r==='G'&&!SJ();liu=!!liu&&!SJ()&&!gram;sec=SJ()||gram?0:(+sec||0);
+  EX={subj:SUBJ,rok:r,gram,liu,sec,start:Date.now(),min:gram?d.GT.min:SJ()?d.testy.find(t=>t.rok===r).min:sec?SECMIN[sec]:liu?45:90,ans:{},done:false,view:true};
   exConfirm=false;exSave();render();window.scrollTo(0,0);
 }
 const idxOf=(r,n)=>IDX[r+'-'+n];
@@ -1032,6 +1033,21 @@ function slvHtml(r,n,a,g){const L=((EXDS.anj||{}).SLV||{})[r+'-'+n];if(!L)return
 /* vyhodnotenie celého testu; rec=true pri odovzdaní (chyby do denníka a uloženie výsledku) */
 function exEvaluate(rec){
   const d=EXDS[SUBJ],r=EX.rok,parts=[];let OK=0,TOT=0;
+  if(EX.gram){
+    const byK={};
+    d.GT.items.forEach(it=>{
+      const li=document.querySelector(`#exam .q[data-n="${it.n}"]`);if(!li)return;const z=`Gramatický test, úloha ${it.n}`;let g,your;
+      if(it.opts){const c=li.querySelector('input:checked'),ch=c?+c.value:-1;g=ch===it.a;markOpts(li,it.a,ch);your=ch>=0?it.opts[ch]:'(bez odpovede)';li.querySelector('.fb').innerHTML=fbHtml(g,'ABCD'[it.a]+' '+it.opts[it.a],it.why,it.ref,z);
+        if(!g&&rec)addMistake({id:`G-${it.n}`,kind:'abcd',q:it.q,opts:it.opts,a:it.a,your,why:it.why,ref:it.ref,zdroj:z,lab:`Gramatický test · úloha ${it.n}`})}
+      else{const inp=li.querySelector('input'),acc=expA(it.a).map(norm);g=acc.includes(norm(inp.value));inp.classList.add(g?'good':'bad');inp.disabled=true;your=inp.value.trim()||'(bez odpovede)';li.querySelector('.fb').innerHTML=fbHtml(g,it.a.join(' / '),it.why,it.ref,z);
+        if(!g&&rec)addMistake({id:`G-${it.n}`,kind:'slovo',q:it.q,a:acc,disp:it.a.join(' / '),your,why:it.why,ref:it.ref,zdroj:z,lab:`Gramatický test · úloha ${it.n}`})}
+      const k=kapKey(it.ref).replace(/\..*/,'');byK[k]=byK[k]||[0,0];byK[k][1]++;if(g){byK[k][0]++;OK++}TOT++;
+    });
+    const nm=k=>{const t=M.kapitoly.find(x=>/^M/.test(k)?x.cast===2&&x.cislo==k.slice(1):x.kap==k);return t?t.nazov:k};
+    Object.entries(byK).sort((a,b)=>kapSort(a[0])-kapSort(b[0])).forEach(([k,v])=>parts.push([`${/^M/.test(k)?'Téma '+k.slice(1):'Kap. '+k} · ${nm(k)}`,v[0],v[1]]));
+    document.querySelectorAll('#exam input').forEach(i=>i.disabled=true);
+    return {ok:OK,total:TOT,p:TOT?Math.round(OK/TOT*100):0,parts};
+  }
   const lab=n=>`${EX.liu?'Test 21–60':EX.sec?'Sekcia '+SECN[EX.sec]:'Celý test'} ${r} · úloha ${n}`;
   if(SJ()){
     const t=d.testy.find(x=>x.rok===r),src=`${srcNm(r)} ${r}`,byUk={};
@@ -1068,7 +1084,8 @@ function exSubmit(){
   exCollect();
   const res=exEvaluate(true);res.cas=(EX.paused||Date.now())-EX.start;
   EX.done=true;EX.res=res;exConfirm=false;
-  if(!EX.sec){const tk=EX.liu?'testyLiu':'testy',now=Date.now();S[tk]=S[tk]||{};S[tk][EX.rok]={p:res.p,ok:res.ok,total:res.total,d:now,cas:res.cas};S.th=S.th||{};S.th[now]={r:EX.rok,p:res.p,d:now,k:EX.liu?'liu':'full'}}
+  if(EX.gram){const now=Date.now();S.testy=S.testy||{};S.testy.G={p:res.p,ok:res.ok,total:res.total,d:now,cas:res.cas};S.th=S.th||{};S.th[now]={r:'G',p:res.p,d:now,k:'gram'}}
+  else if(!EX.sec){const tk=EX.liu?'testyLiu':'testy',now=Date.now();S[tk]=S[tk]||{};S[tk][EX.rok]={p:res.p,ok:res.ok,total:res.total,d:now,cas:res.cas};S.th=S.th||{};S.th[now]={r:EX.rok,p:res.p,d:now,k:EX.liu?'liu':'full'}}
   studied();save();exSave();updNav();render();window.scrollTo(0,0);
 }
 function vTest(){
@@ -1203,6 +1220,7 @@ document.addEventListener('click',e=>{
   else if(t.id==='mixhned'){startMix('hned');render();window.scrollTo(0,0)}
   else if(d.exstart){if(!(EX&&EX.subj===SUBJ&&!EX.done))exStart(+d.exstart)}
   else if(d.dfilt){dFilt=d.dfilt;try{localStorage.setItem('anj-dfilt',dFilt)}catch(e){}render()}
+  else if(d.exgram){if(!(EX&&EX.subj===SUBJ&&!EX.done))exStart('G')}
   else if(d.exliu){if(!(EX&&EX.subj===SUBJ&&!EX.done))exStart(+d.exliu,true)}
   else if(d.exsec){if(!(EX&&EX.subj===SUBJ&&!EX.done)){const [rr,kk]=d.exsec.split(':');exStart(+rr,false,+kk)}}
   else if(d.exagain){if(EX&&EX.done&&EX.sec)exStart(EX.rok,false,EX.sec)}
