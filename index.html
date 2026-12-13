@@ -764,7 +764,7 @@ async function aiAsk(box){
   const out=box.querySelector('.aiout'),form=box.querySelector('.aiq');
   out.insertAdjacentHTML('beforeend','<p class="aiw mut">Premýšľam…</p>');box.querySelectorAll('button,input').forEach(x=>x.disabled=true);
   let t=null;
-  try{const r=await fetch(AI_URL,{method:'POST',signal:AbortSignal.timeout(45000),headers:{'Content-Type':'application/json'},body:JSON.stringify({mode:box.mode,ctx:box.ctx,hist:box.hist})});t=(await r.json()).text||null}catch(e){}
+  try{const r=await fetch(AI_URL,{method:'POST',signal:AbortSignal.timeout(55000),headers:{'Content-Type':'application/json'},body:JSON.stringify({mode:box.mode,ctx:box.ctx,hist:box.hist})});t=(await r.json()).text||null}catch(e){}
   out.querySelector('.aiw').remove();box.querySelectorAll('button,input').forEach(x=>x.disabled=false);
   if(t){box.hist.push(t);out.insertAdjacentHTML('beforeend',`<p>${esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*/g,'').replace(/\n+/g,'<br>')}</p>`)}
   else{if(box.hist.length%2)box.hist.pop();out.insertAdjacentHTML('beforeend',`<p class="mut small">${navigator.onLine?'Vysvetlenie sa teraz nepodarilo získať, skús to o chvíľu.':'Bez internetu sa vysvetlenie nedá získať.'}</p>`)}

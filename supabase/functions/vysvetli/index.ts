@@ -6,7 +6,14 @@ const ALLOWED = ['https://m-havranek.github.io', 'http://localhost:8765', 'http:
 const KEY = Deno.env.get('GEMINI_API_KEY') ?? '';
 // natvrdo, nie GEMINI_MODEL: ten je spoločný s druhy-mozog. flash je presnejší v slovenskej gramatike,
 // ale na bezplatnej úrovni býva preťažený (503 alebo visí aj minútu), preto limit a záložný flash-lite.
-const PLAN: [string, number][] = [['gemini-3.5-flash', 6000], ['gemini-3.5-flash-lite', 12000], ['gemini-3.5-flash-lite', 12000]];
+// [model, limit ms, premýšľanie, max tokenov]; Hydrogen nepozná 'minimal' a premýšľanie mu míňa ~600 tokenov
+const PLAN: [string, number, string, number][] = [
+  ['gemini-4-hydrogen', 12000, 'low', 2500],
+  ['gemini-4-hydrogen', 12000, 'low', 2500], // 503 vracia do sekundy, druhý pokus je lacný
+  ['gemini-3.5-flash', 6000, 'minimal', 400],
+  ['gemini-3.5-flash-lite', 10000, 'minimal', 400],
+  ['gemini-3.5-flash-lite', 10000, 'minimal', 400],
+];
 
 const SYSTEM = `Si trpezlivý doučovateľ, ktorý pomáha študentovi pripraviť sa na slovenskú maturitu (anglický jazyk úroveň B1/B2 a slovenský jazyk a literatúra).
 Dostaneš úlohu tak, ako ju študent vidí v appke: zadanie, možnosti, jeho odpoveď, správnu odpoveď a krátke vysvetlenie z appky, prípadne aj text, ku ktorému úloha patrí.
@@ -45,7 +52,10 @@ Deno.serve(async (req) => {
 
   // bezplatná úroveň často vráti 503/429 alebo visí: každý pokus má limit, potom ide záložný model
   let res: Response | null = null;
-  for (const [model, ms] of PLAN) {
+  let model = '';
+  const t0 = Date.now();
+  for (const [m, ms, think, max] of PLAN) {
+    model = m;
     try {
       res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
         method: 'POST',
@@ -54,7 +64,7 @@ Deno.serve(async (req) => {
         body: JSON.stringify({
           systemInstruction: { parts: [{ text: SYSTEM }] },
           contents,
-          generationConfig: { thinkingConfig: { thinkingLevel: 'minimal' }, maxOutputTokens: 400 },
+          generationConfig: { thinkingConfig: { thinkingLevel: think }, maxOutputTokens: max },
         }),
       });
     } catch (e) {
@@ -70,6 +80,7 @@ Deno.serve(async (req) => {
     return out({ error: res?.status === 429 ? 'limit' : 'unavailable' }, 503);
   }
   const data = await res.json();
+  console.log(model, Date.now() - t0, 'ms');
   const text = data?.candidates?.[0]?.content?.parts?.map((p: { text?: string }) => p.text ?? '').join('').trim();
   return text ? out({ text }) : out({ error: 'empty' }, 502);
 });
