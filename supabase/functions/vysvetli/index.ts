@@ -4,8 +4,9 @@
 // ponytail: Origin sa dá sfalšovať mimo prehliadača; ak niekto začne míňať kvótu, pridať rate limit (tabuľka podľa IP).
 const ALLOWED = ['https://m-havranek.github.io', 'http://localhost:8765', 'http://127.0.0.1:8765'];
 const KEY = Deno.env.get('GEMINI_API_KEY') ?? '';
-// natvrdo, nie GEMINI_MODEL: ten je spoločný s druhy-mozog; flash-lite robil vecné chyby v slovenskej gramatike
-const MODEL = 'gemini-3.5-flash';
+// natvrdo, nie GEMINI_MODEL: ten je spoločný s druhy-mozog. flash je presnejší v slovenskej gramatike,
+// ale na bezplatnej úrovni býva preťažený (503 alebo visí aj minútu), preto limit a záložný flash-lite.
+const PLAN: [string, number][] = [['gemini-3.5-flash', 6000], ['gemini-3.5-flash-lite', 12000], ['gemini-3.5-flash-lite', 12000]];
 
 const SYSTEM = `Si trpezlivý doučovateľ, ktorý pomáha študentovi pripraviť sa na slovenskú maturitu (anglický jazyk úroveň B1/B2 a slovenský jazyk a literatúra).
 Dostaneš úlohu tak, ako ju študent vidí v appke: zadanie, možnosti, jeho odpoveď, správnu odpoveď a krátke vysvetlenie z appky, prípadne aj text, ku ktorému úloha patrí.
@@ -41,24 +42,31 @@ Deno.serve(async (req) => {
   if (!first || !ctx || hist.length % 2 || hist.length > 12) return out({ error: 'bad_request' }, 400);
   const contents = [`ÚLOHA:\n${ctx}\n\n${first}`, ...hist].map((text, i) => ({ role: i % 2 ? 'model' : 'user', parts: [{ text }] }));
 
-  // bezplatná úroveň často vráti 503/429; dva rýchle pokusy navyše
-  let res!: Response;
-  for (let i = 0; i < 3; i++) {
-    if (i) await new Promise((r) => setTimeout(r, 1000 * i));
-    res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${MODEL}:generateContent`, {
-      method: 'POST',
-      headers: { 'x-goog-api-key': KEY, 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        systemInstruction: { parts: [{ text: SYSTEM }] },
-        contents,
-        generationConfig: { thinkingConfig: { thinkingLevel: 'minimal' }, maxOutputTokens: 800 },
-      }),
-    });
+  // bezplatná úroveň často vráti 503/429 alebo visí: každý pokus má limit, potom ide záložný model
+  let res: Response | null = null;
+  for (const [model, ms] of PLAN) {
+    try {
+      res = await fetch(`https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent`, {
+        method: 'POST',
+        signal: AbortSignal.timeout(ms),
+        headers: { 'x-goog-api-key': KEY, 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          systemInstruction: { parts: [{ text: SYSTEM }] },
+          contents,
+          generationConfig: { thinkingConfig: { thinkingLevel: 'minimal' }, maxOutputTokens: 800 },
+        }),
+      });
+    } catch (e) {
+      console.error(model, 'timeout', e instanceof Error ? e.name : e);
+      res = null;
+      continue;
+    }
     if (res.status !== 503 && res.status !== 429) break;
+    console.error(model, res.status);
   }
-  if (!res.ok) {
-    console.error('gemini', res.status, (await res.text()).slice(0, 300));
-    return out({ error: res.status === 429 ? 'limit' : 'unavailable' }, 503);
+  if (!res?.ok) {
+    if (res) console.error('gemini', res.status, (await res.text()).slice(0, 300));
+    return out({ error: res?.status === 429 ? 'limit' : 'unavailable' }, 503);
   }
   const data = await res.json();
   const text = data?.candidates?.[0]?.content?.parts?.map((p: { text?: string }) => p.text ?? '').join('').trim();
