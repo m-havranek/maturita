@@ -758,12 +758,21 @@ new MutationObserver(()=>document.querySelectorAll('.fb:not(:empty)').forEach(fb
   if(fb.querySelector('.aibox'))return;
   fb.insertAdjacentHTML('beforeend',`<div class="aibox">${fb.querySelector('.x')?'<button type="button" data-ai="zle">Prečo je to zle?</button>':''}<button type="button" data-ai="tak">Prečo je to tak?</button><div class="aiout" aria-live="polite"></div><form class="aiq" hidden><input type="search" enterkeyhint="send" maxlength="500" placeholder="Doplňujúca otázka…" aria-label="Doplňujúca otázka"><button>Opýtaj sa</button></form></div>`);
 })).observe(document.body,{childList:true,subtree:true});
-function aiCtx(fb){
+/* úloha tak, ako je na obrazovke: zadanie, odpoveď študenta, vyhodnotenie z appky */
+function qInfo(fb){
   const q=fb.closest('.q,.sr')||fb.parentElement,c=q.cloneNode(true);c.querySelectorAll('.fb,input').forEach(x=>x.remove());
   const your=[...q.querySelectorAll('input:not(.aiq input)')].map(i=>i.type==='radio'?(i.checked?i.closest('label').innerText:''):i.value.trim()).filter(Boolean).join(' · ');
-  const f=fb.cloneNode(true);f.querySelector('.aibox').remove();
-  const tx=$('#app .rtext'),vl=$('#app .vlist');
-  return [`Téma: ${(T[topic]&&T[topic].nazov)||''}`,tx&&`Text k úlohe:\n${cut(tx.innerText,8000)}`,vl&&`Vety na výber:\n${vl.innerText}`,`Úloha:\n${c.innerText.trim()}`,`Odpoveď študenta: ${your||'(bez odpovede)'}`,`Vyhodnotenie v appke: ${f.innerText.trim()}`].filter(Boolean).join('\n\n');
+  const f=fb.cloneNode(true);f.querySelectorAll('.aibox,details').forEach(x=>x.remove());
+  let qt=c.innerText.trim(),yo=your;const n=(qt.match(/^\d+/)||[])[0];
+  /* úlohy v hárku (len číslo): medzera je v texte, vezmi vetu okolo nej */
+  if(n&&!q.querySelector('.qt')){const root=fb.closest('#exam,#app')||document,mk=root.querySelector(`input[data-k$="${n}"],.rg[data-n="${n}"]`)||[...root.querySelectorAll('.num')].find(e=>e.textContent===`(${n})`),p=mk&&(mk.closest('p')||mk.parentElement);
+    if(p){const r=document.createRange(),S=/(?<=[.!?])\s+/;r.setStart(p,0);r.setEndBefore(mk);const pre=r.toString().split(S).pop();r.setStartAfter(mk);r.setEnd(p,p.childNodes.length);const post=r.toString().split(S)[0];
+      qt=`${n}. ${pre} ___ ${post}`.replace(/\s+/g,' ')+qt.slice(n.length);if(!yo&&mk.tagName==='INPUT')yo=mk.value.trim()}}
+  return {q:qt,your:yo||'(bez odpovede)',ev:f.innerText.trim()};
+}
+function aiCtx(fb){
+  const x=qInfo(fb),tx=$('#app .rtext'),vl=$('#app .vlist');
+  return [`Téma: ${(T[topic]&&T[topic].nazov)||''}`,tx&&`Text k úlohe:\n${cut(tx.innerText,8000)}`,vl&&`Vety na výber:\n${vl.innerText}`,`Úloha:\n${x.q}`,`Odpoveď študenta: ${x.your}`,`Vyhodnotenie v appke: ${x.ev}`].filter(Boolean).join('\n\n');
 }
 async function aiAsk(box){
   const out=box.querySelector('.aiout'),form=box.querySelector('.aiq');
@@ -995,7 +1004,7 @@ let EX=null,tick=null,exConfirm=false;
 const EXDS={};
 const exKey=()=>LS+'-exam';
 function exLoad(){EX=null;try{const t=localStorage.getItem(exKey());if(t)EX=JSON.parse(t)}catch(e){}}
-function exSave(){try{EX?localStorage.setItem(exKey(),JSON.stringify(EX)):localStorage.removeItem(exKey())}catch(e){}}
+function exSave(){if(EX&&EX.arch)return;try{EX?localStorage.setItem(exKey(),JSON.stringify(EX)):localStorage.removeItem(exKey())}catch(e){}}
 async function loadExData(subj){
   if(EXDS[subj])return EXDS[subj];
   const url=subj==='anj'?'data/nucem_ulohy.json':'data/sjl/testy.json';
@@ -1003,6 +1012,31 @@ async function loadExData(subj){
   if(subj==='anj'){d.SLV=await fetch('data/slovicka.json').then(r=>r.ok?r.json():{}).catch(()=>({}));d.GT=await fetch('data/gramtest.json').then(r=>r.ok?r.json():null).catch(()=>null)}
   if(subj==='sjl'&&CACHE.sjl)Object.assign(CACHE.sjl.UK,d.ukazky||{});
   return EXDS[subj]=d;
+}
+/* história odovzdaných testov (bez limitu času), zobrazí sa cez exView ako EX s arch:true */
+const arKey=()=>LS+'-exarch';
+const arGet=()=>{try{return JSON.parse(localStorage.getItem(arKey())||'[]')}catch(e){return []}};
+const arSet=L=>{try{localStorage.setItem(arKey(),JSON.stringify(L.slice(0,60)))}catch(e){}};
+const exName=x=>x.gram?'Gramatický test':(x.liu?'Language in Use ':x.sec?'Sekcia '+SECN[x.sec]+' ':'Celý test ')+x.rok;
+const fmtD=t=>{const d=new Date(t);return `${d.getDate()}. ${d.getMonth()+1}. ${d.getFullYear()} ${d.getHours()}:${String(d.getMinutes()).padStart(2,'0')}`};
+function arList(){
+  const L=arGet().filter(x=>x.subj===SUBJ);if(!L.length)return '';
+  return `<h3 style="margin-top:28px">Moje staré testy</h3><table class="ptable"><thead><tr><th>Kedy</th><th>Test</th><th>Výsledok</th><th></th></tr></thead><tbody>${L.map(x=>`<tr><td>${fmtD(x.start)}</td><td>${esc(exName(x))}</td><td>${x.res.p} % <span class="mut small">(${x.res.ok}/${x.res.total})</span></td><td><div class="row" style="gap:6px;flex-wrap:nowrap"><button data-exarch="${x.id}">Zobraziť</button><button data-exardel="${x.id}" aria-label="Zmazať test z histórie">Zmazať</button></div></td></tr>`).join('')}</tbody></table>`;
+}
+/* text pre Claude: výsledok, časti a všetky chybné odpovede */
+function exText(){
+  const wrong=[...document.querySelectorAll('#exam .fb')].filter(f=>f.querySelector('.x')).map((f,i)=>{const x=qInfo(f);return `${i+1}. ${x.q.replace(/\s*\n\s*/g,' ')}\n   Moja odpoveď: ${x.your}\n   ${x.ev.replace(/\s*\n\s*/g,' ')}`});
+  return `Som študent pred slovenskou maturitou (${SJ()?'slovenský jazyk a literatúra':'anglický jazyk B2'}). Nižšie sú výsledky môjho testu z appky na precvičovanie. Rozober moje chyby po slovensky: nájdi typy chýb, ktoré sa opakujú, stručne vysvetli pravidlá, ktoré mi chýbajú, a navrhni, čo mám precvičiť.
+
+# ${exName(EX)} (${fmtD(EX.start)})
+Výsledok: ${EX.res.p} % (${EX.res.ok} z ${EX.res.total} bodov), čas ${fmtT(EX.res.cas)} z ${EX.min} minút
+
+## Časti
+${EX.res.parts.map(p=>`- ${p[0]}: ${p[1]} / ${p[2]}`).join('\n')}
+
+## Chybné odpovede (${wrong.length})
+${wrong.join('\n\n')||'Žiadne.'}
+`;
 }
 const CIT=['citanievety','citaniepravda','citaniedoplnanie'];
 const citSet=(id,rok)=>T[id].uroven1.find(s=>s.rok===rok&&!s.vymyslena);
@@ -1014,7 +1048,7 @@ function exList(){
   const R=S.testy||{};
   const info=SJ()?'Celý test externej časti: 64 úloh k 8 ukážkam. Čas podľa pokynov v teste: 2010–2015 90 minút, od 2016 100 minút.':'Písomný test bez počúvania: Language in Use (úlohy 21–60) a čítanie (úlohy 61–80). Na každú sekciu je v pokynoch testu približne 45 minút, spolu 90 minút.';
   const cont=EX&&EX.subj===SUBJ?`<div class="overbox" style="border-color:var(--acc);background:var(--accS)"><b>${EX.done?'Výsledky testu':'Rozpísaný test'} ${EX.gram?'– gramatika':EX.rok}${EX.liu?' (úlohy 21–60)':EX.sec?` (sekcia ${SECN[EX.sec]})`:''}</b> <span class="mut">${EX.done?'':'– čas beží ďalej'}</span><div class="row" style="margin-top:10px"><button class="pri" data-excont="1">${EX.done?'Zobraziť výsledky':'Pokračovať'}</button><button data-exdrop="1">${EX.done?'Zavrieť':'Zahodiť test'}</button></div></div>`:'';
-  return `<div class="paper"><h2>Celý reálny test</h2><p class="lead">${info} Časovač ťa po uplynutí času upozorní, ale môžeš písať ďalej. Po odovzdaní uvidíš body za každú časť a chyby sa uložia do denníka chýb.${SJ()?'':' Pri možnosti „Len 21–60“ máš 45 minút a reading sa vôbec nehodnotí ani nezapisuje do chýb. „Iba sekcia“ spustí len jednu časť Language in Use – môžeš ju robiť a vyhodnocovať koľkokrát chceš a skóre celého testu sa tým nemení.'}</p>${thChart()}${cont}
+  return `<div class="paper"><h2>Celý reálny test</h2><p class="lead">${info} Časovač ťa po uplynutí času upozorní, ale môžeš písať ďalej. Po odovzdaní uvidíš body za každú časť a chyby sa uložia do denníka chýb.${SJ()?'':' Pri možnosti „Len 21–60“ máš 45 minút a reading sa vôbec nehodnotí ani nezapisuje do chýb. „Iba sekcia“ spustí len jednu časť Language in Use – môžeš ju robiť a vyhodnocovať koľkokrát chceš a skóre celého testu sa tým nemení.'}</p>${thChart()}${cont}${arList()}
   <div class="tlist">${!SJ()&&d.GT?(()=>{const x=R.G,dis=EX&&EX.subj===SUBJ&&!EX.done?' disabled':'';return `<div class="tcard"><div class="row" style="justify-content:space-between"><h3>Gramatika</h3>${x?`<span class="pill ${x.p>=80?'good':x.p<50?'bad':'acc'}">minule ${x.ok} b</span>`:'<span class="pill">zatiaľ nepísaný</span>'}</div><span class="mut small">100 úloh · 100 bodov · ${d.GT.min} minút. Všetka gramatika z kap. 2–15 a z témy Gramatika: 60 krúžkovanie, 40 doplňovanie.</span><button${dis} data-exgram="1">Začať gramatický test</button></div>`})():''}${years.map(r=>{const x=R[r];return `<div class="tcard"><div class="row" style="justify-content:space-between"><h3>${r}</h3>${x?`<span class="pill ${x.p>=80?'good':x.p<50?'bad':'acc'}">minule ${x.p} %</span>`:'<span class="pill">zatiaľ nepísaný</span>'}</div><span class="mut small">${SJ()?'64 úloh':'60 úloh'} · ${minOf(r)} minút${r===2023&&!SJ()?' · úloha 76 zrušená':''}${SJ()&&d.testy.find(t=>t.rok===r).items.some(i=>i.zrusena)?' · 1 úloha zrušená':''}</span><button${EX&&EX.subj===SUBJ&&!EX.done?' disabled':''} data-exstart="${r}">Začať test</button>${SJ()?'':`<button${EX&&EX.subj===SUBJ&&!EX.done?' disabled':''} data-exliu="${r}">Len 21–60 (bez readingu)</button>${(S.testyLiu||{})[r]?`<span class="mut small">21–60 minule ${S.testyLiu[r].p} %</span>`:''}<div class="secrow"><span class="mut small">Iba sekcia:</span>${[1,2,3].map(k=>`<button${EX&&EX.subj===SUBJ&&!EX.done?' disabled':''} data-exsec="${r}:${k}">${SECN[k]}</button>`).join('')}</div>`}</div>`}).join('')}</div></div>`;
 }
 function fmtT(ms){const neg=ms<0;ms=Math.abs(ms);const s=Math.floor(ms/1000),h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return (neg?'+':'')+(h?h+':'+String(m).padStart(2,'0'):m)+':'+String(x).padStart(2,'0')}
@@ -1051,7 +1085,8 @@ function exView(){
   const left=exLeft(),over=left<0;
   const res=EX.done&&EX.res?`<div class="score"><b>${EX.res.p} %</b><span>${EX.res.ok} z ${EX.res.total} bodov</span><span class="mut small">Čas: ${fmtT(EX.res.cas)} z ${EX.min} minút${EX.res.cas>EX.min*60000?' (prekročený)':''}. ${EX.res.ok<EX.res.total?'Chyby sa uložili do denníka chýb.':'Bez chyby.'}</span></div>
     <table class="ptable"><thead><tr><th>Časť</th><th>Body</th><th>%</th></tr></thead><tbody>${EX.res.parts.map(p=>`<tr><td>${esc(p[0])}</td><td>${p[1]} / ${p[2]}</td><td>${p[2]?Math.round(p[1]/p[2]*100):0} %</td></tr>`).join('')}</tbody></table>`:'';
-  const bar=EX.done?`<div class="tbar"><span><b>${EX.gram?'Gramatický test':(EX.sec?'Sekcia '+SECN[EX.sec]:'Test')+' '+EX.rok}</b> · vyhodnotený</span><div class="row"><button data-exback="1">← Späť na testy</button>${EX.sec?'<button class="pri" data-exagain="1">Skúsiť znova</button>':''}<button data-exdrop="1">${EX.sec?'Zavrieť':'Zavrieť test'}</button></div></div>`
+  const exp='<button data-exexp="claude">Exportovať do Claude</button><button data-exexp="md">Stiahnuť (.md)</button>';
+  const bar=EX.done?`<div class="tbar"><span><b>${EX.gram?'Gramatický test':(EX.sec?'Sekcia '+SECN[EX.sec]:'Test')+' '+EX.rok}</b> · ${EX.arch?'uložený test z '+fmtD(EX.start):'vyhodnotený'}</span><div class="row"><button data-exback="1">← Späť na testy</button>${EX.arch?exp:`${EX.sec?'<button class="pri" data-exagain="1">Skúsiť znova</button>':''}${exp}<button data-exdrop="1">${EX.sec?'Zavrieť':'Zavrieť test'}</button>`}</div><span class="mut small" id="exmsg" aria-live="polite"></span></div>`
     :`<div class="tbar"><button data-exback="1">← Späť</button><span><span class="mut small">${EX.paused?'pozastavené':over?'po čase':'zostáva'}</span> <span class="tm${over?' over':''}" id="tleft">${fmtT(left)}</span></span><span class="mut small" id="tprog"></span><div class="row">${exConfirm?`<span class="small">Odovzdať test?</span><button data-exno="1">Ešte nie</button><button class="pri" data-exyes="1">Odovzdať</button>`:exResetConf?`<span class="small">Spustiť čas odznova? Odpovede ostanú.</span><button data-exrno="1">Nie</button><button class="pri" data-exryes="1">Áno, odznova</button>`:`${EX.paused?'<button class="pri" data-exresume="1">Pokračovať</button>':'<button data-expause="1">Zastaviť test</button>'}<button data-exreset="1">Resetovať časovač</button>${EX.paused?'':'<button class="pri" data-exsubmit="1">Odovzdať a vyhodnotiť</button>'}`}</div></div>`;
   return `<div class="paper"><h2>${SJ()?'Slovenčina':'Angličtina B2'} – ${EX.gram?'gramatický test':(EX.liu?'Language in Use':EX.sec?'sekcia '+SECN[EX.sec]:'celý test')+' '+EX.rok}</h2><p class="lead">${EX.gram?`100 úloh zo všetkej gramatiky, 100 bodov, ${EX.min} minút. Chyby sa po odovzdaní uložia do denníka chýb.`:SJ()?`Externá časť, 64 úloh, ${EX.min} minút.`:EX.liu?'Len úlohy 21–60 bez readingu, 45 minút. Reading sa nehodnotí.':EX.sec?`Iba úlohy ${SECN[EX.sec]}, orientačne ${EX.min} minút. Výsledok sa nezapočíta do skóre celého testu, chyby idú do denníka chýb.`:'Bez počúvania: úlohy 21–80, 90 minút.'} Odpovede sa ukladajú priebežne v tomto prehliadači.</p>${bar}<div id="overbox">${over&&!EX.done?overMsg():''}</div>${res}${EX.paused&&!EX.done?'<div class="pausebox"><b>Test je zastavený.</b><br>Čas stojí a úlohy sú skryté. Pokračuj tlačidlom „Pokračovať“ hore.</div>':''}<div id="exam"${EX.paused&&!EX.done?' hidden':''}>${exBody()}</div>
   ${EX.done||EX.paused?'':'<div class="row" style="margin-top:26px"><button class="pri" data-exsubmit="1">Odovzdať a vyhodnotiť</button></div>'}</div>`;
@@ -1145,6 +1180,7 @@ function exSubmit(){
   exCollect();
   const res=exEvaluate(true);res.cas=(EX.paused||Date.now())-EX.start;
   EX.done=true;EX.res=res;exConfirm=false;
+  arSet([{id:Date.now(),subj:EX.subj,rok:EX.rok,gram:EX.gram,liu:EX.liu,sec:EX.sec,min:EX.min,start:EX.start,ans:EX.ans,res},...arGet()]);
   if(EX.gram){const now=Date.now();S.testy=S.testy||{};S.testy.G={p:res.p,ok:res.ok,total:res.total,d:now,cas:res.cas};S.th=S.th||{};S.th[now]={r:'G',p:res.p,d:now,k:'gram'}}
   else if(!EX.sec){const tk=EX.liu?'testyLiu':'testy',now=Date.now();S[tk]=S[tk]||{};S[tk][EX.rok]={p:res.p,ok:res.ok,total:res.total,d:now,cas:res.cas};S.th=S.th||{};S.th[now]={r:EX.rok,p:res.p,d:now,k:EX.liu?'liu':'full'}}
   studied();save();exSave();updNav();render();window.scrollTo(0,0);
@@ -1288,7 +1324,12 @@ document.addEventListener('click',e=>{
   else if(d.exliu){if(!(EX&&EX.subj===SUBJ&&!EX.done))exStart(+d.exliu,true)}
   else if(d.exsec){if(!(EX&&EX.subj===SUBJ&&!EX.done)){const [rr,kk]=d.exsec.split(':');exStart(+rr,false,+kk)}}
   else if(d.exagain){if(EX&&EX.done&&EX.sec)exStart(EX.rok,false,EX.sec)}
-  else if(d.exback){if(EX){if(!EX.done)exCollect();EX.view=false;exConfirm=false;exResetConf=false;exSave()}render();window.scrollTo(0,0)}
+  else if(d.exback){if(EX&&EX.arch)exLoad();else if(EX){if(!EX.done)exCollect();EX.view=false;exConfirm=false;exResetConf=false;exSave()}render();window.scrollTo(0,0)}
+  else if(d.exarch){const a=arGet().find(x=>x.id==d.exarch);if(a){EX={...a,done:true,view:true,arch:true};exConfirm=false;render();window.scrollTo(0,0)}}
+  else if(d.exardel){if(confirm('Zmazať tento test z histórie? Nedá sa to vrátiť.')){arSet(arGet().filter(x=>x.id!=d.exardel));render()}}
+  else if(d.exexp){const t=exText(),m=$('#exmsg');
+    if(d.exexp==='md')saveFile(`maturita-${exName(EX).replace(/\W+/g,'-').toLowerCase()}-${new Date(EX.start).toISOString().slice(0,10)}.md`,t,'text/markdown').catch(()=>{});
+    else{const u='https://claude.ai/new?q='+encodeURIComponent(t),ok=u.length<8000;(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{if(m)m.textContent=ok?'Text je aj v schránke.':'Text je dlhý, je v schránke: v Claude ho vlož cez Ctrl+V.'},()=>{if(m)m.textContent=ok?'':'Text je príliš dlhý na odkaz, stiahni si ho ako .md.'});window.open(ok?u:'https://claude.ai/new','_blank','noopener')}}
   else if(d.excont){EX.view=true;exSave();render();window.scrollTo(0,0)}
   else if(d.exdrop){EX=null;exSave();exConfirm=false;render();window.scrollTo(0,0)}
   else if(d.exsubmit){exCollect();exConfirm=true;exResetConf=false;render()}
