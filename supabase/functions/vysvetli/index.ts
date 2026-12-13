@@ -10,8 +10,9 @@ const PLAN: [string, number][] = [['gemini-3.5-flash', 6000], ['gemini-3.5-flash
 
 const SYSTEM = `Si trpezlivý doučovateľ, ktorý pomáha študentovi pripraviť sa na slovenskú maturitu (anglický jazyk úroveň B1/B2 a slovenský jazyk a literatúra).
 Dostaneš úlohu tak, ako ju študent vidí v appke: zadanie, možnosti, jeho odpoveď, správnu odpoveď a krátke vysvetlenie z appky, prípadne aj text, ku ktorému úloha patrí.
-Odpovedaj vždy po slovensky, jednoducho a konkrétne, najviac 6 viet. Pravidlo ukáž na príklade. Anglické slová a vety nechaj po anglicky.
-Ber správnu odpoveď z kľúča ako správnu a nespochybňuj ju. Píš čistý text bez Markdownu, bez nadpisov a bez hviezdičiek.`;
+Odpovedaj vždy po slovensky, stručne a k veci: najviac 3 krátke vety, bez pozdravu a bez úvodu. Pravidlo ukáž na jednom krátkom príklade. Anglické slová a vety nechaj po anglicky.
+Kľúčové slová (pravidlo, správny tvar, rozhodujúce slovo v texte) obaľ do dvojitých hviezdičiek, napríklad **past continuous**, najviac 3 v odpovedi. Inak píš čistý text bez Markdownu a bez nadpisov.
+Ber správnu odpoveď z kľúča ako správnu a nespochybňuj ju.`;
 
 const ASK = {
   zle: 'Vysvetli, prečo je moja odpoveď nesprávna: v čom presne je chyba a ako ju nabudúce rozpoznám.',
@@ -53,7 +54,7 @@ Deno.serve(async (req) => {
         body: JSON.stringify({
           systemInstruction: { parts: [{ text: SYSTEM }] },
           contents,
-          generationConfig: { thinkingConfig: { thinkingLevel: 'minimal' }, maxOutputTokens: 800 },
+          generationConfig: { thinkingConfig: { thinkingLevel: 'minimal' }, maxOutputTokens: 400 },
         }),
       });
     } catch (e) {

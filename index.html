@@ -129,7 +129,7 @@ input.good{border-color:var(--ok);background:var(--okS)}input.bad{border-color:v
 .slv{margin-top:8px}.slv summary{cursor:pointer;font-weight:500;color:var(--acc)}.slv ul{margin:8px 0 0;padding:0;list-style:none;display:grid;gap:6px}.slv li{line-height:1.45}.slv li b{display:inline-block;min-width:1.4em}.slv li.ok{color:var(--ok)}.slv li.ok b::after{content:' · správna'}
 .fb .y{color:var(--ok);font-weight:600}.fb .x{color:var(--bad);font-weight:600}
 .aibox{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}.aibox>button{min-height:34px;padding:4px 12px;font-size:14px}
-.aiout{flex-basis:100%}.aiout:empty{display:none}.aiout p{margin:8px 0 0}.aiout .aiu{color:var(--mut);font-style:italic}
+.aiout{flex-basis:100%}.aiout:empty{display:none}.aiout p{margin:8px 0 0}.aiout b{color:var(--ink);font-weight:700}.aiout .aiu{color:var(--mut);font-style:italic}
 .aiq{display:flex;gap:6px;flex-basis:100%}.aiq[hidden]{display:none}.aiq input{flex:1;font:inherit;font-size:16px;min-height:40px;padding:0 12px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink)}.aiq input:focus{border-color:var(--acc);outline:none;box-shadow:0 0 0 3px var(--accS)}
 .text{font-size:17px;line-height:2.15;margin:0 0 22px;padding:20px;border-radius:var(--r);background:var(--soft)}
 .text .num{font-size:13px;font-weight:600;color:var(--acc)}
@@ -766,7 +766,7 @@ async function aiAsk(box){
   let t=null;
   try{const r=await fetch(AI_URL,{method:'POST',signal:AbortSignal.timeout(45000),headers:{'Content-Type':'application/json'},body:JSON.stringify({mode:box.mode,ctx:box.ctx,hist:box.hist})});t=(await r.json()).text||null}catch(e){}
   out.querySelector('.aiw').remove();box.querySelectorAll('button,input').forEach(x=>x.disabled=false);
-  if(t){box.hist.push(t);out.insertAdjacentHTML('beforeend',`<p>${esc(t).replace(/\n+/g,'<br>')}</p>`)}
+  if(t){box.hist.push(t);out.insertAdjacentHTML('beforeend',`<p>${esc(t).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\*/g,'').replace(/\n+/g,'<br>')}</p>`)}
   else{if(box.hist.length%2)box.hist.pop();out.insertAdjacentHTML('beforeend',`<p class="mut small">${navigator.onLine?'Vysvetlenie sa teraz nepodarilo získať, skús to o chvíľu.':'Bez internetu sa vysvetlenie nedá získať.'}</p>`)}
   form.hidden=!box.hist.length||box.hist.length>=11;
 }
