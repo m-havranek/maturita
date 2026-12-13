@@ -586,6 +586,9 @@ function newRun(level){
 }
 function optsHtml(name,opts,perm){return `<div class="opts">${perm.map((oi,k)=>`<label class="opt" data-o="${oi}"><input type="radio" name="${name}" value="${oi}"><span class="let">${'ABCDEFGHIJ'[k]}</span>${esc(opts[oi])}</label>`).join('')}</div>`}
 const qn=i=>`<span class="qn">${i+1}.</span>`;
+/* ďalšia úroveň cvičení tejto témy, ktorá má dáta; null = posledná */
+const lvOk=l=>{const D=T[topic],u=D['uroven'+l.replace(/[ab]$/,'')];return l==='3a'?!!(u&&u[0]):l==='3b'?!!(u&&u[1]):!!(u&&u.length)};
+function nextLv(){const L=LVS().map(x=>x[0]).filter(lvOk);return L[L.indexOf(run.level)+1]||null}
 function vCvicenia(){
   if(T[topic].citanie)return vCitanie();
   if(!run||run.topic!==topic||run.level==='mix')run=runLoad(topic);
@@ -621,7 +624,8 @@ function vCvicenia(){
       body=`<h3>${esc(s.nazov)}</h3>${zad(esc(s.pokyn))}${t}<div class="sheet" id="sheetfb"></div>`;
     }
   }
-  return `<div class="paper">${seg}<div id="score"></div>${body}${KBD}<div class="row" style="margin-top:22px"><button class="pri" id="eval">Vyhodnotiť</button><button id="again">Nové poradie / znova</button></div></div>`;
+  const nx=nextLv();
+  return `<div class="paper">${seg}<div id="score"></div>${body}${KBD}<div class="row" style="margin-top:22px"><button class="pri" id="eval">Vyhodnotiť</button><button id="again">Nové poradie / znova</button>${nx?`<button data-nextlv="${nx}">Ďalšie cvičenie →</button>`:`<button data-mapto="${topic}">← Späť na mapu</button>`}</div>${nx?'':`<p class="mut" id="alldone"${run.done?'':' hidden'}>Hotové všetky cvičenia tejto témy.</p>`}</div>`;
 }
 function paraHtml(s,f){
   if(!s.odseky)return `<p class="text">${f(s.text)}</p>`;
@@ -723,6 +727,7 @@ function finishEval(ok,total){
   run.done=true;save();updNav();
   $('#score').innerHTML=scoreHtml(ok,total,ok<total?'Chyby sa uložili do denníka chýb, vrátia sa ti zajtra na opakovanie.':'Bez chyby.');
   $('#eval').disabled=true;
+  const ad=$('#alldone');if(ad)ad.hidden=false;
   $('#score').scrollIntoView({behavior:'smooth',block:'start'});
 }
 function sentenceFor(s,n){
@@ -920,7 +925,7 @@ function vDennik(){
   ${dF()==='stare'?'':`<div class="sec" style="margin-top:28px"><h3>Z cvičení v appke</h3>${top}</div>`}
   ${SJ()||!fOld()?'':`<div class="sec" style="margin-top:28px"><h3>Z tvojich testov</h3>${oldH}</div>`}</div>`;
 }
-const KBD='<p class="kbd mut small">Klávesnica: písmeno (<kbd>A</kbd>, <kbd>B</kbd>…) alebo číslo (<kbd>1</kbd>, <kbd>2</kbd>…) vyberie odpoveď v ďalšej nevyplnenej otázke · <kbd>Enter</kbd> skočí na ďalšie políčko · <kbd>Ctrl</kbd>+<kbd>Enter</kbd> vyhodnotí</p>';
+const KBD='<p class="kbd mut small">Klávesnica: písmeno (<kbd>A</kbd>, <kbd>B</kbd>…) alebo číslo (<kbd>1</kbd>, <kbd>2</kbd>…) vyberie odpoveď v ďalšej nevyplnenej otázke · <kbd>Enter</kbd> alebo <kbd>Tab</kbd> skočí na ďalšie políčko · <kbd>Ctrl</kbd>+<kbd>Enter</kbd> vyhodnotí</p>';
 /* slabé témy: 3 témy s najnižším posledným skóre (bez čítania), z každej 5 náhodných úloh */
 const weakTopics=()=>TOPICS.filter(t=>T[t]&&!T[t].citanie&&topicScore(t)!=null&&topicScore(t)<100&&((T[t].uroven1||[]).length+(T[t].uroven2||[]).length)).sort((a,b)=>topicScore(a)-topicScore(b)).slice(0,3);
 /* quick = Rýchly mix: 10 náhodných úloh zo všetkých tém (max 3 z jednej) */
@@ -1257,6 +1262,7 @@ document.addEventListener('click',e=>{
   const d=t.dataset;
   if(d.subj){if(d.subj!==SUBJ||cur==='predmet')pickSubj(d.subj).catch(fail)}
   else if(d.lv){newRun(d.lv);render()}
+  else if(d.nextlv){newRun(d.nextlv);render();$('.paper').scrollIntoView({block:'start'})}
   else if(d.del){delete S.mistakes[d.del];save();render()}
   else if(d.delkap){for(const [id,m] of Object.entries(S.mistakes))if(gKey(m)===d.delkap)delete S.mistakes[id];save();render()}
   else if(d.hide){S.hidden[d.hide]=true;save();render()}
@@ -1328,9 +1334,9 @@ document.addEventListener('keydown',e=>{
   const ev=document.querySelector('#eval:not(:disabled),#evalmix:not(:disabled)'),ex=document.querySelector('#exam:not([hidden])');
   if(e.key==='Enter'&&(e.ctrlKey||e.metaKey)){if(ev){e.preventDefault();ev.click()}return}
   if(e.target.matches&&e.target.matches('#app input[type=text]')){
-    if(e.key!=='Enter')return;e.preventDefault();
+    if(e.key!=='Enter'&&!(e.key==='Tab'&&!e.shiftKey))return;e.preventDefault();
     const L=[...document.querySelectorAll('#app input[type=text]:not(:disabled)')],i=L.indexOf(e.target);
-    if(i>=0&&i<L.length-1){L[i+1].focus();L[i+1].scrollIntoView({block:'center',behavior:'smooth'})}else{e.target.blur();if(ev)ev.scrollIntoView({block:'center',behavior:'smooth'})}
+    if(i>=0&&i<L.length-1){L[i+1].focus();L[i+1].scrollIntoView({block:'center',behavior:'smooth'})}else{if(e.key==='Tab'&&ev)ev.focus({preventScroll:true});else e.target.blur();if(ev)ev.scrollIntoView({block:'center',behavior:'smooth'})}
     return}
   /* po kliknutí myšou ostáva focus na skrytom prepínači (radio), ten skratky nesmie blokovať */
   if((!ev&&!ex)||e.ctrlKey||e.metaKey||/^(SELECT|TEXTAREA)$/.test(e.target.tagName)||(e.target.tagName==='INPUT'&&e.target.type!=='radio'))return;
