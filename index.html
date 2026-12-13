@@ -430,12 +430,14 @@ async function saveFile(name,data,type){
 }
 async function exportS(){
   const out={app:'maturita',v:1,d:Date.now()};
-  for(const s of Object.keys(CFG)){let m=mergeS(lsGet(CFG[s].LS),CACHE[s]&&CACHE[s].S);const c=await cloudGet(s);if(c)m=mergeS(m,c);out[s]=m}
+  for(const s of Object.keys(CFG)){let m=mergeS(lsGet(CFG[s].LS),CACHE[s]&&CACHE[s].S);const c=await cloudGet(s);if(c)m=mergeS(m,c);out[s]=m;out[s+'_arch']=JSON.parse(localStorage.getItem(CFG[s].LS+'-exarch')||'[]')}
   await saveFile(`maturita-zaloha-${new Date().toISOString().slice(0,10)}.json`,JSON.stringify(out),'application/json');
 }
 async function importS(f){
   const j=JSON.parse(await f.text());if(j.app!=='maturita')throw 0;
-  for(const s of Object.keys(CFG))if(j[s])localStorage.setItem(CFG[s].LS,JSON.stringify(mergeS(lsGet(CFG[s].LS),j[s])));
+  for(const s of Object.keys(CFG)){if(j[s])localStorage.setItem(CFG[s].LS,JSON.stringify(mergeS(lsGet(CFG[s].LS),j[s])));
+    const a=j[s+'_arch'];if(Array.isArray(a)){const k=CFG[s].LS+'-exarch',m=new Map([...JSON.parse(localStorage.getItem(k)||'[]'),...a].map(x=>[x.id,x]));
+      localStorage.setItem(k,JSON.stringify([...m.values()].sort((x,y)=>y.id-x.id).slice(0,60)))}}
   location.reload();
 }
 
