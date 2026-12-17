@@ -1278,18 +1278,39 @@ async function copyErr(b){
 }
 /* pripomienky: Chrome na Androide s appkou na ploche občas zobudí service worker (periodic sync);
    ten si z cache prečíta, či sa dnes učil, a ak nie, ukáže upozornenie. iPhone to nevie. */
-async function pushState(){try{if(!SUBJ||!('caches' in window))return;const c=await caches.open('maturita-stav');await c.put('stav-'+SUBJ,new Response(JSON.stringify({den:(S.dni||{})[dk()]?dk():'',due:dueList().length})))}catch(e){}}
+/* pripomienky: Web Push cez Supabase (maturita-push): telefón sa prihlási na odber a server o 17:00 pošle
+   „Urob si dnešný kurz“ tým, čo sa v ten deň ešte neučili. Funguje v Chrome na Androide aj na iPhone (iOS 16.4+, appka na ploche).
+   Server vie len adresu odberu, deň posledného učenia a počet chýb na opakovanie. */
+const PUSH_URL='https://akqxhunpxyeoblkzdrpd.supabase.co/functions/v1/maturita-push',VAPID='BJl6huTm4tzYq_GUoFyOks1DV_wx6WgWKOV-iAoDaehJ29FDZQtF46qUmIcMM43gIhU-zGuXQ-LLSPJJ22jkA88';
+const pushApi=b=>fetch(PUSH_URL,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(b)}).then(x=>{if(!x.ok)throw new Error('maturita-push '+x.status)});
+/* stav oboch predmetov z cache (zapisuje pushState): učil sa dnes aspoň v jednom, chyby na opakovanie spolu */
+async function studyState(){const c=await caches.open('maturita-stav'),g=async k=>{const x=await c.match(k);return x?x.json():null},A=[await g('stav-anj'),await g('stav-sjl')].filter(Boolean);return {den:A.some(x=>x.den===dk())?dk():null,due:A.reduce((a,x)=>a+(x.due||0),0)}}
+async function pushState(){try{
+  if(!SUBJ||!('caches' in window))return;const c=await caches.open('maturita-stav');await c.put('stav-'+SUBJ,new Response(JSON.stringify({den:(S.dni||{})[dk()]?dk():'',due:dueList().length})));
+  if(localStorage.remind!=='1'||!localStorage.pushEp)return;
+  const st=JSON.stringify(await studyState());if(st===localStorage.pushLast)return;
+  await pushApi({a:'den',endpoint:localStorage.pushEp,...JSON.parse(st)});localStorage.pushLast=st;
+}catch(e){}}
 /* pripomienky sú voliteľné, predvolene vypnuté (localStorage.remind==='1' = zapnuté) */
 async function setRemind(on){
   const box=$('#remind'),m=x=>{const e=$('#rmsg');if(e)e.textContent=x},no=x=>{if(box)box.checked=false;localStorage.removeItem('remind');m(x)};
   const r='serviceWorker' in navigator&&await Promise.race([navigator.serviceWorker.ready,new Promise(z=>setTimeout(z,4000))]);
-  if(!on){localStorage.removeItem('remind');try{await r.periodicSync.unregister('pripomienka')}catch(e){}return m('Pripomienky sú vypnuté.')}
-  if(!('Notification' in window)||!('serviceWorker' in navigator))return no('Tu pripomienky nefungujú. Otvor appku v Chrome a pridaj si ju na plochu.');
+  if(!on){
+    localStorage.removeItem('remind');m('Pripomienky sú vypnuté.');
+    try{const s=await r.pushManager.getSubscription();if(s){await pushApi({a:'unsub',endpoint:s.endpoint}).catch(()=>{});await s.unsubscribe()}}catch(e){}
+    localStorage.removeItem('pushEp');localStorage.removeItem('pushLast');return;
+  }
+  const ios=/iPhone|iPad/.test(navigator.userAgent),home=matchMedia('(display-mode: standalone)').matches||navigator.standalone;
+  if(ios&&!home)return no('Na iPhone najprv pridaj appku na plochu (Zdieľať → Pridať na plochu), otvor ju odtiaľ a zapni to znova.');
+  if(!('Notification' in window)||!r||!('pushManager' in r))return no(r?'Tento prehliadač nevie posielať upozornenia. Skús Chrome alebo Safari na iPhone (iOS 16.4+).':'Appka sa ešte pripravuje na offline. Obnov stránku a skús to znova.');
   if(await Notification.requestPermission()!=='granted')return no('Upozornenia sú zakázané v nastaveniach prehliadača.');
-  if(!r)return no('Appka sa ešte pripravuje na offline. Obnov stránku a skús to znova.');
-  if(!('periodicSync' in r))return no('Tento prehliadač nevie pripomínať na pozadí (napr. iPhone). Funguje to v Chrome na Androide.');
-  try{await r.periodicSync.register('pripomienka',{minInterval:12*36e5});localStorage.remind='1';pushState();m('Zapnuté: ak si v daný deň ešte nespravil kurz, cez deň ti appka pripomenie. Kedy presne, rozhoduje Chrome.')}
-  catch(e){no('Pripomienky fungujú, len keď je appka pridaná na plochu.')}
+  try{
+    const s=await r.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:VAPID});
+    await pushState();const st=await studyState();
+    await pushApi({a:'sub',sub:s.toJSON(),...st});
+    localStorage.remind='1';localStorage.pushEp=s.endpoint;localStorage.pushLast=JSON.stringify(st);
+    m('Zapnuté: ak si v daný deň ešte nespravil kurz, o 17:00 ti príde pripomienka.');
+  }catch(e){no('Pripomienky sa nepodarilo zapnúť. Skontroluj pripojenie a skús to znova.')}
 }
 
 window.addEventListener('hashchange',()=>route().catch(fail));
@@ -1397,8 +1418,8 @@ route().catch(fail);
 /* PWA: offline cez service worker; nová verzia čaká, kým ju používateľ potvrdí tlačidlom */
 if('serviceWorker' in navigator&&!window.claude&&(location.protocol==='https:'||location.hostname==='localhost')){
   navigator.serviceWorker.register('sw.js').then(r=>{
-    /* kto si pripomienky zapol ešte starým tlačidlom v pätičke: prepínač ukáže, že sú zapnuté */
-    if(r.periodicSync&&!localStorage.remind)r.periodicSync.getTags().then(t=>{if(t.includes('pripomienka')){localStorage.remind='1';const b=$('#remind');if(b)b.checked=true}}).catch(()=>{});
+    /* kto mal staré pripomienky cez periodic sync (tlačidlo v pätičke alebo prvá verzia prepínača): prejde na push */
+    if(r.periodicSync)r.periodicSync.getTags().then(async t=>{if(!t.includes('pripomienka'))return;await r.periodicSync.unregister('pripomienka');if(Notification.permission==='granted')setRemind(true)}).catch(()=>{});
     /* nová verzia: hneď, ak práve nič nerozpracovávaš (mapa alebo nič neodoslané); inak tlačidlo, alebo sa načíta pri prechode na stránku, kde nič nerozpracovávaš */
     const quiet=()=>cur==='mapa'||(cur!=='test'&&!(run&&!run.done));
     /* čaká sa aj na zmenu stavu bez zmeny hashu (dokončený test, zatvorená sada); skip ide vždy na aktuálne čakajúci SW, nie na zastaranú referenciu */
