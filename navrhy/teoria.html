@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="sk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Teória: 4 návrhy</title>
+<link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f5f1ea,#0c0b10);--card:light-dark(#fffdf8,#18171e);--ink:light-dark(#1d1b18,#f3f2f7);--mut:light-dark(#6f675c,#a19eae);--line:light-dark(#e3dccf,#2b2933);--soft:light-dark(#efe9df,#222029);--acc:light-dark(#4a30c4,#9b85ff);--accS:light-dark(#e9e3fb,#262040);--onAcc:light-dark(#fff,#0c0b10);--bad:light-dark(#b42318,#ff7b84);--badS:light-dark(#f9e1dc,#2f171b);--top:58px}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+.c0{--c:light-dark(#b3261e,#ff8a80);--cs:light-dark(#fae3de,#331a1b);--u:double 4px}
+.c1{--c:light-dark(#1559b0,#7db7ff);--cs:light-dark(#dfeafa,#15243a);--u:solid 3px}
+.c2{--c:light-dark(#1d7a4c,#4fd08f);--cs:light-dark(#dff0e2,#13291f);--u:dashed 3px}
+.c3{--c:light-dark(#8f5200,#f5b454);--cs:light-dark(#f8ead2,#2e2210);--u:wavy 2px}
+.c4{--c:light-dark(#a1246f,#ff8fcb);--cs:light-dark(#fae0ef,#351a2a);--u:dotted 3px}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Onest,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3,h4,p{margin:0}h2,h3,h4{line-height:1.15;letter-spacing:-.015em;text-wrap:balance}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer;min-height:44px;border:1px solid var(--line);border-radius:99px;background:var(--card);padding:6px 16px;font-weight:500;font-size:15px}
+button:hover{border-color:var(--mut)}
+button.on,button.pri{background:var(--acc);border-color:var(--acc);color:var(--onAcc)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.mut{color:var(--mut)}
+/* lišta návrhov */
+.bar{position:sticky;top:0;z-index:20;height:var(--top);background:var(--ink);color:var(--bg);display:flex;gap:6px;align-items:center;padding:0 max(3vw,12px);overflow-x:auto;scrollbar-width:none}
+.bar button{flex:none;background:none;border-color:transparent;min-height:38px;font-size:14px}
+.bar button.on{background:var(--bg);color:var(--ink)}
+.bar .sp{flex:1}
+.note{max-width:1180px;margin:auto;padding:22px max(3vw,16px) 0;display:grid;gap:4px}
+.note p{max-width:75ch;font-size:15px}
+main{max-width:1180px;margin:auto;padding:22px max(3vw,16px) 140px}
+/* spoločné časti teórie */
+.w{font-weight:600;text-decoration:underline var(--u) var(--c);text-underline-offset:5px;color:var(--c)}
+.lead{font-size:clamp(18px,2vw,21px);line-height:1.45;font-weight:500;max-width:60ch}
+.ex{max-width:68ch}
+.kind{margin-top:16px;padding:18px 20px 20px;border:1px solid var(--line);border-left:5px solid var(--c);border-radius:6px 14px 14px 6px}
+.kind h4{font-size:21px;color:var(--c);margin-bottom:4px}
+.kind p{max-width:68ch}
+.xs{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}
+.xs li{padding:9px 14px;border-radius:10px;background:var(--cs);font-size:16.5px;width:fit-content;max-width:100%}
+.xs small{color:var(--mut);font-size:14px;margin-left:8px}
+.how{margin:0;padding-left:22px;max-width:66ch}.how li{padding:3px 0}.how li::marker{color:var(--c);font-weight:700}
+.trap{background:var(--badS);border-radius:12px;padding:14px 16px;max-width:72ch}.trap b{color:var(--bad)}
+.bl{margin-top:24px}.bl>h4{font-size:16px;margin-bottom:8px}
+/* AI */
+.ai{border:1.5px solid var(--acc);border-radius:16px;background:var(--card);padding:14px}
+.ai .hd{font-weight:600;color:var(--acc);margin-bottom:8px;font-size:15px}
+.ai .msgs{display:grid;gap:8px}.ai .msgs:not(:empty){margin-bottom:12px}
+.ai .msgs p{padding:10px 14px;border-radius:14px;background:var(--soft);max-width:62ch;width:fit-content;font-size:15.5px;line-height:1.5}
+.ai .msgs p.me{justify-self:end;background:var(--accS)}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}.chips button{min-height:38px;font-size:14px;padding:4px 13px;background:var(--accS);border-color:transparent;color:var(--acc)}
+.ai form{display:flex;gap:6px}.ai input{flex:1;min-height:44px;border:1px solid var(--line);border-radius:99px;background:var(--bg);padding:0 16px}
+/* 1 kapitoly */
+.p1{display:grid;grid-template-columns:220px minmax(0,1fr);gap:28px;align-items:start}
+.toc{position:sticky;top:calc(var(--top) + 18px);display:grid;gap:4px}
+.toc a{text-decoration:none;color:var(--ink);padding:10px 14px;border-radius:12px;border-left:5px solid var(--c);font-weight:500}
+.toc a:hover,.toc a.on{background:var(--cs)}
+.ch{border-radius:24px;background:var(--card);overflow:clip;margin-bottom:44px;scroll-margin-top:calc(var(--top) + 18px);border:1px solid var(--line)}
+.ch header{background:var(--cs);padding:clamp(22px,4vw,40px);border-bottom:4px solid var(--c)}
+.ch header h2{font-size:clamp(34px,5.5vw,58px);color:var(--c);font-weight:700;letter-spacing:-.035em;margin-bottom:12px}
+.ch .bd{padding:clamp(18px,3.6vw,36px) clamp(18px,4vw,40px)}
+.ch .ai{margin-top:28px}
+/* 2 po krokoch */
+.steps{display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:6px;margin-bottom:18px}
+.steps button{border:0;border-radius:10px;background:var(--cs);color:var(--c);padding:8px 6px;font-size:14px;line-height:1.2}
+.steps button.on{background:var(--c);color:var(--card)}
+.full{background:var(--cs);border-radius:28px;padding:clamp(22px,5vw,64px);min-height:62vh}
+.full h2{font-size:clamp(40px,8vw,92px);color:var(--c);letter-spacing:-.045em;font-weight:700;margin-bottom:16px}
+.pair{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:14px;margin-top:28px}
+.pair .kind{background:var(--card);border:0;border-radius:18px;padding:20px;margin:0}
+.nx{display:flex;justify-content:space-between;gap:10px;margin-top:18px;flex-wrap:wrap}
+.dock{position:fixed;z-index:10;left:50%;transform:translateX(-50%);bottom:14px;width:min(760px,calc(100% - 24px))}
+.dock .ai{box-shadow:0 14px 44px -12px #0007;max-height:62vh;overflow:auto}
+.dock .ai .hd{display:none}
+/* 3 doučovateľ vedľa */
+.p3{display:grid;grid-template-columns:minmax(0,1fr) 370px;gap:24px;align-items:start}
+.p3 .side{position:sticky;top:calc(var(--top) + 18px)}
+.p3 .side .ai{min-height:460px;max-height:calc(100vh - var(--top) - 40px);overflow:auto;display:flex;flex-direction:column}
+.p3 .side .msgs{flex:1;align-content:start}
+details.s3{background:var(--card);border:1px solid var(--line);border-left:10px solid var(--c);border-radius:16px;margin-bottom:14px;scroll-margin-top:80px}
+details.s3 summary{list-style:none;cursor:pointer;padding:18px 22px;display:grid;gap:4px}
+details.s3 summary::-webkit-details-marker{display:none}
+details.s3 summary h2{font-size:27px;color:var(--c)}
+details.s3[open] summary{background:var(--cs);border-radius:4px 14px 0 0}
+details.s3 .bd{padding:18px 22px 24px}
+#sel{position:absolute;z-index:30;background:var(--acc);color:var(--onAcc);border:0}
+/* 4 rozbor */
+.stage{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:clamp(20px,4vw,48px);margin-bottom:20px}
+.sent{display:flex;flex-wrap:wrap;gap:12px 10px;margin:14px 0 4px}
+.sent button{background:none;border:0;border-radius:12px;padding:6px 10px 8px;font-size:clamp(24px,3.2vw,38px);font-weight:600;letter-spacing:-.03em;line-height:1.15;color:var(--ink);display:grid;justify-items:start;text-align:left}
+.sent button span{text-decoration:underline var(--u) var(--c);text-underline-offset:8px}
+.sent button small{font-size:14px;letter-spacing:0;font-weight:500;color:var(--c);margin-top:14px}
+.sent button:hover,.sent button.on{background:var(--cs)}
+.axis{width:100%;height:auto;display:block}.axis g[data-s]{cursor:pointer}.axis text{font:600 15px Onest,sans-serif;fill:var(--c,var(--mut))}
+.axis g[data-s] rect.h{fill:transparent}.axis g.on rect.h,.axis g[data-s]:hover rect.h{fill:var(--cs)}
+.res{border-top:8px solid var(--c);background:var(--card);border-radius:8px 8px 28px 28px;padding:clamp(20px,4vw,44px)}
+.res>h2{font-size:clamp(30px,4.5vw,46px);color:var(--c);margin-bottom:10px}
+.res .kind{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 20px}
+.res .kind>.ai{grid-column:1/-1;margin-top:12px}
+.why{align-self:start;color:var(--acc);background:var(--accS);border-color:transparent}
+.mob{display:none}
+@media(max-width:860px){
+ .p1,.p3{grid-template-columns:minmax(0,1fr)}
+ .toc{position:sticky;top:var(--top);z-index:5;display:flex;overflow-x:auto;background:var(--bg);padding:8px 0;scrollbar-width:none}.toc a{flex:none;border-left-width:4px;background:var(--card);padding:8px 12px;font-size:14px}
+ .ch{scroll-margin-top:calc(var(--top) + 66px)}
+ .steps button{font-size:0;min-height:14px;padding:0;height:14px}
+ .p3 .side{position:fixed;inset:auto 0 0;z-index:12;top:auto}.p3 .side .ai{min-height:0;max-height:70vh;border-radius:20px 20px 0 0;border-width:2px 0 0}
+ .p3 .side .chips{flex-wrap:nowrap;overflow-x:auto}.p3 .side .chips button{flex:none}
+ .res .kind{grid-template-columns:minmax(0,1fr)}.why{justify-self:start}
+}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style></head><body>
+<nav class="bar" id="bar"></nav><div class="note" id="note"></div><main id="m"></main>
+<script>
+/* _slovo_ = zvýraznený člen, za | je poznámka */
+const K=(h,t,...x)=>({h,t,x});
+const D={sjl:{t:'Vetné členy',s:[
+{n:'Prísudok',l:'Prísudok hovorí, čo podmet robí, aký je alebo čo sa s ním deje.',
+ e:'Pri rozbore začni vždy prísudkom. Je to sloveso v určitom tvare, teda také, pri ktorom vieš povedať osobu a číslo. Keď ho máš, pýtaš sa od neho na všetky ostatné členy. Samotný neurčitok (ísť, variť) určitý tvar nie je, ale môže byť časťou prísudku.',
+ k:[K('Slovesný prísudok','Tvorí ho sloveso. Môže byť aj z dvoch slov: modálne sloveso (musieť, môcť, chcieť) alebo fázové (začať, prestať) spolu s neurčitkom.','Mama _varí_.','_Musel odísť_.|modálne sloveso + neurčitok','_Začal pršať_.|fázové sloveso + neurčitok'),
+ K('Slovesno-menný prísudok','Sloveso byť, bývať, stať sa alebo stávať sa samo nič nepovie, preto k nemu patrí aj meno. Do prísudku berieš obe slová.','Alex _je žiak_.','Dom _je dielom_ architektúry.')],
+ h:['Nájdi sloveso, pri ktorom vieš určiť osobu a číslo.','Ak je pri ňom neurčitok a patrí k musieť, môcť, začať a podobne, vezmi oboje.','Ak je to byť alebo stať sa, pozri, či za ním stojí meno. Ak áno, patrí do prísudku.'],
+ p:'V prísudku nie je každé „je“ s menom. Vo vete Pes je v búde znamená „je“ nachádza sa, preto „v búde“ je príslovkové určenie miesta.',
+ a:['Prísudok je motor vety. Bez neho nevieš, čo sa deje. Hľadaj slovo, ktoré vieš dať do iného času: Mama varí, Mama varila. To, čo sa zmenilo, je prísudok.','Brat sa stal lekárom. Prísudok je „sa stal lekárom“, lebo „sa stal“ samo nedáva zmysel. Je slovesno-menný.','Skús: Deti prestali kričať. Čo je prísudok a aký? Riešenie: „prestali kričať“, slovesný, lebo prestať je fázové sloveso a „kričať“ je neurčitok.']},
+{n:'Podmet',l:'Podmet je ten, kto dej vykonáva, alebo to, o čom veta hovorí.',
+ e:'Pýtaš sa naň kto? alebo čo? a najlepšie rovno s prísudkom: kto spí? čo sa stalo? Podmet a prísudok sa zhodujú v osobe a čísle, preto ho vieš zistiť aj vtedy, keď vo vete nie je napísaný. Nemusí stáť na začiatku.',
+ k:[K('Vyjadrený podmet','Je vo vete priamo napísaný.','_Žiaci_ zaspali.','Na dlážke ležali akési _kvety_.|stojí na konci'),
+ K('Nevyjadrený podmet','Vo vete chýba, ale z tvaru slovesa vieš, kto to je.','Chodím do práce.|(ja)','Neprišla pre chorobu.|(ona)'),
+ K('Nezvyčajný podmet','Podmetom nemusí byť podstatné meno. Môže to byť zámeno, číslovka, spodstatnené prídavné meno aj neurčitok.','Muselo jej _to_ radosť pôsobiť.','_Fajčiť_ je zakázané.')],
+ h:['Nájdi prísudok.','Opýtaj sa: kto alebo čo + prísudok?','Ak odpoveď vo vete nie je, urč osobu zo slovesa a do zátvorky doplň (ja), (ona), (oni).'],
+ p:'Vo vete To som zvedavý nie je podmet „to“. Kto je zvedavý? Ja. Podmet je nevyjadrený.',
+ a:['Predstav si, že sa niekto spýta: kto to urobil? Odpoveď je podmet. Pri vete Neprišla odpovieš „ona“, aj keď to slovo vo vete nie je.','V záhrade kvitli staré jablone. Čo kvitlo? Jablone. Podmet je až na konci vety.','Skús: Zajtra pôjdeme na výlet. Kde je podmet? Riešenie: nevyjadrený (my), prezradí ho koncovka v „pôjdeme“.']},
+{n:'Predmet',l:'Predmet je osoba alebo vec, ktorú dej zasahuje.',
+ e:'Pýtaš sa naň pádovou otázkou od prísudku, ale nikdy nie nominatívom: rúbe koho? čo? pomáha komu? čomu? O druhu rozhoduje pád a predložka, nie význam vety.',
+ k:[K('Priamy predmet','Akuzatív bez predložky. Otázka: koho? čo?','Syn rúbe _drevo_.|rúbe koho? čo?'),
+ K('Nepriamy predmet','Akuzatív s predložkou alebo ktorýkoľvek iný pád okrem nominatívu.','Otec šetrí _s vodou_.|s kým? s čím? inštrumentál','Zavieval _jej_ chlad.|komu? čomu? datív','Myslím _na teba_.|akuzatív s predložkou')],
+ h:['Opýtaj sa od prísudku pádovou otázkou.','Je to akuzatív a nemá predložku? Je priamy.','Všetko ostatné je nepriamy predmet.','Ak sa prirodzenejšie pýtaš kde, kedy, ako alebo prečo, predmet to nie je.'],
+ p:'Nepriamy predmet nemusí mať predložku. Vo vete Poisťovňa mu vráti sumu je „mu“ datív bez predložky, teda nepriamy.',
+ a:['Dej na niečo „dopadne“ a to je predmet. Ak môžeš povedať vidím koho/čo a nepotrebuješ predložku, je priamy. Inak je nepriamy.','Babka rozpráva vnukom rozprávku. „Rozprávku“ je priamy (koho? čo?), „vnukom“ je nepriamy (komu? čomu?).','Skús: Učiteľ pochválil žiakov za projekt. Ktorý predmet je priamy? Riešenie: „žiakov“. „Za projekt“ má predložku, preto je nepriamy.']},
+{n:'Príslovkové určenie',l:'Príslovkové určenie hovorí, za akých okolností sa dej koná.',
+ e:'Pýtaš sa naň od prísudku príslovkovou otázkou: kde, kedy, ako, prečo. Môže to byť príslovka (včera) aj podstatné meno s predložkou (v lese). Druh nespoznáš podľa tvaru slova, ale podľa otázky.',
+ k:[K('Miesta','Kde? kam? odkiaľ? kade?','Bývam _v lese_.'),K('Času','Kedy? odkedy? dokedy? ako dlho?','Prišiel _včera_.'),K('Spôsobu','Ako? akým spôsobom?','Hovorí _po slovensky_.'),K('Príčiny','Prečo? za akým účelom?','Neprišla _pre chorobu_.')],
+ h:['Opýtaj sa od prísudku: kde, kedy, ako, prečo (pomôcka KKAP).','Otázka, na ktorú slovo odpovedá, ti rovno povie druh.','Dve okolnosti rovnakého druhu spojené spojkou sú viacnásobné: Dnes a včera snežilo.'],
+ p:'Pri vete Dverami zavieval chlad do kuchyne sa nepýtaj čím? a do čoho?, ale kade? a kam?. Obe sú príslovkové určenia miesta, nie predmety.',
+ a:['Je to kulisa deja: kde, kedy, ako a prečo sa to deje. Keď ju zo Včera som v meste stretol Petra vynecháš, ostane Stretol som Petra a veta stále funguje.','Od strachu nevedel zaspať. Prečo nevedel zaspať? Od strachu. Príslovkové určenie príčiny.','Skús: Ráno bežal rýchlo na vlak. Aké určenia tu sú? Riešenie: „ráno“ času, „rýchlo“ spôsobu, „na vlak“ miesta (kam?).']},
+{n:'Prívlastok',l:'Prívlastok bližšie určuje podstatné meno.',
+ e:'Pýtaš sa naň od podstatného mena, nie od prísudku: aký? ktorý? čí? Podstatné meno, ku ktorému patrí, môže byť vo vete čímkoľvek, podmetom aj predmetom.',
+ k:[K('Zhodný prívlastok','Má rovnaký rod, číslo a pád ako podstatné meno. Keď skloňuješ jedno, mení sa aj druhé. Väčšinou stojí pred menom.','_nový_ dom|nového domu, novému domu','_môj malý_ brat'),
+ K('Nezhodný prívlastok','Pri skloňovaní sa nemení a stojí za menom. Často sa dá prerobiť na prídavné meno.','dvere _na kuchyni_|kuchynské dvere','údery _srdca_','túžba _žiť_|aj neurčitok')],
+ h:['Nájdi podstatné meno a opýtaj sa: aký? ktorý? čí?','Skloňuj ho aj s prívlastkom. Ak sa menia obe slová, je zhodný.','Ak sa mení len podstatné meno, je nezhodný.'],
+ p:'O druhu nerozhoduje poradie. V spojení krajina moja stojí „moja“ za menom, a predsa je zhodný, lebo sa skloňuje: krajiny mojej.',
+ a:['Prívlastok je nálepka na podstatnom mene. Ak sa pri skloňovaní mení spolu s ním, je zhodný. Ak zostáva rovnaký, je nezhodný.','Hrad z piesku: hradu z piesku, hradom z piesku. „Z piesku“ sa nemení, je nezhodný. Prerobíš ho na pieskový hrad a máš zhodný.','Skús: kniha môjho otca. Aký prívlastok je „otca“? Riešenie: nezhodný (knihe môjho otca). „Môjho“ je zhodný, ale patrí k slovu otca.']}
+]},anj:{t:'Časy',s:[
+{n:'Present simple',l:'Platí to stále alebo sa to opakuje.',e:'Používaš ho na fakty, zvyky, rozvrhy a informácie o sebe. Pomôcka z poznámok: simple je fotka, zamrznutá a platná stále.',
+ k:[K('Tvar','Holé sloveso, pri he, she, it s koncovkou -s. Otázka a zápor cez do a does.','He _works_.','_Does_ he _work_?'),K('Použitie','Fakt, zvyk alebo rozvrh.','Water _boils_ at 100 degrees.|fakt','The train _leaves_ at 5.|rozvrh')],
+ h:['Hľadaj every day, often, usually, always.','Je podmet he, she alebo it? Pridaj -s.'],p:'V otázke a zápore je -s už v does. Preto Does he work?, nie Does he works?',
+ a:['Predstav si fotku: ukazuje, ako to je vždy. I live in Trenčín platí dnes aj zajtra.','My sister plays tennis on Mondays. Opakuje sa to každý pondelok, preto simple a -s.','Skús: She ___ (not / like) coffee. Riešenie: doesn’t like.']},
+{n:'Present continuous',l:'Deje sa to práve teraz alebo len dočasne.',e:'Continuous je video: beží a raz skončí. Používa sa aj na dohodnutú budúcnosť a na otravný zvyk s always.',
+ k:[K('Tvar','am, is alebo are + sloveso s -ing.','I _am writing_ now.'),K('Použitie','Práve teraz, dočasne alebo dohodnuté.','This week we _are writing_ a lot of tests.|dočasne','I _am flying_ to Paris on Monday.|dohodnuté')],
+ h:['Hľadaj now, right now, this week, Look!','Opýtaj sa: je to fotka, alebo video?'],p:'Stavové slovesá (know, like, want, believe) nemajú -ing. Do you believe in God?, nie Are you believing in God?',
+ a:['Predstav si, že niekoho práve natáčaš. Čo na videu robí, to je continuous.','I am working in a bank this summer. Len toto leto, preto continuous.','Skús: Look! It ___ (snow). Riešenie: is snowing, lebo Look! ukazuje na práve teraz.']},
+{n:'Past simple',l:'Skončilo sa to a vieme kedy.',e:'Dej je hotový bod v minulosti. Používa sa aj v príbehu, kde ide dej za dejom, a pri histórii.',
+ k:[K('Tvar','Koncovka -ed alebo druhý tvar. Otázka a zápor cez did a holé sloveso.','I _bought_ a car yesterday.','_Did_ you _see_ the news?'),K('Použitie','Ukončený dej s časom alebo dej za dejom.','When I _got_ home, I _had_ a rest.')],
+ h:['Hľadaj yesterday, ago, last, in 2020.','Pýta sa veta When? Potom past simple.'],p:'Po did ide holé sloveso. Did you see?, nie Did you saw?',
+ a:['Cvak a hotovo. Dej je bod na osi a vieš naň ukázať prstom: včera, vlani, v roku 2020.','We moved here two years ago. „Ago“ hovorí, kedy sa to stalo, preto past simple.','Skús: They ___ (not / go) out last night. Riešenie: didn’t go.']},
+{n:'Present perfect',l:'Začalo sa to v minulosti a týka sa to aj prítomnosti.',e:'Dôležitý je výsledok alebo skúsenosť, nie to, kedy sa to stalo. Ak povieš presný čas, musíš prejsť na past simple.',
+ k:[K('Tvar','have alebo has + tretí tvar.','They _have_ just _arrived_.'),K('Použitie','Výsledok teraz, skúsenosť alebo niečo, čo platí doteraz.','Somebody _has broken_ the window.|výsledok','I _have studied_ here for 3 years.|platí doteraz')],
+ h:['Hľadaj just, already, yet, ever, never, for, since.','Je vo vete presný čas z minulosti? Potom to present perfect nie je.'],p:'I have bought a car last week je chyba. „Last week“ je presný čas, preto I bought a car last week.',
+ a:['Je to most z minulosti do teraz. Okno sa rozbilo predtým, ale rozbité je teraz.','I have lost my keys. Kľúče nemám ani teraz, o to vo vete ide.','Skús: She ___ (live) here since 2023. Riešenie: has lived, lebo since hovorí, že to stále platí.']}
+]}};
+const P=[
+['Kapitoly','Celá téma je pod sebou ako učebnica. Každá podkategória je veľká farebná kapitola, vľavo je obsah. AI je na konci každej kapitoly.','Najlepšie na čítanie v kľude na PC a na opakovanie pred testom. Stránka je dlhá.'],
+['Po krokoch','Naraz vidíš len jednu podkategóriu na celú obrazovku a prechádzaš na ďalšiu. AI je stále dole.','Najlepšie na mobil a na učenie od nuly. Dve podkategórie vedľa seba neporovnáš.'],
+['Doučovateľ vedľa','Podkategórie sa rozbaľujú vľavo, AI je stále otvorená vpravo a vie, čo práve čítaš. Skús označiť myšou kus textu.','Najlepšie, ak sa chceš AI veľa pýtať. Na teóriu ostáva menej miesta, na mobile je AI dole.'],
+['Rozbor','Navrchu je veta alebo časová os. Klikneš na slovo a otvorí sa jeho podkategória. AI je pri každom odseku.','Najnázornejšie na gramatiku. Obrázok treba pripraviť pre každú tému zvlášť a pri dielach by bol namiesto vety prehľad dlaždíc.']];
+let p=+(location.hash.slice(1)||1),sj='sjl',cur=0,open4=-1,talk={},theme='';
+const $=s=>document.querySelector(s),esc=s=>s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const S=()=>D[sj].s,mk=s=>esc(s).replace(/_(.+?)_/g,'<span class="w">$1</span>');
+const xs=k=>`<ul class="xs">${k.x.map(x=>{const[a,b]=x.split('|');return `<li>${mk(a)}${b?`<small>${esc(b)}</small>`:''}</li>`}).join('')}</ul>`;
+const kind=(k,extra='')=>`<div class="kind"><div><h4>${k.h}</h4><p>${esc(k.t)}</p>${xs(k)}</div>${extra}</div>`;
+const how=s=>`<div class="bl"><h4>Ako na to</h4><ol class="how">${s.h.map(x=>`<li>${esc(x)}</li>`).join('')}</ol></div><div class="bl trap"><b>Pozor.</b> ${esc(s.p)}</div>`;
+const key=i=>sj+i;
+const ai=(i,hd)=>`<div class="ai" data-i="${i}"><div class="hd">${hd||'Nie je ti niečo jasné?'}</div><div class="msgs" aria-live="polite">${(talk[key(i)]||[]).map(([w,t])=>`<p class="${w}">${esc(t)}</p>`).join('')}</div><div class="chips">${['Vysvetli jednoduchšie','Daj ďalší príklad','Vyskúšaj ma'].map((c,j)=>`<button data-q="${j}">${c}</button>`).join('')}</div><form><input aria-label="Otázka pre AI" placeholder="Opýtaj sa: ${S()[i].n.toLowerCase()}…"><button class="pri">Opýtať sa</button></form></div>`;
+const V=[()=>`<div class="p1"><nav class="toc" aria-label="Obsah">${S().map((s,i)=>`<a class="c${i}" href="#k${i}" data-k="${i}">${s.n}</a>`).join('')}</nav><div>${S().map((s,i)=>`<section class="ch c${i}" id="k${i}"><header><h2>${s.n}</h2><p class="lead">${esc(s.l)}</p></header><div class="bd"><p class="ex">${esc(s.e)}</p>${s.k.map(k=>kind(k)).join('')}${how(s)}${ai(i)}</div></section>`).join('')}</div></div>`,
+()=>{const s=S()[cur],n=S()[cur+1],b=S()[cur-1];return `<div class="steps">${S().map((x,i)=>`<button class="c${i}${i===cur?' on':''}" data-go="${i}" aria-label="${x.n}">${x.n}</button>`).join('')}</div><section class="full c${cur}"><h2>${s.n}</h2><p class="lead">${esc(s.l)}</p><p class="ex" style="margin-top:14px">${esc(s.e)}</p><div class="pair">${s.k.map(k=>kind(k)).join('')}</div>${how(s)}</section><div class="nx">${b?`<button data-go="${cur-1}">Späť: ${b.n}</button>`:'<span></span>'}${n?`<button class="pri" data-go="${cur+1}">Ďalej: ${n.n}</button>`:'<button class="pri" data-go="0">Znova od začiatku</button>'}</div><div class="dock">${ai(cur)}</div>`},
+()=>`<div class="p3"><div>${S().map((s,i)=>`<details class="s3 c${i}" data-d="${i}"${i===cur?' open':''}><summary><h2>${s.n}</h2><span>${esc(s.l)}</span></summary><div class="bd"><p class="ex">${esc(s.e)}</p>${s.k.map(k=>kind(k)).join('')}${how(s)}</div></details>`).join('')}</div><aside class="side">${ai(cur,'Práve čítaš: '+S()[cur].n)}</aside></div>`,
+()=>{const s=S()[cur];return `<div class="stage"><p class="mut">${sj==='sjl'?'Klikni na slovo vo vete':'Klikni na čas na osi'}</p>${sj==='sjl'?sent():axis()}</div><section class="res c${cur}"><h2>${s.n}</h2><p class="lead">${esc(s.l)}</p><p class="ex" style="margin-top:12px">${esc(s.e)}</p>${s.k.map((k,j)=>kind(k,`<button class="why" data-w="${j}">Dovysvetliť</button>${open4===j?ai(cur,k.h):''}`)).join('')}${how(s)}</section>`}];
+const sent=()=>`<div class="sent">${[['Môj starší',4],['brat',1],['včera',3],['kúpil',0],['v meste',3],['nový',4],['bicykel.',2]].map(([w,i])=>`<button class="c${i}${i===cur?' on':''}" data-go="${i}"><span>${w}</span><small>${S()[i].n.toLowerCase()}</small></button>`).join('')}</div>`;
+const axis=()=>{const g=(i,x,y,w,b)=>`<g data-s="${i}" data-go="${i}" class="c${i}${i===cur?' on':''}" tabindex="0" role="button" aria-label="${S()[i].n}"><rect class="h" x="${x}" y="${y}" width="${w}" height="62" rx="12"/>${b}</g>`,st='stroke="var(--c)" stroke-width="5" stroke-linecap="round" fill="none"';
+return `<svg class="axis" viewBox="0 0 900 330"><path d="M20 285H880M868 277l12 8-12 8" stroke="var(--mut)" stroke-width="2" fill="none"/><path d="M560 20V296" stroke="var(--mut)" stroke-width="2" stroke-dasharray="4 6"/><text x="20" y="315">minulosť</text><text x="540" y="318">teraz</text><text x="800" y="315">budúcnosť</text>
+${g(0,30,8,840,[90,200,310,420,530,640,750,840].map(x=>`<circle cx="${x}" cy="50" r="6" fill="var(--c)"/>`).join('')+'<text x="44" y="30">Present simple</text>')}
+${g(1,470,76,240,`<path ${st} d="M490 122q11-16 22 0t22 0t22 0t22 0t22 0t22 0t22 0"/><text x="572" y="98">Present continuous</text>`)}
+${g(3,180,144,390,`<path ${st} d="M200 190H556"/><circle cx="200" cy="190" r="8" fill="var(--c)"/><text x="194" y="166">Present perfect</text>`)}
+${g(2,90,212,170,'<circle cx="122" cy="256" r="10" fill="var(--c)"/><text x="104" y="234">Past simple</text>')}</svg>`};
+function draw(){
+ $('#bar').innerHTML=P.map((x,i)=>`<button data-p="${i+1}" class="${p===i+1?'on':''}">${i+1}. ${x[0]}</button>`).join('')+`<span class="sp"></span><button data-sj="sjl" class="${sj==='sjl'?'on':''}">Slovenčina</button><button data-sj="anj" class="${sj==='anj'?'on':''}">Angličtina</button><button data-th>Svetlý / tmavý</button>`;
+ $('#note').innerHTML=`<p><b>Návrh ${p}: ${P[p-1][0]}.</b> ${P[p-1][1]}</p><p class="mut">${P[p-1][2]} Odpovede AI sú tu len pripravené ukážky.</p>`;
+ $('#m').innerHTML=V[p-1]();
+}
+function ask(box,q,a){const i=+box.dataset.i;(talk[key(i)]??=[]).push(['me',q],['',a]);const h=document.createElement('div');h.innerHTML=ai(i,box.querySelector('.hd').textContent);box.replaceWith(h.firstChild);const n=document.querySelector(`.ai[data-i="${i}"]`);n.scrollTop=1e6}
+document.addEventListener('click',e=>{
+ const t=e.target,b=(s)=>t.closest(s);let x;
+ if(x=b('#sel')){const q=x.dataset.t;x.remove();ask($('.side .ai'),'Vysvetli: „'+q+'“','Ukážka: tu AI rozoberie presne označený text. '+S()[cur].a[0]);return}
+ if(x=b('[data-p]')){p=+x.dataset.p;history.replaceState(0,'','#'+p);open4=-1;draw();scrollTo(0,0)}
+ else if(x=b('[data-sj]')){sj=x.dataset.sj;cur=0;open4=-1;draw()}
+ else if(b('[data-th]')){theme=getComputedStyle(document.body).backgroundColor==='rgb(12, 11, 16)'?'light':'dark';document.documentElement.dataset.theme=theme}
+ else if(x=b('[data-q]')){const j=+x.dataset.q,box=x.closest('.ai');ask(box,x.textContent,S()[+box.dataset.i].a[j])}
+ else if(x=b('[data-go]')){cur=+x.dataset.go;open4=-1;draw();if(p===2)scrollTo(0,0)}
+ else if(x=b('[data-w]')){open4=open4===+x.dataset.w?-1:+x.dataset.w;draw()}
+ else if(x=b('.toc a')){e.preventDefault();$('#k'+x.dataset.k).scrollIntoView()}
+ else if(x=b('summary')){e.preventDefault();const d=x.parentElement;if(d.open)d.open=false;else{cur=+d.dataset.d;draw();$(`[data-d="${cur}"]`).scrollIntoView({block:'nearest'})}}
+});
+document.addEventListener('keydown',e=>{const g=e.target.closest&&e.target.closest('g[data-go]');if(g&&(e.key==='Enter'||e.key===' ')){e.preventDefault();cur=+g.dataset.go;draw()}});
+document.addEventListener('submit',e=>{e.preventDefault();const i=e.target.querySelector('input'),q=i.value.trim();if(q)ask(e.target.closest('.ai'),q,'Toto je len ukážka, na vlastné otázky ešte neodpovedá. V hotovej appke tu dostaneš odpoveď k časti '+S()[+e.target.closest('.ai').dataset.i].n+'.')});
+document.addEventListener('mouseup',e=>{if(e.target.closest('#sel'))return;$('#sel')?.remove();if(p!==3)return;setTimeout(()=>{const s=getSelection(),t=s.toString().trim();if(t.length<3||!s.anchorNode.parentElement.closest('.s3 .bd'))return;const r=s.getRangeAt(0).getBoundingClientRect(),b=document.createElement('button');b.id='sel';b.textContent='Vysvetliť označené';b.dataset.t=t.slice(0,160);b.style.left=r.left+'px';b.style.top=r.bottom+scrollY+6+'px';document.body.append(b)})});
+draw();
+</script></body></html>

@@ -357,7 +357,11 @@
      ]
     }
    ]
-  ]
+  ],
+  "rozbor": {
+   "typ": "casy",
+   "popis": "Bod je hotový dej, vlna dej, ktorý prebieha, a čiara spája minulosť s prítomnosťou. Klikni na čas."
+  }
  },
  "pasce": [
   {
