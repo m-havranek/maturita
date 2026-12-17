@@ -253,6 +253,7 @@ a.btn:hover{border-color:var(--lineH)}a.btn.pri{background:var(--acc);border-col
 .week .d i{background:var(--accS);color:var(--acc)}.week .t{color:var(--ink);font-weight:700}.week .t i{background:none;box-shadow:inset 0 0 0 2px var(--acc);color:var(--ink)}
 .week svg{width:14px;height:14px}
 .wk{display:block;font-size:12px;color:var(--mut);margin-top:8px}
+.rmd{display:flex;gap:8px;align-items:center;margin-top:12px;font-size:14px;cursor:pointer}.rmd input{width:18px;height:18px;margin:0;accent-color:var(--acc)}#rmsg{display:block;font-size:12px;color:var(--mut);margin-top:4px}
 .sec{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between;margin:0 0 14px}.sec h2{margin:0;font-size:24px}
 .quick{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:32px}
 .qk{display:flex;flex-direction:column;align-items:flex-start;gap:2px;text-align:left;min-height:0;padding:16px 18px;border-radius:22px;background:var(--card);border:1px solid var(--line);color:inherit;text-decoration:none;font-weight:400;font-size:16px;cursor:pointer}
@@ -310,7 +311,7 @@ html{scrollbar-color:var(--lineH) transparent}
   <div class="hr"><button class="help" id="help" aria-label="Čo táto aplikácia robí">?</button><button class="help" id="thm"></button><div class="subj" role="group" aria-label="Predmet"><button data-subj="anj" id="sbanj">ANJ</button><button data-subj="sjl" id="sbsjl">SJL</button></div></div>
 </div></header>
 <main id="app"><div class="paper"><p>Načítavam…</p></div></main>
-<footer><span id="foot">Postup sa ukladá v tomto prehliadači.</span> <span class="bk"><button class="dl" id="expbtn">Zálohovať postup</button><button class="dl" id="impbtn">Obnoviť zo zálohy</button><button class="dl" id="remind">Zapnúť pripomienky</button><input type="file" id="impf" accept="application/json,.json" hidden><span id="bkmsg" role="status"></span></span></footer>
+<footer><span id="foot">Postup sa ukladá v tomto prehliadači.</span> <span class="bk"><button class="dl" id="expbtn">Zálohovať postup</button><button class="dl" id="impbtn">Obnoviť zo zálohy</button><input type="file" id="impf" accept="application/json,.json" hidden><span id="bkmsg" role="status"></span></span></footer>
 <button id="upd" class="pri" hidden>Nová verzia appky – obnoviť</button>
 <div id="inst" class="inst" hidden role="dialog" aria-label="Pridať na plochu"><span id="instt"></span><button class="pri" id="instgo" hidden>Pridať</button><button class="ghost" id="instx" aria-label="Zavrieť">✕</button></div>
 <script>
@@ -496,7 +497,7 @@ function vMapa(){
   const td=new Date(now);
   const today=`<section class="today"><div><p class="when">${DNI[td.getDay()]} ${td.getDate()}. ${td.getMonth()+1}.</p><h2>${tasks.length>1?'Na dnes máš dve veci':'Na dnes ti stačí jedna vec'}</h2><div class="tasks">${tasks.join('')}</div></div>
   <div class="side"><div class="nums">${cd>=0?`<div class="cd" title="${esc(c.dnote)}"><b>${cd}</b><span>${cd===0?'dnes píšeš maturitu':plural(cd,'deň','dni','dní')+' do maturity'}</span></div>`:''}<div title="Spravil si ${lvD} z ${lvT} cvičení aspoň raz"><b>${est} %</b><span>urobených cvičení</span></div></div>
-  <div><div class="week" role="img" aria-label="Tento týždeň si sa učil ${wd} ${plural(wd,'deň','dni','dní')}">${week}</div><span class="wk">${wd?`Tento týždeň si sa učil ${wd} ${plural(wd,'deň','dni','dní')}`:'Tento týždeň si sa ešte neučil'}</span></div></div></section>`;
+  <div><div class="week" role="img" aria-label="Tento týždeň si sa učil ${wd} ${plural(wd,'deň','dni','dní')}">${week}</div><span class="wk">${wd?`Tento týždeň si sa učil ${wd} ${plural(wd,'deň','dni','dní')}`:'Tento týždeň si sa ešte neučil'}</span><label class="rmd"><input type="checkbox" id="remind"${localStorage.remind==='1'?' checked':''}> Pripomínať dnešný kurz</label><span id="rmsg" role="status"></span></div></div></section>`;
   const cdue=ids.map(t=>[t,(T[t].karticky||[]).filter(x=>!S.cards[x.id]||S.cards[x.id].due<=now).length]).sort((a,b)=>b[1]-a[1]);
   const cn=cdue.reduce((a,x)=>a+x[1],0),lt=[S.th,S.testy,S.testyLiu].flatMap(o=>Object.values(o||{})).filter(x=>x&&x.d).sort((a,b)=>b.d-a.d)[0];
   const quick=`<section><div class="sec"><h2>Precvičuj</h2></div><div class="quick">
@@ -1278,15 +1279,17 @@ async function copyErr(b){
 /* pripomienky: Chrome na Androide s appkou na ploche občas zobudí service worker (periodic sync);
    ten si z cache prečíta, či sa dnes učil, a ak nie, ukáže upozornenie. iPhone to nevie. */
 async function pushState(){try{if(!SUBJ||!('caches' in window))return;const c=await caches.open('maturita-stav');await c.put('stav-'+SUBJ,new Response(JSON.stringify({den:(S.dni||{})[dk()]?dk():'',due:dueList().length})))}catch(e){}}
-async function remindOn(){
-  const m=x=>{$('#bkmsg').textContent=x};
-  if(!('Notification' in window)||!('serviceWorker' in navigator))return m('Tu pripomienky nefungujú. Otvor appku v Chrome a pridaj si ju na plochu.');
-  if(await Notification.requestPermission()!=='granted')return m('Pripomienky sú zakázané v nastaveniach prehliadača.');
-  const r=await Promise.race([navigator.serviceWorker.ready,new Promise(z=>setTimeout(z,4000))]);
-  if(!r)return m('Appka sa ešte pripravuje na offline. Obnov stránku a skús to znova.');
-  if(!('periodicSync' in r))return m('Tento prehliadač nevie pripomínať na pozadí (napr. iPhone). Funguje to v Chrome na Androide.');
-  try{await r.periodicSync.register('pripomienka',{minInterval:12*36e5});pushState();m('Pripomienky sú zapnuté: ak sa v daný deň neučíš, cez deň ti appka pripomenie opakovanie. Kedy presne, rozhoduje Chrome.')}
-  catch(e){m('Pripomienky fungujú, len keď je appka pridaná na plochu.')}
+/* pripomienky sú voliteľné, predvolene vypnuté (localStorage.remind==='1' = zapnuté) */
+async function setRemind(on){
+  const box=$('#remind'),m=x=>{const e=$('#rmsg');if(e)e.textContent=x},no=x=>{if(box)box.checked=false;localStorage.removeItem('remind');m(x)};
+  const r='serviceWorker' in navigator&&await Promise.race([navigator.serviceWorker.ready,new Promise(z=>setTimeout(z,4000))]);
+  if(!on){localStorage.removeItem('remind');try{await r.periodicSync.unregister('pripomienka')}catch(e){}return m('Pripomienky sú vypnuté.')}
+  if(!('Notification' in window)||!('serviceWorker' in navigator))return no('Tu pripomienky nefungujú. Otvor appku v Chrome a pridaj si ju na plochu.');
+  if(await Notification.requestPermission()!=='granted')return no('Upozornenia sú zakázané v nastaveniach prehliadača.');
+  if(!r)return no('Appka sa ešte pripravuje na offline. Obnov stránku a skús to znova.');
+  if(!('periodicSync' in r))return no('Tento prehliadač nevie pripomínať na pozadí (napr. iPhone). Funguje to v Chrome na Androide.');
+  try{await r.periodicSync.register('pripomienka',{minInterval:12*36e5});localStorage.remind='1';pushState();m('Zapnuté: ak si v daný deň ešte nespravil kurz, cez deň ti appka pripomenie. Kedy presne, rozhoduje Chrome.')}
+  catch(e){no('Pripomienky fungujú, len keď je appka pridaná na plochu.')}
 }
 
 window.addEventListener('hashchange',()=>route().catch(fail));
@@ -1352,13 +1355,13 @@ document.addEventListener('click',e=>{
   else if(t.id==='help'){try{localStorage.removeItem('maturita-about')}catch(e){}if(SUBJ&&location.hash!=='#mapa')location.hash='#mapa';else render();window.scrollTo(0,0)}
   else if(d.chip){chip=d.chip;render()}
   else if(d.mapto){mapTo=d.mapto;location.hash='#mapa'}
-  else if(t.id==='remind')remindOn();
   else if(t.id==='errcopy')copyErr(t);
   else if(t.id==='errx')$('#errbar').remove();
   else if(t.id==='weak'){startWeak();if(location.hash==='#dennik')render();else location.hash='#dennik';window.scrollTo(0,0)}
 });
 document.addEventListener('change',e=>{
   if(e.target.id==='impf'&&e.target.files[0]){importS(e.target.files[0]).catch(()=>{$('#bkmsg').textContent='Tento súbor nie je záloha z appky Maturita.'});e.target.value='';return}
+  if(e.target.id==='remind'){setRemind(e.target.checked);return}
   if(e.target.id==='topicSel'){location.hash=`${e.target.value}-${sub}`}
   else if(e.target.id==='citSel'){newCit(e.target.value);render()}
   else if(e.target.closest&&e.target.closest('#exam'))exCollect();
@@ -1394,6 +1397,8 @@ route().catch(fail);
 /* PWA: offline cez service worker; nová verzia čaká, kým ju používateľ potvrdí tlačidlom */
 if('serviceWorker' in navigator&&!window.claude&&(location.protocol==='https:'||location.hostname==='localhost')){
   navigator.serviceWorker.register('sw.js').then(r=>{
+    /* kto si pripomienky zapol ešte starým tlačidlom v pätičke: prepínač ukáže, že sú zapnuté */
+    if(r.periodicSync&&!localStorage.remind)r.periodicSync.getTags().then(t=>{if(t.includes('pripomienka')){localStorage.remind='1';const b=$('#remind');if(b)b.checked=true}}).catch(()=>{});
     /* nová verzia: hneď, ak práve nič nerozpracovávaš (mapa alebo nič neodoslané); inak tlačidlo, alebo sa načíta pri prechode na stránku, kde nič nerozpracovávaš */
     const quiet=()=>cur==='mapa'||(cur!=='test'&&!(run&&!run.done));
     /* čaká sa aj na zmenu stavu bez zmeny hashu (dokončený test, zatvorená sada); skip ide vždy na aktuálne čakajúci SW, nie na zastaranú referenciu */

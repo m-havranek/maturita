@@ -20,6 +20,6 @@ self.addEventListener('periodicsync',e=>{if(e.tag!=='pripomienka')return;e.waitU
   if(!A.length||A.some(x=>x.den===t)||(await get('ozn'))===t)return;
   const n=A.reduce((a,x)=>a+(x.due||0),0);
   await c.put('ozn',new Response(JSON.stringify(t)));
-  await self.registration.showNotification('Maturita',{body:'Dnes si sa ešte neučil. '+(n?`Na opakovanie čaká ${n} ${n===1?'chyba':n<5?'chyby':'chýb'}.`:'Stačí 10 minút.'),icon:'icon-192.png',tag:'pripomienka'});
+  await self.registration.showNotification('Maturita',{body:'Urob si dnešný kurz. '+(n?`Na opakovanie čaká ${n} ${n===1?'chyba':n<5?'chyby':'chýb'}.`:'Stačí 10 minút.'),icon:'icon-192.png',tag:'pripomienka'});
 })())});
 self.addEventListener('notificationclick',e=>{e.notification.close();e.waitUntil(clients.matchAll({type:'window'}).then(L=>L.length?L[0].focus():clients.openWindow('./#mapa')))});
