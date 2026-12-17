@@ -130,7 +130,28 @@
      ]
     }
    ]
-  ]
+  ],
+  "rozbor": {
+   "typ": "miesto",
+   "popis": "Rovnaká predstava funguje pre miesto aj pre čas. Klikni na predložku.",
+   "body": [
+    [
+     0,
+     "at",
+     "bod"
+    ],
+    [
+     2,
+     "on",
+     "plocha alebo deň"
+    ],
+    [
+     1,
+     "in",
+     "vnútri niečoho"
+    ]
+   ]
+  }
  },
  "pomocky_nove": [
   {
