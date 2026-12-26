@@ -963,8 +963,8 @@ async function aiAsk(box){
   const w=out.lastElementChild;let t='',ok=false;
   try{const r=await fetch(AI_URL,{method:'POST',signal:AbortSignal.timeout(40000),headers:{'Content-Type':'application/json'},body:JSON.stringify({mode:box.mode,ctx:box.ctx,hist:box.hist,stream:true})});
     if(/json/.test(r.headers.get('content-type')||''))t=(await r.json()).text||'';
-    else if(r.ok){const rd=r.body.getReader(),dc=new TextDecoder();for(let x;!(x=await rd.read()).done;){t+=dc.decode(x.value,{stream:true});if(t.trim()){w.classList.remove('mut');w.innerHTML=aiMd(t)}}}
-    ok=!!t.trim()}catch(e){}
+    else if(r.ok){const rd=r.body.getReader(),dc=new TextDecoder();for(let x;!(x=await rd.read()).done;){t+=dc.decode(x.value,{stream:true});if(t.trim()&&!t.includes('\0')){w.classList.remove('mut');w.innerHTML=aiMd(t)}}}
+    ok=!!t.trim()&&!t.includes('\0')}catch(e){}
   w.remove();out.removeAttribute('aria-busy');box.querySelectorAll('button,input').forEach(x=>x.disabled=false);
   if(ok){box.hist.push(t.trim());out.insertAdjacentHTML('beforeend',`<p>${aiMd(t)}</p>`)}
   else{box.hist.pop();out.insertAdjacentHTML('beforeend',`<p class="mut small">${navigator.onLine?'Vysvetlenie sa teraz nepodarilo získať, skús to o chvíľu.':'Bez internetu sa vysvetlenie nedá získať.'}</p>`)}

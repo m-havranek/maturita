@@ -9,9 +9,9 @@ const KEY = Deno.env.get('GEMINI_API_KEY') ?? '';
 // [model, premýšľanie, o koľko ms od začiatku sa pridá]; ďalší sa pridá, keď predošlé zlyhali alebo mlčia,
 // a vyhráva ten, kto prvý začne písať
 const PLAN: [string, string, number][] = [
-  ['gemini-3.5-flash-lite', 'low', 0],
-  ['gemini-3.5-flash-lite', 'minimal', 5000],
-  ['gemini-3.5-flash', 'minimal', 9000],
+  ['gemini-3.5-flash-lite', 'medium', 0],
+  ['gemini-3.5-flash-lite', 'minimal', 7000],
+  ['gemini-3.5-flash', 'minimal', 11000],
 ];
 const LIMIT = 25000; // celá odpoveď
 
@@ -42,16 +42,19 @@ type Win = { model: string; text: () => AsyncGenerator<string>; stop: () => void
 async function* sse(res: Response) {
   const dec = new TextDecoder();
   let buf = '', end = '';
-  for await (const chunk of res.body!) {
-    buf += dec.decode(chunk, { stream: true });
-    for (let i; (i = buf.indexOf('\n')) >= 0; buf = buf.slice(i + 1)) {
-      const l = buf.slice(0, i).trim();
-      if (!l.startsWith('data:')) continue;
-      const c = JSON.parse(l.slice(5)).candidates?.[0];
-      end = c?.finishReason ?? end;
-      const t = (c?.content?.parts ?? []).map((p: { text?: string; thought?: boolean }) => (p.thought ? '' : p.text ?? '')).join('');
-      if (t) yield t;
+  const lines = async function* () {
+    for await (const chunk of res.body!) {
+      buf += dec.decode(chunk, { stream: true });
+      for (let i; (i = buf.indexOf('\n')) >= 0; buf = buf.slice(i + 1)) yield buf.slice(0, i).trim();
     }
+    yield buf.trim(); // posledný riadok nemusí končiť \n
+  };
+  for await (const l of lines()) {
+    if (!l.startsWith('data:')) continue;
+    const c = JSON.parse(l.slice(5)).candidates?.[0];
+    end = c?.finishReason ?? end;
+    const t = (c?.content?.parts ?? []).map((p: { text?: string; thought?: boolean }) => (p.thought ? '' : p.text ?? '')).join('');
+    if (t) yield t;
   }
   if (end !== 'STOP' && end !== 'MAX_TOKENS') throw new Error('neúplná odpoveď ' + end);
 }
@@ -103,7 +106,7 @@ Deno.serve(async (req) => {
   const body = (think: string) => JSON.stringify({
     systemInstruction: { parts: [{ text: SYSTEM }] },
     contents,
-    generationConfig: { thinkingConfig: { thinkingLevel: think }, maxOutputTokens: 1500 },
+    generationConfig: { thinkingConfig: { thinkingLevel: think }, temperature: 0.4, maxOutputTokens: 4000 },
   });
   const t0 = Date.now();
   let win: Win;
@@ -122,7 +125,7 @@ Deno.serve(async (req) => {
   return new Response(new ReadableStream({
     async pull(c) {
       try { const { done, value } = await it.next(); if (done) c.close(); else c.enqueue(enc.encode(value)); }
-      catch (e) { console.error(win.model, String(e)); c.error(e); }
+      catch (e) { console.error(win.model, String(e)); c.enqueue(enc.encode('\0')); c.close(); } // \0 = prerušené; c.error() by na Supabase nechalo spojenie visieť
     },
     cancel() { win.stop(); },
   }), { headers: { ...h, 'Content-Type': 'text/plain; charset=utf-8', 'Cache-Control': 'no-store', 'X-Accel-Buffering': 'no' } });
