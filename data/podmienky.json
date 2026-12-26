@@ -600,18 +600,21 @@
   {
    "q": "Dan, if you cycled to work, you ___ get fit.",
    "a": [
-    "would"
+    "would",
+    "could",
+    "might"
    ],
-   "why": "2. typ: if + past simple (cycled), would.",
+   "why": "2. typ: if + past simple (cycled), would. Správne je aj could / might (mohol by si).",
    "ref": "5.3",
    "id": "d2-40"
   },
   {
    "q": "I wish I ___ healthy.",
    "a": [
-    "were"
+    "were",
+    "was"
    ],
-   "why": "wish: I wish I were…",
+   "why": "wish: I wish I were… (hovorovo aj was).",
    "ref": "5.3",
    "id": "d2-41"
   },
