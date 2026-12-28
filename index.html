@@ -376,7 +376,7 @@ html{scrollbar-color:var(--lineH) transparent}
 .skl{width:100%;border-collapse:collapse;font-size:16px}.skl th{font-weight:500;color:var(--mut);text-align:left;font-size:14px}.skl td,.skl th{padding:8px 10px 8px 0;border-top:1px solid var(--line)}.skl td{font-weight:600}.skl thead th{border:0}
 .sch{display:grid;gap:14px}.sch>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:end;gap:4px}.sch span{background:var(--cs);border-top:3px solid var(--c);padding:8px 12px;font-weight:600;font-size:17px;overflow-wrap:anywhere}.sch span:nth-child(2){padding-bottom:22px}.sch span:nth-child(3){padding-bottom:36px}.sch small{grid-column:1/-1;color:var(--mut);font-size:14px}
 .cvk{margin:0;padding:20px clamp(20px,3.6vw,38px);display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between;border-top:1px solid var(--line)}.cvk b{display:block;font-size:19px}.cvk span{color:var(--mut);font-size:15px}
-.cvh{margin:4px 0 14px}
+.cvh{margin:4px 0 14px}.skv{margin:34px 0 0;scroll-margin-top:70px}.skv .gh{margin:0 0 14px;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}.skr{margin-top:14px}
 @media(max-width:600px){.pary li{grid-template-columns:auto 20px minmax(0,1fr);gap:4px 10px}.pary small{grid-column:1/-1}.sch span{font-size:15px;padding-inline:8px}}
 @media(prefers-reduced-motion:reduce){.kr>svg{transition:none}}
 .navod{display:grid;gap:6px;border-left:4px solid var(--acc);background:var(--accS);border-radius:4px 14px 14px 4px;padding:14px 18px;margin:0 0 20px;font-size:16px;line-height:1.55}.navod p{margin:0}
@@ -487,7 +487,7 @@ const rKey=t=>LS+'-run-'+t;
 const runKey=(t,l)=>rKey(t+'-'+l);
 function runSave(){if(!run)return;try{
   if(run.level==='mix'){run.done?localStorage.removeItem(rKey('mix')):localStorage.setItem(rKey('mix'),JSON.stringify(run));return}
-  const {items,set,...x}=run;if(items)x.items=items.map(r=>({id:r.it.id,perm:r.perm}));if(set)x.set=set.id;
+  const {items,set,...x}=run;if(items)x.items=items.map(r=>({id:r.it.id,perm:r.perm,k:r.k}));if(set)x.set=set.id;
   localStorage.setItem(runKey(run.topic,run.level),JSON.stringify(x));localStorage.setItem(rKey(run.topic)+'-posl',run.level)}catch(e){}}
 function runLoad(t,l){try{
   if(t==='mix'){const x=JSON.parse(localStorage.getItem(rKey('mix'))||'null');return x&&!x.done?x:null}
@@ -496,12 +496,12 @@ function runLoad(t,l){try{
   if(!x){x=JSON.parse(localStorage.getItem(rKey(t))||'null');if(!x||(l&&x.level!==l))return null} /* starý formát: jedno cvičenie na tému */
   const D=T[t];
   if(x.set){const id=x.set.id||x.set;x.set=[...(D.uroven3||[]),...(D.citanie?D.uroven1:[])].find(s=>s.id===id);if(!x.set)return null}
-  if(x.items){const k=/^k(\d+)/.exec(x.level),P=[...(k?D.teoria.cvic[+k[1]].v:[]),...(D.uroven1||[]),...(D.uroven2||[])];
-    x.items=x.items.map(r=>({it:P.find(q=>q.id===(r.id||r.it.id)),perm:r.perm}));
+  if(x.items){const k=/^k(\d+)/.exec(x.level),P=[...(k?D.teoria.cvic[+k[1]].v:x.level==='v'?D.teoria.cvic.flatMap(c=>c.v):[]),...(D.uroven1||[]),...(D.uroven2||[])];
+    x.items=x.items.map(r=>({it:P.find(q=>q.id===(r.id||r.it.id)),perm:r.perm,k:r.k}));
     if(x.items.some(r=>!r.it||(r.it.opts?r.it.opts.length:0)!==(r.perm?r.perm.length:0)))return null}
   return x}catch(e){return null}}
 const inKey=(i,k)=>i.dataset.k||i.dataset.i||'#'+k;
-function runCollect(){if(!run||run.done||!$('#eval:not(:disabled),#evalmix:not(:disabled)'))return;const A={};document.querySelectorAll('#app input[type=radio]:checked').forEach(i=>A['r:'+i.name]=i.value);document.querySelectorAll('#app input[type=text]').forEach((i,k)=>{if(i.value.trim())A['t:'+inKey(i,k)]=i.value});run.ans=A;runSave()}
+function runCollect(){if(!run||run.done||!$('#eval:not(:disabled),#evalmix:not(:disabled),#app .skv'))return;const A={};document.querySelectorAll('#app input[type=radio]:checked').forEach(i=>A['r:'+i.name]=i.value);document.querySelectorAll('#app input[type=text]').forEach((i,k)=>{if(i.value.trim())A['t:'+inKey(i,k)]=i.value});run.ans=A;runSave()}
 function runRestore(){const A=run.ans||{};document.querySelectorAll('#app input[type=radio]').forEach(i=>{if(A['r:'+i.name]===i.value)i.checked=true});document.querySelectorAll('#app input[type=text]').forEach((i,k)=>{const v=A['t:'+inKey(i,k)];if(v!=null)i.value=v})}
 function save(){
   runSave();
@@ -788,8 +788,16 @@ const LVS=()=>SJ()?[['1','Ú1 · Výber A–D'],['2','Ú2 · Krátka odpoveď'],
 const DAVKA=15;
 const ukDet=k=>k&&UK[k]?`<details class="ukd"><summary>Zobraziť ukážku (${esc(UK[k].zdroj)})</summary><div class="uktext">${hl(UK[k].text)}</div></details>`:'';
 const isK=()=>!!run&&/^k\d/.test(run.level||'');
+/* „Všetky“ (level v): cvičenia všetkých kapitol témy pod sebou, každá kapitola sa vyhodnocuje zvlášť; run.hot[k]=[správne,spolu], k = číslo kapitoly, posledná skupina sú zvyšné úlohy témy */
+const isV=()=>!!run&&run.level==='v';
+const maV=t=>SJ()&&!!(((T[t]||{}).teoria||{}).cvic||[]).length;
+const permIt=it=>it.opts?(it.zdroj?it.opts.map((_,i)=>i):shuffle(it.opts.map((_,i)=>i))):null;
 function newRun(level){
   const D=T[topic];
+  if(level==='v'){const C=D.teoria.cvic,A=[...(D.uroven1||[]),...(D.uroven2||[])],dal=new Set(C.flatMap(c=>c.r)),L=[];
+    C.forEach((c,k)=>[...c.v,...c.r.map(i=>A.find(x=>x.id===i)).filter(Boolean)].forEach(it=>L.push({it,k,perm:permIt(it)})));
+    A.filter(x=>!dal.has(x.id)).forEach(it=>L.push({it,k:C.length,perm:permIt(it)}));
+    run={topic,level,items:L,hot:{},done:false};return}
   if(/^k\d/.test(level)){const c=D.teoria.cvic[+level.slice(1)],A=[...(D.uroven1||[]),...(D.uroven2||[])],P=it=>({it,perm:it.opts?(it.zdroj?it.opts.map((_,i)=>i):shuffle(it.opts.map((_,i)=>i))):null});
     run={topic,level,items:[...shuffle(c.v),...c.r.map(i=>A.find(x=>x.id===i)).filter(Boolean)].map(P),done:false};run.n=run.items.length;return}
   if(SJ()){
@@ -809,12 +817,13 @@ function nextLv(){const L=LVS().map(x=>x[0]).filter(lvOk);return L[L.indexOf(run
 function vCvicenia(){
   if(T[topic].citanie)return vCitanie();
   if(!run||run.topic!==topic||run.level==='mix')run=runLoad(topic);
-  if(!run||run.cit)newRun('1');
+  if(!run||run.cit)newRun(maV(topic)?'v':'1');
   const best=S.best[topic]||{};
   const LN=T[topic].urovne_nazvy||{};
-  const seg=`<div class="seg">${LVS().map(([l,t])=>[l,LN[l]||t]).map(([l,t])=>`<button data-lv="${l}" class="${run.level===l?'on':''}">${t}${best[l]!=null?`<span class="b">${best[l]} %</span>`:''}</button>`).join('')}</div>`;
+  const seg=`<div class="seg">${maV(topic)?`<button data-lv="v" class="${isV()?'on':''}">Všetky</button>`:''}${LVS().map(([l,t])=>[l,LN[l]||t]).map(([l,t])=>`<button data-lv="${l}" class="${run.level===l?'on':''}">${t}${best[l]!=null?`<span class="b">${best[l]} %</span>`:''}</button>`).join('')}</div>`;
   let body='';
   const inpS=i=>`<input type="text" data-i="${i}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Odpoveď ${i+1}">`;
+  if(isV())return vVsetky(seg);
   if(SJ()){
     if(run.level==='3'){
       const st=run.set,u=UK[st.uk]||{text:''};
@@ -843,6 +852,27 @@ function vCvicenia(){
   }
   const kj=isK()?run.level.slice(1):null,nx=kj?null:nextLv();
   return `<div class="paper">${kj?`<button class="ghost" data-kback="${kj}">← Späť na kapitolu</button><h2 class="cvh">${esc(kapNm(T[topic].teoria,T[topic].teoria.riadky[kj]))}</h2>`:seg}<div id="score"></div>${body}${KBD}<div class="row" style="margin-top:22px"><button class="pri" id="eval">Vyhodnotiť</button><button id="again">Nové poradie / znova</button>${nx?`<button data-nextlv="${nx}">Ďalšie cvičenie →</button>`:kj?`<button data-kback="${kj}">← Späť na kapitolu</button>`:`<button data-mapto="${topic}">← Späť na mapu</button>`}</div>${nx||kj?'':`<p class="mut" id="alldone"${run.done?'':' hidden'}>Hotové všetky cvičenia tejto témy.</p>`}</div>`;
+}
+function vVsetky(seg){
+  const th=T[topic].teoria,n=th.cvic.length,best=S.best[topic]||{};
+  const sk=[...Array(n+1).keys()].map(k=>{const L=run.items.map((r,i)=>[r,i]).filter(x=>x[0].k===k);if(!L.length)return '';
+    return `<section class="skv" id="sk${k}"><h2 class="gh">${k<n?esc(kapNm(th,th.riadky[k])):'Ďalšie úlohy k téme'}${best['k'+k]!=null?`<span class="pill">najlepšie ${best['k'+k]} %</span>`:''}</h2><div class="sks"></div>
+    <ol class="qs">${L.map(([r,i],j)=>`<li class="q" data-i="${i}"><p class="qt sj">${qn(j)}${hl(r.it.q)}</p>${r.it.zdroj?`<span class="pill acc">${esc(r.it.zdroj)}</span>`:''}${ukDet(r.it.uk)}${r.it.opts?optsHtml('q'+i,r.it.opts,r.perm):`<input type="text" data-i="${i}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Odpoveď ${j+1}">`}<div class="fb"></div></li>`).join('')}</ol>
+    <div class="row skr"><button class="pri" data-evsk="${k}">Vyhodnotiť túto časť</button></div></section>`}).join('');
+  return `<div class="paper">${seg}${zad('Tu máš pod sebou všetky cvičenia tejto témy. Vyber možnosť alebo napíš krátku odpoveď.',null,'Každú kapitolu vyhodnotíš zvlášť tlačidlom pod ňou. Odpovede sa ukladajú priebežne. Úlohy s rokom sú zo skutočných maturít.')}${sk}<div class="row" style="margin-top:28px"><button data-mapto="${topic}">← Späť na mapu</button></div></div>`;
+}
+/* výsledok jednej skupiny v zobrazení „Všetky“ */
+function skHotovo(k,ok,total,znova){
+  const s=$('#sk'+k);s.querySelector('.sks').innerHTML=scoreHtml(ok,total,ok<total?'Chyby sa uložili do denníka chýb, vrátia sa ti zajtra na opakovanie.':'Bez chyby.');
+  s.querySelector('.skr').innerHTML=`<button data-znsk="${k}">Skúsiť znova</button>`;
+  if(znova)return;
+  run.hot[k]=[ok,total];const pct=total?Math.round(ok/total*100):0;
+  if(k<T[topic].teoria.cvic.length)zapis('k'+k,pct);
+  studied();save();updNav();s.scrollIntoView({behavior:'smooth',block:'start'});
+}
+function skZnova(k){
+  delete run.hot[k];run.items.forEach((r,i)=>{if(r.k===k){r.perm=permIt(r.it);if(run.ans){delete run.ans['r:q'+i];delete run.ans['t:'+i]}}});
+  runSave();render();$('#sk'+k).scrollIntoView({block:'start'});
 }
 function paraHtml(s,f){
   if(!s.odseky)return `<p class="text">${f(s.text)}</p>`;
@@ -936,15 +966,18 @@ function vCitanie(){
   const sel=`<div class="rsel"><label class="mut small" for="citSel">Text</label><select id="citSel"><option value="rand"${run.pick==='rand'?' selected':''}>Náhodný text</option>${L.map(x=>`<option value="${x.id}"${run.pick===x.id?' selected':''}>${x.vymyslena?'Vymyslený':x.rok} · ${esc(x.nazov)}</option>`).join('')}</select>${best!=null?`<span class="pill">najlepšie ${best} %</span>`:''}<span class="mut small">${L.filter(x=>!x.vymyslena).length} textov z testov, ${L.filter(x=>x.vymyslena).length} vymyslené</span></div>`;
   return `<div class="paper">${sel}<div id="score"></div>${citBody(s)}${KBD}<div class="row" style="margin-top:22px"><button class="pri" id="eval">Vyhodnotiť</button><button id="again">Iný text</button></div></div>`;
 }
+function zapis(lv,pct){
+  const b=S.best[topic]=S.best[topic]||{};b[lv]=Math.max(b[lv]??0,pct);
+  S.last=S.last||{};S.last[topic]={p:pct,l:lv,d:Date.now()};
+  S.sc=S.sc||{};const sc=S.sc[topic]=S.sc[topic]||{},o=sc[lv]||[0,0];sc[lv]=[o[0]+pct,o[1]+1];
+}
 function finishEval(ok,total,znova){
   const pct=total?Math.round(ok/total*100):0;
   $('#score').innerHTML=scoreHtml(ok,total,ok<total?'Chyby sa uložili do denníka chýb, vrátia sa ti zajtra na opakovanie.':'Bez chyby.')+'<div class="row znova"><button class="pri" data-znova="1">Skúsiť znova</button></div>';
   $('#eval').disabled=true;$('#eval').hidden=true;$('#again').classList.add('pri');if(!run.cit)$('#again').textContent='Skúsiť znova';
   const ad=$('#alldone');if(ad)ad.hidden=false;
   if(znova)return;
-  const b=S.best[topic]=S.best[topic]||{};b[run.level]=Math.max(b[run.level]??0,pct);
-  S.last=S.last||{};S.last[topic]={p:pct,l:run.level,d:Date.now()};
-  S.sc=S.sc||{};const sc=S.sc[topic]=S.sc[topic]||{},o=sc[run.level]||[0,0];sc[run.level]=[o[0]+pct,o[1]+1];studied();
+  zapis(run.level,pct);studied();
   run.done=true;save();updNav();
   $('#score').scrollIntoView({behavior:'smooth',block:'start'});
 }
@@ -1049,22 +1082,23 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')aipX()});
 document.addEventListener('pointerdown',e=>{const p=$('#aip');if(p&&!p.contains(e.target))aipX()});
 function markOpts(box,a,chosen){box.querySelectorAll('label.opt').forEach(l=>{const o=+l.dataset.o,g=o===a,b=o===chosen&&!g;l.classList.toggle('good',g);l.classList.toggle('bad',b);const tg=g?(o===chosen?'tvoja odpoveď · správne':'správna odpoveď'):b?'tvoja odpoveď':'';if(tg&&!l.querySelector('.tag'))l.insertAdjacentHTML('beforeend',`<span class="tag">${tg}</span>`);l.querySelector('input').disabled=true})}
 function scoreHtml(ok,total,note){const pct=Math.round(ok/total*100);return `<div class="score"><b>${pct} %</b><span>${ok} z ${total} správne</span><span class="mut small">${note}</span></div>`}
-function evaluate(znova){
+function evaluate(znova,sk){
   if(run.done&&!znova)return;if(!znova)runCollect();const am=znova?()=>{}:addMistake;
   if(run.cit){const [ok,total]=citEval(run.set,topic,!znova);return finishEval(ok,total,znova)}
   let ok=0,total=0;
   if(SJ()){
     const L3=run.level==='3',arr=L3?run.set.items.map(it=>({it})):run.items;
     arr.forEach((r,i)=>{
+      if(sk!=null&&r.k!==sk)return;
       const li=document.querySelector(`.q[data-i="${i}"]`),it=r.it,mid=L3?run.set.id+'-'+it.n:it.id,uk=L3?run.set.uk:it.uk;total++;
       if(it.opts){
         const c=li.querySelector('input:checked'),ch=c?+c.value:-1,g=ch===it.a;markOpts(li,it.a,ch);
         li.querySelector('.fb').innerHTML=fbHtml(g,(L3?'ABCD'[it.a]+' ':'')+it.opts[it.a],it.why,it.ref,it.zdroj||null);
-        if(g)ok++;else am({id:mid,t:topic,lv:isK()?(it.opts?'1':'2'):run.level,kind:'abcd',q:it.q,opts:it.opts,a:it.a,your:ch>=0?it.opts[ch]:'(bez odpovede)',why:it.why,ref:it.ref,zdroj:it.zdroj||null,uk});
+        if(g)ok++;else am({id:mid,t:topic,lv:isK()||isV()?(it.opts?'1':'2'):run.level,kind:'abcd',q:it.q,opts:it.opts,a:it.a,your:ch>=0?it.opts[ch]:'(bez odpovede)',why:it.why,ref:it.ref,zdroj:it.zdroj||null,uk});
       }else{
         const inp=li.querySelector('input'),g=okS({...it,zdroj:it.zdroj||run!==null&&cur==='test'},inp.value);inp.classList.add(g?'good':'bad');inp.disabled=true;
         li.querySelector('.fb').innerHTML=fbHtml(g,it.disp,it.why,it.ref,it.zdroj||null)+(!g&&it.pozn?`<span class="pozn">Poznámka z kľúča: ${esc(it.pozn)}</span>`:'');
-        if(g)ok++;else am({id:mid,t:topic,lv:isK()?(it.opts?'1':'2'):run.level,kind:'slovo',q:it.q,a:it.a,disp:it.disp,your:inp.value.trim()||'(bez odpovede)',why:it.why,ref:it.ref,zdroj:it.zdroj||null,uk});
+        if(g)ok++;else am({id:mid,t:topic,lv:isK()||isV()?(it.opts?'1':'2'):run.level,kind:'slovo',q:it.q,a:it.a,disp:it.disp,your:inp.value.trim()||'(bez odpovede)',why:it.why,ref:it.ref,zdroj:it.zdroj||null,uk});
       }
     });
   }
@@ -1101,6 +1135,7 @@ function evaluate(znova){
       $('#sheetfb').innerHTML=out.join('');
     }
   }
+  if(sk!=null)return skHotovo(sk,ok,total,znova);
   finishEval(ok,total,znova);
 }
 
@@ -1449,7 +1484,8 @@ function afterRender(){
     if(EX.done)exEvaluate(false);
     exTick();
   }else{clearInterval(tick);tick=null}
-  if(run&&$('#eval:not(:disabled),#evalmix:not(:disabled)')){runRestore();if(!run.done)runSave();else if($('#eval'))evaluate(true)}
+  if(isV()&&$('#app .skv')){runRestore();runSave();Object.keys(run.hot).forEach(k=>$('#sk'+k)&&evaluate(true,+k))}
+  else if(run&&$('#eval:not(:disabled),#evalmix:not(:disabled)')){runRestore();if(!run.done)runSave();else if($('#eval'))evaluate(true)}
 }
 
 /* ---------- ROUTER ---------- */
@@ -1564,6 +1600,9 @@ async function setRemind(on){
 }
 
 window.addEventListener('hashchange',()=>route().catch(fail));
+/* odkaz na Cvičenia otvorí všetky cvičenia témy pod sebou (jedna kapitola sa otvára z teórie) */
+document.addEventListener('click',e=>{const a=e.target.closest('a[href$="-cvicenia"]');if(!a)return;const t=a.getAttribute('href').slice(1,-9);if(!maV(t))return;
+  try{localStorage.setItem(rKey(t)+'-posl','v')}catch(x){}run=null;if(location.hash==='#'+t+'-cvicenia'){render();window.scrollTo(0,0)}});
 async function pickSubj(x){await loadSubj(x);if(location.hash==='#mapa')route();else location.hash='#mapa'}
 document.addEventListener('click',e=>{
   const pk=e.target.closest('[data-pick]');if(pk){e.preventDefault();pickSubj(pk.dataset.pick).catch(fail);return}
@@ -1583,6 +1622,8 @@ document.addEventListener('click',e=>{
   else if(t.id==='impbtn')$('#impf').click();
   else if(t.id==='clearyes'){S.mistakes={};confirmAll=false;save();render()}
   else if(t.id==='eval')evaluate();
+  else if(d.evsk)evaluate(false,+d.evsk);
+  else if(d.znsk)skZnova(+d.znsk);
   else if(t.id==='again'||d.znova){if(run.cit)newCit('rand');else newRun(run.level);render();if(d.znova||t.classList.contains('pri'))$('.paper').scrollIntoView({block:'start'})}
   else if(t.id==='flip'||t.id==='flash'){if(!cardFlip){cardFlip=true;render()}}
   else if(t.id==='yes')cardAnswer(true);
