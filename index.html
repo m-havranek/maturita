@@ -274,7 +274,7 @@ a.tp:hover{border-color:var(--acc)}
 .tp.off{background:var(--soft);border-color:transparent}.tp.off h3{color:var(--mut)}
 .mapft{display:flex;flex-direction:column;align-items:flex-start;gap:2px;margin-top:22px}
 /* vyhodnotenie: slovné štítky namiesto samotných farieb */
-label.opt:has(.tag){flex-wrap:wrap}.tag{flex:none;margin-left:auto;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--card);white-space:nowrap}
+label.opt:has(.tag){flex-wrap:wrap}label.opt .ot{flex:1 1 0;min-width:0;overflow-wrap:anywhere}label.opt .tag{margin-left:auto}label.opt:has(.tag)::after{content:'';order:1;flex-basis:100%;height:0}label.opt:has(.tag){row-gap:4px}label.opt .tag{order:2}.q>.pill{margin:0 0 10px}.znova{margin:-4px 0 18px}.zap{margin:18px 0 0}.zap ul{margin:8px 0 0;padding-left:20px;display:grid;gap:7px;line-height:1.5}.tag{flex:none;margin-left:auto;font-size:12px;font-weight:600;padding:2px 8px;border-radius:999px;background:var(--card);white-space:nowrap}
 label.opt.good .tag{color:var(--ok)}label.opt.bad .tag{color:var(--bad)}
 #score{scroll-margin-top:96px}
 .errt{white-space:pre-wrap;word-break:break-word;font-size:13px;max-height:220px;overflow:auto;padding:12px;border-radius:12px;background:var(--soft);color:var(--mut)}
@@ -376,7 +376,7 @@ html{scrollbar-color:var(--lineH) transparent}
 .skl{width:100%;border-collapse:collapse;font-size:16px}.skl th{font-weight:500;color:var(--mut);text-align:left;font-size:14px}.skl td,.skl th{padding:8px 10px 8px 0;border-top:1px solid var(--line)}.skl td{font-weight:600}.skl thead th{border:0}
 .sch{display:grid;gap:14px}.sch>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));align-items:end;gap:4px}.sch span{background:var(--cs);border-top:3px solid var(--c);padding:8px 12px;font-weight:600;font-size:17px;overflow-wrap:anywhere}.sch span:nth-child(2){padding-bottom:22px}.sch span:nth-child(3){padding-bottom:36px}.sch small{grid-column:1/-1;color:var(--mut);font-size:14px}
 .cvk{margin:0;padding:20px clamp(20px,3.6vw,38px);display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between;border-top:1px solid var(--line)}.cvk b{display:block;font-size:19px}.cvk span{color:var(--mut);font-size:15px}
-.cvh{margin:4px 0 0}
+.cvh{margin:4px 0 14px}
 @media(max-width:600px){.pary li{grid-template-columns:auto 20px minmax(0,1fr);gap:4px 10px}.pary small{grid-column:1/-1}.sch span{font-size:15px;padding-inline:8px}}
 @media(prefers-reduced-motion:reduce){.kr>svg{transition:none}}
 .navod{display:grid;gap:6px;border-left:4px solid var(--acc);background:var(--accS);border-radius:4px 14px 14px 4px;padding:14px 18px;margin:0 0 20px;font-size:16px;line-height:1.55}.navod p{margin:0}
@@ -442,6 +442,23 @@ const norm=v=>String(v||'').normalize('NFC').trim().toLowerCase().replace(APO,"'
 const hl=s=>esc(s).replace(/⟦([^⟧]*)⟧/g,'<mark>$1</mark>').replace(/⟪([^⟫]*)⟫/g,'<u>$1</u>').replace(/\n/g,'<br>');
 const gapHtml=q=>SJ()?hl(q):esc(q).replace(/___/g,'<span class="gap">&nbsp;</span>');
 const normS=v=>String(v||'').normalize('NFC').toLowerCase().replace(/[„“”"'’‚‘´`ʼʹʻˈ′‛＇]/g,'').replace(/\s+/g,' ').replace(/^[\s.,!?;:…–-]+|[\s.,!?;:…–-]+$/g,'');
+/* číslovky slovom = číslicou */
+const CISL=['nula','jeden','dva','tri','štyri','päť','šesť','sedem','osem','deväť','desať','jedenásť','dvanásť','trinásť','štrnásť','pätnásť'];
+const numS=x=>{const i=x==='jedna'||x==='jedno'?1:x==='dve'||x==='dvaja'?2:CISL.indexOf(x);return i<0?x:String(i)};
+/* písaná odpoveď v slovenčine: na veľkých písmenách nezáleží. Pri vymyslených úlohách uzná aj dlhšiu odpoveď (slovenský realizmus = realizmus),
+   ak slová navyše sú z vysvetlenia alebo z otázky. Pri úlohách typu vypíš/doplň a pri výbere z dvoch možností musí odpoveď sedieť presne, reálne úlohy hodnotí podľa kľúča. */
+function okS(it,v){
+  const n=normS(v),A=expA(it.a).map(normS);if(!n)return false;
+  if(A.includes(n)||A.map(numS).includes(numS(n)))return true;
+  if(it.zdroj)return false;
+  const W=x=>normS(x).replace(/[^\p{L}\p{N}\s-]/gu,' ').split(/\s+/).filter(Boolean),w=W(v),has=(a,b)=>` ${a.join(' ')} `.includes(` ${b.join(' ')} `);
+  if(w.some(x=>/^(nie|ne|alebo)$/.test(x)))return false;
+  const hit=A.map(W).filter(a=>a.join('').length>1&&has(w,a)).sort((a,b)=>b.length-a.length)[0];if(!hit)return false;
+  const presne=/^(vypíš|doplň|oprav|utvor|zmeň|rozdeľ|nahraď|urč)|napíš (slovom|slovo:|správn|skratku|nominatív|genitív|\d)|\/| alebo /i.test(it.q);
+  if(!presne&&has(W(it.why||''),w))return true;
+  const ok=new Set([...'je to sú do v vo k ku na z zo po o od patrí volá sa vzor vzoru rok roku'.split(' '),...(presne?[]:W(it.q))]);
+  const x=w.slice();hit.forEach(h=>x.splice(x.indexOf(h),1));return x.every(y=>ok.has(y));
+}
 const kapRef=r=>SJ()?esc(r):String(r).split(',').map(x=>x.trim()).map(x=>x==='TEST'?'celý test':/^M/.test(x)?'časť 2 · '+esc(x.slice(1)):'kap. '+esc(x)).join(' · ');
 const lab=k=>SJ()?((M.skupiny||[]).find(g=>g.id===k.skupina)||{}).nazov||'':k.cast===2?`Téma ${k.cislo} · úlohy ${k.rozsah||''}`:`Kapitola ${k.kap}`;
 const zo=n=>{const s=String(n);return (s[0]==='4'||s[0]==='7'||s==='14'||s==='16'||s==='17')?'zo':'z'};
@@ -449,9 +466,9 @@ const plural=(n,a,b,c)=>n===1?a:(n>=2&&n<=4?b:c);
 const dk=(t=Date.now())=>{const d=new Date(t);return d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate()};
 const studied=()=>{S.dni=S.dni||{};S.dni[dk()]=1};
 /* skóre témy = priemer z priemerov jednotlivých cvičení (úrovní); kartičky sa nerátajú; staré dáta bez sc → posledný pokus */
-const topicScore=id=>{const L=Object.values((S.sc||{})[id]||{});return L.length?Math.round(L.reduce((a,[x,n])=>a+x/n,0)/L.length):((S.last||{})[id]?S.last[id].p:null)};
-/* urobené cvičenia témy: [koľko úrovní má aspoň jedno vyhodnotenie, koľko úrovní téma má] */
-const lvOf=t=>{const D=T[t],u3=D.uroven3||[];const n=D.citanie?1:(D.uroven1?.length?1:0)+(D.uroven2?.length?1:0)+(SJ()?(u3.length?1:0):Math.min(u3.length,2));return [Math.min(n,new Set([...Object.keys(S.sc?.[t]||{}),...Object.keys(S.best?.[t]||{}).filter(k=>k[0]!=='k'),...(S.last?.[t]?[S.last[t].l]:[])]).size),n]};
+const topicScore=id=>{const c=(S.sc||{})[id]||{},b=typeof (S.best||{})[id]==='object'?S.best[id]:{},K=[...new Set([...Object.keys(c),...Object.keys(b)])];return K.length?Math.round(K.reduce((a,k)=>a+(c[k]?c[k][0]/c[k][1]:b[k]),0)/K.length):((S.last||{})[id]?S.last[id].p:null)};
+/* urobené cvičenia témy: [koľko cvičení má aspoň jedno vyhodnotenie, koľko ich téma má]; rátajú sa úrovne aj cvičenia pri kapitolách teórie */
+const lvOf=t=>{const D=T[t],u3=D.uroven3||[],kc=((D.teoria||{}).cvic||[]).length;const n=(D.citanie?1:(D.uroven1?.length?1:0)+(D.uroven2?.length?1:0)+(SJ()?(u3.length?1:0):Math.min(u3.length,2)))+kc;return [Math.min(n,new Set([...Object.keys(S.sc?.[t]||{}),...Object.keys(S.best?.[t]||{}),...(S.last?.[t]?[S.last[t].l]:[])].filter(k=>k[0]!=='k'||+k.slice(1)<kc)).size),n]};
 const donePct=t=>{const [d,n]=lvOf(t);return n?Math.round(d/n*100):0};
 const lastPill=id=>{const [d,n]=lvOf(id);return (n?`<span class="pill${d===n?' good':''}" title="Urobené cvičenia z tejto témy">hotové ${d} z ${n} · ${donePct(id)} %</span>`:'')+lastPill0(id)};
 const lastPill0=id=>{const p=topicScore(id);return p==null?'<span class="pill" title="Zatiaľ žiadne cvičenie">bez cvičenia</span>':`<span class="pill ${p>=80?'good':p<50?'bad':'acc'}" title="Priemer z priemerov jednotlivých cvičení">priemer ${p} %</span>`};
@@ -463,10 +480,26 @@ const krat=k=>`v testoch ${k.uloh!=null?k.uloh:0}× · v ${k.testov} ${zo(totT(k
 function migrate(){
   if(['1','2','3a','3b'].some(k=>typeof S.best[k]==='number')){const o={};for(const k of ['1','2','3a','3b'])if(typeof S.best[k]==='number')o[k]=S.best[k];S.best={casy:o}}
 }
-function loadLocal(){S=emptyS();try{const t=localStorage.getItem(LS);if(t){const d=JSON.parse(t);for(const k of KEYS)if(d[k])S[k]=d[k]}const lt=localStorage.getItem(LS+'-topic');if(lt&&TOPICS.includes(lt))topic=lt}catch(e){}migrate()}
+function loadLocal(){S=emptyS();try{const t=localStorage.getItem(LS);if(t){const d=JSON.parse(t);for(const k of KEYS)if(d[k])S[k]=d[k]}const lt=localStorage.getItem(LS+'-topic');if(lt&&TOPICS.includes(lt))topic=lt}catch(e){}migrate();if(SJ())for(const [id,m] of Object.entries(S.mistakes))if(m.kind==='slovo'&&m.q&&m.a&&okS(m,m.your))delete S.mistakes[id]; /* správne odpovede, ktoré staršia verzia neuznala */
+}
 const rKey=t=>LS+'-run-'+t;
-function runSave(){if(!run)return;try{const k=rKey(run.level==='mix'?'mix':isK()?run.topic+'-'+run.level:run.topic);run.done?localStorage.removeItem(k):localStorage.setItem(k,JSON.stringify(run))}catch(e){}}
-function runLoad(t){try{const x=JSON.parse(localStorage.getItem(rKey(t))||'null');return x&&!x.done?x:null}catch(e){return null}}
+/* každé cvičenie (téma + úroveň alebo kapitola) sa ukladá zvlášť, úlohy len ako id. Hotové ostane uložené aj s odpoveďami, kým nezačneš znova. */
+const runKey=(t,l)=>rKey(t+'-'+l);
+function runSave(){if(!run)return;try{
+  if(run.level==='mix'){run.done?localStorage.removeItem(rKey('mix')):localStorage.setItem(rKey('mix'),JSON.stringify(run));return}
+  const {items,set,...x}=run;if(items)x.items=items.map(r=>({id:r.it.id,perm:r.perm}));if(set)x.set=set.id;
+  localStorage.setItem(runKey(run.topic,run.level),JSON.stringify(x));localStorage.setItem(rKey(run.topic)+'-posl',run.level)}catch(e){}}
+function runLoad(t,l){try{
+  if(t==='mix'){const x=JSON.parse(localStorage.getItem(rKey('mix'))||'null');return x&&!x.done?x:null}
+  l=l||localStorage.getItem(rKey(t)+'-posl');
+  let x=l?JSON.parse(localStorage.getItem(runKey(t,l))||'null'):null;
+  if(!x){x=JSON.parse(localStorage.getItem(rKey(t))||'null');if(!x||(l&&x.level!==l))return null} /* starý formát: jedno cvičenie na tému */
+  const D=T[t];
+  if(x.set){const id=x.set.id||x.set;x.set=[...(D.uroven3||[]),...(D.citanie?D.uroven1:[])].find(s=>s.id===id);if(!x.set)return null}
+  if(x.items){const k=/^k(\d+)/.exec(x.level),P=[...(k?D.teoria.cvic[+k[1]].v:[]),...(D.uroven1||[]),...(D.uroven2||[])];
+    x.items=x.items.map(r=>({it:P.find(q=>q.id===(r.id||r.it.id)),perm:r.perm}));
+    if(x.items.some(r=>!r.it||(r.it.opts?r.it.opts.length:0)!==(r.perm?r.perm.length:0)))return null}
+  return x}catch(e){return null}}
 const inKey=(i,k)=>i.dataset.k||i.dataset.i||'#'+k;
 function runCollect(){if(!run||run.done||!$('#eval:not(:disabled),#evalmix:not(:disabled)'))return;const A={};document.querySelectorAll('#app input[type=radio]:checked').forEach(i=>A['r:'+i.name]=i.value);document.querySelectorAll('#app input[type=text]').forEach((i,k)=>{if(i.value.trim())A['t:'+inKey(i,k)]=i.value});run.ans=A;runSave()}
 function runRestore(){const A=run.ans||{};document.querySelectorAll('#app input[type=radio]').forEach(i=>{if(A['r:'+i.name]===i.value)i.checked=true});document.querySelectorAll('#app input[type=text]').forEach((i,k)=>{const v=A['t:'+inKey(i,k)];if(v!=null)i.value=v})}
@@ -710,6 +743,8 @@ function vRozbor(R){
     ${g(9,'Dohodnutá budúcnosť',600,256,260,56,tx(614,276,'dohoda alebo rozvrh')+`<rect x="616" y="287" width="18" height="18" rx="4" fill="var(--c)"/>`)}</svg></div>`}
   return `<div class="rz"><p>${esc(R.popis)}</p>${o}</div>`;
 }
+/* rozrobené cvičenie kapitoly (aspoň jedna odpoveď, ešte nevyhodnotené) */
+const kRoz=j=>{const x=runLoad(topic,'k'+j);return !!x&&!x.done&&Object.keys(x.ans||{}).length>0};
 const AIQ=['Vysvetli jednoduchšie','Daj ďalšie príklady','Vyskúšaj ma'];
 const aitHtml=()=>`<div class="aibox ait"><span class="aih">Nie je ti niečo jasné?</span><span class="aip0">Označ v texte slovo alebo vetu a klikni na „Vysvetliť označené“, alebo sa opýtaj tu:</span>${AIQ.map(q=>`<button type="button" data-at>${q}</button>`).join('')}<div class="aiout" aria-live="polite"></div><form class="aiq"><input type="search" enterkeyhint="send" maxlength="500" placeholder="Opýtaj sa na túto kapitolu…" aria-label="Otázka ku kapitole"><button class="pri">Opýtať sa</button></form></div>`;
 function vTeoria(){
@@ -722,8 +757,9 @@ function vTeoria(){
     return `${g?`<h2 class="gh">${esc(g[1])}</h2>`:''}<article class="kp ${hue(j)}${on?' on':''}" id="k${j}"><div class="kr" data-kr="${j}"><h3><button type="button" aria-expanded="${on}" aria-controls="kx${j}">${esc(kapNm(th,r))}</button></h3><p>${esc(l)}${pom?`<span class="kpm">Pomôcka: ${esc(pom)}</span>`:''}</p>${exs(x)||'<span></span>'}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></div><div class="kx" id="kx${j}"${on?'':' hidden'}><div class="kpb">
     ${v&&v.e?`<p>${esc(v.e)}</p>`:''}${vzAll(v).map((w,i)=>SK(w)?'':vzH(w,j+'-'+i)).join('')}${facts.length?`<dl class="fct">${facts.map(([a,b])=>`<div><dt>${esc(a)}</dt><dd>${esc(b)}</dd></div>`).join('')}</dl>`:''}
     ${ds.length?`<div class="dr">${ds.map(b=>`<section><h3>${esc(b.h)}${b.m?' <span class="pill warn dxm">mimo poznámok</span>':''}</h3>${b.t?`<p>${esc(b.t)}</p>`:''}${exs(b.ex)}</section>`).join('')}</div>`:''}
+    ${((th.fakty||[])[j]||[]).length?`<div class="zap"><h3>Zapamätaj si</h3><ul>${th.fakty[j].map(f=>{const i=f.indexOf(' – ');return `<li>${i>0&&i<45?`<b>${esc(f.slice(0,i))}</b>${esc(f.slice(i))}`:esc(f)}</li>`}).join('')}</ul></div>`:''}
     ${(v&&v.k)||pz?`<div class="rad">${v&&v.k?`<div><h3>Ako na to</h3><ol>${v.k.map(s=>`<li><span>${esc(s)}</span></li>`).join('')}</ol></div>`:''}${pz?`<div class="poz"><h3>Pozor</h3><p>${esc(pz)}</p></div>`:''}</div>`:''}
-    ${v&&v.iy?iyH(v.iy):''}${r[last]?`<span class="src">${esc(r[last])}</span>`:''}</div>${vzAll(v).some(SK)?`<div class="skus"><div class="skh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l4-1L19 8l-3-3L5 16zM14 7l3 3"/></svg><div><b>Teraz skúšaš ty</b><span>Teória tejto kapitoly sa skončila. Odpovedaj na otázky, hneď uvidíš, či je to správne.</span></div></div>${vzAll(v).map((w,i)=>SK(w)?vzH(w,j+'-'+i):'').join('')}</div>`:''}${cv?`<div class="cvk"><div><b>Precvič si túto kapitolu</b><span>${cv.v.length+cv.r.length} úloh${cv.r.length?`, z toho ${cv.r.length} z maturity`:', z maturity k nej žiadna nie je'}${bs!=null?`. Najlepší výsledok ${bs} %`:''}</span></div><button type="button" class="pri" data-kcv="${j}">Začať cvičenia</button></div>`:''}${aitHtml()}</div></article>`}).join('');
+    ${v&&v.iy?iyH(v.iy):''}${r[last]?`<span class="src">${esc(r[last])}</span>`:''}</div>${vzAll(v).some(SK)?`<div class="skus"><div class="skh"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l4-1L19 8l-3-3L5 16zM14 7l3 3"/></svg><div><b>Teraz skúšaš ty</b><span>Teória tejto kapitoly sa skončila. Odpovedaj na otázky, hneď uvidíš, či je to správne.</span></div></div>${vzAll(v).map((w,i)=>SK(w)?vzH(w,j+'-'+i):'').join('')}</div>`:''}${cv?`<div class="cvk"><div><b>Precvič si túto kapitolu</b><span>${cv.v.length+cv.r.length} úloh${cv.r.length?`, z toho ${cv.r.length} z maturity`:', z maturity k nej žiadna nie je'}${bs!=null?`. Najlepší výsledok ${bs} %`:''}</span></div><button type="button" class="pri" data-kcv="${j}">${kRoz(j)?'Pokračovať v cvičeniach':bs!=null?'Precvičiť znova':'Začať cvičenia'}</button></div>`:''}${aitHtml()}</div></article>`}).join('');
   const mn=(D.pomocky_nove||[]).length?`<section class="paper kp" id="kpom"><h2>Pomôcky</h2><p class="mut small" style="margin:0">${SJ()?'Pomôcky na zapamätanie, navrhla ich appka.':'Tieto skratky nie sú v poznámkach, navrhla ich appka.'}</p><div class="cards">${D.pomocky_nove.map(m=>`<div class="mn"><b>${esc(m.skratka)}</b><p>${esc(m.vyznam)}</p></div>`).join('')}</div></section>`:'';
   const traps=D.pasce.map(p=>`<div class="trap"><h3>${esc(p.pravidlo)}</h3><p>${esc(p.priklad)}</p><div class="row small">${p.skratka?`<span class="pill acc">${esc(p.skratka)}</span>`:''}<span class="mut">${kapRef(p.ref)}</span></div></div>`).join('');
   const obr=(D.obrazky||[]).length?`<div class="sec"><h2>Obrázky v hlave</h2><ul>${D.obrazky.map(o=>`<li>${esc(o)}</li>`).join('')}</ul></div>`:'';
@@ -740,7 +776,7 @@ const KO={},kapOn=j=>!!(KO[topic]&&KO[topic][j]);
 function kapSet(j,on){const k=$('#k'+j);if(!k||!k.querySelector('.kx'))return;(KO[topic]=KO[topic]||{})[j]=on;k.classList.toggle('on',on);k.querySelector('.kx').hidden=!on;k.querySelector('.kr button').setAttribute('aria-expanded',on)}
 const kapGo=j=>{const k=$('#k'+j);if(!k)return;kapSet(j,true);k.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})};
 document.addEventListener('click',e=>{const r=e.target.closest('[data-kr]');if(r&&(e.target.closest('button')||getSelection().isCollapsed))kapSet(r.dataset.kr,!kapOn(r.dataset.kr));
-  const c=e.target.closest('[data-kcv]');if(c){const l='k'+c.dataset.kcv;run=runLoad(topic+'-'+l);if(!run)newRun(l);location.hash=topic+'-cvicenia'}
+  const c=e.target.closest('[data-kcv]');if(c){const l='k'+c.dataset.kcv;run=runLoad(topic,l);if(!run||run.done)newRun(l);location.hash=topic+'-cvicenia'}
   const z=e.target.closest('[data-kback]');if(z){const j=z.dataset.kback;(KO[topic]=KO[topic]||{})[j]=true;kapBack=j;location.hash=topic+'-teoria'}});
 let kapBack=null;
 document.addEventListener('click',e=>{const b=e.target.closest('[data-kap]');if(b)kapGo(b.dataset.kap)});
@@ -765,7 +801,7 @@ function newRun(level){
   else if(level==='2')run={topic,level,items:shuffle(D.uroven2).map(it=>({it,perm:it.opts?(it.zdroj?[0,1,2,3]:shuffle([0,1,2,3])):null})),done:false};
   else run={topic,level,set:D.uroven3[level==='3a'?0:1],done:false};
 }
-function optsHtml(name,opts,perm){return `<div class="opts">${perm.map((oi,k)=>`<label class="opt" data-o="${oi}"><input type="radio" name="${name}" value="${oi}"><span class="let">${'ABCDEFGHIJ'[k]}</span>${esc(opts[oi])}</label>`).join('')}</div>`}
+function optsHtml(name,opts,perm){return `<div class="opts">${perm.map((oi,k)=>`<label class="opt" data-o="${oi}"><input type="radio" name="${name}" value="${oi}"><span class="let">${'ABCDEFGHIJ'[k]}</span><span class="ot">${esc(opts[oi])}</span></label>`).join('')}</div>`}
 const qn=i=>`<span class="qn">${i+1}.</span>`;
 /* ďalšia úroveň cvičení tejto témy, ktorá má dáta; null = posledná */
 const lvOk=l=>{const D=T[topic],u=D['uroven'+l.replace(/[ab]$/,'')];return l==='3a'?!!(u&&u[0]):l==='3b'?!!(u&&u[1]):!!(u&&u.length)};
@@ -900,15 +936,16 @@ function vCitanie(){
   const sel=`<div class="rsel"><label class="mut small" for="citSel">Text</label><select id="citSel"><option value="rand"${run.pick==='rand'?' selected':''}>Náhodný text</option>${L.map(x=>`<option value="${x.id}"${run.pick===x.id?' selected':''}>${x.vymyslena?'Vymyslený':x.rok} · ${esc(x.nazov)}</option>`).join('')}</select>${best!=null?`<span class="pill">najlepšie ${best} %</span>`:''}<span class="mut small">${L.filter(x=>!x.vymyslena).length} textov z testov, ${L.filter(x=>x.vymyslena).length} vymyslené</span></div>`;
   return `<div class="paper">${sel}<div id="score"></div>${citBody(s)}${KBD}<div class="row" style="margin-top:22px"><button class="pri" id="eval">Vyhodnotiť</button><button id="again">Iný text</button></div></div>`;
 }
-function finishEval(ok,total){
+function finishEval(ok,total,znova){
   const pct=total?Math.round(ok/total*100):0;
-  const b=S.best[topic]=S.best[topic]||{};b[run.level]=Math.max(b[run.level]??0,pct);
-  if(isK())studied();else{S.last=S.last||{};S.last[topic]={p:pct,l:run.level,d:Date.now()};
-  S.sc=S.sc||{};const sc=S.sc[topic]=S.sc[topic]||{},o=sc[run.level]||[0,0];sc[run.level]=[o[0]+pct,o[1]+1];studied()}
-  run.done=true;save();updNav();
-  $('#score').innerHTML=scoreHtml(ok,total,ok<total?'Chyby sa uložili do denníka chýb, vrátia sa ti zajtra na opakovanie.':'Bez chyby.');
-  $('#eval').disabled=true;
+  $('#score').innerHTML=scoreHtml(ok,total,ok<total?'Chyby sa uložili do denníka chýb, vrátia sa ti zajtra na opakovanie.':'Bez chyby.')+'<div class="row znova"><button class="pri" data-znova="1">Skúsiť znova</button></div>';
+  $('#eval').disabled=true;$('#eval').hidden=true;$('#again').classList.add('pri');if(!run.cit)$('#again').textContent='Skúsiť znova';
   const ad=$('#alldone');if(ad)ad.hidden=false;
+  if(znova)return;
+  const b=S.best[topic]=S.best[topic]||{};b[run.level]=Math.max(b[run.level]??0,pct);
+  S.last=S.last||{};S.last[topic]={p:pct,l:run.level,d:Date.now()};
+  S.sc=S.sc||{};const sc=S.sc[topic]=S.sc[topic]||{},o=sc[run.level]||[0,0];sc[run.level]=[o[0]+pct,o[1]+1];studied();
+  run.done=true;save();updNav();
   $('#score').scrollIntoView({behavior:'smooth',block:'start'});
 }
 function sentenceFor(s,n){
@@ -1012,9 +1049,9 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')aipX()});
 document.addEventListener('pointerdown',e=>{const p=$('#aip');if(p&&!p.contains(e.target))aipX()});
 function markOpts(box,a,chosen){box.querySelectorAll('label.opt').forEach(l=>{const o=+l.dataset.o,g=o===a,b=o===chosen&&!g;l.classList.toggle('good',g);l.classList.toggle('bad',b);const tg=g?(o===chosen?'tvoja odpoveď · správne':'správna odpoveď'):b?'tvoja odpoveď':'';if(tg&&!l.querySelector('.tag'))l.insertAdjacentHTML('beforeend',`<span class="tag">${tg}</span>`);l.querySelector('input').disabled=true})}
 function scoreHtml(ok,total,note){const pct=Math.round(ok/total*100);return `<div class="score"><b>${pct} %</b><span>${ok} z ${total} správne</span><span class="mut small">${note}</span></div>`}
-function evaluate(){
-  if(run.done)return;
-  if(run.cit){const [ok,total]=citEval(run.set,topic,true);return finishEval(ok,total)}
+function evaluate(znova){
+  if(run.done&&!znova)return;if(!znova)runCollect();const am=znova?()=>{}:addMistake;
+  if(run.cit){const [ok,total]=citEval(run.set,topic,!znova);return finishEval(ok,total,znova)}
   let ok=0,total=0;
   if(SJ()){
     const L3=run.level==='3',arr=L3?run.set.items.map(it=>({it})):run.items;
@@ -1023,11 +1060,11 @@ function evaluate(){
       if(it.opts){
         const c=li.querySelector('input:checked'),ch=c?+c.value:-1,g=ch===it.a;markOpts(li,it.a,ch);
         li.querySelector('.fb').innerHTML=fbHtml(g,(L3?'ABCD'[it.a]+' ':'')+it.opts[it.a],it.why,it.ref,it.zdroj||null);
-        if(g)ok++;else addMistake({id:mid,t:topic,lv:isK()?(it.opts?'1':'2'):run.level,kind:'abcd',q:it.q,opts:it.opts,a:it.a,your:ch>=0?it.opts[ch]:'(bez odpovede)',why:it.why,ref:it.ref,zdroj:it.zdroj||null,uk});
+        if(g)ok++;else am({id:mid,t:topic,lv:isK()?(it.opts?'1':'2'):run.level,kind:'abcd',q:it.q,opts:it.opts,a:it.a,your:ch>=0?it.opts[ch]:'(bez odpovede)',why:it.why,ref:it.ref,zdroj:it.zdroj||null,uk});
       }else{
-        const inp=li.querySelector('input'),g=it.a.includes(normS(inp.value));inp.classList.add(g?'good':'bad');inp.disabled=true;
+        const inp=li.querySelector('input'),g=okS({...it,zdroj:it.zdroj||run!==null&&cur==='test'},inp.value);inp.classList.add(g?'good':'bad');inp.disabled=true;
         li.querySelector('.fb').innerHTML=fbHtml(g,it.disp,it.why,it.ref,it.zdroj||null)+(!g&&it.pozn?`<span class="pozn">Poznámka z kľúča: ${esc(it.pozn)}</span>`:'');
-        if(g)ok++;else addMistake({id:mid,t:topic,lv:isK()?(it.opts?'1':'2'):run.level,kind:'slovo',q:it.q,a:it.a,disp:it.disp,your:inp.value.trim()||'(bez odpovede)',why:it.why,ref:it.ref,zdroj:it.zdroj||null,uk});
+        if(g)ok++;else am({id:mid,t:topic,lv:isK()?(it.opts?'1':'2'):run.level,kind:'slovo',q:it.q,a:it.a,disp:it.disp,your:inp.value.trim()||'(bez odpovede)',why:it.why,ref:it.ref,zdroj:it.zdroj||null,uk});
       }
     });
   }
@@ -1037,12 +1074,12 @@ function evaluate(){
       if(it.opts){
         const c=li.querySelector('input:checked'),ch=c?+c.value:-1,g=ch===it.a;
         markOpts(li,it.a,ch);li.querySelector('.fb').innerHTML=fbHtml(g,it.opts[it.a],it.why,it.ref,it.zdroj||null);
-        if(g)ok++;else addMistake({id:it.id,kind:'abcd',q:it.q,opts:it.opts,a:it.a,your:ch>=0?it.opts[ch]:'(bez odpovede)',why:it.why,ref:it.ref,zdroj:it.zdroj||null});
+        if(g)ok++;else am({id:it.id,kind:'abcd',q:it.q,opts:it.opts,a:it.a,your:ch>=0?it.opts[ch]:'(bez odpovede)',why:it.why,ref:it.ref,zdroj:it.zdroj||null});
       }else{
         const inp=li.querySelector('input'),v=norm(inp.value),g=it.a.map(norm).includes(v);
         inp.classList.add(g?'good':'bad');inp.disabled=true;
         li.querySelector('.fb').innerHTML=fbHtml(g,it.a.join(' / '),it.why,it.ref,it.zdroj||null);
-        if(g)ok++;else addMistake({id:it.id,kind:'slovo',q:it.q,a:it.a,your:inp.value.trim()||'(bez odpovede)',why:it.why,ref:it.ref,zdroj:it.zdroj||null});
+        if(g)ok++;else am({id:it.id,kind:'slovo',q:it.q,a:it.a,your:inp.value.trim()||'(bez odpovede)',why:it.why,ref:it.ref,zdroj:it.zdroj||null});
       }
     });
   }else{
@@ -1051,7 +1088,7 @@ function evaluate(){
       s.items.forEach(it=>{
         const box=document.querySelector(`.sr[data-n="${it.n}"]`),c=box.querySelector('input:checked'),ch=c?+c.value:-1,g=ch===it.a;total++;
         markOpts(box,it.a,ch);box.querySelector('.fb').innerHTML=fbHtml(g,'ABCD'[it.a]+' '+it.opts[it.a],it.why,it.ref,it.zdroj||null);
-        if(g)ok++;else addMistake({id:s.id+'-'+it.n,kind:'abcd',q:sentenceFor(s,it.n),opts:it.opts,a:it.a,your:ch>=0?it.opts[ch]:'(bez odpovede)',why:it.why,ref:it.ref,zdroj:it.zdroj||null});
+        if(g)ok++;else am({id:s.id+'-'+it.n,kind:'abcd',q:sentenceFor(s,it.n),opts:it.opts,a:it.a,your:ch>=0?it.opts[ch]:'(bez odpovede)',why:it.why,ref:it.ref,zdroj:it.zdroj||null});
       });
     }else{
       const out=[];
@@ -1059,12 +1096,12 @@ function evaluate(){
         const inp=document.querySelector(`.inl input[data-n="${it.n}"]`),v=norm(inp.value),g=it.a.map(norm).includes(v);total++;
         inp.classList.add(g?'good':'bad');inp.disabled=true;
         out.push(`<div class="sr"><span class="sn">${it.n}</span><div class="fb" style="margin:0">${fbHtml(g,it.a.join(' / '),it.why,it.ref,it.zdroj||null)}</div></div>`);
-        if(g)ok++;else addMistake({id:s.id+'-'+it.n,kind:'slovo',q:sentenceFor(s,it.n),a:it.a,your:inp.value.trim()||'(bez odpovede)',why:it.why,ref:it.ref,zdroj:it.zdroj||null});
+        if(g)ok++;else am({id:s.id+'-'+it.n,kind:'slovo',q:sentenceFor(s,it.n),a:it.a,your:inp.value.trim()||'(bez odpovede)',why:it.why,ref:it.ref,zdroj:it.zdroj||null});
       });
       $('#sheetfb').innerHTML=out.join('');
     }
   }
-  finishEval(ok,total);
+  finishEval(ok,total,znova);
 }
 
 /* ---------- KARTIČKY ---------- */
@@ -1127,7 +1164,7 @@ function dFilterBar(){
 }
 function vDennik(){
   if(!run||run.level!=='mix')run=runLoad('mix')||run;
-  if(run&&run.level==='mix')return vMix();
+  if(run&&run.level==='mix'&&!run.done)return vMix();
   const list=fList(),due=list.filter(isDue);
   const groups={};
   list.forEach(m=>{const k=gKey(m);(groups[k]=groups[k]||[]).push(m)});
@@ -1198,7 +1235,7 @@ function evalMix(){
   if(run.done)return;let ok=0;const st={done:0,next:0,again:0},dn=run.mode==='dnes';
   run.items.forEach((r,i)=>{
     const m=r.m,li=document.querySelector(`.q[data-i="${i}"]`);let g;
-    if(m.kind==='slovo'){const inp=li.querySelector('input');g=m.chk==='r'?checkR(m,inp.value):expA(m.a).map(SJ()?normS:norm).includes((SJ()?normS:norm)(inp.value));inp.classList.add(g?'good':'bad');inp.disabled=true;li.querySelector('.fb').innerHTML=fbHtml(g,m.disp||m.a.join(' / '),m.why,m.ref,m.stara?undefined:(m.zdroj||null))}
+    if(m.kind==='slovo'){const inp=li.querySelector('input');g=m.chk==='r'?checkR(m,inp.value):SJ()?okS(m,inp.value):expA(m.a).map(norm).includes(norm(inp.value));inp.classList.add(g?'good':'bad');inp.disabled=true;li.querySelector('.fb').innerHTML=fbHtml(g,m.disp||m.a.join(' / '),m.why,m.ref,m.stara?undefined:(m.zdroj||null))}
     else if(m.kind==='tf'){
       const c1=li.querySelector(`input[name="mt${i}"]:checked`),c2=li.querySelector(`input[name="mp${i}"]:checked`),t=c1?+c1.value:-1,p=c2?+c2.value:-1;g=t===m.tf&&p===m.p;
       li.querySelectorAll('.lets label').forEach(l=>{const inp=l.querySelector('input'),o=+inp.value,isT=inp.name[1]==='t',right=isT?m.tf:m.p,ch=isT?t:p;l.classList.toggle('good',o===right);l.classList.toggle('bad',o===ch&&o!==right);inp.disabled=true});
@@ -1367,7 +1404,7 @@ function exEvaluate(rec){
       if(it.zrusena)return;const li=document.querySelector(`#exam .q[data-n="${it.n}"]`);if(!li)return;
       const X=idxOf(r,it.n),why=X?X.why:'Odpoveď podľa oficiálneho kľúča.',ref=X?X.ref:'celý test';let g,your;
       if(it.opts){const c=li.querySelector('input:checked'),ch=c?+c.value:-1;g=ch===it.a;markOpts(li,it.a,ch);your=ch>=0?it.opts[ch]:'(bez odpovede)';li.querySelector('.fb').innerHTML=fbHtml(g,'ABCD'[it.a]+' '+it.opts[it.a],why,ref,`${src}, úloha ${it.n}`)}
-      else{const inp=li.querySelector('input');g=it.a.includes(normS(inp.value));inp.classList.add(g?'good':'bad');inp.disabled=true;your=inp.value.trim()||'(bez odpovede)';li.querySelector('.fb').innerHTML=fbHtml(g,it.disp,why,ref,`${src}, úloha ${it.n}`)+(!g&&it.pozn?`<span class="pozn">Poznámka z kľúča: ${esc(it.pozn)}</span>`:'')}
+      else{const inp=li.querySelector('input');g=okS({...it,zdroj:it.zdroj||run!==null&&cur==='test'},inp.value);inp.classList.add(g?'good':'bad');inp.disabled=true;your=inp.value.trim()||'(bez odpovede)';li.querySelector('.fb').innerHTML=fbHtml(g,it.disp,why,ref,`${src}, úloha ${it.n}`)+(!g&&it.pozn?`<span class="pozn">Poznámka z kľúča: ${esc(it.pozn)}</span>`:'')}
       const k=it.uk;byUk[k]=byUk[k]||[0,0];byUk[k][1]++;if(g){byUk[k][0]++;OK++}TOT++;
       if(!g&&rec)addMistake({id:`T${r}-${it.n}`,t:X?X.t:'celytest',lv:X?X.lv:'',kind:it.opts?'abcd':'slovo',q:it.q,opts:it.opts,a:it.a,disp:it.disp,pozn:it.pozn,your,why,ref,zdroj:`${src}, úloha ${it.n}`,uk:it.uk,lab:lab(it.n)});
     });
@@ -1412,7 +1449,7 @@ function afterRender(){
     if(EX.done)exEvaluate(false);
     exTick();
   }else{clearInterval(tick);tick=null}
-  if(run&&!run.done&&$('#eval:not(:disabled),#evalmix:not(:disabled)')){runRestore();runSave()}
+  if(run&&$('#eval:not(:disabled),#evalmix:not(:disabled)')){runRestore();if(!run.done)runSave();else if($('#eval'))evaluate(true)}
 }
 
 /* ---------- ROUTER ---------- */
@@ -1533,8 +1570,8 @@ document.addEventListener('click',e=>{
   const t=e.target.closest('button,#flash');if(!t)return;
   const d=t.dataset;
   if(d.subj){if(d.subj!==SUBJ||cur==='predmet')pickSubj(d.subj).catch(fail)}
-  else if(d.lv){newRun(d.lv);render()}
-  else if(d.nextlv){newRun(d.nextlv);render();$('.paper').scrollIntoView({block:'start'})}
+  else if(d.lv){run=runLoad(topic,d.lv);if(!run)newRun(d.lv);render()}
+  else if(d.nextlv){run=runLoad(topic,d.nextlv);if(!run)newRun(d.nextlv);render();$('.paper').scrollIntoView({block:'start'})}
   else if(d.del){delete S.mistakes[d.del];save();render()}
   else if(d.delkap){for(const [id,m] of Object.entries(S.mistakes))if(gKey(m)===d.delkap)delete S.mistakes[id];save();render()}
   else if(d.hide){S.hidden[d.hide]=true;save();render()}
@@ -1546,7 +1583,7 @@ document.addEventListener('click',e=>{
   else if(t.id==='impbtn')$('#impf').click();
   else if(t.id==='clearyes'){S.mistakes={};confirmAll=false;save();render()}
   else if(t.id==='eval')evaluate();
-  else if(t.id==='again'){if(run.cit)newCit('rand');else newRun(run.level);render()}
+  else if(t.id==='again'||d.znova){if(run.cit)newCit('rand');else newRun(run.level);render();if(d.znova||t.classList.contains('pri'))$('.paper').scrollIntoView({block:'start'})}
   else if(t.id==='flip'||t.id==='flash'){if(!cardFlip){cardFlip=true;render()}}
   else if(t.id==='yes')cardAnswer(true);
   else if(t.id==='no')cardAnswer(false);
