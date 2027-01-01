@@ -174,6 +174,8 @@ mark{background:light-dark(#ffe9a8,#4a3a10);color:inherit;padding:0 2px;border-r
 .uktext{font-size:16px;line-height:1.7;margin:0 0 22px;padding:18px 20px;border-radius:var(--r);background:var(--soft);max-width:80ch}
 .ukhead{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:0 0 10px}
 details.ukd{margin:-4px 0 12px}details.ukd summary{cursor:pointer;color:var(--acc);font-size:14px;font-weight:500;min-height:32px;display:flex;align-items:center}
+.qs .q>.pill.acc{display:table;margin:0 0 10px}
+li.ukn{list-style:none;margin:22px 0 10px}li.ukn details.ukd{margin:0}
 details.ukd .uktext{margin:8px 0 0;font-size:15px}
 .qt.sj{font-size:16px}
 .pozn{display:block;margin-top:6px;font-size:13px;color:var(--mut)}
@@ -477,7 +479,10 @@ const totT=k=>k.testov_z||M.testov_spolu;
 const pctTests=k=>k.testov!=null?Math.round(k.testov/totT(k)*100):null;
 const krat=k=>`v testoch ${k.uloh!=null?k.uloh:0}× · v ${k.testov} ${zo(totT(k))} ${totT(k)} testov`;
 
+/* úlohy vyradené z appky: preč aj z denníka chýb */
+const ZRUS=['sp1-v5','spk-1-3','su1-v6','sv1-v5','sok-2-3'];
 function migrate(){
+  ZRUS.forEach(i=>delete S.mistakes[i]);
   if(['1','2','3a','3b'].some(k=>typeof S.best[k]==='number')){const o={};for(const k of ['1','2','3a','3b'])if(typeof S.best[k]==='number')o[k]=S.best[k];S.best={casy:o}}
 }
 function loadLocal(){S=emptyS();try{const t=localStorage.getItem(LS);if(t){const d=JSON.parse(t);for(const k of KEYS)if(d[k])S[k]=d[k]}const lt=localStorage.getItem(LS+'-topic');if(lt&&TOPICS.includes(lt))topic=lt}catch(e){}migrate();if(SJ())for(const [id,m] of Object.entries(S.mistakes))if(m.kind==='slovo'&&m.q&&m.a&&okS(m,m.your))delete S.mistakes[id]; /* správne odpovede, ktoré staršia verzia neuznala */
@@ -498,6 +503,7 @@ function runLoad(t,l){try{
   if(x.set){const id=x.set.id||x.set;x.set=[...(D.uroven3||[]),...(D.citanie?D.uroven1:[])].find(s=>s.id===id);if(!x.set)return null}
   if(x.items){const k=/^k(\d+)/.exec(x.level),P=[...(k?D.teoria.cvic[+k[1]].v:x.level==='v'?D.teoria.cvic.flatMap(c=>c.v):[]),...(D.uroven1||[]),...(D.uroven2||[])];
     x.items=x.items.map(r=>({it:P.find(q=>q.id===(r.id||r.it.id)),perm:r.perm,k:r.k}));
+    if(x.items.some(r=>!r.it)){const A={},L=[];x.items.forEach((r,i)=>{if(!r.it)return;const n=L.push(r)-1,a=x.ans||{};for(const p of ['r:q','t:'])if(a[p+i]!=null)A[p+n]=a[p+i]});if(!L.length)return null;x.items=L;x.ans=A} /* medzitým vyradená úloha: ostatné odpovede ostanú */
     if(x.items.some(r=>!r.it||(r.it.opts?r.it.opts.length:0)!==(r.perm?r.perm.length:0)))return null}
   return x}catch(e){return null}}
 const inKey=(i,k)=>i.dataset.k||i.dataset.i||'#'+k;
@@ -787,6 +793,10 @@ const LV=[['1','1 · Výber z možností'],['2','2 · Jedno slovo'],['3a','3A ·
 const LVS=()=>SJ()?[['1','Ú1 · Výber A–D'],['2','Ú2 · Krátka odpoveď'],['3','Ú3 · Celá ukážka']]:LV;
 const DAVKA=15;
 const ukDet=k=>k&&UK[k]?`<details class="ukd"><summary>Zobraziť ukážku (${esc(UK[k].zdroj)})</summary><div class="uktext">${hl(UK[k].text)}</div></details>`:'';
+/* úlohy k tej istej ukážke idú za sebou a text je raz nad nimi, aby sa nedal pomýliť s ukážkou inej úlohy */
+const ukSpolu=L=>{const o=[],G={};L.forEach(x=>{const u=x.it.uk;if(!u)o.push([x]);else if(G[u])G[u].push(x);else o.push(G[u]=[x])});return o.flat()};
+const ukNad=(L,j)=>{const u=L[j].it.uk;if(!u||!UK[u]||(j&&L[j-1].it.uk===u))return '';let e=j;while(L[e+1]&&L[e+1].it.uk===u)e++;
+  return `<li class="ukn"><details class="ukd" open><summary>${e>j?`Ukážka k úlohám ${j+1} – ${e+1}`:`Ukážka k úlohe ${j+1}`} (${esc(UK[u].zdroj)})</summary><div class="uktext">${hl(UK[u].text)}</div></details></li>`};
 const isK=()=>!!run&&/^k\d/.test(run.level||'');
 /* „Všetky“ (level v): cvičenia všetkých kapitol témy pod sebou, každá kapitola sa vyhodnocuje zvlášť; run.hot[k]=[správne,spolu], k = číslo kapitoly, posledná skupina sú zvyšné úlohy témy */
 const isV=()=>!!run&&run.level==='v';
@@ -795,14 +805,15 @@ const permIt=it=>it.opts?(it.zdroj?it.opts.map((_,i)=>i):shuffle(it.opts.map((_,
 function newRun(level){
   const D=T[topic];
   if(level==='v'){const C=D.teoria.cvic,A=[...(D.uroven1||[]),...(D.uroven2||[])],dal=new Set(C.flatMap(c=>c.r)),L=[];
-    C.forEach((c,k)=>[...c.v,...c.r.map(i=>A.find(x=>x.id===i)).filter(Boolean)].forEach(it=>L.push({it,k,perm:permIt(it)})));
-    A.filter(x=>!dal.has(x.id)).forEach(it=>L.push({it,k:C.length,perm:permIt(it)}));
+    const pr=(I,k)=>L.push(...ukSpolu(I.map(it=>({it,k,perm:permIt(it)}))));
+    C.forEach((c,k)=>pr([...c.v,...c.r.map(i=>A.find(x=>x.id===i)).filter(Boolean)],k));
+    pr(A.filter(x=>!dal.has(x.id)),C.length);
     run={topic,level,items:L,hot:{},done:false};return}
   if(/^k\d/.test(level)){const c=D.teoria.cvic[+level.slice(1)],A=[...(D.uroven1||[]),...(D.uroven2||[])],P=it=>({it,perm:it.opts?(it.zdroj?it.opts.map((_,i)=>i):shuffle(it.opts.map((_,i)=>i))):null});
-    run={topic,level,items:[...shuffle(c.v),...c.r.map(i=>A.find(x=>x.id===i)).filter(Boolean)].map(P),done:false};run.n=run.items.length;return}
+    run={topic,level,items:[...shuffle(c.v),...c.r.map(i=>A.find(x=>x.id===i)).filter(Boolean)].map(P),done:false};run.items=ukSpolu(run.items);run.n=run.items.length;return}
   if(SJ()){
     if(level==='3'){const L=D.uroven3;let i=Math.floor(Math.random()*L.length);if(L.length>1&&run&&run.set&&run.topic===topic&&L[i].id===run.set.id)i=(i+1)%L.length;run={topic,level,set:L[i],done:false}}
-    else{const src=level==='1'?D.uroven1:D.uroven2;run={topic,level,n:src.length,items:shuffle(src).slice(0,DAVKA).map(it=>({it,perm:it.opts?(it.zdroj?[0,1,2,3]:shuffle([0,1,2,3])):null})),done:false}}
+    else{const src=level==='1'?D.uroven1:D.uroven2;run={topic,level,n:src.length,items:ukSpolu(shuffle(src).slice(0,DAVKA).map(it=>({it,perm:it.opts?(it.zdroj?[0,1,2,3]:shuffle([0,1,2,3])):null}))),done:false}}
     return;
   }
   if(level==='1')run={topic,level,items:shuffle(D.uroven1).map(it=>({it,perm:it.opts?(it.zdroj?[0,1,2,3]:shuffle([0,1,2,3])):null})),done:false};
@@ -831,7 +842,7 @@ function vCvicenia(){
       <ol class="qs">${st.items.map((it,i)=>`<li class="q" data-i="${i}"><p class="qt sj"><span class="qn">${it.n}.</span>${hl(it.q)}</p>${it.opts?optsHtml('u'+i,it.opts,[0,1,2,3]):inpS(i)}<div class="fb"></div></li>`).join('')}</ol>`;
     }else{
       const pok=isK()?'Vyber možnosť alebo napíš krátku odpoveď. Úlohy s rokom sú zo skutočných maturít.':run.level==='1'?'Vyber správnu možnosť.':'Napíš krátku odpoveď (slovo alebo niekoľko slov). Na veľkých a malých písmenách nezáleží, na pravopise áno.';
-      body=`${zad(pok,null,run.n>run.items.length?`Zobrazuje sa ${run.items.length} náhodných z ${run.n} úloh, ďalšie dostaneš cez „Nové poradie / znova“.`:'')}<ol class="qs">${run.items.map((r,i)=>`<li class="q" data-i="${i}"><p class="qt sj">${qn(i)}${hl(r.it.q)}</p>${isK()&&r.it.zdroj?`<span class="pill acc">${esc(r.it.zdroj)}</span>`:''}${ukDet(r.it.uk)}${r.it.opts?optsHtml('q'+i,r.it.opts,r.perm):inpS(i)}<div class="fb"></div></li>`).join('')}</ol>`;
+      body=`${zad(pok,null,run.n>run.items.length?`Zobrazuje sa ${run.items.length} náhodných z ${run.n} úloh, ďalšie dostaneš cez „Nové poradie / znova“.`:'')}<ol class="qs">${run.items.map((r,i)=>`${ukNad(run.items,i)}<li class="q" data-i="${i}"><p class="qt sj">${qn(i)}${hl(r.it.q)}</p>${isK()&&r.it.zdroj?`<span class="pill acc">${esc(r.it.zdroj)}</span>`:''}${r.it.opts?optsHtml('q'+i,r.it.opts,r.perm):inpS(i)}<div class="fb"></div></li>`).join('')}</ol>`;
     }
   }
   else if(run.level==='1'||run.level==='2'){
@@ -857,18 +868,29 @@ function vVsetky(seg){
   const th=T[topic].teoria,n=th.cvic.length,best=S.best[topic]||{};
   const sk=[...Array(n+1).keys()].map(k=>{const L=run.items.map((r,i)=>[r,i]).filter(x=>x[0].k===k);if(!L.length)return '';
     return `<section class="skv" id="sk${k}"><h2 class="gh">${k<n?esc(kapNm(th,th.riadky[k])):'Ďalšie úlohy k téme'}${best['k'+k]!=null?`<span class="pill">najlepšie ${best['k'+k]} %</span>`:''}</h2><div class="sks"></div>
-    <ol class="qs">${L.map(([r,i],j)=>`<li class="q" data-i="${i}"><p class="qt sj">${qn(j)}${hl(r.it.q)}</p>${r.it.zdroj?`<span class="pill acc">${esc(r.it.zdroj)}</span>`:''}${ukDet(r.it.uk)}${r.it.opts?optsHtml('q'+i,r.it.opts,r.perm):`<input type="text" data-i="${i}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Odpoveď ${j+1}">`}<div class="fb"></div></li>`).join('')}</ol>
+    <ol class="qs">${L.map(([r,i],j)=>`${ukNad(L.map(x=>x[0]),j)}<li class="q" data-i="${i}"><p class="qt sj">${qn(j)}${hl(r.it.q)}</p>${r.it.zdroj?`<span class="pill acc">${esc(r.it.zdroj)}</span>`:''}${r.it.opts?optsHtml('q'+i,r.it.opts,r.perm):`<input type="text" data-i="${i}" autocomplete="off" autocapitalize="off" spellcheck="false" aria-label="Odpoveď ${j+1}">`}<div class="fb"></div></li>`).join('')}</ol>
     <div class="row skr"><button class="pri" data-evsk="${k}">Vyhodnotiť túto časť</button></div></section>`}).join('');
-  return `<div class="paper">${seg}${zad('Tu máš pod sebou všetky cvičenia tejto témy. Vyber možnosť alebo napíš krátku odpoveď.',null,'Každú kapitolu vyhodnotíš zvlášť tlačidlom pod ňou. Odpovede sa ukladajú priebežne. Úlohy s rokom sú zo skutočných maturít.')}${sk}<div class="row" style="margin-top:28px"><button data-mapto="${topic}">← Späť na mapu</button></div></div>`;
+  const zost=run.items.some(r=>!run.hot[r.k]);
+  return `<div class="paper">${seg}<div id="score"></div>${zad('Tu máš pod sebou všetky cvičenia tejto témy. Vyber možnosť alebo napíš krátku odpoveď.',null,'Každú kapitolu môžeš vyhodnotiť zvlášť, alebo naraz všetky tlačidlom „Vyhodnotiť všetko“ úplne dole. Odpovede sa ukladajú priebežne. Úlohy s rokom sú zo skutočných maturít.')}${sk}${KBD}<div class="row" style="margin-top:28px">${zost?'<button class="pri" id="evalv">Vyhodnotiť všetko</button>':''}<button data-mapto="${topic}">← Späť na mapu</button></div></div>`;
 }
 /* výsledok jednej skupiny v zobrazení „Všetky“ */
-function skHotovo(k,ok,total,znova){
+function skSpolu(){const H=Object.values(run.hot),b=$('#evalv');if(run.items.some(r=>!run.hot[r.k]))return;if(b)b.remove();
+  const ok=H.reduce((a,h)=>a+h[0],0),n=H.reduce((a,h)=>a+h[1],0);$('#score').innerHTML=scoreHtml(ok,n,'Spolu za všetky kapitoly.')}
+/* vyhodnotí naraz všetky kapitoly, ktoré ešte nie sú vyhodnotené */
+function evalVsetko(){
+  const L=run.items.map((r,i)=>[r,i]).filter(([r])=>!run.hot[r.k]);runCollect();const A=run.ans,
+    bez=L.filter(([r,i])=>A[(r.it.opts?'r:q':'t:')+i]==null).length;
+  if(bez&&!confirm(`Bez odpovede: ${bez} z ${L.length} úloh. Zarátajú sa ako chyby. Vyhodnotiť aj tak?`))return;
+  [...new Set(L.map(([r])=>r.k))].forEach(k=>evaluate(false,k,true));
+  $('#score').scrollIntoView({behavior:'smooth',block:'start'});
+}
+function skHotovo(k,ok,total,znova,naraz){
   const s=$('#sk'+k);s.querySelector('.sks').innerHTML=scoreHtml(ok,total,ok<total?'Chyby sa uložili do denníka chýb, vrátia sa ti zajtra na opakovanie.':'Bez chyby.');
   s.querySelector('.skr').innerHTML=`<button data-znsk="${k}">Skúsiť znova</button>`;
-  if(znova)return;
-  run.hot[k]=[ok,total];const pct=total?Math.round(ok/total*100):0;
+  if(znova){run.hot[k]=[ok,total];skSpolu();return}
+  run.hot[k]=[ok,total];skSpolu();const pct=total?Math.round(ok/total*100):0;
   if(k<T[topic].teoria.cvic.length)zapis('k'+k,pct);
-  studied();save();updNav();s.scrollIntoView({behavior:'smooth',block:'start'});
+  studied();save();updNav();if(!naraz)s.scrollIntoView({behavior:'smooth',block:'start'});
 }
 function skZnova(k){
   delete run.hot[k];run.items.forEach((r,i)=>{if(r.k===k){r.perm=permIt(r.it);if(run.ans){delete run.ans['r:q'+i];delete run.ans['t:'+i]}}});
@@ -1082,7 +1104,7 @@ document.addEventListener('keydown',e=>{if(e.key==='Escape')aipX()});
 document.addEventListener('pointerdown',e=>{const p=$('#aip');if(p&&!p.contains(e.target))aipX()});
 function markOpts(box,a,chosen){box.querySelectorAll('label.opt').forEach(l=>{const o=+l.dataset.o,g=o===a,b=o===chosen&&!g;l.classList.toggle('good',g);l.classList.toggle('bad',b);const tg=g?(o===chosen?'tvoja odpoveď · správne':'správna odpoveď'):b?'tvoja odpoveď':'';if(tg&&!l.querySelector('.tag'))l.insertAdjacentHTML('beforeend',`<span class="tag">${tg}</span>`);l.querySelector('input').disabled=true})}
 function scoreHtml(ok,total,note){const pct=Math.round(ok/total*100);return `<div class="score"><b>${pct} %</b><span>${ok} z ${total} správne</span><span class="mut small">${note}</span></div>`}
-function evaluate(znova,sk){
+function evaluate(znova,sk,naraz){
   if(run.done&&!znova)return;if(!znova)runCollect();const am=znova?()=>{}:addMistake;
   if(run.cit){const [ok,total]=citEval(run.set,topic,!znova);return finishEval(ok,total,znova)}
   let ok=0,total=0;
@@ -1135,7 +1157,7 @@ function evaluate(znova,sk){
       $('#sheetfb').innerHTML=out.join('');
     }
   }
-  if(sk!=null)return skHotovo(sk,ok,total,znova);
+  if(sk!=null)return skHotovo(sk,ok,total,znova,naraz);
   finishEval(ok,total,znova);
 }
 
@@ -1622,6 +1644,7 @@ document.addEventListener('click',e=>{
   else if(t.id==='impbtn')$('#impf').click();
   else if(t.id==='clearyes'){S.mistakes={};confirmAll=false;save();render()}
   else if(t.id==='eval')evaluate();
+  else if(t.id==='evalv')evalVsetko();
   else if(d.evsk)evaluate(false,+d.evsk);
   else if(d.znsk)skZnova(+d.znsk);
   else if(t.id==='again'||d.znova){if(run.cit)newCit('rand');else newRun(run.level);render();if(d.znova||t.classList.contains('pri'))$('.paper').scrollIntoView({block:'start'})}
@@ -1686,7 +1709,7 @@ document.addEventListener('keydown',e=>{
 /* klávesnica pri cvičeniach: Enter v políčku = ďalšie políčko, A–D / 1–4 = odpoveď v najbližšej nevyplnenej otázke, Ctrl+Enter = vyhodnotiť */
 document.addEventListener('keydown',e=>{
   if(e.altKey||(cur==='tema'&&sub==='karticky'))return;
-  const ev=document.querySelector('#eval:not(:disabled),#evalmix:not(:disabled)'),ex=document.querySelector('#exam:not([hidden])');
+  const ev=document.querySelector('#eval:not(:disabled),#evalmix:not(:disabled),#evalv'),ex=document.querySelector('#exam:not([hidden])');
   if(e.key==='Enter'&&(e.ctrlKey||e.metaKey)){if(ev){e.preventDefault();ev.click()}return}
   if(e.target.matches&&e.target.matches('#app input[type=text]')){
     if(e.key!=='Enter'&&!(e.key==='Tab'&&!e.shiftKey))return;e.preventDefault();
