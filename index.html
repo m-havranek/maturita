@@ -447,12 +447,39 @@ const normS=v=>String(v||'').normalize('NFC').toLowerCase().replace(/[„“”"
 /* číslovky slovom = číslicou */
 const CISL=['nula','jeden','dva','tri','štyri','päť','šesť','sedem','osem','deväť','desať','jedenásť','dvanásť','trinásť','štrnásť','pätnásť'];
 const numS=x=>{const i=x==='jedna'||x==='jedno'?1:x==='dve'||x==='dvaja'?2:CISL.indexOf(x);return i<0?x:String(i)};
+/* poradie a počet v akomkoľvek tvare: tretej, v tretej strofe, tri, 3., III = 3 */
+const RADY='prv druh tret štvrt piat šiest siedm ôsm deviat desiat jedenást dvanást trinást štrnást pätnást'.split(' '),
+  POCTY='jed(?:en|n\\p{L}{1,3}) dv(?:a|e|aja|och|oma|om) tr(?:i|aja|och|omi|om) štyr(?:i|ia|och|mi|om) pä(?:ť|tich|timi|tim) šes(?:ť|tich|timi|tim) s(?:edem|iedmich|iedmim) (?:osem|ôsmich|ôsmim) dev(?:äť|iatich|iatim) des(?:ať|iatich|iatim)'.split(' ').map(x=>new RegExp('^'+x+'$','u')),
+  RIM='i ii iii iv v vi vii viii ix x'.split(' ');
+const cisloZ=w=>{if(/^\d+$/.test(w))return +w;let i=POCTY.findIndex(r=>r.test(w));if(i>=0)return i+1;
+  i=RADY.findIndex(r=>new RegExp('^'+r+'(ý|y|á|a|é|e|ej|ou|om|ého|eho|emu|ému|ia|ie|í|iu|ieho|iemu|ích|ých)$').test(w));if(i>=0)return i+1;
+  i=RIM.indexOf(w);return i<0?null:i+1};
+const bezD=x=>x.normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+/* líšia sa najviac jedným písmenom */
+const oJedno=(a,b)=>{if(a===b)return true;if(Math.abs(a.length-b.length)>1)return false;let i=0;while(i<a.length&&a[i]===b[i])i++;return a.slice(i+1)===b.slice(i+1)||a.slice(i)===b.slice(i+1)||a.slice(i+1)===b.slice(i)};
+/* reálne úlohy: číslo v každom tvare a to, čo výslovne dovoľuje poznámka z kľúča */
+function okKluc(it,n,A){
+  const W=x=>normS(x).replace(/[^\p{L}\p{N}\s-]/gu,' ').split(/\s+/).filter(Boolean),P=String(it.pozn||''),
+    cast=re=>[...P.matchAll(re)].flatMap(m=>m[1].split('/')).flatMap(x=>expA([x.replace(/^\s*(len |odpoveď |slovo |(ne\S+ |archaický )?tvar )+/,'')])).map(normS).filter(Boolean);
+  if(cast(/Neuznať:? ([^.]*)/g).includes(n))return false;
+  if(cast(/Uznať aj ([^.]*)/g).includes(n))return true;
+  const w=W(n);if(w.some(x=>/^(nie|ne|alebo)$/.test(x)))return false;
+  const zn=new Set([...W(it.q),...A.flatMap(W)].filter(x=>x.length>3).map(x=>bezD(x).slice(0,4))),
+    vata=x=>/^(v|vo|z|zo|po|na|do|k|ku|s|so|je|sú|to)$/.test(x)||(x.length>3&&zn.has(bezD(x).slice(0,4)));
+  const cs=A.filter(x=>/^\d+$/.test(x)).map(Number);
+  if(cs.length){let x=w.length===1?w:w.filter(y=>!/^(v|vo|z|zo|po|na|je|sú|to)$/.test(y)),c=x.map(cisloZ).filter(y=>y!=null);
+    return c.length===1&&cs.includes(c[0])&&x.every(y=>cisloZ(y)!=null||vata(y))}
+  if(/zapojené do vety/.test(P)&&A.some(a=>a.length>2&&` ${w.join(' ')} `.includes(` ${W(a).join(' ')} `)))return true;
+  if(!/pravopisnými či gramatickými chybami/.test(P))return false;
+  const m=bezD(w.join(' ')),m2=bezD(w.filter(x=>!/^(v|vo|do|k|ku|je|to|sú)$/.test(x)).join(' '));
+  return A.some(a=>{const b=bezD(W(a).join(' '));return m===b||m2===b||(b.length>5&&(oJedno(m,b)||oJedno(m2,b)))});
+}
 /* písaná odpoveď v slovenčine: na veľkých písmenách nezáleží. Pri vymyslených úlohách uzná aj dlhšiu odpoveď (slovenský realizmus = realizmus),
    ak slová navyše sú z vysvetlenia alebo z otázky. Pri úlohách typu vypíš/doplň a pri výbere z dvoch možností musí odpoveď sedieť presne, reálne úlohy hodnotí podľa kľúča. */
 function okS(it,v){
   const n=normS(v),A=expA(it.a).map(normS);if(!n)return false;
   if(A.includes(n)||A.map(numS).includes(numS(n)))return true;
-  if(it.zdroj)return false;
+  if(it.zdroj)return okKluc(it,n,A);
   const W=x=>normS(x).replace(/[^\p{L}\p{N}\s-]/gu,' ').split(/\s+/).filter(Boolean),w=W(v),has=(a,b)=>` ${a.join(' ')} `.includes(` ${b.join(' ')} `);
   if(w.some(x=>/^(nie|ne|alebo)$/.test(x)))return false;
   const hit=A.map(W).filter(a=>a.join('').length>1&&has(w,a)).sort((a,b)=>b.length-a.length)[0];if(!hit)return false;
@@ -483,6 +510,8 @@ const krat=k=>`v testoch ${k.uloh!=null?k.uloh:0}× · v ${k.testov} ${zo(totT(k
 const ZRUS=['sp1-v5','spk-1-3','su1-v6','sv1-v5','sok-2-3'];
 function migrate(){
   ZRUS.forEach(i=>delete S.mistakes[i]);
+  /* chybám uloženým skôr doplní ukážku a poznámku z kľúča */
+  if(SJ())for(const m of Object.values(S.mistakes)){const D=T[m.t],it=D&&[...(D.uroven1||[]),...(D.uroven2||[])].find(x=>x.id===m.id);if(it){if(it.uk)m.uk=it.uk;if(it.pozn)m.pozn=it.pozn;if(it.disp)m.disp=it.disp}}
   if(['1','2','3a','3b'].some(k=>typeof S.best[k]==='number')){const o={};for(const k of ['1','2','3a','3b'])if(typeof S.best[k]==='number')o[k]=S.best[k];S.best={casy:o}}
 }
 function loadLocal(){S=emptyS();try{const t=localStorage.getItem(LS);if(t){const d=JSON.parse(t);for(const k of KEYS)if(d[k])S[k]=d[k]}const lt=localStorage.getItem(LS+'-topic');if(lt&&TOPICS.includes(lt))topic=lt}catch(e){}migrate();if(SJ())for(const [id,m] of Object.entries(S.mistakes))if(m.kind==='slovo'&&m.q&&m.a&&okS(m,m.your))delete S.mistakes[id]; /* správne odpovede, ktoré staršia verzia neuznala */
@@ -1120,7 +1149,7 @@ function evaluate(znova,sk,naraz){
       }else{
         const inp=li.querySelector('input'),g=okS({...it,zdroj:it.zdroj||run!==null&&cur==='test'},inp.value);inp.classList.add(g?'good':'bad');inp.disabled=true;
         li.querySelector('.fb').innerHTML=fbHtml(g,it.disp,it.why,it.ref,it.zdroj||null)+(!g&&it.pozn?`<span class="pozn">Poznámka z kľúča: ${esc(it.pozn)}</span>`:'');
-        if(g)ok++;else am({id:mid,t:topic,lv:isK()||isV()?(it.opts?'1':'2'):run.level,kind:'slovo',q:it.q,a:it.a,disp:it.disp,your:inp.value.trim()||'(bez odpovede)',why:it.why,ref:it.ref,zdroj:it.zdroj||null,uk});
+        if(g)ok++;else am({id:mid,t:topic,lv:isK()||isV()?(it.opts?'1':'2'):run.level,kind:'slovo',q:it.q,a:it.a,disp:it.disp,pozn:it.pozn||null,your:inp.value.trim()||'(bez odpovede)',why:it.why,ref:it.ref,zdroj:it.zdroj||null,uk});
       }
     });
   }
